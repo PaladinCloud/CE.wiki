@@ -18,7 +18,8 @@
 1. [**Do not allow unrestricted access SQL Server port 1433**](#do-not-allow-unrestricted-access-to-sql-server-port-1433)
 1. [**Do not allow unrestricted access to RPC port 1521**](#do-not-allow-unrestricted-access-to-rpc-port-1521)
 1. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted-access-to-mysql-server-port-3306)
-
+1. [**Do not allow unrestricted access to RDP port 3389**](#do-not-allow-unrestricted-access-to-rdp-port-3389)
+1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
@@ -121,7 +122,7 @@ has PORT set to 3306 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a tr
 * Option 3 - Azure CLI: Can this be done via CLI? <br/>
 
 **Open Questions:**  is this for all VMs or just MySQL?  
-## Do not allow unrestricted access to RDP ports 3389
+## Do not allow unrestricted access to RDP port 3389
 **Risk: Critical**<br/>
 
 **Description**<br/>
@@ -136,7 +137,24 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 3389 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
 * Option 3 - Azure CLI: Can this be done via CLI?<br/>
 
-Open Questions – None<br/>
+**Open Questions** – None<br/>
+## Do not allow unrestricted access to PostgreSQL port 5432
+**Risk: Critical**<br/>
+
+**Description**<br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  <br/>
+
+**Reason**<br/>
+Reduces your attack surface by implementing the principle of least privilege.  TCP port 5432 is used to access PostgreSQL Database Servers.  If Port 5432 is open to the Internet (0.0.0.0/0) anyone can control your PostgreSQL Database Servers.<br/>
+
+**Resolution**<br/>
+* Option 1 – update your CI/CD pipeline<br/>
+* Option 2- via Azure Console:<br/>
+On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 5432 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
+* Option 3 - Azure CLI: Can this be done via CLI?<br/>
+
+**Open Questions:** – is this for all VMs or just PostgreSQ**L?  
+
 </details>
 
 <details>
