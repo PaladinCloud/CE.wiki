@@ -16,8 +16,9 @@
 
 
 
-***
 
+**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**
+***
 **Risk:   Critical** 
 
 **Description:**
@@ -37,7 +38,7 @@ Can this be done via CLI?
 is this for all servers or just SQL Servers?  How do we tell if NSG is applied to SQL Server
 
 **Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306**
-
+***
 **Risk:   Critical** 
 
 **Description:**
