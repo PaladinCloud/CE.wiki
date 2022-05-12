@@ -28,16 +28,10 @@ only.
 
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  File Transfer Protocol (FTP) TCP
-port 20 and 21 and use for data transfer and communications by FTP clients.  If Port 20 and 21 are open to the
-Internet (0.0.0.0/0) anyone can control your Virtual Machine. <br/>
+ports 20 and 21 are used for data transfer and communications by FTP clients.  If Port 20 and 21 are open to the
+Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
-**Resolution**<br/>
-* Option 1 – update your CI/CD pipeline<br/>
-* Option 2- via Azure Console: <br/>
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 20 or 21 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address. <br/>
-* Option 3 - Azure CLI: Can this be done via CLI?<br/>
-
-**Open Questions** – None<br/>
+**Open Questions** – is any VM or only VM hosting FTP<br/>
 ## Do not allow unrestricted access to SSH port 22
 **Risk: Critical**<br/>
 
@@ -45,15 +39,9 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to trusted IP addresses only.  
 
 **Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine. <br/>
+Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
-**Resolution**<br/>
-* Option 1 – update your CI/CD pipeline<br/>
-* Option 2- via Azure Console:<br/>
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 22 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
-* Option 3 - Azure CLI: Can this be done via CLI?<br/>
-
-**Open Questions** – None<br/>
+**Open Questions** – is this any VM or only VM hosting SSH<br/>
 ## Do not allow unrestricted access to RPC port 135
 **Risk: Critical**<br/>
 
@@ -61,15 +49,9 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to trusted IP addresses only.  
 
 **Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 135 is used by Microsoft Message queuing (MSMQ) and other Microsoft Server software.  If Port 135 is open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine. <br/>
+Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 135 is used by Microsoft Message queuing (MSMQ) and other Microsoft Server software.  If Port 135 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
-**Resolution**<br/>
-* Option 1 – update your CI/CD pipeline<br/>
-* Option 2- via Azure Console:<br/>
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 135 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address. <br/>
-* Option 3 - Azure CLI: Can this be done via CLI? <br/>
-
-**Open Questions** – None<br/>
+**Open Questions** – is this any VM or only VM hosting RPC?<br/>
 ## Do not allow unrestricted access to SQL Server port 1433
 **Risk: Critical**<br/> 
 
@@ -77,15 +59,9 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
 
 **Reason:**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) everyone has access to your SQL Server. <br/>
+Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) your SQL Server is vulnerable to attack. <br/>
 
-**Resolution**<br/>
-* Option 1 – update your CI/CD pipeline<br/>
-* Option 2- via Azure Console:<br/>
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1433 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
-* Option 3 - Azure CLI: Can this be done via CLI? <br/>
-
-**Open Questions:**   is this for all servers or just SQL Servers?  How do we tell if NSG is applied to SQL Server
+**Open Questions:**   is this for all VM or VM hosting SQL Servers?
 ## Do not allow unrestricted access to RPC port 1521
 **Risk: Critical**<br/>
 
@@ -93,15 +69,9 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  <br/>
 
 **Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521 is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) anyone can control your Oracle Database Server. <br/>
+Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521 is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) your Oracle Database Server is vulnerable to attack. <br/>
 
-**Resolution**<br/>
-* Option 1 – update your CI/CD pipeline<br/>
-* Option 2- via Azure Console:<br/>
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1521 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
-* Option 3 - Azure CLI: Can this be done via CLI? <br/>
-
-**Open Questions** – is this for all servers or just Oracle DB Servers?  How do we tell if NSG is applied to Oracle DB Server
+**Open Questions** – is this for all VM or just VM hosting Oracle DB Servers?  
 ## Do not allow unrestricted access to MySQL Server port 3306
 **Risk:   Critical** <br/>
 
@@ -110,17 +80,9 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 
 
 **Reason:**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 3306 is used to access
-MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) everyone can control your MySQL 
-Database Servers. <br/>
+MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) your MySQL Database Server is vulnerable to attack.<br/>
 
-**Resolution**<br/>
-* Option 1 – update your CI/CD pipeline<br/>
-* Option 2- via Azure Console:<br/>
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column 
-has PORT set to 3306 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
-* Option 3 - Azure CLI: Can this be done via CLI? <br/>
-
-**Open Questions:**  is this for all VMs or just MySQL?  
+**Open Questions:**  is this for all VMs or just VM hosting MySQL?  
 ## Do not allow unrestricted access to RDP port 3389
 **Risk: Critical**<br/>
 
@@ -128,15 +90,9 @@ has PORT set to 3306 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a tr
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 to trusted IP addresses only.  <br/>
 
 **Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  Remote Desktop Protocol (RDP) TCP port 3389 is used for secure remote GUI login to Virtual Machines.  If Port 3389 is open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine.<br/>
+Reduces your attack surface by implementing the principle of least privilege.  Remote Desktop Protocol (RDP) TCP port 3389 is used for secure remote GUI login to Virtual Machines.  If Port 3389 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack.<br/>
 
-**Resolution**<br/>
-* Option 1 – update your CI/CD pipeline<br/>
-* Option 2- via Azure Console:<br/>
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 3389 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
-* Option 3 - Azure CLI: Can this be done via CLI?<br/>
-
-**Open Questions** – None<br/>
+**Open Questions** – any VM or just VM hosting RDP?<br/>
 ## Do not allow unrestricted access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
 
@@ -144,7 +100,7 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  <br/>
 
 **Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  TCP port 5432 is used to access PostgreSQL Database Servers.  If Port 5432 is open to the Internet (0.0.0.0/0) anyone can control your PostgreSQL Database Servers.<br/>
+Reduces your attack surface by implementing the principle of least privilege.  TCP port 5432 is used to access PostgreSQL Database Servers.  If Port 5432 is open to the Internet (0.0.0.0/0) your PostgreSQL Database Virtual Machines are vulnerable to attack.<br/>
 
 **Resolution**<br/>
 * Option 1 – update your CI/CD pipeline<br/>
