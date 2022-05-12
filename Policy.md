@@ -22,6 +22,8 @@
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
 1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
 1. [**Enable Azure Threat Detection alerts for SQL database servers**](#enable-azure-threat-detection-alerts-for-sql-database-servers)
+1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate keys for SSH authentication)
+
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
@@ -190,6 +192,21 @@ Find the SQL Server identified by Paladin Cloud.  Open the **Advance Data Securi
 
 **Open Questions:** – none  
 
+## Always use public/private keys for SSH authentication
+**Risk: Critical**<br/>
+
+**Description**<br/>
+SSH keys are the best way to secure your Linux virtual machines<br/>
+
+**Reason**<br/>
+SSH keys provide a level of authorization that can only be fulfilled by privileged users who have the private key associated with the public key created on these virtual machines. An attacker may be able to get access to the virtual machine’s public key, but without the private key will not be to gain access to the server.
+
+**Resolution**<br/>
+* Option 1 – update your CI/CD pipeline<br/>
+* Option 2 - via Azure Console: I need developer help here<br/>
+* Option 3 - Azure CLI: Can this be done via CLI?<br/>
+
+**Open Questions:** – none  
 
 </details>
 
