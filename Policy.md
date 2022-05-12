@@ -28,7 +28,8 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 **Resolution**
 * Option 1 – update your CI/CD pipeline
 * Option 2- via Azure Console:  On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1433 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
-Option 3 - Azure CLI:
+* Option 3 - Azure CLI:
+
 Can this be done via CLI?
 
 **Open Questions:**  
