@@ -6,7 +6,6 @@
 <details>
   * **<summary>Tutorials</summary>**
 
-  ##Heading
   * **[How To Write Rules]Rules Tutorial**
   * **[How To Write Autofix]AutoFix Tutorial**
   * **[UI Configuration]UI Configuration**
