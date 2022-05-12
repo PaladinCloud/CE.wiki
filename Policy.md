@@ -13,7 +13,8 @@
 <summary>Azure (5) </summary>
   
 1. [**Do not allow unrestricted (0.0.0.0/0) access via TCP ports 20 and 21**](#do-not-allow-unrestricted-00000-access-via-tcp-port-20-and-21)
-2. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 135**](#do-not-allow-unrestricted-00000-access-via-tcp-port-135)
+2. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 22**](#do-not-allow-unrestricted-00000-access-via-tcp-port-12235)
+3. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 135**](#do-not-allow-unrestricted-00000-access-via-tcp-port-135)
 3. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1433)
 4. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1521)
 5. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306**](#do-not-allow-unrestricted-00000-access-via-tcp-port-3306)
@@ -37,6 +38,23 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 Option 3 - Azure CLI: Can this be done via CLI?
 
 **Open Questions** – None
+
+## Do not allow unrestricted (0.0.0.0/0) access via TCP ports 22
+**Risk: Critical**
+
+**Description**<br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 22 to trusted IP addresses only.  
+
+**Reason**<br/>
+Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine.
+
+**Resolution**<br/>
+Option 1 – update your CI/CD pipeline<br/>
+Option 2- via Azure Console:<br/>
+On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 22 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
+Option 3 - Azure CLI: Can this be done via CLI?<br/>
+
+Open Questions – None
 
 ## Do not allow unrestricted (0.0.0.0/0) access via TCP port 135
 **Risk: Critical**
