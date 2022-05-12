@@ -31,7 +31,7 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 Option 3 - Azure CLI:
 Can this be done via CLI?
 
-Open Questions – is this for all servers or just SQL Servers?  How do we tell if NSG is applied to SQL Server
+**Open Questions **– is this for all servers or just SQL Servers?  How do we tell if NSG is applied to SQL Server
 </details>
 
 <details>
