@@ -1,9 +1,9 @@
 * **[Home](Home)**
 * **[Terminology](Terminology)**
-* **[Install]Install**
-* **[Administration]Adminstration**
-* **[Policy]Policy**
-* **[Tutorials]Tutorials**
+* **[Install](Install)**
+* **[Administration](Administration)**
+* **[Policy](Policy)**
+* **[Tutorials](Tutorials)**
 * **[How To Write Rules]Rules Tutorial**
 * **[How To Write Autofix]AutoFix Tutorial**
 * **[UI Configuration]UI Configuration**
