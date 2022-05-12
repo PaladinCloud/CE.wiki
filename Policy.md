@@ -17,7 +17,7 @@
 [create an anchor](Anchor-in-markdown)
 
 
-**<a name="do-not-allow-unrestricted-access-via-tcp-port-1433">
+**<a id="do-not-allow-unrestricted-access-via-tcp-port-1433">
 Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433
 </a>**
 
