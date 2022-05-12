@@ -15,7 +15,7 @@
 
 **Risk:** 
 ```diff
--Critical
+- Critical
 ```
 
 **Description:**
