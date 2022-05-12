@@ -22,7 +22,7 @@
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
 1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
 1. [**Enable Azure Threat Detection alerts for SQL database servers**](#enable-azure-threat-detection-alerts-for-sql-database-servers)
-1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate keys for SSH authentication)
+1. [**Always use public-private keys for SSH authentication**](#always-use-publicprivate keys for SSH authentication)
 
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
