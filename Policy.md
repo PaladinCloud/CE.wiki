@@ -12,7 +12,7 @@
 <details>
 <summary>Azure (5) </summary>
   
-1. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port2 20 and 21**](#do-not-allow-unrestricted-00000-access-via-tcp-port-20-and-21)
+1. [**Do not allow unrestricted (0.0.0.0/0) access via TCP ports 20 and 21**](#do-not-allow-unrestricted-00000-access-via-tcp-port-20-and-21)
 2. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 135**](#do-not-allow-unrestricted-00000-access-via-tcp-port-135)
 3. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1433)
 4. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1521)
