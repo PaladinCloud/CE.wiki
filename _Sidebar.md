@@ -4,7 +4,7 @@
 * **[Administration](Administration)**
 * **[Policy](Policy)**
 <details>
-  * **<summary>Tutorials</summary>**
+  <summary>Tutorials</summary>
 
   * **[How To Write Rules]Rules Tutorial**
   * **[How To Write Autofix]AutoFix Tutorial**
