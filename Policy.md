@@ -1,5 +1,5 @@
 <details>
-  ### <summary>AWS</summary>
+  <summary>AWS</summary>
   
   ## Heading
   1. p1
@@ -11,7 +11,10 @@
 <details>
   <summary>Azure</summary>
   
-### **Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**
+1. **Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**
+2. **Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306**
+
+
 
 ***
 
