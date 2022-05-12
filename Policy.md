@@ -16,7 +16,7 @@
 
 [create an anchor](Anchor-in-markdown)
 
-### Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433
+## Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433
 ***
 **Risk:   Critical** 
 
@@ -36,7 +36,7 @@ Can this be done via CLI?
 **Open Questions:**  
 is this for all servers or just SQL Servers?  How do we tell if NSG is applied to SQL Server
 
-### Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306
+## Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306
 ***
 **Risk:   Critical** 
 
