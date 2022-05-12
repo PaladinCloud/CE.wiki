@@ -55,6 +55,25 @@ Can this be done via CLI?
 **Open Questions:**  
 is this for all servers or just SQL Servers?  How do we tell if NSG is applied to SQL Server
 
+## Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521
+**Risk: Critical**
+
+**Description**
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  
+
+**Reason**
+Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) anyone can control your Oracle Database Server.
+
+**Resolution**
+Option 1 – update your CI/CD pipeline
+Option 2- via Azure Console:
+On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1521 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
+Option 3 - Azure CLI:
+
+Can this be done via CLI?
+
+**Open Questions** – is this for all servers or just Oracle DB Servers?  How do we tell if NSG is applied to Oracle DB Server
+
 ## Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306
 **Risk:   Critical** 
 
@@ -76,25 +95,6 @@ Can this be done via CLI?
 
 **Open Questions:**  
 is this for all VMs or just MySQL?  
-
-## Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521
-**Risk: Critical**
-
-**Description**
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  
-
-**Reason**
-Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) anyone can control your Oracle Database Server.
-
-**Resolution**
-Option 1 – update your CI/CD pipeline
-Option 2- via Azure Console:
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1521 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
-Option 3 - Azure CLI:
-
-Can this be done via CLI?
-
-**Open Questions** – is this for all servers or just Oracle DB Servers?  How do we tell if NSG is applied to Oracle DB Server
  
 </details>
 
