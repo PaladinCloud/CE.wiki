@@ -5,5 +5,5 @@
 * **[Policy](Policy)**
 * **[How To Write Rules](Rules)**
 * **[How To Write Autofix](AutoFix)**
-* **[UI Configuration]UI Configuration**
+* **[UI Configuration](UI%20Configuration)**
 * **[UI Dev and Build]UI Dev and Build**
