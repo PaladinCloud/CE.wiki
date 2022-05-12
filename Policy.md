@@ -11,13 +11,15 @@
 <details>
   <summary>Azure</summary>
   
-1. **[Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433](do-not-allow-unrestricted-access-via-tcp-port-1433)**
+<a name="do-not-allow-unrestricted-access-via-tcp-port-1433">
+1. **Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433]**
+</a>
 2. **Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306**
 
 [create an anchor](Anchor-in-markdown)
 
 
-**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433[do-not-allow-unrestricted-access-via-tcp-port-1433]**
+**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433[]**
 ***
 **Risk:   Critical** 
 
