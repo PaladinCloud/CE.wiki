@@ -39,7 +39,7 @@ Option 3 - Azure CLI: Can this be done via CLI?
 
 **Open Questions** – None
 
-## Do not allow unrestricted (0.0.0.0/0) access via TCP ports 22
+## Do not allow unrestricted (0.0.0.0/0) access via TCP port 22
 **Risk: Critical**
 
 **Description**<br/>
