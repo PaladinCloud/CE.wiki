@@ -1,11 +1,13 @@
 
 <details>
   <summary>AWS (0) </summary>
+ 
   ## AWS Policy
 </details>
 
 <details>
 <summary>Azure (11) </summary>
+  
   ## Azure Policy
 1. [**Do not allow unrestricted access to FTP ports 20 and 21**](#do-not-allow-unrestricted-access-to-ftp-ports-20-and-21)
 1. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
@@ -205,6 +207,7 @@ SSH keys provide a level of authorization that can only be fulfilled by privileg
 
 <details>
   <summary>GCP (0)</summary>
+  
   ## GCP Policy
 
 </details>
