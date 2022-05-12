@@ -47,9 +47,9 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 135 is used by Microsoft Message queuing (MSMQ) and other Microsoft Server software.  If Port 135 is open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine.
 
-**Resolution**
-Option 1 – update your CI/CD pipeline
-Option 2- via Azure Console:
+**Resolution**<br/>
+Option 1 – update your CI/CD pipeline<br/>
+Option 2- via Azure Console:<br/>
 On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 135 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
 Option 3 - Azure CLI: Can this be done via CLI?
 
@@ -65,8 +65,8 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 t
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) everyone has access to your SQL Server.
 
 **Resolution**<br/>
-* Option 1 – update your CI/CD pipeline
-* Option 2- via Azure Console:  On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1433 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
+* Option 1 – update your CI/CD pipeline<br/>
+* Option 2- via Azure Console:  On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1433 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
 * Option 3 - Azure CLI: Can this be done via CLI?
 
 **Open Questions:**  
@@ -82,9 +82,9 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 t
 Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) anyone can control your Oracle Database Server.
 
 **Resolution**<br/>
-Option 1 – update your CI/CD pipeline
-Option 2- via Azure Console:
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1521 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
+Option 1 – update your CI/CD pipeline<br/>
+Option 2- via Azure Console:<br/>
+On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1521 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
 Option 3 - Azure CLI: Can this be done via CLI?
 
 **Open Questions** – is this for all servers or just Oracle DB Servers?  How do we tell if NSG is applied to Oracle DB Server
@@ -101,10 +101,10 @@ MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) everyo
 Database Servers.
 
 **Resolution**<br/>
-Option 1 – update your CI/CD pipeline
-Option 2- via Azure Console:
+Option 1 – update your CI/CD pipeline<br/>
+Option 2- via Azure Console:<br/>
 On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column 
-has PORT set to 3306 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
+has PORT set to 3306 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
 Option 3 - Azure CLI: Can this be done via CLI?
 
 **Open Questions:**  
