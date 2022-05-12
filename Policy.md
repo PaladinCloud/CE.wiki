@@ -11,7 +11,10 @@
 <details>
   <summary>Azure</summary>
   
-**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**
+ ## Heading
+ **Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**
+
+***
 
 **Risk:   Critical** 
 
