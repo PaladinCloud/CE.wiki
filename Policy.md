@@ -56,7 +56,7 @@ Option 3 - Azure CLI: Can this be done via CLI?<br/>
 
 Open Questions – None
 
-## Do not allow unrestricted access to RPC TCP port 135
+## Do not allow unrestricted access to RPC port 135
 **Risk: Critical**
 
 **Description**<br/>
