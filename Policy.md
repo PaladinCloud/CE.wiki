@@ -13,11 +13,12 @@
   
 **Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**
 
-**Risk:** Critical
+**Risk: <span style="color: green">Critical</span> **
 
-Description
+**Description:**
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
-Reason
+
+**Reason:**
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) anyone has access to your SQL Server.
 Resolution
 Option 1 – update your CI/CD pipeline
