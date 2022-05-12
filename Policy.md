@@ -11,8 +11,7 @@
 <details>
   <summary>Azure</summary>
   
-  ## Heading
-Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433
+**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**
 Risk: Critical
 Description
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
