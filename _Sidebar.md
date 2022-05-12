@@ -1,4 +1,4 @@
-* ** Home**
+* **Home**
 * **Terminology**
 * **Install**
 * **Administration**
