@@ -30,32 +30,30 @@ only.
 Reduces your attack surface by implementing the principle of least privilege.  File Transfer Protocol (FTP) TCP
 port 20 and 21 and use for data transfer and communications by FTP clients.  If Port 20 and 21 are open to the
 Internet (0.0.0.0/0) anyone can control your Virtual Machine.
-
+<br/>
 **Resolution**<br/>
 Option 1 – update your CI/CD pipeline
 Option 2- via Azure Console:
 On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 20 or 21 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
-Option 3 - Azure CLI: Can this be done via CLI?
-
-**Open Questions** – None
-
+Option 3 - Azure CLI: Can this be done via CLI?<br/>
+**Open Questions** – None<br/>
 ## Do not allow unrestricted access to SSH port 22
-**Risk: Critical**
-
+**Risk: Critical**<br/>
+<br/>
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to trusted IP addresses only.  
-
+<br/>
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine.
-
+<br/>
 **Resolution**<br/>
 Option 1 – update your CI/CD pipeline<br/>
 Option 2- via Azure Console:<br/>
 On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 22 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
 Option 3 - Azure CLI: Can this be done via CLI?<br/>
-
+<br/>
 Open Questions – None
-
+<br/>
 ## Do not allow unrestricted access to RPC port 135
 **Risk: Critical**
 
@@ -150,7 +148,3 @@ Open Questions – None<br/>
   3. Rule 3
 
 </details>
-
-
-
-
