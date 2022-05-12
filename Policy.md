@@ -10,10 +10,11 @@
 </details>
 
 <details>
-<summary>Azure (2) </summary>
+<summary>Azure (4) </summary>
   
 1. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 135**](#do-not-allow-unrestricted-00000-access-via-tcp-port-135)
 2. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1433)
+2. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1521)
 3. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306**](#do-not-allow-unrestricted-00000-access-via-tcp-port-3306)
 
 ## Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433
@@ -74,8 +75,27 @@ Option 3 - Azure CLI:
 
 Can this be done via CLI?
 
-Open Questions - None
+**Open Questions** - None
 
+## Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521
+**Risk: Critical**
+
+**Description**
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  
+
+**Reason**
+Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) anyone can control your Oracle Database Server.
+
+**Resolution**
+Option 1 – update your CI/CD pipeline
+Option 2- via Azure Console:
+On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1521 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
+Option 3 - Azure CLI:
+
+Can this be done via CLI?
+
+**Open Questions** – is this for all servers or just Oracle DB Servers?  How do we tell if NSG is applied to Oracle DB Server
+ 
 </details>
 
 <details>
