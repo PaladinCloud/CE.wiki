@@ -13,11 +13,11 @@
 <summary>Azure (5) </summary>
   
 1. [**Do not allow unrestricted access to FTP ports 20 and 21**](#do-not-allow-unrestricted-access-to-ftp-ports-20-and-21)
-2. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
-3. [**Do not allow unrestricted access to RPC port 135**](#do-not-allow-unrestricted-access-to-rpc-port-135)
-3. [**Do not allow unrestricted access SQL Server port 1433**](#do-not-allow-unrestricted-access-to-sql-server-port-1433)
-4. [**Do not allow unrestricted access to RPC port 1521**](#do-not-allow-unrestricted-access-to-rpc-port-1521)
-5. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted--access-to-mysql-server-port-3306)
+1. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
+1. [**Do not allow unrestricted access to RPC port 135**](#do-not-allow-unrestricted-access-to-rpc-port-135)
+1. [**Do not allow unrestricted access SQL Server port 1433**](#do-not-allow-unrestricted-access-to-sql-server-port-1433)
+1. [**Do not allow unrestricted access to RPC port 1521**](#do-not-allow-unrestricted-access-to-rpc-port-1521)
+1. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted-access-to-mysql-server-port-3306)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**
