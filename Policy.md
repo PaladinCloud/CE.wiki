@@ -1,9 +1,26 @@
 <details>
-  <summary>Click to expand!</summary>
+  <summary>AWS</summary>
   
   ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+  1. p1
+  2. p2
+     * stuff
+     * stuff
+
+  <summary>Azure</summary>
+  
+  ## Heading
+  1. p1
+  2. p2
+     * stuff
+     * stuff
+
+  <summary>GCP</summary>
+  
+  ## Heading
+  1. p1
+  2. p2
+     * stuff
+     * stuff
+
 </details>
