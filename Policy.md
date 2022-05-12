@@ -6,7 +6,9 @@
   2. p2
      * stuff
      * stuff
+</details>
 
+<details>
   <summary>Azure</summary>
   
   ## Heading
@@ -14,7 +16,9 @@
   2. p2
      * stuff
      * stuff
+</details>
 
+<details>
   <summary>GCP</summary>
   
   ## Heading
@@ -22,5 +26,6 @@
   2. p2
      * stuff
      * stuff
-
 </details>
+
+
