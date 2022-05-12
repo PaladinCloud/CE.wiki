@@ -1,5 +1,5 @@
-* [Home](Home)
-* **Terminology**
+* **[Home](Home)**
+* **[Terminology](Terminology)**
 * **Install**
 * **Administration**
 * **Policy**
