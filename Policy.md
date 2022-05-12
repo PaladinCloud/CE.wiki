@@ -56,6 +56,25 @@ Can this be done via CLI?
 **Open Questions:**  
 is this for all VMs or just MySQL?  
 
+## Do not allow unrestricted (0.0.0.0/0) access via TCP port 135
+**Risk: Critical**
+
+**Description**
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to trusted IP addresses only.  
+
+**Reason**
+Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 135 is used by Microsoft Message queuing (MSMQ) and other Microsoft Server software.  If Port 135 is open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine.
+
+**Resolution**
+Option 1 – update your CI/CD pipeline
+Option 2- via Azure Console:
+On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 135 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
+Option 3 - Azure CLI:
+
+Can this be done via CLI?
+
+Open Questions - None
+
 </details>
 
 <details>
