@@ -69,7 +69,7 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 135 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address. <br/>
 * Option 3 - Azure CLI: Can this be done via CLI? <br/>
 <br/>
-**Open Questions** - None<br/>
+**Open Questions** – None<br/>
 ## Do not allow unrestricted access to SQL Server port 1433
 **Risk: Critical**<br/> 
 <br/>
@@ -144,4 +144,3 @@ Open Questions – None<br/>
   3. Rule 3
 
 </details>
-
