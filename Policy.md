@@ -10,7 +10,7 @@
 </details>
 
 <details>
-<summary>Azure (9) </summary>
+<summary>Azure (11) </summary>
   
 1. [**Do not allow unrestricted access to FTP ports 20 and 21**](#do-not-allow-unrestricted-access-to-ftp-ports-20-and-21)
 1. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
