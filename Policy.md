@@ -70,6 +70,7 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 * Option 3 - Azure CLI: Can this be done via CLI? <br/>
 <br/>
 **Open Questions** – None<br/>
+
 </details>
 
 <details>
