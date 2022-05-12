@@ -20,12 +20,12 @@
 1. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted-access-to-mysql-server-port-3306)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
-**Risk: Critical**
-
+**Risk: Critical**<br/>
+<br/>
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses
 only.  
-
+<br/>
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  File Transfer Protocol (FTP) TCP
 port 20 and 21 and use for data transfer and communications by FTP clients.  If Port 20 and 21 are open to the
@@ -125,9 +125,20 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 has PORT set to 3306 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
 Option 3 - Azure CLI: Can this be done via CLI?
 
-**Open Questions:**  
-is this for all VMs or just MySQL?  
- 
+**Open Questions:**  is this for all VMs or just MySQL?  
+
+## Do not allow unrestricted access to RDP ports 3389
+**Risk: Critical**<br/>
+**Description**<br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 to trusted IP addresses only.  <br/>
+**Reason**<br/>
+Reduces your attack surface by implementing the principle of least privilege.  Remote Desktop Protocol (RDP) TCP port 3389 is used for secure remote GUI login to Virtual Machines.  If Port 3389 is open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine.<br/>
+**Resolution**<br/>
+Option 1 – update your CI/CD pipeline<br/>
+Option 2- via Azure Console:<br/>
+On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 3389 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
+Option 3 - Azure CLI: Can this be done via CLI?<br/>
+Open Questions – None<br/>
 </details>
 
 <details>
@@ -139,6 +150,7 @@ is this for all VMs or just MySQL?
   3. Rule 3
 
 </details>
+
 
 
 
