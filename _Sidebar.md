@@ -1,4 +1,4 @@
-* **Home**
+* **[Home]**(docs/Home.md)
 * **Terminology**
 * **Install**
 * **Administration**
