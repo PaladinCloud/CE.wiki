@@ -92,6 +92,9 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  Remote Desktop Protocol (RDP) TCP port 3389 is used for secure remote GUI login to Virtual Machines.  If Port 3389 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack.<br/>
 
+**Remediation:**<br/>
+Do not allow public access to well known ports
+
 **Open Questions** – any VM or just VM hosting RDP?<br/>
 ## Do not allow unrestricted access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
