@@ -31,6 +31,9 @@ Reduces your attack surface by implementing the principle of least privilege.  F
 ports 20 and 21 are used for data transfer and communications by FTP clients.  If Port 20 and 21 are open to the
 Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
+**Remediation:**<br/>
+Do not allow public access to well known ports
+
 **Open Questions** – is any VM or only VM hosting FTP<br/>
 ## Do not allow unrestricted access to SSH port 22
 **Risk: Critical**<br/>
@@ -124,7 +127,6 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 **Remediation:**<br/>
 Do not allow public access to well known ports
 
-
 **Open Questions:** – is this for all VMs or just PostgreSQL?  <br/>
 ## Do not allow unrestricted SQL Database access
 **Risk: Critical**<br/>
@@ -150,7 +152,6 @@ By configuring one or more (ideal) email addresses to receive alerts ensures tha
 
 **Remediation:**<br/>
 Enable alerts and configure 1 or more email recipients
-
 
 **Open Questions:** – none  
 
