@@ -13,7 +13,7 @@
 <summary>Azure (5) </summary>
   
 1. [**Do not allow unrestricted (0.0.0.0/0) access via TCP ports 20 and 21**](#do-not-allow-unrestricted-00000-access-via-tcp-port-20-and-21)
-2. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-00000-access-via-tcp-port-22)
+2. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-SSH-port-22)
 3. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 135**](#do-not-allow-unrestricted-00000-access-via-tcp-port-135)
 3. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1433)
 4. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1521)
@@ -39,7 +39,7 @@ Option 3 - Azure CLI: Can this be done via CLI?
 
 **Open Questions** – None
 
-## Do not allow unrestricted (0.0.0.0/0) access via TCP port 22
+## Do not allow unrestricted access to SSH port 22
 **Risk: Critical**
 
 **Description**<br/>
