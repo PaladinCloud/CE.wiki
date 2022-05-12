@@ -21,6 +21,8 @@
 1. [**Do not allow unrestricted access to RDP port 3389**](#do-not-allow-unrestricted-access-to-rdp-port-3389)
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
 1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
+1. [**Enable Azure Threat Detection alerts for SQL database servers**](#enable-azure-threat-detection-alerts-for-sql-database-servers)
+
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
@@ -167,10 +169,27 @@ Reduces your attack surface by implementing the principle of least privilege.  B
 **Resolution**<br/>
 * Option 1 – update your CI/CD pipeline<br/>
 * Option 2- via Azure Console:<br/>
-On the Firewalls and virtual networks page, find the Firewall identified by Paladin Cloud.  Set **Allow access to Azure services**  to **OFF**.  Additionally, change **START IP** and **END IP** to a trusted IP addresses.
+On the Firewalls and virtual networks page, find the Firewall identified by Paladin Cloud.  Set **Allow access to Azure services**  to **OFF**.  Additionally, change **START IP** and **END IP** to a trusted IP addresses if necessary.
 * Option 3 - Azure CLI: Can this be done via CLI?<br/>
 
 **Open Questions:** – none  
+## Enable Azure Threat Detection alerts for SQL database servers
+**Risk: Critical**<br/>
+
+**Description**<br/>
+Advanced Threat Protection is not enabled by default.  Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
+
+**Reason**<br/>
+By configuring one or more (ideal) email addresses to receive alerts ensures that anomalous activity is reported as soon as possible to the right person or service allow for faster and more efficient mitigation of any potential risk.
+
+**Resolution**<br/>
+* Option 1 – update your CI/CD pipeline<br/>
+* Option 2- via Azure Console:<br/>
+Find the SQL Server identified by Paladin Cloud.  Open the **Advance Data Security**  page,.  Check the **Send alerts to**  box, then add appropriate email addresses
+* Option 3 - Azure CLI: Can this be done via CLI?<br/>
+
+**Open Questions:** – none  
+
 
 </details>
 
