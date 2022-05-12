@@ -12,14 +12,14 @@
 <details>
 <summary>Azure (5) </summary>
   
-1. [**Do not allow unrestricted (0.0.0.0/0) access via TCP ports 20 and 21**](#do-not-allow-unrestricted-00000-access-via-tcp-port-20-and-21)
-2. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-SSH-port-22)
-3. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 135**](#do-not-allow-unrestricted-00000-access-via-tcp-port-135)
-3. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1433)
-4. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521**](#do-not-allow-unrestricted-00000-access-via-tcp-port-1521)
-5. [**Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306**](#do-not-allow-unrestricted-00000-access-via-tcp-port-3306)
+1. [**Do not allow unrestricted access to FTP ports 20 and 21**](#do-not-allow-unrestricted-access-to-ftp-ports-20-and-21)
+2. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
+3. [**Do not allow unrestricted access to RPC port 135**](#do-not-allow-unrestricted-access-to-rpc-port-135)
+3. [**Do not allow unrestricted access SQL Server port 1433**](#do-not-allow-unrestricted-access-to-sql-server-port-1433)
+4. [**Do not allow unrestricted access to RPC port 1521**](#do-not-allow-unrestricted-access-to-rpc-port-1521)
+5. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted--access-to-mysql-server-port-3306)
 
-## Do not allow unrestricted (0.0.0.0/0) access via TCP ports 20 and 21
+## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**
 
 **Description**<br/>
@@ -56,7 +56,7 @@ Option 3 - Azure CLI: Can this be done via CLI?<br/>
 
 Open Questions – None
 
-## Do not allow unrestricted (0.0.0.0/0) access via TCP port 135
+## Do not allow unrestricted access to RPC TCP port 135
 **Risk: Critical**
 
 **Description**<br/>
@@ -73,7 +73,7 @@ Option 3 - Azure CLI: Can this be done via CLI?
 
 **Open Questions** - None
 
-## Do not allow unrestricted (0.0.0.0/0) access via TCP port 1433
+## Do not allow unrestricted access to SQL Server port 1433
 **Risk: Critical** 
 
 **Description:**<br/>
@@ -90,14 +90,14 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 **Open Questions:**  
 is this for all servers or just SQL Servers?  How do we tell if NSG is applied to SQL Server
 
-## Do not allow unrestricted (0.0.0.0/0) access via TCP port 1521
+## Do not allow unrestricted access to RPC port 1521
 **Risk: Critical**
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  
 
 **Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) anyone can control your Oracle Database Server.
+Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521 is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) anyone can control your Oracle Database Server.
 
 **Resolution**<br/>
 Option 1 – update your CI/CD pipeline<br/>
@@ -107,7 +107,7 @@ Option 3 - Azure CLI: Can this be done via CLI?
 
 **Open Questions** – is this for all servers or just Oracle DB Servers?  How do we tell if NSG is applied to Oracle DB Server
 
-## Do not allow unrestricted (0.0.0.0/0) access via TCP port 3306
+## Do not allow unrestricted access to MySQL Server port 3306
 **Risk:   Critical** 
 
 **Description:**<br/>
