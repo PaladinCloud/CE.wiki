@@ -22,7 +22,8 @@
 **Risk: Critical**
 
 **Description**
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses only.  
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses
+only.  
 
 **Reason**
 
