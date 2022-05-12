@@ -25,7 +25,10 @@
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses only.  
 
 **Reason**
-Reduces your attack surface by implementing the principle of least privilege.  File Transfer Protocol (FTP) TCP port 20 and 21 and use for data transfer and communications by FTP clients.  If Port 20 and 21 are open to the Internet (0.0.0.0/0) anyone can control your Virtual Machine.
+
+Reduces your attack surface by implementing the principle of least privilege.  File Transfer Protocol (FTP) TCP
+port 20 and 21 and use for data transfer and communications by FTP clients.  If Port 20 and 21 are open to the
+Internet (0.0.0.0/0) anyone can control your Virtual Machine.
 
 **Resolution**
 Option 1 – update your CI/CD pipeline
