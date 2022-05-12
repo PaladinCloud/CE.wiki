@@ -26,9 +26,8 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 t
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) anyone has access to your SQL Server.
 
 **Resolution**
-Option 1 – update your CI/CD pipeline
-Option 2- via Azure Console:
-On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1433 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
+* Option 1 – update your CI/CD pipeline
+* Option 2- via Azure Console:  On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 1433 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.
 Option 3 - Azure CLI:
 Can this be done via CLI?
 
