@@ -20,7 +20,7 @@
 1. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted-access-to-mysql-server-port-3306)
 1. [**Do not allow unrestricted access to RDP port 3389**](#do-not-allow-unrestricted-access-to-rdp-port-3389)
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
-1. [**Do not allow unrestricted access SQL Database access**]( do-not-allow-unrestricted-access-sql-database-access)
+1. [**Do not allow unrestricted SQL Database access**]( do-not-allow-unrestricted-sql-database-access)
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
@@ -155,7 +155,7 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 * Option 3 - Azure CLI: Can this be done via CLI?<br/>
 
 **Open Questions:** – is this for all VMs or just PostgreSQL?  
-## Do not allow unrestricted access SQL Database access
+## Do not allow unrestricted SQL Database access
 **Risk: Critical**<br/>
 
 **Description**<br/>
