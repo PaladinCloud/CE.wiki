@@ -138,7 +138,7 @@ On the Inbound security rules page, find the NSG identified by Paladin Cloud.  Y
 * Option 3 - Azure CLI: Can this be done via CLI?<br/>
 
 **Open Questions** – None<br/>
-## Do not allow unrestricted access to PostgreSQL port 5432
+## Do not allow unrestricted access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
 
 **Description**<br/>
@@ -153,7 +153,23 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 On the Inbound security rules page, find the NSG identified by Paladin Cloud.  You will see the SOURCE column has PORT set to 5432 and the PROTOCOL set to TCP. Change Any (0.0.0.0/0) to a trusted IP address.<br/>
 * Option 3 - Azure CLI: Can this be done via CLI?<br/>
 
-**Open Questions:** – is this for all VMs or just PostgreSQ**L?  
+**Open Questions:** – is this for all VMs or just PostgreSQL?  
+## Do not allow unrestricted access SQL Database access
+**Risk: Critical**<br/>
+
+**Description**<br/>
+Restrict associated Firewalls to IP addresses from specific, authorized networks.  <br/>
+
+**Reason**<br/>
+Reduces your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
+
+**Resolution**<br/>
+* Option 1 – update your CI/CD pipeline<br/>
+* Option 2- via Azure Console:<br/>
+On the Firewalls and virtual networks page, find the Firewall identified by Paladin Cloud.  Set **Allow access to Azure services**  to **OFF**.  Additionally, change **START IP** and **END IP** to a trusted IP addresses.
+* Option 3 - Azure CLI: Can this be done via CLI?<br/>
+
+**Open Questions:** – none  
 
 </details>
 
