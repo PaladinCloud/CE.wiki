@@ -26,6 +26,7 @@
 1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
+1. [**Enable Disk Encryption for Boot disk Volumes](#enable-disk-encryption-for-boot-disk-volumes)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
@@ -705,6 +706,17 @@ Application control helps you deal with malicious and/or unauthorized software, 
 
 **Description**<br/>
 Identifies security issues
+
+**Resolution**<br/>
+
+## Enable Disk Encryption for Boot disk Volumes  
+**Risk: High**
+
+**Secures:** [Azure Virtual machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Related to:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+
+**Description**<br/>
+Azure Disk Encryption helps protect and safeguard your data to meet your organizational security and compliance commitments. 
 
 **Resolution**<br/>
 
