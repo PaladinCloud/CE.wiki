@@ -752,4 +752,4 @@ Always protect your in-transit data <br/>
 Enforcing an SSL connection helps prevent unauthorized users from reading sensitive data that is intercepted as it travels through the network
 
 **Resolution**<br/>
-[Enable SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
+[Enable Azure Cache for Redis SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
