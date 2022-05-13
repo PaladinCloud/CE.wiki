@@ -26,7 +26,7 @@
 1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
-1. [**Enable Disk Encryption for Boot disk Volumes](#enable-disk-encryption-for-boot-disk-volumes)
+1. [**Enable Disk Encryption for Boot disk Volumes**](#enable-disk-encryption-for-boot-disk-volumes)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
