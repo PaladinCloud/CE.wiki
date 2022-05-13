@@ -26,7 +26,9 @@
 1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
-1. [**Enable Disk Encryption for Boot disk Volumes**](#enable-disk-encryption-for-boot-disk-volumes)
+1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
+1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
+1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
@@ -734,6 +736,20 @@ Restrict Azure Network Security Groups (NSGs) inbound access via UDP to trusted 
 
 **Reason**
 Reduces your attack surface by implementing the principle of least privilege.  UDP protocol is communication protocol used across the Internet for time-sensitive transmissions such as video streaming or DNS lookups.  If UDP open to the Internet (0.0.0.0/0) anyone can access your Virtual Machine.
+
+**Resolution**<br/>
+[Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
+
+## Enable Redis Cache SSL
+**Risk: High**
+
+**Secures:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure)
+
+**Description**<br/>
+Always protect your in-transit data <br/>
+
+**Reason**
+Enforcing an SSL connection helps prevent unauthorized users from reading sensitive data that is intercepted as it travels through the network
 
 **Resolution**<br/>
 [Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
