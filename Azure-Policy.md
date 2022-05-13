@@ -9,6 +9,7 @@
 1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
 1. [**Enable Azure Threat Detection alerts for SQL database servers**](#enable-azure-threat-detection-alerts-for-sql-database-servers)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
+1. [**Enable Just In Time network access control**](#enable-just-in-time-network-access-control)
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
@@ -159,3 +160,16 @@ Create your public/private key pair and configure properly.  Remember your keys 
 
 **Open Questions:** – none  
 
+## Enable Just In Time network access control
+**Risk: High**<br/>
+
+**Secures:** Virtual Machine<br/>
+
+**Description**<br/>
+Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traffic to your Azure VMs, reducing exposure to attacks while providing easy access to connect to VMs when needed.
+
+**Resolution**<br/>
+1. Open the Security Center dashboard.
+1. In the left pane, select Just-in-time VM access.
+1. Select the Recommended tab.
+1. Under VIRTUAL MACHINE, click the VMs that you want to enable. 
