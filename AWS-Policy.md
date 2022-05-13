@@ -10,5 +10,5 @@ Enabling MFA provides increased security for console access as it requires the a
 **Remediation:**<br/>
 Enable the MFA for 'root' account user
 
-Open Questions – is any VM or only VM hosting FTP
+Open Questions – none
 
