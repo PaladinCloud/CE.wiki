@@ -29,7 +29,7 @@
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses
@@ -48,7 +48,7 @@ Do not allow public access to well known ports
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to trusted IP addresses only.  
@@ -67,7 +67,7 @@ Do not allow public access to well known ports
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to trusted IP addresses only.  
@@ -86,7 +86,7 @@ Do not allow public access to well known ports
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Reason:**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) your SQL Server is vulnerable to attack. <br/>
@@ -99,7 +99,7 @@ Do not allow public access to well known ports
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  <br/>
@@ -115,7 +115,7 @@ Do not allow public access to well known ports
 **Risk:   Critical** <br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description:**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 to trusted IP addresses only.   <br/>
@@ -132,7 +132,7 @@ Do not allow public access to well known ports
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 to trusted IP addresses only.  <br/>
@@ -148,7 +148,7 @@ Do not allow public access to well known ports
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  <br/>
@@ -164,7 +164,7 @@ Do not allow public access to well known ports
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Restrict associated Firewalls to IP addresses from specific, authorized networks.  <br/>
@@ -180,7 +180,7 @@ Do not allow public access to your SQL Servers
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Advanced Threat Protection is not enabled by default.  Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
@@ -197,7 +197,7 @@ Enable alerts and configure 1 or more email recipients
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 SSH keys are the best way to secure your Linux virtual machines<br/>
@@ -213,7 +213,7 @@ Create your public/private key pair and configure properly.  Remember your keys 
 **Risk: High**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traffic to your Azure VMs, reducing exposure to attacks while providing easy access to connect to VMs when needed.
@@ -228,7 +228,7 @@ Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traf
 **Risk: High**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:**[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Always use NSG to secure your Virtual Machines
@@ -238,7 +238,7 @@ Always use NSG to secure your Virtual Machines
 ## Assign mandatory tags to Azure Blob Container 
 **Risk: High**<br/>
 
-**Operates on:** Azure Blob Container<br/>
+**Operates on:** [Azure Blob Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -269,7 +269,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Disk Storage
 **Risk: High**<br/>
 
-**Operates on:** Azure Disk Storage<br/>
+**Operates on:** [Azure Disk Storage](https://docs.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -300,7 +300,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Storage Account
 **Risk: High**<br/>
 
-**Operates on:** Azure Storage Account<br/>
+**Operates on:** [Azure Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -331,7 +331,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Resource Group
 **Risk: High**<br/>
 
-**Operates on:** Azure Resource Group<br/>
+**Operates on:** [Azure Resource Group](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/overview)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -362,7 +362,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Security Center
 **Risk: High**<br/>
 
-**Operates on:** Azure Security Center<br/>
+**Operates on:** [Azure Security Center](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -393,7 +393,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Network Interface
 **Risk: High**<br/>
 
-**Operates on:** Azure Network Interface<br/>
+**Operates on:** [Azure Network Interface](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -424,7 +424,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Network Security Group
 **Risk: High**<br/>
 
-**Operates on:** Azure Network Security Group<br/>
+**Operates on:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -455,7 +455,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Virtual Network
 **Risk: High**<br/>
 
-**Operates on:** Azure Virtual Network<br/>
+**Operates on:** [Azure Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -486,7 +486,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Virtual Machine
 **Risk: High**<br/>
 
-**Operates on:** Azure Network Interface<br/>
+**Operates on:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -517,7 +517,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to SQL Database
 **Risk: High**<br/>
 
-**Operates on:** Azure SQL Database<br/>
+**Operates on:** [Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -548,7 +548,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Databricks
 **Risk: High**<br/>
 
-**Operates on:** Databricks on Azure<br/>
+**Operates on:** [Azure Databricks](https://docs.microsoft.com/en-us/azure/databricks/scenarios/what-is-azure-databricks)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -579,7 +579,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to SQL Server
 **Risk: High**<br/>
 
-**Operates on:** Azure SQL Server<br/>
+**Operates on:** [Azure SQL Server](https://docs.microsoft.com/en-us/azure/azure-sql/ <br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
