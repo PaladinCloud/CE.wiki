@@ -1,4 +1,4 @@
-[**AWS Policy**](#https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy)
+[**AWS Policy**](https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy)
 
 <details>
   <summary>AWS (0) </summary>
