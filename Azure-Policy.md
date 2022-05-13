@@ -12,10 +12,12 @@
 1. [**Enable Just In Time network access control**](#enable-just-in-time-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
 1. [**Assign mandatory tags to Blob Container**](#assign-mandatory-tags-to-blob-container)
+1. [**Assign mandatory tags to Disk Storage**](#assign-mandatory-tags-to-disk-storage)
+1. [**Assign mandatory tags to Storage Account**] (#assign-mandatory-tags-to-storage-account)
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses
@@ -38,7 +40,7 @@ Do not allow public access to well known ports
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to trusted IP addresses only.  
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
@@ -51,7 +53,7 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted access to RPC port 135
 **Risk: Critical**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to trusted IP addresses only.  
@@ -69,7 +71,7 @@ Do not allow public access to well known ports
 **Description:**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Reason:**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) your SQL Server is vulnerable to attack. <br/>
@@ -81,7 +83,7 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted access to RPC port 1521
 **Risk: Critical**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  <br/>
@@ -96,7 +98,7 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted access to MySQL Server port 3306
 **Risk:   Critical** <br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description:**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 to trusted IP addresses only.   <br/>
@@ -112,7 +114,7 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted access to RDP port 3389
 **Risk: Critical**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 to trusted IP addresses only.  <br/>
@@ -127,7 +129,7 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  <br/>
@@ -142,7 +144,7 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted SQL Database access
 **Risk: Critical**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Restrict associated Firewalls to IP addresses from specific, authorized networks.  <br/>
@@ -157,7 +159,7 @@ Do not allow public access to your SQL Servers
 ## Enable Azure Threat Detection alerts for SQL database servers
 **Risk: Critical**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Advanced Threat Protection is not enabled by default.  Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
@@ -173,7 +175,7 @@ Enable alerts and configure 1 or more email recipients
 ## Always use public/private keys for SSH authentication
 **Risk: Critical**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 SSH keys are the best way to secure your Linux virtual machines<br/>
@@ -188,7 +190,7 @@ Create your public/private key pair and configure properly.  Remember your keys 
 ## Enable Just In Time network access control
 **Risk: High**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traffic to your Azure VMs, reducing exposure to attacks while providing easy access to connect to VMs when needed.
@@ -202,17 +204,17 @@ Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traf
 ## Enable Network Security Groups on Virtual Machines
 **Risk: High**<br/>
 
-**Secures:** Virtual Machine<br/>
+**Secures:** Azure Virtual Machine<br/>
 
 **Description**<br/>
 Always use NSG to secure your Virtual Machines
 
 **Resolution**<br/>
 
-## Assign mandatory tags to Blob Container 
+## Assign mandatory tags to Azure Blob Container 
 **Risk: High**<br/>
 
-**Operates on:** Blob Container<br/>
+**Operates on:** Azure Blob Container<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -220,6 +222,69 @@ All cloud assets should be tagged with following mandatory tags.
 * Environment
 * Role
 * Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+## Assign mandatory tags to Disk Storage
+**Risk: High**<br/>
+
+**Operates on:** Azure Disk Storage<br/>
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+## Assign mandatory tags to Storage Account
+**Risk: High**<br/>
+
+**Operates on:** Azure Storage Account<br/>
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
 Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
 
 Tag name: Application 
