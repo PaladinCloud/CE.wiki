@@ -14,6 +14,7 @@
 1. [**Assign mandatory tags to Blob Container**](#assign-mandatory-tags-to-blob-container)
 1. [**Assign mandatory tags to Disk Storage**](#assign-mandatory-tags-to-disk-storage)
 1. [**Assign mandatory tags to Storage Account**](#assign-mandatory-tags-to-storage-account)
+1. [**Assign mandatory tags to Resource Group**](#assign-mandatory-tags-to-resource-group)
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
@@ -304,3 +305,33 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+## Assign mandatory tags to Resource Group
+**Risk: High**<br/>
+
+**Operates on:** Azure Resource Group<br/>
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
