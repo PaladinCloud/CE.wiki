@@ -1,10 +1,10 @@
-[**AWS Policy**](https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy)
+[**AWS Policy (0)**](https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy)
 
-<details>
-  <summary>AWS (0) </summary>
+[**Azure Policy (11)**](https://github.com/PaladinCloud/Rev1/wiki/Azure-Policy)
+
+[**AWS Policy (0)**](https://github.com/PaladinCloud/Rev1/wiki/GCP-Policy)
 
 
-</details>
 
 <details>
 <summary>Azure (11) </summary>
