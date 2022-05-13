@@ -7,7 +7,7 @@ The 'root' user account is the most privileged user in an AWS account. Multi-fac
 **Reason**<br/>
 Enabling MFA provides increased security for console access as it requires the authenticating principal to possess a device that emits a time-sensitive key and have knowledge of a credential.
 
-**Remediation:**<br/>
+**Remediation**<br/>
 Enable the MFA for 'root' account user
 
 Open Questions – none
