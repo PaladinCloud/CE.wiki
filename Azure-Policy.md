@@ -10,6 +10,8 @@
 1. [**Enable Azure Threat Detection alerts for SQL database servers**](#enable-azure-threat-detection-alerts-for-sql-database-servers)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
 1. [**Enable Just In Time network access control**](#enable-just-in-time-network-access-control)
+1. [**Enable Network Security Groups on Virtual Machines**](enable-network-security-groups-on-virtual-machines)
+
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
@@ -196,4 +198,14 @@ Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traf
 1. In the left pane, select Just-in-time VM access.
 1. Select the Recommended tab.
 1. Under VIRTUAL MACHINE, click the VMs that you want to enable. 
+
+## Enable Network Security Groups on Virtual Machines
+**Risk: High**<br/>
+
+**Secures:** Virtual Machine<br/>
+
+**Description**<br/>
+Always use NSG to secure your Virtual Machines
+
+**Resolution**<br/>
 
