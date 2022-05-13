@@ -239,6 +239,7 @@ Always use NSG to secure your Virtual Machines
 **Risk: High**<br/>
 
 **Operates on:** [Azure Blob Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -270,6 +271,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Disk Storage](https://docs.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -301,6 +303,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -332,6 +335,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Resource Group](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/overview)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -363,6 +367,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Security Center](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -394,6 +399,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Network Interface](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -425,6 +431,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -456,6 +463,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -487,6 +495,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -549,6 +558,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Databricks](https://docs.microsoft.com/en-us/azure/databricks/scenarios/what-is-azure-databricks)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -579,7 +589,8 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to SQL Server
 **Risk: High**<br/>
 
-**Operates on:** [Azure SQL Server](https://docs.microsoft.com/en-us/azure/azure-sql/ <br/>
+**Operates on:** [Azure SQL Server](https://docs.microsoft.com/en-us/azure/azure-sql/) <br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -610,7 +621,8 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Assign mandatory tags to Load Balancer
 **Risk: High**<br/>
 
-**Operates on:** Azure Load Balancer<br/>
+**Operates on:** [Azure Load Balancer](https://docs.microsoft.com/en-us/azure/load-balancer/load-balancer-overview)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -642,6 +654,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Database for MySQL](https://docs.microsoft.com/en-us/azure/mysql/overview)<br/>
+**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
