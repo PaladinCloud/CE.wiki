@@ -8,7 +8,7 @@
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
 1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
 1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
-1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-advanced-threat-detection--alerts)
+1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
 1. [**Enable Just In Time network access control**](#enable-just-in-time-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
