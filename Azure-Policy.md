@@ -242,7 +242,7 @@ Always use NSG to secure your Virtual Machines
 **Risk: High**<br/>
 
 **Operates on:** [Azure Blob Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -274,7 +274,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Disk Storage](https://docs.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -306,7 +306,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -338,7 +338,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Resource Group](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/overview)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -370,7 +370,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Security Center](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -402,7 +402,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Network Interface](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -434,7 +434,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -466,7 +466,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -498,7 +498,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -561,7 +561,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Databricks](https://docs.microsoft.com/en-us/azure/databricks/scenarios/what-is-azure-databricks)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -593,7 +593,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure SQL Server](https://docs.microsoft.com/en-us/azure/azure-sql/) <br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -625,7 +625,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Load Balancer](https://docs.microsoft.com/en-us/azure/load-balancer/load-balancer-overview)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -657,7 +657,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** [Azure Database for MySQL](https://docs.microsoft.com/en-us/azure/mysql/overview)<br/>
-**Related to:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
+**Requires:** [Azure Tagging](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
@@ -689,7 +689,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**
 
 **Secures:** [Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Related to:** [Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
+**Requires:** [Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
 
 **Description**<br/>
 Application control helps you deal with malicious and/or unauthorized software, by allowing only specific applications to run on your VMs and Computers.
@@ -700,7 +700,7 @@ Application control helps you deal with malicious and/or unauthorized software, 
 **Risk: High**
 
 **Secures:** [App Service](https://docs.microsoft.com/en-us/azure/app-service/)<br/>
-**Related to:** 
+**Requires:** 
 [Health check](https://docs.microsoft.com/en-us/azure/app-service/monitor-instances-health-check?tabs=dotnet#enable-health-check)
 [Monitoring Best Practices](https://docs.microsoft.com/en-us/azure/architecture/framework/resiliency/monitor-best-practices)
 
@@ -709,14 +709,31 @@ Identifies security issues
 
 **Resolution**<br/>
 
-## Enable Disk Encryption for Boot disk Volumes  
+## Enable 'boot' volume Disk Encryption
 **Risk: High**
 
-**Secures:** [Azure Virtual machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Related to:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
 
 **Description**<br/>
-Azure Disk Encryption helps protect and safeguard your data to meet your organizational security and compliance commitments. 
+Use disk encryption for Virtual Machine 'boot' volume
+
+**Reason**
+Disk Encryption helps protect and safeguard your data to meet your organizational security and compliance commitments.
 
 **Resolution**<br/>
 
+## Do not allow unrestricted UDP access
+**Risk: High**
+
+**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+
+**Description**<br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via UDP to trusted IP addresses only. <br/>
+
+**Reason**
+Reduces your attack surface by implementing the principle of least privilege.  UDP protocol is communication protocol used across the Internet for time-sensitive transmissions such as video streaming or DNS lookups.  If UDP open to the Internet (0.0.0.0/0) anyone can access your Virtual Machine.
+
+**Resolution**<br/>
+[Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
