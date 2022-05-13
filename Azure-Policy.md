@@ -13,6 +13,8 @@
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
+**Secures:** Virtual Machine<br/>
+
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses
 only.  
@@ -29,8 +31,12 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted access to SSH port 22
 **Risk: Critical**<br/>
 
+**Secures:** Virtual Machine<br/>
+
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to trusted IP addresses only.  
+
+**Secures:** Virtual Machine<br/>
 
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
@@ -42,6 +48,8 @@ Do not allow public access to well known ports
 
 ## Do not allow unrestricted access to RPC port 135
 **Risk: Critical**<br/>
+
+**Secures:** Virtual Machine<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to trusted IP addresses only.  
@@ -59,6 +67,8 @@ Do not allow public access to well known ports
 **Description:**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
 
+**Secures:** Virtual Machine<br/>
+
 **Reason:**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) your SQL Server is vulnerable to attack. <br/>
 
@@ -68,6 +78,8 @@ Do not allow public access to well known ports
 **Open Questions:**   is this for all VM or VM hosting SQL Servers?
 ## Do not allow unrestricted access to RPC port 1521
 **Risk: Critical**<br/>
+
+**Secures:** Virtual Machine<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  <br/>
@@ -81,6 +93,8 @@ Do not allow public access to well known ports
 **Open Questions** – is this for all VM or just VM hosting Oracle DB Servers?  
 ## Do not allow unrestricted access to MySQL Server port 3306
 **Risk:   Critical** <br/>
+
+**Secures:** Virtual Machine<br/>
 
 **Description:**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 to trusted IP addresses only.   <br/>
@@ -96,6 +110,8 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted access to RDP port 3389
 **Risk: Critical**<br/>
 
+**Secures:** Virtual Machine<br/>
+
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 to trusted IP addresses only.  <br/>
 
@@ -108,6 +124,8 @@ Do not allow public access to well known ports
 **Open Questions** – any VM or just VM hosting RDP?<br/>
 ## Do not allow unrestricted access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
+
+**Secures:** Virtual Machine<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  <br/>
@@ -122,6 +140,8 @@ Do not allow public access to well known ports
 ## Do not allow unrestricted SQL Database access
 **Risk: Critical**<br/>
 
+**Secures:** Virtual Machine<br/>
+
 **Description**<br/>
 Restrict associated Firewalls to IP addresses from specific, authorized networks.  <br/>
 
@@ -134,6 +154,8 @@ Do not allow public access to your SQL Servers
 **Open Questions:** – none  
 ## Enable Azure Threat Detection alerts for SQL database servers
 **Risk: Critical**<br/>
+
+**Secures:** Virtual Machine<br/>
 
 **Description**<br/>
 Advanced Threat Protection is not enabled by default.  Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
@@ -149,6 +171,8 @@ Enable alerts and configure 1 or more email recipients
 ## Always use public/private keys for SSH authentication
 **Risk: Critical**<br/>
 
+**Secures:** Virtual Machine<br/>
+
 **Description**<br/>
 SSH keys are the best way to secure your Linux virtual machines<br/>
 
@@ -159,7 +183,6 @@ SSH keys provide a level of authorization that can only be fulfilled by privileg
 Create your public/private key pair and configure properly.  Remember your keys should be stored in a vault 
 
 **Open Questions:** – none  
-
 ## Enable Just In Time network access control
 **Risk: High**<br/>
 
@@ -173,3 +196,4 @@ Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traf
 1. In the left pane, select Just-in-time VM access.
 1. Select the Recommended tab.
 1. Under VIRTUAL MACHINE, click the VMs that you want to enable. 
+
