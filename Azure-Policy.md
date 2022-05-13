@@ -15,6 +15,7 @@
 1. [**Assign mandatory tags to Disk Storage**](#assign-mandatory-tags-to-disk-storage)
 1. [**Assign mandatory tags to Storage Account**](#assign-mandatory-tags-to-storage-account)
 1. [**Assign mandatory tags to Resource Group**](#assign-mandatory-tags-to-resource-group)
+1. [**Assign mandatory tags to Security Center**](#assign-mandatory-tags-to-security-center)
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
