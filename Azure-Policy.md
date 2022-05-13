@@ -11,7 +11,7 @@
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
 1. [**Enable Just In Time network access control**](#enable-just-in-time-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
-1. [**Assign mandatory tags to Blob Container **](#assign-mandatory-tags-to-blob-container)
+1. [**Assign mandatory tags to Blob Container**](#assign-mandatory-tags-to-blob-container)
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
