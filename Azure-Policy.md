@@ -23,7 +23,7 @@
 1. [**Assign mandatory tags to Databricks**](#assign-mandatory-tags-to-databricks)
 1. [**Assign mandatory tags to SQL Server**](#assign-mandatory-tags-to-sql-server)
 1. [**Assign mandatory tags to Load Balancer**](#assign-mandatory-tags-to-load-balancer)
-1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-server)
+1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
