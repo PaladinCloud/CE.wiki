@@ -2,7 +2,7 @@
 Here we will illustrate the types of configurations available for Paladin Cloud Community Edition and how it will impact the application.
 
 ### Required configurations
-* _Feature modules visibility: _Each feature module can be configured to be displayed or hidden as needed.
+* _Feature modules visibility:_ Each feature module can be configured to be displayed or hidden as needed.
 ```
 featureModules: {
         COMPLIANCE_MODULE: true, // Expected values: true || false. // Set value as false to hide the module
@@ -12,7 +12,7 @@ featureModules: {
         ADMIN_MODULE: true, // Expected values: true || false. // Set value as false to hide the module
     }
 ```
-* _Cloud domains: _Production, staging and dev environment domains can be configured here
+* _Cloud domains:_ Production, staging and dev environment domains can be configured here
 ```
 domains: {
         PROD_BASE_URL: '', // Expected values: domain where the API is deployed, ex: http://pacbot.com/api here
@@ -21,7 +21,7 @@ domains: {
     }
 ```
 ### Optional configurations
-* _Auth type: _By default, if no values are set in Auth configuration, a login screen will ask for username and password, if you have added PacBot to your azure ad, you can provide 'clientId' and 'tenant' values in configuration to enable SSO
+* _Auth type:_ By default, if no values are set in Auth configuration, a login screen will ask for username and password, if you have added PacBot to your azure ad, you can provide 'clientId' and 'tenant' values in configuration to enable SSO
 ```
 auth: {
         AD_AUTHENTICATION: '', // Expected values: true || false || ''. //Make this true once you add PacBot application to Azure AD
