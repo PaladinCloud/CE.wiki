@@ -21,6 +21,9 @@
 1. [**Assign mandatory tags to Virtual Network**](#assign-mandatory-tags-to-virtual-network)
 1. [**Assign mandatory tags to SQL Database**](#assign-mandatory-tags-to-sql-database)
 1. [**Assign mandatory tags to Databricks**](#assign-mandatory-tags-to-databricks)
+1. [**Assign mandatory tags to SQL Server**](#assign-mandatory-tags-to-sql-server)
+1. [**Assign mandatory tags to Load Balancer**](#assign-mandatory-tags-to-load-balancer)
+1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-server)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
@@ -533,6 +536,99 @@ Your organization should implement standard tagging practices.  Each asset shoul
 **Risk: High**<br/>
 
 **Operates on:** Databricks on Azure<br/>
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+## Assign mandatory tags to SQL Server
+**Risk: High**<br/>
+
+**Operates on:** Azure SQL Server<br/>
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+## Assign mandatory tags to Load Balancer
+**Risk: High**<br/>
+
+**Operates on:** Azure Load Balancer<br/>
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+## Assign mandatory tags to MySQL Database
+**Risk: High**<br/>
+
+**Operates on:** [Azure Database for MySQL](https://docs.microsoft.com/en-us/azure/mysql/overview)<br/>
 
 **Description**
 All cloud assets should be tagged with following mandatory tags. 
