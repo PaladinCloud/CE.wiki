@@ -8,7 +8,7 @@
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
 1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
 1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
-1. [**Enable Azure Threat Detection alerts for SQL database servers**](#enable-azure-threat-detection-alerts-for-sql-database-servers)
+1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-advanced-threat-detection--alerts)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
 1. [**Enable Just In Time network access control**](#enable-just-in-time-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
@@ -196,20 +196,25 @@ Reduces your attack surface by implementing the principle of least privilege.  U
 **Resolution**<br/>
 [Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
 
-## Enable Azure Threat Detection alerts for SQL database servers
+## Enable Azure SQL Advanced Threat Detection alerts
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Secures:** 
+[Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)<br/>
+[Azure SQL Managed instance](https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)<br/>
+[Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
+[Azure Arc-enabled SQL Server](https://docs.microsoft.com/en-us/sql/sql-server/azure-arc/overview)<br/>
+
+**Requires:** [Microsoft Defender for SQL](https://docs.microsoft.com/en-us/azure/security-center/defender-for-sql-introduction)<br/>
 
 **Description**<br/>
-Advanced Threat Protection is not enabled by default.  Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
+Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
 
 **Reason**<br/>
-By configuring one or more (ideal) email addresses to receive alerts ensures that anomalous activity is reported as soon as possible to the right person or service allow for faster and more efficient mitigation of any potential risk.
+Advanced Threat Protection provides a new layer of security, which enables customers to detect and respond to potential threats as they occur by providing security alerts on anomalous activities. Users receive an alert upon suspicious database activities, potential vulnerabilities, and SQL injection attacks, as well as anomalous database access and queries patterns. 
 
 **Remediation:**<br/>
-Enable alerts and configure 1 or more email recipients
+[Configure email alerts](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
 
 **Open Questions:** – none  
 
