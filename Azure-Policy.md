@@ -7,6 +7,7 @@
 1. [**Do not allow unrestricted access to RDP port 3389**](#do-not-allow-unrestricted-access-to-rdp-port-3389)
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
 1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
+1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
 1. [**Enable Azure Threat Detection alerts for SQL database servers**](#enable-azure-threat-detection-alerts-for-sql-database-servers)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
 1. [**Enable Just In Time network access control**](#enable-just-in-time-network-access-control)
@@ -27,7 +28,6 @@
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
 1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
-1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
 1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
@@ -181,6 +181,21 @@ Reduces your attack surface by implementing the principle of least privilege.  B
 Do not allow public access to your SQL Servers
 
 **Open Questions:** – none  
+## Do not allow unrestricted UDP access
+**Risk: High**
+
+**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+
+**Description**<br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via UDP to trusted IP addresses only. <br/>
+
+**Reason**
+Reduces your attack surface by implementing the principle of least privilege.  UDP protocol is communication protocol used across the Internet for time-sensitive transmissions such as video streaming or DNS lookups.  If UDP open to the Internet (0.0.0.0/0) anyone can access your Virtual Machine.
+
+**Resolution**<br/>
+[Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
+
 ## Enable Azure Threat Detection alerts for SQL database servers
 **Risk: Critical**<br/>
 
@@ -725,25 +740,10 @@ Disk Encryption helps protect and safeguard your data to meet your organizationa
 
 **Resolution**<br/>
 
-## Do not allow unrestricted UDP access
-**Risk: High**
-
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
-
-**Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via UDP to trusted IP addresses only. <br/>
-
-**Reason**
-Reduces your attack surface by implementing the principle of least privilege.  UDP protocol is communication protocol used across the Internet for time-sensitive transmissions such as video streaming or DNS lookups.  If UDP open to the Internet (0.0.0.0/0) anyone can access your Virtual Machine.
-
-**Resolution**<br/>
-[Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
-
 ## Enable Redis Cache SSL
 **Risk: High**
 
-**Secures:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure)
+**Secures:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/)
 
 **Description**<br/>
 Always protect your in-transit data <br/>
@@ -752,4 +752,4 @@ Always protect your in-transit data <br/>
 Enforcing an SSL connection helps prevent unauthorized users from reading sensitive data that is intercepted as it travels through the network
 
 **Resolution**<br/>
-[Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
+[Enable SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
