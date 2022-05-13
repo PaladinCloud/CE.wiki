@@ -13,7 +13,7 @@
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
 1. [**Assign mandatory tags to Blob Container**](#assign-mandatory-tags-to-blob-container)
 1. [**Assign mandatory tags to Disk Storage**](#assign-mandatory-tags-to-disk-storage)
-1. [**Assign mandatory tags to Storage Account**] (#assign-mandatory-tags-to-storage-account)
+1. [**Assign mandatory tags to Storage Account**](#assign-mandatory-tags-to-storage-account)
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
