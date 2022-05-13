@@ -3,5 +3,5 @@
 * **[Install](Install)**
 * **[Administration](Administration)**
 * **[Policy](Policy)**
-* **[Tutorials](Tutorials)**
+* **[How To](How-To)**
 
