@@ -24,6 +24,8 @@
 1. [**Assign mandatory tags to SQL Server**](#assign-mandatory-tags-to-sql-server)
 1. [**Assign mandatory tags to Load Balancer**](#assign-mandatory-tags-to-load-balancer)
 1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
+1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
+1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
@@ -681,3 +683,28 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+## Enable Adaptive Application Controls
+**Risk: High**
+
+**Secures:** [Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Related to:** [Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
+
+**Description**<br/>
+Application control helps you deal with malicious and/or unauthorized software, by allowing only specific applications to run on your VMs and Computers.
+
+**Resolution**<br/>
+
+## Resolve App Service Health check issues  
+**Risk: High**
+
+**Secures:** [App Service](https://docs.microsoft.com/en-us/azure/app-service/)<br/>
+**Related to:** 
+[Health check](https://docs.microsoft.com/en-us/azure/app-service/monitor-instances-health-check?tabs=dotnet#enable-health-check)
+[Monitoring Best Practices](https://docs.microsoft.com/en-us/azure/architecture/framework/resiliency/monitor-best-practices)
+
+**Description**<br/>
+Identifies security issues
+
+**Resolution**<br/>
+
