@@ -209,3 +209,33 @@ Always use NSG to secure your Virtual Machines
 
 **Resolution**<br/>
 
+## Blob Container should be tagged with mandatory tags.
+**Risk: High**<br/>
+
+**Operates on:** Blob Container<br/>
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
