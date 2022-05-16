@@ -1,6 +1,6 @@
 * **[Home](Home)**
 * **[Terminology](Terminology)**
-* **[Install](Install)**
+* **[Install](Installation)**
 * **[Administration](Administration)**
 * **[Policy](Policy)**
 * **[How To](How-To)**
