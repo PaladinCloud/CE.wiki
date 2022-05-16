@@ -20,6 +20,7 @@
 1. [**Assign mandatory tags to Network Interface**](#assign-mandatory-tags-to-network-interface)
 1. [**Assign mandatory tags to Network Security Group**](#assign-mandatory-tags-to-network-security-group)
 1. [**Assign mandatory tags to Virtual Network**](#assign-mandatory-tags-to-virtual-network)
+1. [**Assign mandatory tags to Virtual Machine**](#assign-mandatory-tags-to-virtual-machine)
 1. [**Assign mandatory tags to SQL Database**](#assign-mandatory-tags-to-sql-database)
 1. [**Assign mandatory tags to Databricks**](#assign-mandatory-tags-to-databricks)
 1. [**Assign mandatory tags to SQL Server**](#assign-mandatory-tags-to-sql-server)
