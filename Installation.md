@@ -141,94 +141,76 @@ This process will terminate all the AWS resources created during installation.
 ## Troubleshooting
 * Verify Permission required by the installer are correct.
 * Verify Dependencies are installer properly
-* If you are still having problems contact CommunitySupport@PaladinClouod.io
+* If you are still having problems contact CommunitySupport@PaladinCloud.io
 
-Adding New AWS Accounts to PacBot to Monitor
-IAM Role Changes The account where PacBot is installed is called base account. The accounts that are monitored by PacBot is called client account.
+## How to setup SSL
+You can secure Paladin by enabling SSL. To enable this you have to follow the below steps Configure the below variables in local.py
 
-Client Account Change: Create an IAM role named pacbot_ro and attach ReadOnlyAccess, AmazonGuardDutyReadOnlyAccess & AWSSupportAccess policies. Allow pacbot_ro from the base account to assume this role. Sample trust configuration for pacbot_ro role is here
+* Set **ALB_PROTOCOL** to **HTTPS**
+* Set **SSL_CERTIFICATE_ARN** with the ARN obtained from ACM
+* Set **PACBOT_DOMAIN** if you have any else remove it.
 
-{
-  "Version":"2012-10-17",
-  "Statement":[
-    {"Effect":"Allow",
-    "Principal":{
-      "AWS":["arn:aws:iam::Base_Account_ID:role/pacbot_ro"]
-      },
-      "Action":"sts:AssumeRole"
-      }]
-  }
-Base Account Change: Fetch client account pacbot_ro role arn and update / add pacbot_ro policy which is associated with pacbot_ro role in Base account. Sample pacbot_ro policy,
-
-{
-  "Version":"2012-10-17",
-  "Statement":[
-    {"Sid":"",
-    "Effect":"Allow",
-    "Action":"sts:AssumeRole",
-    "Resource":["arn:aws:iam::Client_Account_ID_1:role/pacbot_ro","arn:aws:iam::Client_Account_ID_2:role/pacbot_ro"]
-    }]
-}
-Cloudwatch Rule Changes
-
-Update "accountinfo" value (in Constant (JSON text) of cloudwatch rule) with new client account ids in cloudwatch rule named "AWS-Data-Collector". Sample configuration is {"encrypt":false,"value":"Base_Account_ID,Client_Account_ID_1,Client_Account_ID_2","key":"accountinfo"}
-New AWS account management page with features to add remove accounts is being developed. Watch out this section for the updates.
-Till then you have to configure it manually
-How to setup SSL?
-You can secure PacBot by enabling SSL. To enable this you have to follow the below steps Configure the below variables in local.py
-
-Set ALB_PROTOCOL to HTTPS
-Set SSL_CERTIFICATE_ARN with the ARN obtained from ACM
-Set PACBOT_DOMAIN if you have any else remove it.
 Example 1: With self signed AWS internal URL
-
+```
   ALB_PROTOCOL = "HTTPS" 
   SSL_CERTIFICATE_ARN = "arn:aws:acm:us-east-1:account_id:certificate/54d327ce-5f17-4a3a-9cb3-77dc10fa8371"
   PACBOT_DOMAIN = ""
-Example 2: With external domain
+```
 
+Example 2: With external domain
+```
   ALB_PROTOCOL = "HTTPS" 
   SSL_CERTIFICATE_ARN = "arn:aws:acm:us-east-1:account_id:certificate/54d327ce-5f17-4a3a-9cb3-77dc10fa8371"
   PACBOT_DOMAIN = "pacbot.com"
-After making the above changes, you can run install command if you are installing for first time or redeploy command if you already installed PacBot
+```
+After making the above changes, you can run install command if you are installing for first time or redeploy command if you already installed Paladin
 
-Configure SSL with AWS internal URL
+## Configure SSL with AWS internal URL
 If you don't have any domain for PacBot and want to use AWS internal URL with https, follow the below steps
 
-Create a self signed certificate for the internal URL
-Upload it in AWS ACM (Certificate Manager) and copy ARN of that certificate
-Update local.py to have the ALB_PROTOCOL=HTTPS and SSL_CERTIFICATE_ARN=< copied-arn-value >
-Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed PacBot
-Refer Example 1
-Configure SSL for specific domain
-Create a domain for PacBot
-Obtain SSL certificate for the domain Or Create a self signed certificate
-Upload it in AWS ACM (Certificate Manager) and copy ARN of that certificate
-Update local.py to have the
-ALB_PROTOCOL=HTTPS,
-SSL_CERTIFICATE_ARN=< copied-arn-value >
-PACBOT_DOMAIN=< created-domain-name >
-Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed PacBot
-Refer Example 2
-How to scale up PacBot infrastructure ?
-PacBot is capable to monitor thousands of accounts for compliance. As more and more accounts are onboarded to PacBot for monitoring, the infrastructure has to be scaled to support the increased data volume. Any performance issues that follow may entail to upgrade the underlying resources.
+1. Create a self signed certificate for the internal URL
+1. Upload it in AWS ACM (Certificate Manager) and copy ARN of that certificate
+1. Update local.py to have the ALB_PROTOCOL=HTTPS and SSL_CERTIFICATE_ARN=< copied-arn-value >
+1. Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed PacBot
+1. Refer Example 1
 
-Upgrade RDS instance
-PacBot default instance type for RDS-MySQL is db.t2.medium, but there is a provision to upgrade it if you need higher instance type. To upgrade RDS follow the below steps
+## Configure SSL for specific domain
+1. Create a domain for PacBot
+1. Obtain SSL certificate for the domain Or Create a self signed certificate
+1. Upload it in AWS ACM (Certificate Manager) and copy ARN of that certificate
+1. Update local.py to have the
+* **ALB_PROTOCOL**=**HTTPS**
+* **SSL_CERTIFICATE_ARN**=< copied-arn-value >
+* **PACBOT_DOMAIN**=< created-domain-name >
+1. Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed PacBot
+1. Refer Example 2
+
+### Learn more about...<br/>
+[How to Connect to an AWS Account](https://github.com/PaladinCloud/Rev1/wiki/How-to-Connect-an-AWS-Account)<br/>
+[How to Connect to an Azure Account](https://github.com/PaladinCloud/Rev1/wiki/How-to-Connect-an-Azure-Account)<br/>
+[How to Connect to a  GCP Account](https://github.com/PaladinCloud/Rev1/wiki/How-to-Connect-a-GCP-Account)<br/>
+
+## How to scale up Paladin infrastructure ?
+Paladin is capable of monitoring thousands of AWS, Azure and GCP accounts. As you add more accounts the infrastructure may need scaled to support the increased data volume. If you are experiencing performance issues consider below:
+
+### Upgrade RDS instance
+Paladin's default instance type for RDS-MySQL is **db.t2.medium**, consider a larger instance to improve performance.  To upgrade RDS follow the below steps:
 
 Go to local.py file
-Set RDS_INSTANCE_TYPE to a type you require.
-RDS_INSTANCE_TYPE = "db.t2.large"
+1. Set RDS_INSTANCE_TYPE to a type you require.
+1. RDS_INSTANCE_TYPE = **db.t2.large**
+   ```
+   Run the command, sudo python3 manager.py upgrade to upgrade the server instance type
+   ```
 
-Run the command, sudo python3 manager.py upgrade to upgrade the server instance type
-Upgrade Elasticsearch instance
-PacBot default instance type for Elasticsearch cluster is m4.large.elasticsearch, but there is a provision to upgrade it if you need higher instance type. To upgrade Elasticsearch follow the below steps
+### Upgrade Elasticsearch instance
+Paladin's default instance type for Elasticsearch cluster is **m4.large.elasticsearch**, consider a larger instance to improve performance. To upgrade Elasticsearch follow the below steps:
 
 Go to local.py file
-Set ES_INSTANCE_TYPE to an instance type you require.
-ES_INSTANCE_TYPE = "m4.xlarge.elasticsearch"
-
-Run the command, sudo python3 manager.py upgrade to upgrade the server instance typ
-Limitations:
-Current version supports only AWS stack.
+1. Set ES_INSTANCE_TYPE to an instance type you require.
+1. ES_INSTANCE_TYPE = **m4.xlarge.elasticsearch**
+   ```
+   Run the command, sudo python3 manager.py upgrade to upgrade the server instance type
+   ```
+### Limitations:
 AWS Fargate is not available in all AWS regions. Please visit AWS Region Table for more information on AWS regions and services.
