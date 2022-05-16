@@ -1,4 +1,4 @@
-### Adding New AWS Accounts to Paladin to Monitor
+### Adding New AWS Accounts to Monitor
 1. **IAM Role Changes** - the account where Paladin is installed is called the **base account**. The accounts that are monitored by Paladin are called the **client account**.
 
   * Client Account Change: Create an IAM role named **paladin_ro** and attach ReadOnlyAccess, AmazonGuardDutyReadOnlyAccess & AWSSupportAccess policies. Allow **paladin_ro** from the base account to assume this role. Sample trust configuration for **paladin_ro** role is here
