@@ -2,7 +2,7 @@
 1. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
 1. [**Do not allow unrestricted access to RPC port 135**](#do-not-allow-unrestricted-access-to-rpc-port-135)
 1. [**Do not allow unrestricted access to SQL Server port 1433**](#do-not-allow-unrestricted-access-to-sql-server-port-1433)
-1. [**Do not allow unrestricted access to RPC port 1521**](#do-not-allow-unrestricted-access-to-rpc-port-1521)
+1. [**Do not allow unrestricted access to Oracle port 1521**](#do-not-allow-unrestricted-access-to-rpc-port-1521)
 1. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted-access-to-mysql-server-port-3306)
 1. [**Do not allow unrestricted access to RDP port 3389**](#do-not-allow-unrestricted-access-to-rdp-port-3389)
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
