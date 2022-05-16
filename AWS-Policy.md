@@ -1,7 +1,7 @@
 ## Enable MFA for Root User
 **Risk: Critical**
 
-**Secures:** Account<br/>
+**Secures:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
 
 **Description**<br/>
 The 'root' user account is the most privileged user in an AWS account. Multi-factor Authentication (MFA) adds an extra layer of protection on top of a username and password. 
