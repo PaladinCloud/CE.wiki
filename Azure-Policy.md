@@ -100,7 +100,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 Do not allow public access to well known ports
 
 **Open Questions:**   is this for all VM or VM hosting SQL Servers?
-## Do not allow unrestricted access to RPC port 1521
+## Do not allow unrestricted access to port 1521
 **Risk: Critical**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -110,7 +110,7 @@ Do not allow public access to well known ports
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  <br/>
 
 **Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 1521 is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) your Oracle Database Server is vulnerable to attack. <br/>
+Reduces your attack surface by implementing the principle of least privilege.  TCP port 1521 is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) your Oracle Database Server is vulnerable to attack. <br/>
 
 **Remediation:**<br/>
 Do not allow public access to well known ports
