@@ -88,7 +88,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
      unzip terraform_0.11.11_linux_amd64.zip
      mv terraform /usr/bin/
 ```
-1. To install UI build dependencies, please click [here](https://github.com/paladincloud/rev1/wiki/UI-Development-&-Build)
+1. To install UI build dependencies, please click [here](#https://github.com/PaladinCloud/Rev1/wiki/How-to-Dev-and-Build-the-UI)
 Install and Deploy PacBot
 Clone the repo
     git clone git@github.com:tmobile/pacbot.git
