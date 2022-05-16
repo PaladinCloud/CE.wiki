@@ -258,7 +258,7 @@ Always use NSG to secure your Virtual Machines
 
 **Resolution**<br/>
 
-## Assign mandatory tags to Azure Blob Container 
+## Assign mandatory tags to Blob Container 
 **Risk: High**<br/>
 
 **Operates on:** [Azure Blob Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)<br/>
