@@ -1,3 +1,13 @@
+<details>
+  <summary>Account</summary>
+1. [Enable MFA for Root User](#enable-mfa-for-root-user)
+</details>
+
+<details>
+  <summary>Storage</summary>
+
+1. [Encrypt EBS Volumes](#encrypt-ebs-volumes)</details>
+
 ## Enable MFA for Root User
 **Risk: Critical**
 
@@ -11,5 +21,20 @@ To enhance the security of your root user credentials, we recommend that you fol
 
 **Remediation**<br/>
 [Enable the MFA for 'root' account user](https://docs.aws.amazon.com/accounts/latest/reference/root-user-mfa.html)
+
+## Encrypt EBS Volumes
+**Risk: Critical**
+
+**Secures:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)<br/>
+
+**Description**<br/>
+Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic Block Store (EBS) service. While disabled by default, forcing encryption at EBS volume creation is supported.
+
+**Reason**<br/>
+Encrypting data at rest reduces the likelihood that it is unintentionally exposed and can nullify the impact of disclosure if the encryption remains unbroken.
+
+**Remediation**<br/>
+[Enable EBS Encryption per Region](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
+
 
 
