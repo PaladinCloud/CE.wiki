@@ -10,7 +10,7 @@
 1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
 1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
-1. [**Enable Just In Time network access control**](#enable-just-in-time-network-access-control)
+1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
 1. [**Assign mandatory tags to Blob Container**](#assign-mandatory-tags-to-blob-container)
 1. [**Assign mandatory tags to Disk Storage**](#assign-mandatory-tags-to-disk-storage)
@@ -46,7 +46,7 @@ ports 20 and 21 are used for data transfer and communications by FTP clients.  I
 Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
 **Remediation:**<br/>
-Do not allow public access to well known ports
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – is any VM or only VM hosting FTP<br/>
 ## Do not allow unrestricted access to SSH port 22
@@ -58,13 +58,11 @@ Do not allow public access to well known ports
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to trusted IP addresses only.  
 
-**Secures:** Azure Virtual Machine<br/>
-
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
 **Remediation:**<br/>
-Do not allow public access to well known ports
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – is this any VM or only VM hosting SSH<br/>
 
@@ -81,7 +79,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to
 Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 135 is used by Microsoft Message queuing (MSMQ) and other Microsoft Server software.  If Port 135 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
 **Remediation:**<br/>
-Do not allow public access to well known ports
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – is this any VM or only VM hosting RPC?<br/>
 ## Do not allow unrestricted access to SQL Server port 1433
@@ -97,7 +95,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 t
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) your SQL Server is vulnerable to attack. <br/>
 
 **Remediation:**<br/>
-Do not allow public access to well known ports
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions:**   is this for all VM or VM hosting SQL Servers?
 ## Do not allow unrestricted access to port 1521
@@ -113,7 +111,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 t
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1521 is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) your Oracle Database Server is vulnerable to attack. <br/>
 
 **Remediation:**<br/>
-Do not allow public access to well known ports
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – is this for all VM or just VM hosting Oracle DB Servers?  
 ## Do not allow unrestricted access to MySQL Server port 3306
@@ -130,7 +128,8 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) your MySQL Database Server is vulnerable to attack.<br/>
 
 **Remediation:**<br/>
-Do not allow public access to well known ports
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
+
 
 **Open Questions:**  is this for all VMs or just VM hosting MySQL?  
 ## Do not allow unrestricted access to RDP port 3389
@@ -146,7 +145,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 
 Reduces your attack surface by implementing the principle of least privilege.  Remote Desktop Protocol (RDP) TCP port 3389 is used for secure remote GUI login to Virtual Machines.  If Port 3389 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack.<br/>
 
 **Remediation:**<br/>
-Do not allow public access to well known ports
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – any VM or just VM hosting RDP?<br/>
 ## Do not allow unrestricted access to PostgreSQL Server port 5432
@@ -162,7 +161,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 5432 is used to access PostgreSQL Database Servers.  If Port 5432 is open to the Internet (0.0.0.0/0) your PostgreSQL Database Virtual Machines are vulnerable to attack.<br/>
 
 **Remediation:**<br/>
-Do not allow public access to well known ports
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions:** – is this for all VMs or just PostgreSQL?  <br/>
 ## Do not allow unrestricted SQL Database access
@@ -178,7 +177,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 Reduces your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
 
 **Remediation:**<br/>
-Do not allow public access to your SQL Servers
+[Create proper Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/secure-database-tutorial?view=azuresql#create-firewall-rules)
 
 **Open Questions:** – none  
 ## Do not allow unrestricted UDP access
@@ -231,10 +230,12 @@ SSH keys are the best way to secure your Linux virtual machines<br/>
 SSH keys provide a level of authorization that can only be fulfilled by privileged users who have the private key associated with the public key created on these virtual machines. An attacker may be able to get access to the virtual machine’s public key, but without the private key will not be to gain access to the server.
 
 **Remediation:**<br/>
-Create your public/private key pair and configure properly.  Remember your keys should be stored in a vault 
+[Create and use SSH keys for Linux VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/mac-create-ssh-keys)
+[Create and use SSH keys for Windows VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/ssh-from-windows)
+Remember store your keys in a vault 
 
 **Open Questions:** – none  
-## Enable Just In Time network access control
+## Enable VM Just In Time access control
 **Risk: High**<br/>
 
 **Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -244,10 +245,7 @@ Create your public/private key pair and configure properly.  Remember your keys 
 Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traffic to your Azure VMs, reducing exposure to attacks while providing easy access to connect to VMs when needed.
 
 **Resolution**<br/>
-1. Open the Security Center dashboard.
-1. In the left pane, select Just-in-time VM access.
-1. Select the Recommended tab.
-1. Under VIRTUAL MACHINE, click the VMs that you want to enable. 
+[Enable JIT](https://docs.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-usage?tabs=jit-config-asc%2Cjit-request-asc)
 
 ## Enable Network Security Groups on Virtual Machines
 **Risk: High**<br/>
@@ -717,7 +715,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 Application control helps you deal with malicious and/or unauthorized software, by allowing only specific applications to run on your VMs and Computers.
 
 **Resolution**<br/>
-
+[Enable Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
 ## Resolve App Service Health check issues  
 **Risk: High**
 
@@ -744,7 +742,7 @@ Use disk encryption for Virtual Machine 'boot' volume
 Disk Encryption helps protect and safeguard your data to meet your organizational security and compliance commitments.
 
 **Resolution**<br/>
-
+[Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
 ## Enable Redis Cache SSL
 **Risk: High**
 
