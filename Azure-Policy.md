@@ -1,18 +1,22 @@
-1. [**Do not allow unrestricted access to FTP ports 20 and 21**](#do-not-allow-unrestricted-access-to-ftp-ports-20-and-21)
-1. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
-1. [**Do not allow unrestricted access to RPC port 135**](#do-not-allow-unrestricted-access-to-rpc-port-135)
-1. [**Do not allow unrestricted access to SQL Server port 1433**](#do-not-allow-unrestricted-access-to-sql-server-port-1433)
-1. [**Do not allow unrestricted access to Oracle port 1521**](#do-not-allow-unrestricted-access-to-oracle-port-1521)
-1. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted-access-to-mysql-server-port-3306)
-1. [**Do not allow unrestricted access to RDP port 3389**](#do-not-allow-unrestricted-access-to-rdp-port-3389)
-1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
-1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
-1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
+<details>
+  <summary>Cache</summary>
+
+1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
+</details>
+<details>
+  <summary>Databases</summary>
+
 1. [**Enable SQL Advance Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
-1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
-1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
-1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
+</details>
+<details>
+  <summary>Disk</summary>
+
+1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
+</details>
+<details>
+  <summary>Tagging</summary>
+
 1. [**Assign mandatory tags to Blob Container**](#assign-mandatory-tags-to-blob-container)
 1. [**Assign mandatory tags to Disk Storage**](#assign-mandatory-tags-to-disk-storage)
 1. [**Assign mandatory tags to Storage Account**](#assign-mandatory-tags-to-storage-account)
@@ -27,10 +31,26 @@
 1. [**Assign mandatory tags to SQL Server**](#assign-mandatory-tags-to-sql-server)
 1. [**Assign mandatory tags to Load Balancer**](#assign-mandatory-tags-to-load-balancer)
 1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
+</details>
+<details>
+  <summary>Virtual Machines</summary>
+
+1. [**Do not allow unrestricted access to FTP ports 20 and 21**](#do-not-allow-unrestricted-access-to-ftp-ports-20-and-21)
+1. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
+1. [**Do not allow unrestricted access to RPC port 135**](#do-not-allow-unrestricted-access-to-rpc-port-135)
+1. [**Do not allow unrestricted access to SQL Server port 1433**](#do-not-allow-unrestricted-access-to-sql-server-port-1433)
+1. [**Do not allow unrestricted access to Oracle port 1521**](#do-not-allow-unrestricted-access-to-oracle-port-1521)
+1. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted-access-to-mysql-server-port-3306)
+1. [**Do not allow unrestricted access to RDP port 3389**](#do-not-allow-unrestricted-access-to-rdp-port-3389)
+1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
+1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
+1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
+1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
+1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
+1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
-1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
-1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
+</details>
 
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
