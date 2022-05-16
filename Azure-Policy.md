@@ -8,6 +8,7 @@
 1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
 1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
 1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
+1. [**Enable SQL Advance Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
 1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
@@ -195,6 +196,26 @@ Reduces your attack surface by implementing the principle of least privilege.  U
 
 **Resolution**<br/>
 [Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
+
+## Enable Azure SQL Advanced Threat Detection
+**Risk: Critical**<br/>
+
+**Secures:** 
+[Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)<br/>
+[Azure SQL Managed instance](https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)<br/>
+[Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
+[Azure Arc-enabled SQL Server](https://docs.microsoft.com/en-us/sql/sql-server/azure-arc/overview)<br/>
+
+**Requires:** [Microsoft Defender for SQL](https://docs.microsoft.com/en-us/azure/security-center/defender-for-sql-introduction)<br/>
+
+**Description**<br/>
+Advanced Threat Protection is part of the Microsoft Defender for SQL offering, which is a unified package for advanced SQL security capabilities.<br/>
+
+**Reason**<br/>
+Advanced Threat Protection for Azure SQL Database detects anomalous activities indicating unusual and potentially harmful attempts to access or exploit databases. Advanced Threat Protection can identify Potential SQL injection, Access from unusual location or data center, Access from unfamiliar principal or potentially harmful application, and Brute force SQL credentials.
+
+**Remediation:**<br/>
+[Configure Advanced Threat Protection](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
 
 ## Enable Azure SQL Advanced Threat Detection alerts
 **Risk: Critical**<br/>
