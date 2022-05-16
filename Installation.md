@@ -121,26 +121,27 @@ Admin User : admin@pacbot.org / pacman<br/>
 Readonly User : user@pacbot.org / user
 
 ## Redeploy
-Once you have installed the application and later if any update occurs then you would be able to redeploy it without any change in endpoints and URL. Please follow the below steps to redeploy the applications
+Use this process if you want to update without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
 
-Go to pacbot source code and pull the latest changes
+* Go to PaldinCloud/Rev1 source code and pull the latest changes
+```
     git pull --rebase
-Go to pacbot-installer directory
+```
+* Go to paladin-installer directory
 
-Run the below command to redeploy the application
-
+1. Run the below command to redeploy the application
+```
     sudo python3 manager.py redeploy
-Recommendation & Health Notification installation
-Note that the above 'redeploy' command is the mechanism to install the new Recommendation and Health Notification features.
-
-Uninstall
-
-sudo python3 manager.py destroy
-
-'destroy' will terminate all the AWS resources created during the installation.
-
-Troubleshooting
-Installation issues will be mostly around permissions and dependencies required by the installer. Please make sure all the dependencies are installed correctly before installing PacBot.
+```
+## Uninstall
+This process will terminate all the AWS resources created during installation.
+```
+    sudo python3 manager.py destroy
+```
+## Troubleshooting
+* Verify Permission required by the installer are correct.
+* Verify Dependencies are installer properly
+* If you are still having problems contact CommunitySupport@PaladinClouod.io
 
 Adding New AWS Accounts to PacBot to Monitor
 IAM Role Changes The account where PacBot is installed is called base account. The accounts that are monitored by PacBot is called client account.
