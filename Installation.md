@@ -32,49 +32,63 @@ The python installer script will launch the above listed AWS resources and confi
 * [Prerequisites](https://github.com/tmobile/pacbot/wiki/Install#prerequisites)
 * [Install](https://github.com/tmobile/pacbot/wiki/Install#install-and-deploy-pacbot)
 * [Limitations](https://github.com/tmobile/pacbot/wiki/Install#limitations)
-Prerequisites
-PacBot installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly.
+## Prerequisites
+Paladin installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly.
 
-Software Dependencies:
-Python supported version is 3.4 or above and Following python packages are required.
-docker-py (1.10)]
-python-terraform (0.10)
-boto3 (1.9)
-Install the latest version of Terraform from https://learn.hashicorp.com/terraform/getting-started/install.html
-Install node version 8.15.0 or higher
-Install npm version 6.4.1 or higher
-Install the following npm packages
-Install Angular-CLI version 7.1.4 or higher
-Install bower version 1.8.4 or higher
-Install java version openjdk1.8
-Install mvn(Maven) version 3.0 or higher
-Install docker version 18.06 or higher
-Install MySQL version 15.1 or higher
-AWS IAM Permission Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account with full access to above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the IAM account.
+* Software Dependencies:
+  1. Python supported version is 3.4 or above and 
+  1. Following python packages are required.
+    * docker-py (1.10)
+    * python-terraform (0.10)
+    * boto3 (1.9)
+  1. Install the latest version of Terraform from https://learn.hashicorp.com/terraform/getting-started/install.html
+  1. Install node version 8.15.0 or higher
+  1. Install npm version 6.4.1 or higher
+  1. Install the following npm packages
+    * Install Angular-CLI version 7.1.4 or higher
+    * Install bower version 1.8.4 or higher
+  1. Install java version openjdk1.8
+  1. Install mvn(Maven) version 3.0 or higher
+  1. Install docker version 18.06 or higher
+  1. Install MySQL version 15.1 or higher
 
-Make sure that docker service is running during the installation time.
+* AWS IAM Permission Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account with full access to above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the IAM account.
 
-The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
+* Make sure that docker service is running during the installation time.
 
-System Setup To Run Installer
-Installer System:
+* The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
+
+### System Setup To Run Installer
+1. Installer System:
+```
     Recommended to use Amazon Linux / CentOS 7 / Ubuntu
-System Configurations:
+```
+1. System Configurations:
+```
     Recommended instance type: t2.medium (Minimum 4GB memory)
     VPC: Same as where PacBot is desired to be installed. This is required for installer script to connect to MySQL DB
-Install Git
+```
+1. Install Git
+```
     sudo yum install git
-Install Pip & required modules
+```
+1. Install Pip & required modules
+```
     sudo yum install -y epel-release python3-pip
     sudo pip3 install -r requirements.txt
-Install other dependencies
+```
+* Install other dependencies
+```
      sudo yum -y install java-1.8.0-openjdk docker maven unzip mysql
      sudo systemctl start docker
-To install terraform, download the latest version
+```
+1. To install terraform, download the latest version
+```
      wget https://releases.hashicorp.com/terraform/0.11.11/terraform_0.11.11_linux_amd64.zip
      unzip terraform_0.11.11_linux_amd64.zip
      mv terraform /usr/bin/
-To install UI build dependencies, please click here
+```
+1. To install UI build dependencies, please click [here](https://github.com/paladincloud/rev1/wiki/UI-Development-&-Build)
 Install and Deploy PacBot
 Clone the repo
     git clone git@github.com:tmobile/pacbot.git
