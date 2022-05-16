@@ -1,5 +1,5 @@
-### Paladin Cloud Installation
-### Overview
+# Paladin Installation
+## Overview
 This page describes the steps to install Paladin Cloud. Paladin is built to be deployed in AWS mostly using managed services. There are 3 major components in Paladin.
 ```
 Paladin Rule Engine                  : CloudWatch Rules, Lambda, AWS Batch, AWS ElasticSearch
@@ -8,7 +8,7 @@ Paladin Web Application (UI & APIs)  : AWS ECS, Fargate, AWS ElasticSearch, RDS
 
 Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSearch, RDS
 ```
-### List of AWS resources that will be created by the installer.
+## List of AWS resources that will be created by the installer.
 * IAM Roles
 * IAM Policies
 * S3 Bucket
@@ -26,7 +26,7 @@ Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticS
 * Lambda Functions
   * SubmitBatchJob and SubmitRuleJob
 * CloudWatch Rules
-### Steps to Install
+## Steps to Install
 The python installer script will launch the above listed AWS resources and configure them as required for the Paladin application. This will also build the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.
 
 * [Prerequisites](https://github.com/tmobile/pacbot/wiki/Install#prerequisites)
@@ -58,7 +58,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
 
-### System Setup To Run Installer
+## System Setup To Run Installer
 1. Installer System:
 ```
     Recommended to use Amazon Linux / CentOS 7 / Ubuntu
@@ -88,31 +88,39 @@ Paladin installer is developed using Python and Terraform. For the installer to 
      unzip terraform_0.11.11_linux_amd64.zip
      mv terraform /usr/bin/
 ```
-1. To install UI build dependencies, please click [here](#https://github.com/PaladinCloud/Rev1/wiki/How-to-Dev-and-Build-the-UI)
-Install and Deploy PacBot
-Clone the repo
-    git clone git@github.com:tmobile/pacbot.git
-Go to pacbot-installer directory
+1. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/Rev1/wiki/How-to-Dev-and-Build-the-UI)
+## Install and Deploy Paladin
+Cl1. one the repo
+```
+     git clone git@github.com:paladincloud/rev1.git
+```
+1. Go to pacbot-installer directory
 
-Create settings/local.py file by copying from settings/default.local.py
+1. Create settings/local.py file by copying from settings/default.local.py
 
-Update settings/local.py file with the required values - Mandaory Changes
-
+1. Update settings/local.py file with the required values - Mandatory Changes
+```
    VPC ID
    VPC CIDR
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
-Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+```
+1. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+```
     sudo python3 manager.py install
-Installation logs will be available in logs directory
+```
+1. Installation logs will be available in logs directory
+```
     tail -f logs/debug.log -> To see the debug log
     tail -f logs/error.log -> To see the error log
     tail -f logs/terraform_install.log -> To see Terraform Installation log
     tail -f logs/terraform_destroy.log -> To see Terraform Destroy log
-Once the installation is complete, go to the PacBot ELB URL to access the web application. Use the default credentials
+```
+**Once the installation is complete, go to the Paladin ELB URL to access the web application. Use the default credentials**
 
-Admin User : admin@pacbot.org / pacman
+Admin User : admin@pacbot.org / pacman<br/>
 Readonly User : user@pacbot.org / user
-Redeploy
+
+## Redeploy
 Once you have installed the application and later if any update occurs then you would be able to redeploy it without any change in endpoints and URL. Please follow the below steps to redeploy the applications
 
 Go to pacbot source code and pull the latest changes
