@@ -55,7 +55,7 @@
 ## Do not allow unrestricted access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -74,7 +74,7 @@ Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 ## Do not allow unrestricted access to SSH port 22
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -91,7 +91,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 ## Do not allow unrestricted access to RPC port 135
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -110,7 +110,7 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 **Description:**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Reason:**<br/>
@@ -123,7 +123,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 ## Do not allow unrestricted access to Oracle port 1521
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -139,7 +139,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 ## Do not allow unrestricted access to MySQL Server port 3306
 **Risk:   Critical** <br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description:**<br/>
@@ -157,7 +157,7 @@ MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) your M
 ## Do not allow unrestricted access to RDP port 3389
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -173,7 +173,7 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 ## Do not allow unrestricted access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -189,7 +189,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 ## Do not allow unrestricted SQL Database access
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -205,7 +205,7 @@ Reduces your attack surface by implementing the principle of least privilege.  B
 ## Do not allow unrestricted UDP access
 **Risk: High**
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -220,7 +220,7 @@ Reduces your attack surface by implementing the principle of least privilege.  U
 ## Enable Azure SQL Advanced Threat Detection
 **Risk: Critical**<br/>
 
-**Secures:** 
+**Target:** 
 [Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)<br/>
 [Azure SQL Managed instance](https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)<br/>
 [Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
@@ -240,7 +240,7 @@ Advanced Threat Protection for Azure SQL Database detects anomalous activities i
 ## Enable Azure SQL Advanced Threat Detection alerts
 **Risk: Critical**<br/>
 
-**Secures:** 
+**Target:** 
 [Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)<br/>
 [Azure SQL Managed instance](https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)<br/>
 [Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
@@ -262,7 +262,7 @@ Advanced Threat Protection provides a new layer of security, which enables custo
 ## Always use public/private keys for SSH authentication
 **Risk: Critical**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -280,7 +280,7 @@ Remember store your keys in a vault
 ## Enable VM Just In Time access control
 **Risk: High**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -292,7 +292,7 @@ Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traf
 ## Enable Network Security Groups on Virtual Machines
 **Risk: High**<br/>
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
@@ -750,7 +750,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Enable Adaptive Application Controls
 **Risk: High**
 
-**Secures:** [Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
 
 **Description**<br/>
@@ -761,7 +761,7 @@ Application control helps you deal with malicious and/or unauthorized software, 
 ## Resolve App Service Health check issues  
 **Risk: High**
 
-**Secures:** [App Service](https://docs.microsoft.com/en-us/azure/app-service/)<br/>
+**Target:** [App Service](https://docs.microsoft.com/en-us/azure/app-service/)<br/>
 **Requires:** 
 [Health check](https://docs.microsoft.com/en-us/azure/app-service/monitor-instances-health-check?tabs=dotnet#enable-health-check)
 [Monitoring Best Practices](https://docs.microsoft.com/en-us/azure/architecture/framework/resiliency/monitor-best-practices)
@@ -774,7 +774,7 @@ Identifies security issues
 ## Enable 'boot' volume Disk Encryption
 **Risk: High**
 
-**Secures:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
 
 **Description**<br/>
@@ -788,7 +788,7 @@ Disk Encryption helps protect and safeguard your data to meet your organizationa
 ## Enable Redis Cache SSL
 **Risk: High**
 
-**Secures:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/)
+**Target:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/)
 
 **Description**<br/>
 Always protect your in-transit data <br/>
