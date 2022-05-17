@@ -14,6 +14,12 @@
 </details>
 
 <details>
+  <summary>Network</summary>
+
+1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
+</details>
+
+<details>
   <summary>Storage</summary>
 
 1. [**Encrypt EBS Volumes**](#encrypt-ebs-volume)
@@ -140,3 +146,15 @@ An RDS snapshot may contain sensitive or customer information. Best practice is 
 
 **Resolution**<br/>
 [Encrypt the snapshot](https://aws.amazon.com/premiumsupport/knowledge-center/encrypt-rds-snapshots/)
+
+## Enable VPC Flow Logs
+**Risk:** Medium
+
+**Target:** [VPC](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/vpc-tkv.html) 
+
+**Description**<br/>
+VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon [CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_architecture.html) Logs. It is recommended that VPC Flow Logs be enabled for packet "Rejects" for VPCs.
+
+**Resolution**<br/>
+[Enable Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)
+
