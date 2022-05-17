@@ -31,7 +31,7 @@
 ## Enable MFA for Root User
 **Risk: Critical**
 
-**Secures:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
+**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
 
 **Description**<br/>
 The 'root' user account is the most privileged user in an AWS account. Multi-factor Authentication (MFA) adds an extra layer of protection on top of a username and password. 
@@ -45,7 +45,7 @@ To enhance the security of your root user credentials, we recommend that you fol
 ## Encrypt EBS Volume
 **Risk: Critical**
 
-**Secures:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)<br/>
+**Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)<br/>
 
 **Description**<br/>
 Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic Block Store (EBS) service. While disabled by default, forcing encryption at EBS volume creation is supported.
@@ -71,7 +71,7 @@ Visibility into your AWS account activity is a key aspect of security and operat
 ## Do not allow Security Group with unrestricted access to SSH port 22
 **Risk: Critical**
 
-Secures: [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
 Security groups provide stateful filtering of ingress and egress network traffic to AWS resources. It is recommended that no security group allows unrestricted ingress (0.0.0.0/0) access to remote server administration ports, such as SSH to port 22.
@@ -85,7 +85,7 @@ Public access to remote server administration ports, such as 22, increases resou
 ## Do not allow Security Group with unrestricted access to RDP port 3389
 **Risk: Critical**
 
-Secures: [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
 Security groups provide stateful filtering of ingress and egress network traffic to AWS resources. It is recommended that no security group allows unrestricted ingress (0.0.0.0/0) access to remote server administration ports, such as RDP to port 3389.
@@ -100,7 +100,7 @@ Public access to remote server administration ports, such as 3389, increases res
 
 **Risk:** Medium
 
-**Secures:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
 Cleaning up un-used Security Groups is best practice to keep the Security Groups up to date, relevant and avoid mis-use.
@@ -111,7 +111,7 @@ Cleaning up un-used Security Groups is best practice to keep the Security Groups
 ## Do not allow public access to EBS snapshots
 **Risk:** High
 
-**Secures:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) 
+**Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) 
 
 **Description**<br/>
 An EBS snapshot may contain sensitive or customer information. Best practice is to keep your snapshots private.
@@ -122,7 +122,7 @@ An EBS snapshot may contain sensitive or customer information. Best practice is 
 ## Do not allow public access to RDS snapshots
 **Risk:** High
 
-**Secures:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
+**Target:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
 
 **Description**<br/>
 An RDS snapshot may contain sensitive or customer information. Best practice is to keep your snapshots private.
@@ -133,7 +133,7 @@ An RDS snapshot may contain sensitive or customer information. Best practice is 
 ## Encrypt RDS snapshot
 **Risk:** High
 
-**Secures:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
+**Target:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
 
 **Description**<br/>
 An RDS snapshot may contain sensitive or customer information. Best practice is encrypt to prevent data exfiltration.
