@@ -2,11 +2,28 @@
   <summary>Account</summary>
 
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
+1. [**Enable CloudTrail for all Regions**](#enable-cloudtrail-for-all-regions)
+
 </details>
+<details>
+  <summary>Database</summary>
+
+1. [**Do not allow public access to RDS snapshots**](do-not-allow-public-access-to-rds-snapshots)
+</details>
+
 <details>
   <summary>Storage</summary>
 
 1. [**Encrypt EBS Volumes**](#encrypt-ebs-volume)
+1. [**Do not allow public access to EBS snapshots**](do-not-allow-public-access-to-ebs-snapshots)
+</details>
+
+<details>
+  <summary>Security Groups</summary>
+
+1. [**Do not allow Security Group with unrestricted access to SSH port 22**](#do-not-allow-security-group-with-unrestricted-access-to-ssh-port-22)
+1. [**Do not allow Security Group with unrestricted access to RDP port 3389**](#do-not-allow-security-group-with-unrestricted-access-to-rdp-port-3389)
+1. [**Delete unused Security Groups**](#delete-unused-security-groups)
 </details>
 
 ## Enable MFA for Root User
@@ -38,7 +55,7 @@ Encrypting data at rest reduces the likelihood that it is unintentionally expose
 [Enable EBS Encryption per Region](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
 
 ## Enable CloudTrail for all Regions
-**Risk: Critical**
+**Risk:** High
 
 **Description**<br/>
 AWS CloudTrail is an AWS service that helps you enable governance, compliance, and operational and risk auditing of your AWS account. Actions taken by a user, role, or an AWS service are recorded as events in CloudTrail. Events include actions taken in the AWS Management Console, AWS Command Line Interface, and AWS SDKs and APIs.
@@ -49,6 +66,65 @@ Visibility into your AWS account activity is a key aspect of security and operat
 **Remediation**<br/>
 [Create your CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html)
 
+## Do not allow Security Group with unrestricted access to SSH port 22
+**Risk: Critical**
 
+Secures: [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
+**Description**<br/>
+Security groups provide stateful filtering of ingress and egress network traffic to AWS resources. It is recommended that no security group allows unrestricted ingress (0.0.0.0/0) access to remote server administration ports, such as SSH to port 22.
 
+**Reason**<br/>
+Public access to remote server administration ports, such as 22, increases resource attack surface and unnecessarily raises the risk of resource compromise.
+
+**Remediation**<br/>
+[Update your Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Do not allow Security Group with unrestricted access to RDP port 3389
+**Risk: Critical**
+
+Secures: [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+Security groups provide stateful filtering of ingress and egress network traffic to AWS resources. It is recommended that no security group allows unrestricted ingress (0.0.0.0/0) access to remote server administration ports, such as RDP to port 3389.
+
+**Reason**<br/>
+Public access to remote server administration ports, such as 3389, increases resource attack surface and unnecessarily raises the risk of resource compromise.
+
+**Remediation**<br/>
+[Update your Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Delete unused Security Groups 
+
+**Risk:** Medium
+
+**Secures:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**</br>
+Cleaning up un-used Security Groups is best practice to keep the Security Groups up to date, relevant and avoid mis-use.
+
+**Remediation:**
+[Delete the unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
+
+## Do not allow public access to EBS snapshots
+**Risk:** High
+
+**Secures:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) 
+
+**Description**</br>
+An EBS snapshot may contain sensitive or customer information. Best practice is to keep your snapshots private.
+
+**Resolution**</br>
+[Make the snapshot private](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-modifying-snapshot-permissions.html)
+
+## Do not allow public access to RDS snapshots
+
+**Risk:** High
+
+**Secures:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
+
+**Description**</br>
+An RDS snapshot may contain sensitive or customer information. Best practice is to keep your snapshots private.
+
+**Resolution**</br>
+[Make the snapshot private](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ShareSnapshot.html#USER_ShareSnapshot.Sharing)
