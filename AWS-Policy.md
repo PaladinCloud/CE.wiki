@@ -8,7 +8,9 @@
 <details>
   <summary>Database</summary>
 
-1. [**Do not allow public access to RDS snapshots**](do-not-allow-public-access-to-rds-snapshots)
+1. [**Do not allow public access to RDS snapshots**](#do-not-allow-public-access-to-rds-snapshots)
+1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
+
 </details>
 
 <details>
@@ -100,7 +102,7 @@ Public access to remote server administration ports, such as 3389, increases res
 
 **Secures:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
-**Description**</br>
+**Description**<br/>
 Cleaning up un-used Security Groups is best practice to keep the Security Groups up to date, relevant and avoid mis-use.
 
 **Remediation:**
@@ -111,20 +113,30 @@ Cleaning up un-used Security Groups is best practice to keep the Security Groups
 
 **Secures:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) 
 
-**Description**</br>
+**Description**<br/>
 An EBS snapshot may contain sensitive or customer information. Best practice is to keep your snapshots private.
 
-**Resolution**</br>
+**Resolution**<br/>
 [Make the snapshot private](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-modifying-snapshot-permissions.html)
 
 ## Do not allow public access to RDS snapshots
-
 **Risk:** High
 
 **Secures:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
 
-**Description**</br>
+**Description**<br/>
 An RDS snapshot may contain sensitive or customer information. Best practice is to keep your snapshots private.
 
-**Resolution**</br>
+**Resolution**<br/>
 [Make the snapshot private](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ShareSnapshot.html#USER_ShareSnapshot.Sharing)
+
+## Encrypt RDS snapshot
+**Risk:** High
+
+**Secures:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
+
+**Description**<br/>
+An RDS snapshot may contain sensitive or customer information. Best practice is encrypt to prevent data exfiltration.
+
+**Resolution**<br/>
+[Encrypt the snapshot](https://aws.amazon.com/premiumsupport/knowledge-center/encrypt-rds-snapshots/)
