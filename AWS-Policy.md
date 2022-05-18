@@ -27,13 +27,14 @@
 
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
 1. [**Do not allow public access in VPC Default Security Group**](#do-not-allow-public-access-in-vpc-default-security-group)
-</details>
-<details>
-  <summary>Security Groups</summary>
-
 1. [**Do not allow Security Group with unrestricted access to SSH port 22**](#do-not-allow-security-group-with-unrestricted-access-to-ssh-port-22)
 1. [**Do not allow Security Group with unrestricted access to RDP port 3389**](#do-not-allow-security-group-with-unrestricted-access-to-rdp-port-3389)
 1. [**Delete unused Security Groups**](#delete-unused-security-groups)
+1. [**Do not allow public access in Default Security Group**](#do-not-allow-public-access-in-default-security-group)
+</details>
+<details>
+  <summary>Security, Identity, and Compliance</summary>
+
 </details>
 <details>
   <summary>Storage</summary>
@@ -123,7 +124,6 @@ Public access to remote server administration ports, such as 3389, increases res
 [Update your Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 ## Delete unused Security Groups 
-
 **Risk:** Medium
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -133,6 +133,17 @@ Cleaning up un-used Security Groups is best practice to keep the Security Groups
 
 **Remediation:**
 [Delete the unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
+
+## Do not allow public access in Default Security Group
+**Risk:** Critical
+
+**Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+Configuring VPC default security group to restrict all traffic will encourage least privilege security group development.  Do not set Inbound Source to 0.0.0.0/0 (IPv4) or ::/0 (IPv6).
+
+**Resolution**<br/>
+[Edit your Default Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
 
 ## Do not allow public access to EBS snapshots
 **Risk:** High
@@ -212,3 +223,4 @@ Removing expired SSL/TLS certificates eliminates the risk that an invalid certif
 
 **Resolution**<br/>
 [Delete Certificate](https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-delete.html)
+
