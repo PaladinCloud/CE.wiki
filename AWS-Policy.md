@@ -14,8 +14,7 @@
 <details>
   <summary>Identity and Access Management</summary>
 
-1. [**Enable CloudTrail for all Regions**](#enable-cloudtrail-for-all-regions)
-
+1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
 </details>
 <details>
   <summary>Management and Governance</summary>
@@ -81,7 +80,7 @@ AWS CloudTrail is an AWS service that helps you enable governance, compliance, a
 Visibility into your AWS account activity is a key aspect of security and operational best practices. You can use CloudTrail to view, search, download, archive, analyze, and respond to account activity across your AWS infrastructure. 
 
 **Remediation**<br/>
-[Create your CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html)
+[Enable CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html)
 
 ## Do not allow Security Group with unrestricted access to SSH port 22
 **Risk: Critical**
