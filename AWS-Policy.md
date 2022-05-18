@@ -17,6 +17,7 @@
   <summary>Network</summary>
 
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
+1. [**Do not allow public access in VPC Default Security Group**](#do-not-allow-public-access-in-vpc-default-security-group)
 </details>
 
 <details>
@@ -170,3 +171,14 @@ Data encryption helps prevent unauthorized users from reading sensitive data ava
 [Encrypt Data at Rest](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/at-rest-encryption.html)
 [Encrypt Data in Transit](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/in-transit-encryption.html)
 
+## Do not allow public access in VPC Default Security Group
+**Risk:** Medium
+
+**Target:** [Virtual Private Cloud](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/vpc-tkv.html)
+**Related:**][Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html) 
+
+**Description**<br/>
+Configure all VPC default security groups to restrict all inbound traffic will encourage least privilege security group development and mindful placement of AWS resources into security groups which will in-turn reduce the exposure of those resources.
+
+**Resolution**<br/>
+[Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
