@@ -1,4 +1,4 @@
-[**AWS Policy (12)**](https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy)
+[**AWS Policy (16)**](https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy)
 
 [**Azure Policy (31)**](https://github.com/PaladinCloud/Rev1/wiki/Azure-Policy)
 
