@@ -1,8 +1,7 @@
 <details>
-  <summary>Account</summary>
+  <summary>Cryptography and PKI</summary>
 
-1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
-1. [**Enable CloudTrail for all Regions**](#enable-cloudtrail-for-all-regions)
+1. [**Remove Expired Certificates from ACM **](#remove-expired-certificates-from-acm )
 
 </details>
 <details>
@@ -12,27 +11,36 @@
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 </details>
+<details>
+  <summary>Identity and Access Management</summary>
 
+1. [**Enable CloudTrail for all Regions**](#enable-cloudtrail-for-all-regions)
+
+</details>
+<details>
+  <summary>Management and Governance</summary>
+
+1. [**Enable CloudTrail for all Regions**](#enable-cloudtrail-for-all-regions)
+
+</details>
 <details>
   <summary>Network</summary>
 
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
 1. [**Do not allow public access in VPC Default Security Group**](#do-not-allow-public-access-in-vpc-default-security-group)
 </details>
-
-<details>
-  <summary>Storage</summary>
-
-1. [**Encrypt EBS Volumes**](#encrypt-ebs-volume)
-1. [**Do not allow public access to EBS snapshots**](do-not-allow-public-access-to-ebs-snapshots)
-</details>
-
 <details>
   <summary>Security Groups</summary>
 
 1. [**Do not allow Security Group with unrestricted access to SSH port 22**](#do-not-allow-security-group-with-unrestricted-access-to-ssh-port-22)
 1. [**Do not allow Security Group with unrestricted access to RDP port 3389**](#do-not-allow-security-group-with-unrestricted-access-to-rdp-port-3389)
 1. [**Delete unused Security Groups**](#delete-unused-security-groups)
+</details>
+<details>
+  <summary>Storage</summary>
+
+1. [**Encrypt EBS Volumes**](#encrypt-ebs-volume)
+1. [**Do not allow public access to EBS snapshots**](do-not-allow-public-access-to-ebs-snapshots)
 </details>
 
 ## Enable MFA for Root User
@@ -182,3 +190,14 @@ Configure all VPC default security groups to restrict all inbound traffic will e
 
 **Resolution**<br/>
 [Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
+
+## Remove Expired Certificates from ACM 
+**Risk:** Medium
+
+**Target:** [AWS Certificate Manager](https://aws.amazon.com/certificate-manager/)
+
+**Description**<br/>
+Removing expired SSL/TLS certificates eliminates the risk that an invalid certificate will be deployed accidentally to a resource such as AWS Elastic Load Balancer (ELB), which can damage the credibility of the application/website behind the ELB. As a best practice, it is recommended to delete expired certificates.
+
+**Resolution**<br/>
+[Delete Certificate](https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-delete.html)
