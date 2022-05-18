@@ -2,13 +2,14 @@
   <summary>Compute</summary>
 
 1. [**EC2 should not use Default Security Group**](#ec2-should-not-use-default-security-group)
-1. [**Deny EC2 public access on Port 8080**](#deny-ec2-public-access-on-port-8080)
+1. [**Deny EC2 public access on Port 22**](#deny-ec2-public-access-on-port-22)
+1. [**Deny EC2 public access on Port 80**](#deny-ec2-public-access-on-port-80)
 1. [**Deny EC2 public access on Port 138**](#deny-ec2-public-access-on-port-138)
 1. [**Deny EC2 public access on SQL Browser Port 1434**](#deny-ec2-public-access-on-sql-browser-port-1434)
-1. [**Deny EC2 public access on PostgreSQL Port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
-1. [**Deny EC2 public access on RDP Port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
-1. [**Deny EC2 public access on Port 80**](#deny-ec2-public-access-on-port-80)
 1. [**Deny EC2 public access on MySQL Port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
+1. [**Deny EC2 public access on RDP Port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
+1. [**Deny EC2 public access on PostgreSQL Port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
+1. [**Deny EC2 public access on Port 8080**](#deny-ec2-public-access-on-port-8080)
 1. [**Deny EC2 public access ALL ports**](#deny-ec2-public-access-on-all-ports)
 
 </details>
@@ -251,6 +252,18 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
+## Deny EC2 public access on Port 22
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+Public access to remote server administration ports, such as 22 and 3389, increases resource attack surface and unnecessarily raises the risk of resource compromise.
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
 ## Deny EC2 public access on Port 8080
 **Risk:** High
 
@@ -258,6 +271,8 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
+TCP Port 8080 could allow a remote attacker to perform a Cross-Site Request Forgery (CSRF) attack, potentially allowing an attacker to execute administrative operations, provided the targeted user has an active session and is induced to trigger a malicious request.
+
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
@@ -269,7 +284,7 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
-
+this is a NetBIOS port - is this a windows only problem?
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
@@ -291,6 +306,7 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
+is this only for PostgreSQL machines?
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
@@ -302,6 +318,7 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
+Public access to remote server administration ports, such as 22 and 3389, increases resource attack surface and unnecessarily raises the risk of resource compromise.
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
@@ -313,6 +330,7 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
+why?
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
@@ -335,6 +353,7 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
+lock it down?  why?
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
