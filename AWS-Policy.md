@@ -10,7 +10,7 @@
 
 1. [**Do not allow public access to RDS snapshots**](#do-not-allow-public-access-to-rds-snapshots)
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
-
+1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 </details>
 
 <details>
@@ -157,4 +157,16 @@ VPC Flow Logs is a feature that enables you to capture information about the IP 
 
 **Resolution**<br/>
 [Enable Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)
+
+## Encrypt ElastiCache for Redis data
+**Risk:** High
+
+**Target:** [ElastiCache for  Redis](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/WhatIs.html) 
+
+**Description**<br/>
+Data encryption helps prevent unauthorized users from reading sensitive data available on your Redis clusters. This includes data at-rest and data data in-transit.
+
+**Resolution**<br/>
+[Encrypt Data at Rest](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/at-rest-encryption.html)
+[Encrypt Data in Transit](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/in-transit-encryption.html)
 
