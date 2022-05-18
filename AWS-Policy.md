@@ -242,3 +242,15 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny public access to Port 8080
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
