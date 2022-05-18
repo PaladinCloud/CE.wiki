@@ -35,16 +35,16 @@
 <details>
   <summary>Virtual Machines</summary>
 
-1. [**Do not allow unrestricted access to FTP ports 20 and 21**](#do-not-allow-unrestricted-access-to-ftp-ports-20-and-21)
-1. [**Do not allow unrestricted access to SSH port 22**](#do-not-allow-unrestricted-access-to-ssh-port-22)
-1. [**Do not allow unrestricted access to RPC port 135**](#do-not-allow-unrestricted-access-to-rpc-port-135)
-1. [**Do not allow unrestricted access to SQL Server port 1433**](#do-not-allow-unrestricted-access-to-sql-server-port-1433)
-1. [**Do not allow unrestricted access to Oracle port 1521**](#do-not-allow-unrestricted-access-to-oracle-port-1521)
-1. [**Do not allow unrestricted access to MySQL Server port 3306**](#do-not-allow-unrestricted-access-to-mysql-server-port-3306)
-1. [**Do not allow unrestricted access to RDP port 3389**](#do-not-allow-unrestricted-access-to-rdp-port-3389)
-1. [**Do not allow unrestricted access to PostgreSQL Server port 5432**](#do-not-allow-unrestricted-access-to-postgresql-server-port-5432)
-1. [**Do not allow unrestricted SQL Database access**]( #do-not-allow-unrestricted-sql-database-access)
-1. [**Do not allow unrestricted UDP access**](#do-not-allow-unrestricted-udp-access)
+1. [**Deny public access to FTP ports 20 and 21**](#deny-public-access-to-ftp-ports-20-and-21)
+1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
+1. [**Deny public access to RPC port 135**](#deny-public-access-to-rpc-port-135)
+1. [**Deny public access to SQL Server port 1433**](#deny-public-access-to-sql-server-port-1433)
+1. [**Deny public access to Oracle port 1521**](#deny-public-access-to-oracle-port-1521)
+1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
+1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
+1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
+1. [**Deny public SQL Database access**]( #deny-public-sql-database-access)
+1. [**Deny public UDP access**](#deny-public-udp-access)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
 1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
@@ -52,7 +52,7 @@
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
 </details>
 
-## Do not allow unrestricted access to FTP ports 20 and 21
+## Deny public access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -71,7 +71,7 @@ Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – is any VM or only VM hosting FTP<br/>
-## Do not allow unrestricted access to SSH port 22
+## Deny public access to SSH port 22
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -88,7 +88,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 
 **Open Questions** – is this any VM or only VM hosting SSH<br/>
 
-## Do not allow unrestricted access to RPC port 135
+## Deny public access to RPC port 135
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -104,7 +104,7 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – is this any VM or only VM hosting RPC?<br/>
-## Do not allow unrestricted access to SQL Server port 1433
+## Deny public access to SQL Server port 1433
 **Risk: Critical**<br/> 
 
 **Description:**<br/>
@@ -120,7 +120,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions:**   is this for all VM or VM hosting SQL Servers?
-## Do not allow unrestricted access to Oracle port 1521
+## Deny public access to Oracle port 1521
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -136,7 +136,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – is this for all VM or just VM hosting Oracle DB Servers?  
-## Do not allow unrestricted access to MySQL Server port 3306
+## Deny public access to MySQL Server port 3306
 **Risk:   Critical** <br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -154,7 +154,7 @@ MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) your M
 
 
 **Open Questions:**  is this for all VMs or just VM hosting MySQL?  
-## Do not allow unrestricted access to RDP port 3389
+## Deny public access to RDP port 3389
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -170,7 +170,7 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – any VM or just VM hosting RDP?<br/>
-## Do not allow unrestricted access to PostgreSQL Server port 5432
+## Deny public access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -186,7 +186,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions:** – is this for all VMs or just PostgreSQL?  <br/>
-## Do not allow unrestricted SQL Database access
+## Deny public SQL Database access
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -202,7 +202,7 @@ Reduces your attack surface by implementing the principle of least privilege.  B
 [Create proper Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/secure-database-tutorial?view=azuresql#create-firewall-rules)
 
 **Open Questions:** – none  
-## Do not allow unrestricted UDP access
+## Deny public UDP access
 **Risk: High**
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
