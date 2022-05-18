@@ -1,4 +1,10 @@
 <details>
+  <summary>Compute</summary>
+
+1. [**EC2 should not use Default Security Group**](#ec2-should-not-use-default-security-group)
+
+</details>
+<details>
   <summary>Cryptography and PKI</summary>
 
 1. [**Remove Expired Certificates from ACM**](#remove-expired-certificates-from-acm )
@@ -31,6 +37,7 @@
 1. [**Do not allow Security Group with unrestricted access to RDP port 3389**](#do-not-allow-security-group-with-unrestricted-access-to-rdp-port-3389)
 1. [**Delete unused Security Groups**](#delete-unused-security-groups)
 1. [**Do not allow public access in Default Security Group**](#do-not-allow-public-access-in-default-security-group)
+
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
@@ -205,7 +212,7 @@ Data encryption helps prevent unauthorized users from reading sensitive data ava
 **Risk:** Medium
 
 **Target:** [Virtual Private Cloud](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/vpc-tkv.html)
-**Related:**][Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html) 
+**Requires:**][Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html) 
 
 **Description**<br/>
 Configure all VPC default security groups to restrict all inbound traffic will encourage least privilege security group development and mindful placement of AWS resources into security groups which will in-turn reduce the exposure of those resources.
@@ -224,3 +231,14 @@ Removing expired SSL/TLS certificates eliminates the risk that an invalid certif
 **Resolution**<br/>
 [Delete Certificate](https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-delete.html)
 
+## EC2 should not use Default Security Group 
+**Risk:** Medium
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+To implement the Principle of Least Privilege your EC2 instances should use a Security Group that is specifically designed for its role in your stack.
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
