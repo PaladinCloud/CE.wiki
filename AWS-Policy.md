@@ -2,6 +2,14 @@
   <summary>Compute</summary>
 
 1. [**EC2 should not use Default Security Group**](#ec2-should-not-use-default-security-group)
+1. [**Deny EC2 public access on Port 8080**](#deny-ec2-public-access-on-port-8080)
+1. [**Deny EC2 public access on Port 138**](#deny-ec2-public-access-on-port-138)
+1. [**Deny EC2 public access on SQL Browser Port 1434**](#deny-ec2-public-access-on-sql-browser-port-1434)
+1. [**Deny EC2 public access on PostgreSQL Port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
+1. [**Deny EC2 public access on RDP Port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
+1. [**Deny EC2 public access on Port 80**](#deny-ec2-public-access-on-port-80)
+1. [**Deny EC2 public access on MySQL Port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
+1. [**## Deny EC2 public access ALL ports**](#deny-ec2-public-access-on-all-ports)
 
 </details>
 <details>
@@ -243,7 +251,7 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
-## Deny public access to Port 8080
+## Deny EC2 public access on Port 8080
 **Risk:** High
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
@@ -251,6 +259,84 @@ To implement the Principle of Least Privilege your EC2 instances should use a Se
 
 **Description**<br/>
 
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny EC2 public access on Port 138
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny EC2 public access on SQL Browser Port 1434
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny EC2 public access on PostgreSQL Port 5432
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny EC2 public access on RDP Port 3389
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny EC2 public access on Port 80
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny EC2 public access on MySQL Port 3306
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny EC2 public access on ALL ports
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+
