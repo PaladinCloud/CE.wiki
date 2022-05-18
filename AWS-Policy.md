@@ -1,7 +1,7 @@
 <details>
   <summary>Cryptography and PKI</summary>
 
-1. [**Remove Expired Certificates from ACM **](#remove-expired-certificates-from-acm )
+1. [**Remove Expired Certificates from ACM**](#remove-expired-certificates-from-acm )
 
 </details>
 <details>
