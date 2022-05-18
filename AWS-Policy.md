@@ -20,7 +20,7 @@
   <summary>Management and Governance</summary>
 
 1. [**Enable CloudTrail for all Regions**](#enable-cloudtrail-for-all-regions)
-
+1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
 </details>
 <details>
   <summary>Network</summary>
@@ -80,7 +80,19 @@ AWS CloudTrail is an AWS service that helps you enable governance, compliance, a
 Visibility into your AWS account activity is a key aspect of security and operational best practices. You can use CloudTrail to view, search, download, archive, analyze, and respond to account activity across your AWS infrastructure. 
 
 **Remediation**<br/>
-[Enable CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html)
+Set ```IsMultiRegionTrail:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
+
+## Enable CloudTrail Global Services
+**Risk:** High
+
+**Description**<br/>
+AWS CloudTrail is an AWS service that helps you enable governance, compliance, and operational and risk auditing of your AWS account. Actions taken by a user, role, or an AWS service are recorded as events in CloudTrail. Events include actions taken in the AWS Management Console, AWS Command Line Interface, and AWS SDKs and APIs.
+
+**Reason**<br/>
+Visibility into your AWS account activity is a key aspect of security and operational best practices. You can use CloudTrail to view, search, download, archive, analyze, and respond to account activity across your AWS infrastructure. 
+
+**Remediation**<br/>
+Set ```IncludeGlobalServiceEvents:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
 
 ## Do not allow Security Group with unrestricted access to SSH port 22
 **Risk: Critical**
