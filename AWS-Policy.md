@@ -9,7 +9,7 @@
 1. [**Deny EC2 public access on RDP Port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
 1. [**Deny EC2 public access on Port 80**](#deny-ec2-public-access-on-port-80)
 1. [**Deny EC2 public access on MySQL Port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
-1. [**## Deny EC2 public access ALL ports**](#deny-ec2-public-access-on-all-ports)
+1. [**Deny EC2 public access ALL ports**](#deny-ec2-public-access-on-all-ports)
 
 </details>
 <details>
