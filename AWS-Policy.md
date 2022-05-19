@@ -1,4 +1,10 @@
 <details>
+  <summary>Analytics</summary>
+
+1. [**Deny public access to OpenSearch**](#deny-public-access-to-opensearch)
+
+</details>
+<details>
   <summary>Compute</summary>
 
 1. [**EC2 should not use Default Security Group**](#ec2-should-not-use-default-security-group)
@@ -11,7 +17,6 @@
 1. [**Deny EC2 public access on PostgreSQL Port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
 1. [**Deny EC2 public access on Port 8080**](#deny-ec2-public-access-on-port-8080)
 1. [**Deny EC2 public access ALL ports**](#deny-ec2-public-access-on-all-ports)
-
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
@@ -363,11 +368,25 @@ lock it down?  why?
 **Risk:** High
 
 **Target:** [Redshift](https://docs.aws.amazon.com/redshift/?id=docs_gateway)
-[EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Requires:** 
+    [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+    [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 
 **Description**<br/>
-When your Amazon Redshift clusters are publicly accessible via public IP address, every machine on the Internet can establish a connection to your clusters and this can increase the opportunity for malicious activity such as SQL injections or Distributed Denial of Service (DDoS) attacks.
+When your Amazon Redshift clusters are publicly accessible via public IP address, every machine on the Internet can establish a connection to your clusters increasing the opportunity for malicious activity such as SQL injections or Distributed Denial of Service (DDoS) attacks.
+
+**Resolution**<br/>
+[Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny public access to OpenSearch 
+**Risk:** High
+
+**Target:** [OpenSearch][(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
+**Requires:** 
+    [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+When OpenSearch is publicly accessible via public IP address, every machine on the Internet can establish a connection increasing the opportunity for malicious activity such as Distributed Denial of Service (DDoS) attacks.
 
 **Resolution**<br/>
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
