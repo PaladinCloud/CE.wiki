@@ -25,6 +25,7 @@
 1. [**Do not allow public access to RDS snapshots**](#do-not-allow-public-access-to-rds-snapshots)
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
+1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
 </details>
 <details>
   <summary>Identity and Access Management</summary>
@@ -357,5 +358,18 @@ lock it down?  why?
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny public access to Redshift 
+**Risk:** High
+
+**Target:** [Redshift](https://docs.aws.amazon.com/redshift/?id=docs_gateway)
+[EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+When your Amazon Redshift clusters are publicly accessible via public IP address, every machine on the Internet can establish a connection to your clusters and this can increase the opportunity for malicious activity such as SQL injections or Distributed Denial of Service (DDoS) attacks.
+
+**Resolution**<br/>
+[Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
