@@ -7,8 +7,7 @@
 <details>
   <summary>Compute</summary>
 
-1. [**EC2 should not use Default Security Group**](#ec2-should-not-use-default-security-group)
-1. [**Deny EC2 public access on Port 22**](#deny-ec2-public-access-on-port-22)
+1. [**Deny EC2 public access on SSH Port 22**](#deny-ec2-public-access-on-ssh-port-22)
 1. [**Deny EC2 public access on Port 80**](#deny-ec2-public-access-on-port-80)
 1. [**Deny EC2 public access on Port 138**](#deny-ec2-public-access-on-port-138)
 1. [**Deny EC2 public access on SQL Browser Port 1434**](#deny-ec2-public-access-on-sql-browser-port-1434)
@@ -27,7 +26,7 @@
 <details>
   <summary>Database</summary>
 
-1. [**Do not allow public access to RDS snapshots**](#do-not-allow-public-access-to-rds-snapshots)
+1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
@@ -47,11 +46,10 @@
   <summary>Network</summary>
 
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
-1. [**Do not allow public access in VPC Default Security Group**](#do-not-allow-public-access-in-vpc-default-security-group)
-1. [**Do not allow Security Group with unrestricted access to SSH port 22**](#do-not-allow-security-group-with-unrestricted-access-to-ssh-port-22)
-1. [**Do not allow Security Group with unrestricted access to RDP port 3389**](#do-not-allow-security-group-with-unrestricted-access-to-rdp-port-3389)
+1. [**Deny Security Group public access to SSH port 22**](#deny-security-group-public-access-to-ssh-port-22)
+1. [**Deny Security Group public access to RDP port 3389**](#deny-security-group-public-access-to-rdp-port-3389)
 1. [**Delete unused Security Groups**](#delete-unused-security-groups)
-1. [**Do not allow public access in Default Security Group**](#do-not-allow-public-access-in-default-security-group)
+1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 
 </details>
 <details>
@@ -62,7 +60,7 @@
   <summary>Storage</summary>
 
 1. [**Encrypt EBS Volumes**](#encrypt-ebs-volume)
-1. [**Do not allow public access to EBS snapshots**](do-not-allow-public-access-to-ebs-snapshots)
+1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
 </details>
 
 ## Enable MFA for Root User
@@ -117,7 +115,7 @@ Visibility into your AWS account activity is a key aspect of security and operat
 **Remediation**<br/>
 Set ```IncludeGlobalServiceEvents:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
 
-## Do not allow Security Group with unrestricted access to SSH port 22
+## Deny Security Group public access to SSH port 22
 **Risk: Critical**
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -131,7 +129,7 @@ Public access to remote server administration ports, such as 22, increases resou
 **Remediation**<br/>
 [Update your Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
-## Do not allow Security Group with unrestricted access to RDP port 3389
+## Deny Security Group public access to RDP port 3389
 **Risk: Critical**
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -156,7 +154,7 @@ Cleaning up un-used Security Groups is best practice to keep the Security Groups
 **Remediation:**
 [Delete the unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
 
-## Do not allow public access in Default Security Group
+## Deny public access in Default Security Group
 **Risk:** Critical
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -167,7 +165,7 @@ Configuring VPC default security group to restrict all traffic will encourage le
 **Resolution**<br/>
 [Edit your Default Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
 
-## Do not allow public access to EBS snapshots
+## Deny public access to EBS snapshots
 **Risk:** High
 
 **Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) 
@@ -178,7 +176,7 @@ An EBS snapshot may contain sensitive or customer information. Best practice is 
 **Resolution**<br/>
 [Make the snapshot private](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-modifying-snapshot-permissions.html)
 
-## Do not allow public access to RDS snapshots
+## Deny public access to RDS snapshots
 **Risk:** High
 
 **Target:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
@@ -223,18 +221,6 @@ Data encryption helps prevent unauthorized users from reading sensitive data ava
 [Encrypt Data at Rest](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/at-rest-encryption.html)
 [Encrypt Data in Transit](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/in-transit-encryption.html)
 
-## Do not allow public access in VPC Default Security Group
-**Risk:** Medium
-
-**Target:** [Virtual Private Cloud](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/vpc-tkv.html)
-**Requires:**][Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html) 
-
-**Description**<br/>
-Configure all VPC default security groups to restrict all inbound traffic will encourage least privilege security group development and mindful placement of AWS resources into security groups which will in-turn reduce the exposure of those resources.
-
-**Resolution**<br/>
-[Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
-
 ## Remove Expired Certificates from ACM 
 **Risk:** Medium
 
@@ -246,19 +232,7 @@ Removing expired SSL/TLS certificates eliminates the risk that an invalid certif
 **Resolution**<br/>
 [Delete Certificate](https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-delete.html)
 
-## EC2 should not use Default Security Group 
-**Risk:** Medium
-
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
-
-**Description**<br/>
-To implement the Principle of Least Privilege your EC2 instances should use a Security Group that is specifically designed for its role in your stack.
-
-**Resolution**<br/>
-[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
-
-## Deny EC2 public access on Port 22
+## Deny EC2 public access on SSH Port 22
 **Risk:** High
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
