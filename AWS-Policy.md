@@ -398,7 +398,7 @@ Public access to Redis port TCP Port 6379 increases resource attack surface and 
 
 **Target:** [IAM access keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html)
 
-Description
+**Description**<br/>
 Access keys of IAM accounts should be rotated every 90 days to decrease the likelihood of accidental exposures and protect AWS resources against unauthorized access
 
 **Resolution**<br/>
