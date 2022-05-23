@@ -39,7 +39,7 @@
 <details>
   <summary>Management and Governance</summary>
 
-1. [**Enable CloudTrail for all Regions**](#enable-cloudtrail-for-all-regions)
+1. [**Enable Multi Region CloudTrail**](#enable-multi-region-cloudtrail)
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
 </details>
 <details>
@@ -91,7 +91,7 @@ Encrypting data at rest reduces the likelihood that it is unintentionally expose
 **Remediation**<br/>
 [Enable EBS Encryption per Region](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
 
-## Enable CloudTrail for all Regions
+## Enable Multi Region CloudTrail
 **Risk:** High
 
 **Description**<br/>
