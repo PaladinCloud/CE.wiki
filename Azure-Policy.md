@@ -14,6 +14,14 @@
 
 1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
 </details>
+
+<details>
+  <summary>Monitor</summary>
+
+1. [**Enable "Create or Update Virtual Machine" log alert**](#enable-create-or-update-virtual-machine-log-alert)
+1. [**Enable "Create or Delete SQL Server Firewall Rule" log alert**](#enable-create-or-delete-sql-server-firewall-rule-log-alert)
+</details>
+
 <details>
   <summary>Tagging</summary>
 
@@ -785,6 +793,7 @@ Disk Encryption helps protect and safeguard your data to meet your organizationa
 
 **Resolution**<br/>
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
+
 ## Enable Redis Cache SSL
 **Risk: High**
 
@@ -798,3 +807,26 @@ Enforcing an SSL connection helps prevent unauthorized users from reading sensit
 
 **Resolution**<br/>
 [Enable Azure Cache for Redis SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
+
+## Enable "Create or Update Virtual Machine" log alert
+**Risk: High**
+
+**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+[Enable log alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
+## Enable "Create or Delete SQL Server Firewall Rule" log alert
+**Risk: High**
+
+**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+[Enable log alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
