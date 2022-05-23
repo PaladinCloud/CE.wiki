@@ -59,7 +59,7 @@
 <details>
   <summary>Storage</summary>
 
-1. [**Encrypt EBS Volumes**](#encrypt-ebs-volume)
+1. [**Encrypt EBS Volumes**](#encrypt-ebs-volume)(https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy#encrypt-ebs-volume))
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
 </details>
 
