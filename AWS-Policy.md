@@ -14,9 +14,9 @@
 1. [**Deny EC2 public access on MySQL Port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
 1. [**Deny EC2 public access on RDP Port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
 1. [**Deny EC2 public access on PostgreSQL Port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
-1. [**Deny public access on Redis Port 6379**] (#deny-public-access-on-redis-port-6379)
+1. [**Deny public access on Redis Port 6379**](#deny-public-access-on-redis-port-6379)
 1. [**Deny EC2 public access on Port 8080**](#deny-ec2-public-access-on-port-8080)
-1. [**Deny public access on Memcached Port 11211**](#deny-public-access-on-memcached-port11211)
+1. [**Deny public access on Memcached Port 11211**](#deny-public-access-on-memcached-port-11211)
 1. [**Deny EC2 public access ALL ports**](#deny-ec2-public-access-on-all-ports)
 </details>
 <details>
