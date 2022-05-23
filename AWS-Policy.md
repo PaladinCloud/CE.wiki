@@ -14,7 +14,9 @@
 1. [**Deny EC2 public access on MySQL Port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
 1. [**Deny EC2 public access on RDP Port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
 1. [**Deny EC2 public access on PostgreSQL Port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
+1. [**Deny public access on Redis Port 6379**] (#deny-public-access-on-redis-port-6379)
 1. [**Deny EC2 public access on Port 8080**](#deny-ec2-public-access-on-port-8080)
+1. [**Deny public access on Memcached Port 11211**](#deny-public-access-on-memcached-port11211)
 1. [**Deny EC2 public access ALL ports**](#deny-ec2-public-access-on-all-ports)
 </details>
 <details>
@@ -365,4 +367,51 @@ When OpenSearch is publicly accessible via public IP address, every machine on t
 **Resolution**<br/>
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
+## Deny public access on Memcached Port 11211 
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+Public access to memcached port TCP and/or UDP port 11211, opening this port increases resource attack surface and unnecessarily raises the risk of resource compromise.
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny public access on Memcached Port 11211 
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+Public access to memcached port TCP and/or UDP port 11211 increases resource attack surface and unnecessarily raises the risk of resource compromise.
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny public access on Redis Port 6379
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+Public access to Redis port TCP Port 6379 increases resource attack surface and unnecessarily raises the risk of resource compromise.
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
+## Deny public access on Memcached Port 11211 
+**Risk:** High
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+Public access to memcached port TCP and/or UDP port 11211, opening this port increases resource attack surface and unnecessarily raises the risk of resource compromise.
+
+**Resolution**<br/>
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
