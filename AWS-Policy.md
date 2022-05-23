@@ -20,7 +20,7 @@
 <details>
   <summary>Cryptography and PKI</summary>
 
-1. [**Remove Expired Certificates from ACM**](#remove-expired-certificates-from-acm )
+1. [**Remove Expired ACM Certificates**](#remove-expired-acm-certificates)
 
 </details>
 <details>
@@ -221,7 +221,7 @@ Data encryption helps prevent unauthorized users from reading sensitive data ava
 [Encrypt Data at Rest](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/at-rest-encryption.html)
 [Encrypt Data in Transit](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/in-transit-encryption.html)
 
-## Remove Expired Certificates from ACM 
+## Remove Expired ACM Certificates 
 **Risk:** Medium
 
 **Target:** [AWS Certificate Manager](https://aws.amazon.com/certificate-manager/)
