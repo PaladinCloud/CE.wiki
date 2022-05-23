@@ -37,6 +37,7 @@
   <summary>Identity and Access Management</summary>
 
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
+1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
 </details>
 <details>
   <summary>Management and Governance</summary>
@@ -391,3 +392,17 @@ Public access to Redis port TCP Port 6379 increases resource attack surface and 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
+## Rotate IAM access keys every 90 days
+**Risk:** High
+
+**Target:** [IAM access keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html)
+
+Description
+Access keys of IAM accounts should be rotated every 90 days to decrease the likelihood of accidental exposures and protect AWS resources against unauthorized access
+
+**Resolution**<br/>
+[Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
+
+To remediate this issue:
+
+Rotate the access keys every 90 days
