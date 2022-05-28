@@ -48,50 +48,47 @@ Asset groups are not for just setting the scope of the data shown in the UI. It 
 * AWS S3 - For storing inventory files and persistent storage of historical data
 * AWS Lambda - policy execution
 
-Paladin Cloud installer automatically launches all of these services and configures them.  A typical installation takes about 20 minutes.  Learn more  For detailed instruction on installation look at the installation documentation.
+Paladin Cloud installer automatically launches all of these services and configures them.  A typical [installation](https://github.com/PaladinCloud/Rev1/wiki/Installation) takes about 20 minutes.  
 
-# PacBot UI Dashboards & Widgets
+# PacBot User Interface
 
 **insert Overview Screen**
  
-**insert Category Trend View**
+**insert Violation List View**
 
-**insert EC2 instance view**
+**insert Violation Trend View by category**
+
+**insert Asset Dashboard**
+
+**insert Asset Detail View**
+
+**insert Recommendations**
+
+**insert Search results**
+
+**insert Category Summary** 
 
 **insert Asset Group Selection**
 
-**insert Asset Dashboard***
-
-**insert Recommendations***
-
-Asset 360 / Asset Details Page
-
-Linux Server Quaterly Patch Compliance
-
-Omni-Search Page
-
-Search Results Page With Results filtering
-
-Tagging Compliance Summary Widget
-
-Installation
-Detailed installation instructions are available [here](https://github.com/tmobile/pacbot/wiki/Install)
+# Installation
+Detailed installation instructions are available [here](https://github.com/paladincloud/rev1/wiki/Install)
 
 Usage
-The installer will launch required AWS services listed in the [installation instructions](https://github.com/tmobile/pacbot/wiki/Install). After successful installation hit the UI load balancer URL. Login into the application using the credentials supplied during the installation. The results from the policy evaluation will start getting populated within an hour. Trend line widgets will be populated when there are at least two data points.
+The installer will launch required AWS services listed in the [installation instructions](https://github.com/paladincloud/rev1/wiki/Install). After successful installation hit the UI load balancer URL. Log into the application using the credentials supplied during the installation. The results from the policy evaluation will start getting populated within 20 minutes. Trend line widgets will be populated when there are at least two data points.
 
-When you install PacBot, the AWS account where you install is the source account. PacBot installed on the source account can monitor other target AWS accounts. Refer to the instructions [here](https://github.com/tmobile/pacbot/wiki/Install) to add new accounts to PacBot. By default source account will be monitored by PacBot.
+`When you install Paladin Cloud, the AWS account where you install is the **source** account. Paladin Cloud can then monitor other **target** AWS accounts. Refer to the instructions [here](https://github.com/tmobile/paladincloud/rev1/Install) to add new accounts to Paladin Cloud. By default the **source** account will be monitored by Paladin Cloud.`
+
 Login as Admin user and go to the Admin page from the top menu. In the Admin section, you can
 
-Create/Manage Policies
-Create/Manage Rules and associate Rules with Policies
-Create/Manage Asset Groups
-Create/Manage Sticky Exception
-Manage Jobs
-Create/Manage Access Roles
-Manage PacBot Configurations
-See detailed instruction with screenshots on how to use the admin feature [here](https://github.com/tmobile/pacbot/wiki/Admin-Features)
+* Create/Manage Policies
+* Create/Manage Rules and associate Rules with Policies
+* Create/Manage Asset Groups
+* Create/Manage Sticky Exception
+* Manage Jobs
+* Create/Manage Access Roles
+* Manage Paladin cloud Configurations
+* See detailed instruction with screenshots on how to use the admin feature [here](https://github.com/paladincloud/rev1/wiki/Admin-Features)
 
-License
-PacBot is open-sourced under the terms of section 7 of the Apache 2.0 license and is released AS-IS WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
+# License
+Paladin Cloud is a derivative of [T-Mobile's PacBot project](https://github.com/tmobile/pacbot).  Paladin Cloud is open-sourced under the terms of section 7 of the Apache 2.0 license and is released AS-IS WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
 
