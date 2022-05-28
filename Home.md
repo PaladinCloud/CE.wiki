@@ -1,43 +1,46 @@
 **insert splash screen**
 
 # Introduction
-Paladin Cloud is a platform for continuous compliance monitoring, compliance reporting and security automation for the cloud continuing the work of [T-Mobile's PacBot OSS project](https://github.com/tmobile/pacbot). In Paladin Cloud, security and compliance policies are implemented as code. All resources discovered by Paladin Cloud are evaluated against these policies to gauge policy conformance. Paladin Cloud auto-fix framework provides the ability to automatically respond to policy violations by taking predefined actions. Paladin Cloud packs in powerful visualization features, gives a simplified view of compliance and makes it easy to analyze and remediate policy violations. Paladin Cloud is more than a tool to manage cloud misconfiguration, it is a generic platform that can be used to do continuous compliance monitoring and reporting for any domain.
+Paladin Cloud is an extensible "policy as code" platform for continuous security, operations, and cost compliance monitoring. Resources discovery creates and Asset inventory, then these policies are evaluated to each Asset. Powerful visualization allows developers to quickly see and remediate violations on risk adjusted basis. An auto-fix framework provides the ability to automatically respond to policy violations by taking predefined actions. Paladin Cloud is more than a tool to manage cloud misconfiguration, it is a generic platform that can be used to do continuous compliance monitoring and reporting for any domain.
 
 # More Than Cloud Compliance Assessment
-Paladin Cloud's plugin-based data ingestion architecture allows ingesting data from multiple sources. T-Mobile built plugins to pull data from Qualys Vulnerability Assessment Platform, Bitbucket, TrendMicro Deep Security, Tripwire, Venafi Certificate Management, Redhat Satellite, Spacewalk, Active Directory and few other custom built internal solutions. You can write rules based on data collected by these plugins to get a complete picture of your ecosystem and not just cloud misconfigurations. 
+Paladin Cloud's plugin-based data ingestion architecture allows ingesting data from multiple sources. T-Mobile built plugins to pull data from Qualys Vulnerability Assessment Platform, Bitbucket, TrendMicro Deep Security, Tripwire, Venafi Certificate Management, Redhat Satellite, Spacewalk, Active Directory and few other custom built internal solutions. You can write rules based on data collected by these plugins to get a complete picture of your ecosystem. 
 
 # How Does It Work?
 Assess -> Report -> Remediate -> Repeat
 
-Assess -> Report -> Remediate -> Repeat is Paladin Cloud's philosophy. Paladin Cloud discovers resources and assesses these resources against the policies implemented as code. All policy violations are recorded as an issue. Whenever an Auto-Fix hook is available with the policies, those auto-fixes are executed when the resources fail the evaluation. Policy violations cannot be closed manually, the issue has to be fixed at the source and Paladin Cloud will mark it closed in the next scan. Exceptions can be added to policy violations. Sticky exceptions (Exception based on resource attribute matching criteria)can be added to exempt the similar resources that may be created in future.
-Paladin Cloud's Asset Groups are a powerful way to visualize compliance. Asset Groups are created by defining one or more target resource's attribute matching criteria. For example, you could create an Asset Group of all running asset by defining criteria to match all EC2 instances with attribute instancestate.name=running. Any new EC2 instance launched after the creation of the Asset Group will be automatically included in the group. In the Paladin Cloud UI you can select the scope of the portal to a specific asset group. All the data points shown in the Paladin Cloud portal will be confined to the selected Asset Group. Team's using cloud can set the scope of the portal to their application or org and focus only on their policy violations. This reduces noise and provides a clear picture to our cloud users. In T-Mobile, we create Asset Group per stakeholder, per application, per AWS account, per Environment etc.
+Paladin Cloud constantly assessing and monitoring cloud posture on a near real-time basis.  It discovers Assets, evaluates Policy, creates Issues for policy violations, and prioritizes remediation.  If an Auto-Fix is configured with the policy, those auto-fixes are executed when the resources fail the evaluation. 
 
-Asset groups are not for just setting the scope of the data shown in the UI. It can be used to scope the rule executions as well. Paladin Cloud policies are implemented as one or more rules. These rules can be configured to run against all resources or a specific Asset Group. The rules will evaluate all resources in the asset group configured as the scope for the rule. This provides an opportunity to write policies which are very specific to an application or Org. A good example is, some of the teams would like to enforce additional tagging standards apart from the global ones set for all of the cloud. They implement this policy with their custom rules and configure that to run only on their assets.
+Policy violations cannot be closed manually, the issue has to be fixed at the source and Paladin Cloud will mark it closed in the next scan. Exceptions can be added to policy violations. Sticky exceptions (Exception based on resource attribute matching criteria)can be added to exempt the similar resources that may be created in future.
+
+Asset Groups are a powerful way to visualize compliance. Asset Groups are created by defining one or more target resource's attribute matching criteria. For example, you could create an Asset Group of all running asset by defining criteria to match all EC2 instances with attribute instancestate.name=running. Any new EC2 instance launched after the creation of the Asset Group will be automatically included in the group. In the Paladin Cloud UI you can select the scope of the portal to a specific asset group. All the data points shown in the UI will be confined to the selected Asset Group. It is common practice to create an Asset Groups per Account (or Subscription, Project), per Application, or per Environment.  
+
+Asset groups are not for just setting the scope of the data shown in the UI. It can be used to scope the rule executions as well. Policies contain 1 or more rules. These rules can be configured to run against all resources or a specific Asset Group. The rules will evaluate all resources in the asset group configured as the scope for the rule. This provides an opportunity to write policies which are very specific to an application or Org. A good example is, some of the teams would like to enforce additional tagging standards apart from the global ones set for all of the cloud. They implement this policy with their custom rules and configure that to run only on their assets.
 
 # Paladin Cloud Key Capabilities
-* Continuous compliance assessment
-* Detailed compliance reporting
+* Continuous Asset discover 
+* Continuous Policy evaluation
+* Detailed reporting
 * Auto-Fix for policy violations
-* Search - Ability to search all discovered resources
-* Simplified policy violation tracking
-* Self-Service portal
+* Ability to search all discovered resources
+* Simplified policy violation tracking and prioritization
+* Easy to use Self-Service portal
 * Custom policies and custom auto-fix actions
 * Dynamic asset grouping to view compliance
 * Ability to create multiple compliance domains
 * Exception management
 * Email Digests
-* Supports multiple AWS accounts
+* Supports unlimited AWS, Azure, and GCP accounts
 * Completely automated installer
-* Customizable dashboards
 * OAuth2 Support
 * Azure AD integration for login
 * Role-based access control
-* Asset 360 degree
 
 # Technology Stack
 * Front End - Angular 4
 * Backend End APIs, Jobs, Rules - Java
 * Installer - Python and Terraform
+
 # Deployment Stack
 * AWS ECS & ECR - For hosting UI and APIs
 * AWS Batch - For rules and resource collection jobs
