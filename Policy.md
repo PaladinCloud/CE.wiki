@@ -2,4 +2,4 @@
 
 [**Azure Policy (35)**](https://github.com/PaladinCloud/Rev1/wiki/Azure-Policy)
 
-[**AWS Policy (0)**](https://github.com/PaladinCloud/Rev1/wiki/GCP-Policy)
+[**GCP Policy (0)**](https://github.com/PaladinCloud/Rev1/wiki/GCP-Policy)
