@@ -36,12 +36,6 @@
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
 </details>
 <details>
-  <summary>Identity and Access Management</summary>
-
-1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
-1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
-</details>
-<details>
   <summary>Management and Governance</summary>
 
 1. [**Enable Multi Region CloudTrail**](#enable-multi-region-cloudtrail)
@@ -60,6 +54,9 @@
 <details>
   <summary>Security, Identity, and Compliance</summary>
 
+1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
+1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
+1. [**Enable IAM password policy**](#enable-iam-password-policy)
 </details>
 <details>
   <summary>Storage</summary>
@@ -441,3 +438,13 @@ A publicly accessible database is vulnerable to credential stuffing.  Unauthoriz
 **Resolution**<br/>
 [Deny public Access](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html#USER_VPC.Hiding)
 
+## Enable IAM password policy
+**Risk:** Critical
+
+**Target:** [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)<br/>
+
+**Description**<br/>
+Enforce a strong password policy on IAM console authentications. 
+
+**Resolution**<br/>
+[Setup password policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html)
