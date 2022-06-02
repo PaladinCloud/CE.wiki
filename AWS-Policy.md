@@ -31,6 +31,7 @@
 
 1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
+1. [**Deny public access to RDS database**](#deny-public-access-to-rds-database)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
 </details>
@@ -424,7 +425,19 @@ Protect your data by enforcing encryption for data at rest and in transit
 Amazon API gateway resources are by default publicly accessible, API not protected by a Lambda Authorizer or  API key can lead to data leaks and security breaches.
 
 **Resolution**<br/>
-[Choose an API key source](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-key-source.html)
-[Lambda Authorizer[(https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html)
+[Choose an API key source](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-key-source.html)<br/>
+[Lambda Authorizer](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html)<br/>
 [Enable API Key](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-key-source.html)
+
+## Deny public access to RDS database
+**Risk:** Critical
+
+**Target:** [RDS in a VPC](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.html)<br/>
+**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+A publicly accessible database is vulnerable to credential stuffing.  Unauthorized access attempts should be restricted to minimize security risks.
+
+**Resolution**<br/>
+[Deny public Access](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html#USER_VPC.Hiding)
 
