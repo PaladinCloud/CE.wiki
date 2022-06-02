@@ -239,7 +239,7 @@ Removing expired SSL/TLS certificates eliminates the risk that an invalid certif
 ## Deny EC2 public access on SSH Port 22
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -251,7 +251,7 @@ Public access to remote server administration ports, such as 22 and 3389, increa
 ## Deny EC2 public access on Port 8080
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -264,7 +264,7 @@ TCP Port 8080 could allow a remote attacker to perform a Cross-Site Request Forg
 ## Deny EC2 public access on Port 138
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -275,7 +275,7 @@ this is a NetBIOS port - is this a windows only problem?
 ## Deny EC2 public access on SQL Browser Port 1434
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -286,7 +286,7 @@ this is a NetBIOS port - is this a windows only problem?
 ## Deny EC2 public access on PostgreSQL Port 5432
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -298,7 +298,7 @@ is this only for PostgreSQL machines?
 ## Deny EC2 public access on RDP Port 3389
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -310,7 +310,7 @@ Public access to remote server administration ports, such as 22 and 3389, increa
 ## Deny EC2 public access on Port 80
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -322,7 +322,7 @@ why?
 ## Deny EC2 public access on MySQL Port 3306
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -333,7 +333,7 @@ why?
 ## Deny EC2 public access on ALL ports
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -345,8 +345,8 @@ lock it down?  why?
 ## Deny public access to Redshift 
 **Risk:** High
 
-**Target:** [Redshift](https://docs.aws.amazon.com/redshift/?id=docs_gateway)
-**Requires:** 
+**Target:** [Redshift](https://docs.aws.amazon.com/redshift/?id=docs_gateway)<br/>
+**Requires:** <br/>
     [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
     [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 
@@ -359,8 +359,8 @@ When your Amazon Redshift clusters are publicly accessible via public IP address
 ## Deny public access to OpenSearch 
 **Risk:** High
 
-**Target:** [OpenSearch][(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
-**Requires:** 
+**Target:** [OpenSearch][(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)<br/>
+**Requires:** <br/>
     [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -372,7 +372,7 @@ When OpenSearch is publicly accessible via public IP address, every machine on t
 ## Deny public access on Memcached Port 11211 
 **Risk:** High
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -384,7 +384,7 @@ Public access to memcached port TCP and/or UDP port 11211 increases resource att
 ## Deny public access on Redis Port 6379
 **Risk:** High
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
