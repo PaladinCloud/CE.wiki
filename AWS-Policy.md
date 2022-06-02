@@ -47,14 +47,14 @@
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
 </details>
 <details>
-  <summary>Network</summary>
+  <summary>Networking & Content Delivery</summary>
 
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
 1. [**Deny Security Group public access to SSH port 22**](#deny-security-group-public-access-to-ssh-port-22)
 1. [**Deny Security Group public access to RDP port 3389**](#deny-security-group-public-access-to-rdp-port-3389)
 1. [**Delete unused Security Groups**](#delete-unused-security-groups)
 1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
-
+1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
@@ -409,10 +409,22 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 
 **Target:** [Elastic map Reduce](https://docs.aws.amazon.com/emr/?id=docs_gateway)
 
-**Description**
+**Description**<br/>
 Protect your data by enforcing encryption for data at rest and in transit
 
 **Resolution**<br/>
 [Encrypt data at rest and in transit](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-data-encryption.html)
 
+## Protect public API with key source
+**Risk:** Critical
+
+**Target:** [Amazon API Gateway](https://docs.aws.amazon.com/apigateway/?id=docs_gateway)
+
+**Description**<br/>
+Amazon API gateway resources are by default publicly accessible, API not protected by a Lambda Authorizer or  API key can lead to data leaks and security breaches.
+
+**Resolution**<br/>
+[Choose an API key source](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-key-source.html)
+[Lambda Authorizer[(https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html)
+[Enable API Key](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-key-source.html)
 
