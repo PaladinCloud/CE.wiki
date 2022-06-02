@@ -9,7 +9,6 @@
 1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
 1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
 1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
-1. [**Deny public SQL Database access**]( #deny-public-sql-database-access)
 1. [**Deny public UDP access**](#deny-public-udp-access)
 1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
 1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
@@ -20,6 +19,7 @@
 <details>
   <summary>Databases</summary>
 
+1. [**Deny public SQL Database access**]( #deny-public-sql-database-access)
 1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Enable SQL Advance Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
