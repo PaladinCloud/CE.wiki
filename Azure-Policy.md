@@ -1,25 +1,46 @@
 <details>
-  <summary>Cache</summary>
+  <summary>Compute</summary>
 
-1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
+1. [**Deny public access to FTP ports 20 and 21**](#deny-public-access-to-ftp-ports-20-and-21)
+1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
+1. [**Deny public access to RPC port 135**](#deny-public-access-to-rpc-port-135)
+1. [**Deny public access to SQL Server port 1433**](#deny-public-access-to-sql-server-port-1433)
+1. [**Deny public access to Oracle port 1521**](#deny-public-access-to-oracle-port-1521)
+1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
+1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
+1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
+1. [**Deny public SQL Database access**]( #deny-public-sql-database-access)
+1. [**Deny public UDP access**](#deny-public-udp-access)
+1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
+1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
+1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
+1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
+1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
 </details>
 <details>
   <summary>Databases</summary>
 
+1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Enable SQL Advance Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 </details>
-<details>
-  <summary>Disk</summary>
 
-1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
+<details>
+  <summary>DevOps</summary>
+
+1. [**Enable Create, Update, Delete SQL Server Firewall Rule Activity Log Alert**](#enable-create-update-delete-sql-server-firewall-rule-activity-log-alert)
+1. [**Enable Create, Update, Delete MySQL Database Activity Log Alert**](#enable-create-update-delete-mysql-database-activity-log-alert)
+1. [**Enable Create, Update, Delete PostgreSQL Database Activity Log Alert**](#enable-create-update-delete-postgreSQL-database-activity-log-alert)
+1. [**Enable Create, Update, Delete NSG Rule Activity Log Alert**](#enable-create-update-delete-nsg-rule-activity-log-alert)
+1. [**Enable Create, Delete Virtual Machine Activity Log Alert**](#enable-create-update-delete-virtual-machine-activity-log-alert)
+1. [**Enable Update Key Vault Activity Log Alert**](#enable-update-key-vault-activity-log-alert)
+1. [**Enable Update Security Policy Activity Log Alert**](#enable-update-security-policy-activity-log-alert)
 </details>
 
 <details>
-  <summary>Monitor</summary>
+  <summary>Storage</summary>
 
-1. [**Enable "Create or Update Virtual Machine" log alert**](#enable-create-or-update-virtual-machine-log-alert)
-1. [**Enable "Create or Delete SQL Server Firewall Rule" log alert**](#enable-create-or-delete-sql-server-firewall-rule-log-alert)
+1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
 </details>
 
 <details>
@@ -39,25 +60,6 @@
 1. [**Assign mandatory tags to SQL Server**](#assign-mandatory-tags-to-sql-server)
 1. [**Assign mandatory tags to Load Balancer**](#assign-mandatory-tags-to-load-balancer)
 1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
-</details>
-<details>
-  <summary>Virtual Machines</summary>
-
-1. [**Deny public access to FTP ports 20 and 21**](#deny-public-access-to-ftp-ports-20-and-21)
-1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
-1. [**Deny public access to RPC port 135**](#deny-public-access-to-rpc-port-135)
-1. [**Deny public access to SQL Server port 1433**](#deny-public-access-to-sql-server-port-1433)
-1. [**Deny public access to Oracle port 1521**](#deny-public-access-to-oracle-port-1521)
-1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
-1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
-1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
-1. [**Deny public SQL Database access**]( #deny-public-sql-database-access)
-1. [**Deny public UDP access**](#deny-public-udp-access)
-1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
-1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
-1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
-1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
-1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
 </details>
 
 ## Deny public access to FTP ports 20 and 21
@@ -766,6 +768,7 @@ Application control helps you deal with malicious and/or unauthorized software, 
 
 **Resolution**<br/>
 [Enable Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
+
 ## Resolve App Service Health check issues  
 **Risk: High**
 
@@ -808,7 +811,19 @@ Enforcing an SSL connection helps prevent unauthorized users from reading sensit
 **Resolution**<br/>
 [Enable Azure Cache for Redis SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
 
-## Enable "Create or Update Virtual Machine" log alert
+## Enable Create, Delete Virtual Machine Activity Log Alert
+**Risk: high**   
+
+**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+Enable alerts for Create, Update and Delete activities
+[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
+## Enable Create, Update, Delete SQL Server Firewall Rule Activity Log Alert
 **Risk: High**
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -817,9 +832,9 @@ Enforcing an SSL connection helps prevent unauthorized users from reading sensit
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
 **Resolution**<br/>
-[Enable log alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
-## Enable "Create or Delete SQL Server Firewall Rule" log alert
+## Enable Create, Update, Delete PostgreSQL Database Activity Log Alert
 **Risk: High**
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -828,5 +843,60 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
 **Resolution**<br/>
-[Enable log alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
+## Enable Create, Update, Delete MySQL Database Activity Log Alert
+**Risk: High**
+
+**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
+## Enable Create, Update, Delete SQL Database Activity Log Alert
+**Risk: High**
+
+**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
+## Enable Create, Update, Delete NSG Rule Activity Log Alert
+**Risk: High**
+
+**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
+## Enable Update Security Policy Activity Log Alert
+**Risk: High**
+
+**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+[Enable Update Log Alert](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
+## Enable Update Key Vault Activity Log Alert
+**Risk: High**
+
+**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+[Enable Update Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
