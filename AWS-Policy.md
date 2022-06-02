@@ -201,7 +201,7 @@ An RDS snapshot may contain sensitive or customer information. Best practice is 
 [Encrypt the snapshot](https://aws.amazon.com/premiumsupport/knowledge-center/encrypt-rds-snapshots/)
 
 ## Enable VPC Flow Logs
-**Risk:** Medium
+**Risk:** High
 
 **Target:** [VPC](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/vpc-tkv.html) 
 
@@ -448,3 +448,4 @@ Enforce a strong password policy on IAM console authentications.
 
 **Resolution**<br/>
 [Setup password policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html)
+
