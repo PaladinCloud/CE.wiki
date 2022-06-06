@@ -19,6 +19,7 @@
 1. [**Deny EC2 public access on Port 8080**](#deny-ec2-public-access-on-port-8080)
 1. [**Deny public access on Memcached Port 11211**](#deny-public-access-on-memcached-port-11211)
 1. [**Deny EC2 public access ALL ports**](#deny-ec2-public-access-on-all-ports)
+1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
@@ -57,6 +58,7 @@
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
 1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
 1. [**Enable IAM password policy**](#enable-iam-password-policy)
+1.[**Deny Default Security Group public access**](#deny-default-security-group-public-access)
 </details>
 <details>
   <summary>Storage</summary>
@@ -449,3 +451,25 @@ Enforce a strong password policy on IAM console authentications.
 **Resolution**<br/>
 [Setup password policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html)
 
+## Deny Lambda functions Administrative Privilege
+**Risk:** High
+
+**Target:** [Lambda](https://docs.aws.amazon.com/lambda/index.html)<br/>
+
+**Description**<br/>
+Least privileges should be granted to lambda functions. Administrative Access and IAM privileges should never be granted to lambda functions. 
+
+**Resolution**<br/>
+[Update Lambda Permissions](https://docs.aws.amazon.com/lambda/latest/dg/lambda-permissions.html)
+
+## Deny Default Security Group public access
+**Risk:** **Critical**
+
+**Target:** [Security Group](
+(https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Description**<br/>
+Your default Security Group should practice the principle of least privilege.
+
+**Resolution**<br/>
+[Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
