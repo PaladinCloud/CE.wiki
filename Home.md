@@ -1,4 +1,4 @@
-**insert splash screen**
+![Paladin Cloud, Inc](https://github.com/PaladinCloud/Rev1/raw/master/wiki/images/banner_paladincloud.png)
 
 # Introduction
 Paladin Cloud is an extensible "policy as code" platform for continuous security, operations, and cost compliance monitoring. Resources discovery creates and Asset inventory, then these policies are evaluated to each Asset. Powerful visualization allows developers to quickly see and remediate violations on risk adjusted basis. An auto-fix framework provides the ability to automatically respond to policy violations by taking predefined actions. Paladin Cloud is more than a tool to manage cloud misconfiguration, it is a generic platform that can be used to do continuous compliance monitoring and reporting for any domain.
