@@ -10,7 +10,7 @@
 1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
 1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
 1. [**Deny public UDP access**](#deny-public-udp-access)
-1. [**Always use public/private keys for SSH authentication**](#always-use-publicprivate-keys-for-ssh-authentication)
+1. [**Disable Password Authentication**](#disable-password-authentication)
 1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
@@ -269,7 +269,7 @@ Advanced Threat Protection provides a new layer of security, which enables custo
 
 **Open Questions:** – none  
 
-## Always use public/private keys for SSH authentication
+## Disable Password Authentication
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
