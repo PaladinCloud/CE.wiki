@@ -53,7 +53,7 @@ Asset groups are not for just setting the scope of the data shown in the UI. It 
 
 Paladin Cloud installer automatically launches all of these services and configures them.  A typical [installation](https://github.com/PaladinCloud/Rev1/wiki/Installation) takes about 20 minutes.  
 
-# PacBot User Interface
+# Paladin Cloud User Interface
 
 **insert Overview Screen**
  
