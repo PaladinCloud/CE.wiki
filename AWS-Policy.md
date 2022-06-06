@@ -58,7 +58,7 @@
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
 1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
 1. [**Enable IAM password policy**](#enable-iam-password-policy)
-1.[**Deny Default Security Group public access**](#deny-default-security-group-public-access)
+1. [**Deny Default Security Group public access**](#deny-default-security-group-public-access)
 </details>
 <details>
   <summary>Storage</summary>
