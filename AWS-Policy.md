@@ -16,7 +16,6 @@
 1. [**Deny EC2 public access on RDP port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
 1. [**Deny EC2 public access on PostgreSQL port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
 1. [**Deny EC2 public access on port 8080**](#deny-ec2-public-access-on-port-8080)
-1. [**Deny public access on Memcached port 11211**](#deny-public-access-on-memcached-port-11211)
 1. [**Deny EC2 public access on ALL ports**](#deny-ec2-public-access-on-all-ports)
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
 </details>
@@ -48,7 +47,7 @@
 1. [**Deny Security Group public access to SSH port 22**](#deny-security-group-public-access-to-ssh-port-22)
 1. [**Deny Security Group public access to RDP port 3389**](#deny-security-group-public-access-to-rdp-port-3389)
 1. [**Deny Security Group public access on Redis port 6379**](#deny-security-group-public-access-on-redis-port-6379)
-1. [**Delete unused Security Groups**](#delete-unused-security-groups)
+1. [**Deny Security Group public access on Memcached port 11211**](#deny-security-group-public-access-on-memcached-port-11211)1. [**Delete unused Security Groups**](#delete-unused-security-groups)
 1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 </details>
@@ -128,7 +127,7 @@ Set ```IncludeGlobalServiceEvents:true``` in [CloudTrail](https://docs.aws.amazo
 Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as SSH to port 22.
 
 **Remediation**<br/>
-[Update your Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+[Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 ## Deny Security Group public access to RDP port 3389
 **Risk: Critical**
@@ -139,7 +138,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as RDP to port 3389.
 
 **Remediation**<br/>
-[Update your Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+[Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 ## Delete unused Security Groups 
 **Risk:** Medium
@@ -161,7 +160,7 @@ Cleaning up un-used Security Groups is best practice to keep the Security Groups
 Configuring VPC default security group to restrict all traffic will encourage least privilege security group development.  Do not set Inbound Source to 0.0.0.0/0 (IPv4) or ::/0 (IPv6).
 
 **Resolution**<br/>
-[Edit your Default Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
+[Update Default Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
 
 ## Deny public access to EBS snapshots
 **Risk:** High
