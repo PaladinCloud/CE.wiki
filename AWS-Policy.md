@@ -47,7 +47,8 @@
 1. [**Deny Security Group public access to SSH port 22**](#deny-security-group-public-access-to-ssh-port-22)
 1. [**Deny Security Group public access to RDP port 3389**](#deny-security-group-public-access-to-rdp-port-3389)
 1. [**Deny Security Group public access on Redis port 6379**](#deny-security-group-public-access-on-redis-port-6379)
-1. [**Deny Security Group public access on Memcached port 11211**](#deny-security-group-public-access-on-memcached-port-11211)1. [**Delete unused Security Groups**](#delete-unused-security-groups)
+1. [**Deny Security Group public access on Memcached port 11211**](#deny-security-group-public-access-on-memcached-port-11211)
+1. [**Delete unused Security Groups**](#delete-unused-security-groups)
 1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 </details>
@@ -57,12 +58,12 @@
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
 1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
 1. [**Enable IAM password policy**](#enable-iam-password-policy)
-1. [**Deny Default Security Group public access**](#deny-default-security-group-public-access)
+1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 </details>
 <details>
   <summary>Storage</summary>
 
-1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
+1. [**Encrypt EBS with KMS key**](#encrypt-ebs-with-kms-key)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
 </details>
 
@@ -74,13 +75,10 @@
 **Description**<br/>
 The 'root' user account is the most privileged user in an AWS account. Multi-factor Authentication (MFA) adds an extra layer of protection on top of a username and password. 
 
-**Reason**<br/>
-To enhance the security of your root user credentials, we recommend that you follow the security best practice to activate multi-factor authentication (MFA) for your AWS account. Because the root user can perform sensitive operations in your account, adding this additional layer of authentication helps you to better secure your account. Multiple types of MFA are available.
-
 **Remediation**<br/>
 [Enable the MFA for 'root' account user](https://docs.aws.amazon.com/accounts/latest/reference/root-user-mfa.html)
 
-## Encrypt EBS Volume
+## Encrypt EBS with KMS Key
 **Risk: Critical**
 
 **Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)<br/>
@@ -88,20 +86,14 @@ To enhance the security of your root user credentials, we recommend that you fol
 **Description**<br/>
 Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic Block Store (EBS) service. While disabled by default, forcing encryption at EBS volume creation is supported.
 
-**Reason**<br/>
-Encrypting data at rest reduces the likelihood that it is unintentionally exposed and can nullify the impact of disclosure if the encryption remains unbroken.
-
 **Remediation**<br/>
-[Enable EBS Encryption per Region](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
+[Enable EBS Encryption](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
 
 ## Enable Multi Region CloudTrail
-**Risk:** High
+**Risk:** Medium
 
 **Description**<br/>
 AWS CloudTrail is an AWS service that helps you enable governance, compliance, and operational and risk auditing of your AWS account. Actions taken by a user, role, or an AWS service are recorded as events in CloudTrail. Events include actions taken in the AWS Management Console, AWS Command Line Interface, and AWS SDKs and APIs.
-
-**Reason**<br/>
-Visibility into your AWS account activity is a key aspect of security and operational best practices. You can use CloudTrail to view, search, download, archive, analyze, and respond to account activity across your AWS infrastructure. 
 
 **Remediation**<br/>
 Set ```IsMultiRegionTrail:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
@@ -111,9 +103,6 @@ Set ```IsMultiRegionTrail:true``` in [CloudTrail](https://docs.aws.amazon.com/aw
 
 **Description**<br/>
 AWS CloudTrail is an AWS service that helps you enable governance, compliance, and operational and risk auditing of your AWS account. Actions taken by a user, role, or an AWS service are recorded as events in CloudTrail. Events include actions taken in the AWS Management Console, AWS Command Line Interface, and AWS SDKs and APIs.
-
-**Reason**<br/>
-Visibility into your AWS account activity is a key aspect of security and operational best practices. You can use CloudTrail to view, search, download, archive, analyze, and respond to account activity across your AWS infrastructure. 
 
 **Remediation**<br/>
 Set ```IncludeGlobalServiceEvents:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
@@ -365,7 +354,7 @@ When OpenSearch is publicly accessible via public IP address, every machine on t
 **Resolution**<br/>
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
-## Deny public access on Memcached port 11211 
+## Deny Security Group public access on Memcached port 11211 
 **Risk:** High
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -427,7 +416,7 @@ Amazon API gateway resources are by default publicly accessible, API not protect
 ## Deny public access to RDS database
 **Risk:** Critical
 
-**Target:** [RDS in a VPC](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.html)<br/>
+**Target:** [RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
