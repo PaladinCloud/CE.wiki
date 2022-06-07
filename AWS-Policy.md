@@ -63,7 +63,7 @@
 <details>
   <summary>Storage</summary>
 
-1. [**Encrypt EBS with KMS key**](#encrypt-ebs-with-kms-key)
+1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
 </details>
 
@@ -78,13 +78,13 @@ The 'root' user account is the most privileged user in an AWS account. Multi-fac
 **Remediation**<br/>
 [Enable the MFA for 'root' account user](https://docs.aws.amazon.com/accounts/latest/reference/root-user-mfa.html)
 
-## Encrypt EBS with KMS Key
+## Encrypt EBS Volume
 **Risk: Critical**
 
 **Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)<br/>
 
 **Description**<br/>
-Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic Block Store (EBS) service. While disabled by default, forcing encryption at EBS volume creation is supported.
+Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic Block Store (EBS) service. While disabled by default, forcing encryption at EBS volume creation is supported.  Enable Encryption and use a Customer Managed KMS key.
 
 **Remediation**<br/>
 [Enable EBS Encryption](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
