@@ -43,7 +43,7 @@
   <summary>Network</summary>
 
 1. [**Deny NSG public access to RDP port 3389**](#deny-nsg-public-access-to-rdp-port-3389)
-</details>
+1. [**Deny NSG public UDP access**](#deny-nsg-public-udp-access)</details>
 
 <details>
   <summary>Storage</summary>
@@ -974,3 +974,14 @@ Block public access to ports to prevent network attacks and abuse associated wit
 
 **Resolution**<br/>
 [Block inbound port 3389](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+
+## Deny NSG public UDP access
+**Risk: Crtical**<br/>
+
+**Target:** [Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+
+**Description**
+Do not allow inbound UDP access from the public internet
+
+**Resolution**<br/>
+[Update Security Rules](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview#security-rules)
