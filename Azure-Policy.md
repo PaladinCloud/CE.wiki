@@ -58,7 +58,7 @@
 1. [**Assign Resource Group mandatory tags**](#assign-resource-group-mandatory-tags)
 1. [**Assign Security Center mandatory tags**](#assign-security-center-mandatory-tags)
 1. [**Assign Network Interface mandatory tags**](#assign-network-interface-mandatory-tags)
-1. [**Assign mandatory Network Security Group tags**](#assign-network-security-group-mandatory-tags)
+1. [**Assign Network Security Group mandatory tags**](#assign-network-security-group-mandatory-tags)
 1. [**Assign Virtual Network mandatory tags**](#assign-virtual-network-mandatory-tags)
 1. [**Assign Virtual Machine mandatory tags**](#assign-virtual-machine-mandatory-tags)
 1. [**Assign SQL Database mandatory tags**](#assign-sql-database-mandatory-tags)
