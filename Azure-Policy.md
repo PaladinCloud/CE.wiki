@@ -19,7 +19,9 @@
 <details>
   <summary>Databases</summary>
 
-1. [**Deny public SQL Database access**]( #deny-public-sql-database-access)
+1. [**Deny public SQL database access**]( #deny-public-sql-database-access)
+1. [**Deny public MySQL database access**]( #deny-public-mysql-database-access)
+1. [**Deny public Oracle database access**]( #deny-public-oracle-database-access)
 1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Enable SQL Advance Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
@@ -204,33 +206,55 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 
-## Deny public SQL Database access
+## Deny public SQL database access
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target:** [SQL database](https://azure.microsoft.com/en-us/products/azure-sql/database/)<br/>
+**Requires:** [Firewall](https://docs.microsoft.com/en-us/azure/firewall/overview)<br/>
 
 **Description**<br/>
-Restrict associated Firewalls to IP addresses from specific, authorized networks.  <br/>
-
-**Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
+Restrict associated Firewalls to IP addresses from specific, authorized networks.  Reduce your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
 
 **Remediation:**<br/>
-[Create proper Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/secure-database-tutorial?view=azuresql#create-firewall-rules)
+[Update Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/firewall-create-server-level-portal-quickstart?view=azuresql)
+
+
+## Deny public MySQL database access
+**Risk: Critical**<br/>
+
+**Target:** [MySQL database](https://docs.microsoft.com/en-us/azure/mysql/concepts-security)<br/>
+**Requires:** [Firewall](https://docs.microsoft.com/en-us/azure/firewall/overview)<br/>
+
+**Description**<br/>
+Restrict associated Firewalls to IP addresses from specific, authorized networks.  Reduce your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
+
+**Remediation:**<br/>
+[Update Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/firewall-create-server-level-portal-quickstart?view=azuresql)
+
+
+## Deny public Oracle database access
+**Risk: Critical**<br/>
+
+**Target:** [Oracle database](https://docs.microsoft.com/en-us/azure/virtual-machines/workloads/oracle/oracle-overview)<br/>
+**Requires:**<br/>
+[Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+[Virtual machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+
+**Description**<br/>
+????<br/>
+
+**Remediation:**<br/>
+[Update network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 
 ## Deny public UDP access
 **Risk: High**
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target:** [Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Requires:** [Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via UDP to trusted IP addresses only. <br/>
-
-**Reason**
-Reduces your attack surface by implementing the principle of least privilege.  UDP protocol is communication protocol used across the Internet for time-sensitive transmissions such as video streaming or DNS lookups.  If UDP open to the Internet (0.0.0.0/0) anyone can access your Virtual Machine.
+Reduce attack surface by implementing the principle of least privilege.  UDP protocol is communication protocol used across the Internet for time-sensitive transmissions such as video streaming or DNS lookups.  If UDP open to the Internet (0.0.0.0/0) anyone can access your Virtual Machine.
 
 **Resolution**<br/>
 [Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
