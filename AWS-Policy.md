@@ -2,6 +2,9 @@
   <summary>Analytics</summary>
 
 1. [**Deny public access to OpenSearch**](#deny-public-access-to-opensearch)
+1. [**Encrypt OpenSearch data at rest**](#encrypt-opensearch-data-at-rest)
+1. [**Encrypt OpenSearch data in transit**](#encrypt-opensearch-data-in-transit)
+1. [**Use Customer Managed Key to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
 1. [**Enable EMR data encryption**](#enable-emr-data-encryption)
 
 </details>
@@ -471,3 +474,43 @@ Use HTTPs or TLS to access your classic load balancer
 
 **Resolution**<br/>
 [Secure CLB Listenerp](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-create-https-ssl-load-balancer.html)
+
+## Encrypt OpenSearch data at rest
+**Risk:** **Critical**
+
+**Target:** [Open Search]
+(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
+
+**Description**<br/>
+Always encrypt Open Search data at rest
+
+**Resolution**<br/>
+[Encrypt OpenSearch data at rest](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/encryption-at-rest.html)
+
+
+
+## Encrypt OpenSearch data in transit
+**Risk:** **Critical**
+
+**Target:** [Open Search]
+(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
+
+**Description**<br/>
+Secure your clusters by enabling secure node to node communications 
+
+**Resolution**<br/>
+[Encrypt OpenSearch data in transit](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ntn.html)
+
+
+
+## Use Customer Managed Key to encrypt OpenSearch data at rest
+**Risk:** **Critical**
+
+**Target:** [Open Search]
+(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
+
+**Description**<br/>
+Always use Customer Managed Keys to secure OpenSearch
+
+**Resolution**<br/>
+[Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
