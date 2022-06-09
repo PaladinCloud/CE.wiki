@@ -38,6 +38,12 @@
 </details>
 
 <details>
+  <summary>Network</summary>
+
+1. [**Deny NSG public access to RDP port 3389**](#deny-nsg-public-access-to-rdp-port-3389)
+</details>
+
+<details>
   <summary>Storage</summary>
 
 1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
@@ -62,6 +68,7 @@
 1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
 </details>
 
+
 ## Deny public access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
@@ -80,7 +87,7 @@ Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 **Remediation:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
-**Open Questions** – is any VM or only VM hosting FTP<br/>
+
 ## Deny public access to SSH port 22
 **Risk: Critical**<br/>
 
@@ -93,10 +100,10 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to 
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
-**Remediation:**<br/>
+**Resolution:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
-**Open Questions** – is this any VM or only VM hosting SSH<br/>
+
 
 ## Deny public access to RPC port 135
 **Risk: Critical**<br/>
@@ -114,6 +121,8 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 **Open Questions** – is this any VM or only VM hosting RPC?<br/>
+
+
 ## Deny public access to SQL Server port 1433
 **Risk: Critical**<br/> 
 
@@ -126,10 +135,10 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 t
 **Reason:**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) your SQL Server is vulnerable to attack. <br/>
 
-**Remediation:**<br/>
+**Resolution:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
-**Open Questions:**   is this for all VM or VM hosting SQL Servers?
+
 ## Deny public access to Oracle port 1521
 **Risk: Critical**<br/>
 
@@ -142,10 +151,10 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 t
 **Reason**<br/>
 Reduces your attack surface by implementing the principle of least privilege.  TCP port 1521 is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) your Oracle Database Server is vulnerable to attack. <br/>
 
-**Remediation:**<br/>
+**Resolution:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
-**Open Questions** – is this for all VM or just VM hosting Oracle DB Servers?  
+
 ## Deny public access to MySQL Server port 3306
 **Risk:   Critical** <br/>
 
@@ -163,7 +172,6 @@ MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) your M
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 
-**Open Questions:**  is this for all VMs or just VM hosting MySQL?  
 ## Deny public access to RDP port 3389
 **Risk: Critical**<br/>
 
@@ -179,7 +187,7 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 **Remediation:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
-**Open Questions** – any VM or just VM hosting RDP?<br/>
+
 ## Deny public access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
 
@@ -195,7 +203,7 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 **Remediation:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
-**Open Questions:** – is this for all VMs or just PostgreSQL?  <br/>
+
 ## Deny public SQL Database access
 **Risk: Critical**<br/>
 
@@ -211,7 +219,7 @@ Reduces your attack surface by implementing the principle of least privilege.  B
 **Remediation:**<br/>
 [Create proper Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/secure-database-tutorial?view=azuresql#create-firewall-rules)
 
-**Open Questions:** – none  
+
 ## Deny public UDP access
 **Risk: High**
 
@@ -226,6 +234,7 @@ Reduces your attack surface by implementing the principle of least privilege.  U
 
 **Resolution**<br/>
 [Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
+
 
 ## Enable Azure SQL Advanced Threat Detection
 **Risk: Critical**<br/>
@@ -244,8 +253,9 @@ Advanced Threat Protection is part of the Microsoft Defender for SQL offering, w
 **Reason**<br/>
 Advanced Threat Protection for Azure SQL Database detects anomalous activities indicating unusual and potentially harmful attempts to access or exploit databases. Advanced Threat Protection can identify Potential SQL injection, Access from unusual location or data center, Access from unfamiliar principal or potentially harmful application, and Brute force SQL credentials.
 
-**Remediation:**<br/>
+**Resolution:**<br/>
 [Configure Advanced Threat Protection](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
+
 
 ## Enable Azure SQL Advanced Threat Detection alerts
 **Risk: Critical**<br/>
@@ -269,6 +279,7 @@ Advanced Threat Protection provides a new layer of security, which enables custo
 
 **Open Questions:** – none  
 
+
 ## Disable Password Authentication
 **Risk: Critical**<br/>
 
@@ -286,7 +297,7 @@ SSH keys provide a level of authorization that can only be fulfilled by privileg
 [Create and use SSH keys for Windows VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/ssh-from-windows)
 Remember store your keys in a vault 
 
-**Open Questions:** – none  
+
 ## Enable VM Just In Time access control
 **Risk: High**<br/>
 
@@ -299,6 +310,7 @@ Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traf
 **Resolution**<br/>
 [Enable JIT](https://docs.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-usage?tabs=jit-config-asc%2Cjit-request-asc)
 
+
 ## Enable Network Security Groups on Virtual Machines
 **Risk: High**<br/>
 
@@ -309,6 +321,7 @@ Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traf
 Always use NSG to secure your Virtual Machines
 
 **Resolution**<br/>
+
 
 ## Assign mandatory tags to Blob Container 
 **Risk: High**<br/>
@@ -342,6 +355,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
 ## Assign mandatory tags to Disk Storage
 **Risk: High**<br/>
 
@@ -373,6 +387,7 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
 
 ## Assign mandatory tags to Storage Account
 **Risk: High**<br/>
@@ -406,6 +421,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
 ## Assign mandatory tags to Resource Group
 **Risk: High**<br/>
 
@@ -437,6 +453,7 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
 
 ## Assign mandatory tags to Security Center
 **Risk: High**<br/>
@@ -470,6 +487,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
 ## Assign mandatory tags to Network Interface
 **Risk: High**<br/>
 
@@ -501,6 +519,7 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
 
 ## Assign mandatory tags to Network Security Group
 **Risk: High**<br/>
@@ -534,6 +553,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
 ## Assign mandatory tags to Virtual Network
 **Risk: High**<br/>
 
@@ -565,6 +585,7 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
 
 ## Assign mandatory tags to Virtual Machine
 **Risk: High**<br/>
@@ -598,6 +619,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
 ## Assign mandatory tags to SQL Database
 **Risk: High**<br/>
 
@@ -628,6 +650,7 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
 
 ## Assign mandatory tags to Databricks
 **Risk: High**<br/>
@@ -661,6 +684,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
 ## Assign mandatory tags to SQL Server
 **Risk: High**<br/>
 
@@ -692,6 +716,7 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
 
 ## Assign mandatory tags to Load Balancer
 **Risk: High**<br/>
@@ -725,6 +750,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
 ## Assign mandatory tags to MySQL Database
 **Risk: High**<br/>
 
@@ -757,6 +783,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
 ## Enable Adaptive Application Controls
 **Risk: High**
 
@@ -768,6 +795,7 @@ Application control helps you deal with malicious and/or unauthorized software, 
 
 **Resolution**<br/>
 [Enable Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
+
 
 ## Resolve App Service Health check issues  
 **Risk: High**
@@ -781,6 +809,7 @@ Application control helps you deal with malicious and/or unauthorized software, 
 Identifies security issues
 
 **Resolution**<br/>
+
 
 ## Enable 'boot' volume Disk Encryption
 **Risk: High**
@@ -797,6 +826,7 @@ Disk Encryption helps protect and safeguard your data to meet your organizationa
 **Resolution**<br/>
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
 
+
 ## Enable Redis Cache SSL
 **Risk: High**
 
@@ -811,6 +841,7 @@ Enforcing an SSL connection helps prevent unauthorized users from reading sensit
 **Resolution**<br/>
 [Enable Azure Cache for Redis SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
 
+
 ## Enable Create, Delete Virtual Machine Activity Log Alert
 **Risk: high**   
 
@@ -823,6 +854,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 Enable alerts for Create, Update and Delete activities
 [Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
+
 ## Enable Create, Update, Delete SQL Server Firewall Rule Activity Log Alert
 **Risk: High**
 
@@ -833,6 +865,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 
 **Resolution**<br/>
 [Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
 
 ## Enable Create, Update, Delete PostgreSQL Database Activity Log Alert
 **Risk: High**
@@ -845,6 +878,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 **Resolution**<br/>
 [Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
+
 ## Enable Create, Update, Delete MySQL Database Activity Log Alert
 **Risk: High**
 
@@ -855,6 +889,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 
 **Resolution**<br/>
 [Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
 
 ## Enable Create, Update, Delete SQL Database Activity Log Alert
 **Risk: High**
@@ -867,6 +902,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 **Resolution**<br/>
 [Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
+
 ## Enable Create, Update, Delete NSG Rule Activity Log Alert
 **Risk: High**
 
@@ -877,6 +913,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 
 **Resolution**<br/>
 [Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
 
 ## Enable Update Security Policy Activity Log Alert
 **Risk: High**
@@ -889,6 +926,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 **Resolution**<br/>
 [Enable Update Log Alert](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
+
 ## Enable Update Key Vault Activity Log Alert
 **Risk: High**
 
@@ -900,3 +938,15 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 **Resolution**<br/>
 [Enable Update Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
+
+## Deny NSG public access to RDP port 3389
+**Risk:** **Critical**
+
+**Target:** [Network Security Group]
+(https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+
+**Description**<br/>
+Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as RDP to port 3389.
+
+**Resolution**<br/>
+[Block inbound port 3389](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
