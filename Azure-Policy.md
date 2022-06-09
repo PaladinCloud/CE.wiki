@@ -10,6 +10,7 @@
 1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
 1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
 1. [**Deny public UDP access**](#deny-public-udp-access)
+1. [**Disable Virtual Machine IP Forwarding**](#disable-virtual-machine-ip-forwarding)
 1. [**Disable Password Authentication**](#disable-password-authentication)
 1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
@@ -985,3 +986,15 @@ Do not allow inbound UDP access from the public internet
 
 **Resolution**<br/>
 [Update Security Rules](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview#security-rules)
+
+
+## Disable Virtual Machine IP Forwarding
+**Risk: High**<br/>
+
+**Target:** [Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+
+**Description**
+Avoid IP forwarding on a Virtual Machine to avoid having the machine act as a router and send traffic addressed to other destinations. 
+
+**Resolution**<br/>
+[Disable IP forwarding](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface#enable-or-disable-ip-forwarding)
