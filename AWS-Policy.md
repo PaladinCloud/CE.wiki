@@ -75,11 +75,20 @@
   <summary>Tagging</summary>
 
 1. [**Assign ASG mandatory tags to ASG**](#assign-asg-mandatory-tags)
-1. [**Assign EMR mandatory tags to EMR**](#assign-emr-mandatory-tags)
-1. [**Assign KMS mandatory tags to KMS**](#assign-kms-mandatory-tags)
-1. [**Assign ELB mandatory tags to ELB**](#assign-elb-mandatory-tags)
 1. [**Assign CloudFormation mandatory tags**](#assign-cloudformation-mandatory-tags)
 1. [**Assign CloudFront mandatory tags**](#assign-cloudfront-mandatory-tags)
+1. [**Assign DynamoDB mandatory tags**](#assign-dynamodb-mandatory-tags) 
+1. [**Assign EBS Snapshot mandatory tags**](#assign-ebs-snapshot-mandatory-tags)
+1. [**Assign EBS Volume mandatory tags**](#assign-ebs-volume-mandatory-tags)
+1. [**Assign EC2 Instance mandatory tags**](#assign-ec2-mandatory-tags)
+1. [**Assign EFS mandatory tags**](#assign-efs-mandatory-tags)
+1. [**Assign ElastiCache mandatory tags**](#assign-elasticache-mandatory-tags)
+1. [**Assign ELB mandatory tags to ELB**](#assign-elb-mandatory-tags)
+1. [**Assign EMR mandatory tags to EMR**](#assign-emr-mandatory-tags)
+1. [**Assign KMS mandatory tags to KMS**](#assign-kms-mandatory-tags)
+1. [**Assign Lambda mandatory tags**](#assign-lambda-mandatory-tags)
+1. [**Assign OpenSearch mandatory tags**](#assign-opensearch-mandatory-tags)
+
 
 </details>
 
@@ -757,5 +766,269 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
+
+## Assign DynamoDB mandatory tags
+**Risk: High**<br/>
+
+**Target:** [DynamoDB](https://docs.aws.amazon.com/dynamodb/index.html)<br/>
+**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+
+## Assign EBS Snapshot mandatory tags
+**Risk: High**<br/>
+
+**Target:** [EBS Snapshot](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html)<br/>
+**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+
+## Assign EBS Volume mandatory tags
+**Risk: High**<br/>
+
+**Target:** [EBS Volume](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)<br/>
+**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+
+## Assign EC2 Instance mandatory tags
+**Risk: High**<br/>
+
+**Target:** [EC2](https://docs.aws.amazon.com/ec2/index.html)<br/>
+**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+
+## Assign EFS mandatory tags
+**Risk: High**<br/>
+
+**Target:** [EFS](https://docs.aws.amazon.com/efs/index.html)<br/>
+**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+
+## Assign OpenSearch mandatory tags
+**Risk: High**<br/>
+
+**Target:** [OpenSearch](https://docs.aws.amazon.com/opensearch-service/?id=docs_gateway)<br/>
+**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+
+## Assign ElastiCache mandatory tags
+**Risk: High**<br/>
+
+**Target:** [Elasticache](https://docs.aws.amazon.com/elasticache/index.html)<br/>
+**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
+
+
+
+## Assign Lambda mandatory tags
+**Risk: High**<br/>
+
+**Target:** [Lambda](https://docs.aws.amazon.com/lambda/index.html)<br/>
+**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
+**Description**
+All cloud assets should be tagged with following mandatory tags. 
+* Application
+* Environment
+* Role
+* Stack 
+
+Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
+
+Tag name: Application 
+Tag value: Rebellion
+
+Tag name: Environment 
+Tag value: Production | Staging | Test | Performance | Demo 
+OR
+Tag value: Production | Non Production::Staging | Non Production::Test | Non Production::Performance | Non Production::Demo
+
+Tag name: Role 
+Tag value: Web Server
+
+Tag name: Stack 
+Tag value: Apache Httpd
+
+**Resolution**<br/>
+Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
