@@ -980,7 +980,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 
 **Target:** [Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
-**Description**
+**Description**<br/>
 Do not allow inbound UDP access from the public internet
 
 **Resolution**<br/>
