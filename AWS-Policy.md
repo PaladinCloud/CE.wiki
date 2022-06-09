@@ -51,6 +51,7 @@
 1. [**Delete unused Security Groups**](#delete-unused-security-groups)
 1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
+1. [**Enable CLB Secure Listener**](#enable-clb-secure-listener)
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
@@ -458,3 +459,15 @@ Your default Security Group should practice the principle of least privilege.
 
 **Resolution**<br/>
 [Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
+
+## Enable CLB Secure Listener
+**Risk:** **Critical**
+
+**Target:** [Classic Load Balancer]
+(https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/introduction.html)
+
+**Description**<br/>
+Use HTTPs or TLS to access your classic load balancer
+
+**Resolution**<br/>
+[Secure CLB Listenerp](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-create-https-ssl-load-balancer.html)
