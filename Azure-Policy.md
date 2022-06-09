@@ -52,20 +52,20 @@
 <details>
   <summary>Tagging</summary>
 
-1. [**Assign mandatory tags to Blob Container**](#assign-mandatory-tags-to-blob-container)
-1. [**Assign mandatory tags to Disk Storage**](#assign-mandatory-tags-to-disk-storage)
-1. [**Assign mandatory tags to Storage Account**](#assign-mandatory-tags-to-storage-account)
-1. [**Assign mandatory tags to Resource Group**](#assign-mandatory-tags-to-resource-group)
-1. [**Assign mandatory tags to Security Center**](#assign-mandatory-tags-to-security-center)
-1. [**Assign mandatory tags to Network Interface**](#assign-mandatory-tags-to-network-interface)
-1. [**Assign mandatory tags to Network Security Group**](#assign-mandatory-tags-to-network-security-group)
-1. [**Assign mandatory tags to Virtual Network**](#assign-mandatory-tags-to-virtual-network)
-1. [**Assign mandatory tags to Virtual Machine**](#assign-mandatory-tags-to-virtual-machine)
-1. [**Assign mandatory tags to SQL Database**](#assign-mandatory-tags-to-sql-database)
-1. [**Assign mandatory tags to Databricks**](#assign-mandatory-tags-to-databricks)
-1. [**Assign mandatory tags to SQL Server**](#assign-mandatory-tags-to-sql-server)
-1. [**Assign mandatory tags to Load Balancer**](#assign-mandatory-tags-to-load-balancer)
-1. [**Assign mandatory tags to MySQL Server**](#assign-mandatory-tags-to-mysql-database)
+1. [**Assign Blob Container mandatory tags**](#assign-mandatory-tags-to-blob-container)
+1. [**Assign Disk Storage mandatory tags**](#assign-disk-storage-mandatory-tags)
+1. [**Assign Storage Account mandatory tags**](#assign-storage-account-mandatory-tags)
+1. [**Assign Resource Group mandatory tags**](#assign-resource-group-mandatory-tags)
+1. [**Assign Security Center mandatory tags**](#assign-security-center-mandatory-tags)
+1. [**Assign Network Interface mandatory tags**](#assign-network-interface-mandatory-tags)
+1. [**Assign mandatory Network Security Group tags**](#assign-network-security-group-mandatory-tags)
+1. [**Assign Virtual Network mandatory tags**](#assign-virtual-network-mandatory-tags)
+1. [**Assign Virtual Machine mandatory tags**](#assign-virtual-machine-mandatory-tags)
+1. [**Assign SQL Database mandatory tags**](#assign-sql-database-mandatory-tags)
+1. [**Assign Databricks mandatory tags**](#assign-databricks-mandatory-tags)
+1. [**Assign SQL Server mandatory tags**](#assign-sql-server-mandatory-tags)
+1. [**Assign Load Balancer mandatory tags**](#assign-load-balancer-mandatory-tags)
+1. [**Assign MySQL Server mandatory tags**](#assign-mandatory-tags-to-mysql-database)
 </details>
 
 
@@ -323,7 +323,7 @@ Always use NSG to secure your Virtual Machines
 **Resolution**<br/>
 
 
-## Assign mandatory tags to Blob Container 
+## Assign Blob Container mandatory tags 
 **Risk: High**<br/>
 
 **Operates on:** [Azure Blob Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)<br/>
@@ -356,7 +356,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Disk Storage
+## Assign Disk Storage mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Disk Storage](https://docs.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)<br/>
@@ -389,7 +389,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Storage Account
+## Assign Storage Account mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview)<br/>
@@ -422,7 +422,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Resource Group
+## Assign Resource Group mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Resource Group](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/overview)<br/>
@@ -455,7 +455,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Security Center
+## Assign Security Center mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Security Center](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)<br/>
@@ -488,7 +488,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Network Interface
+## Assign Network Interface mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Network Interface](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface)<br/>
@@ -521,7 +521,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Network Security Group
+## Assign Network Security Group mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
@@ -554,7 +554,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Virtual Network
+## Assign Virtual Network mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview)<br/>
@@ -587,7 +587,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Virtual Machine
+## Assign Virtual Machine mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -620,7 +620,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to SQL Database
+## Assign SQL Database mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview)<br/>
@@ -652,7 +652,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Databricks
+## Assign Databricks mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Databricks](https://docs.microsoft.com/en-us/azure/databricks/scenarios/what-is-azure-databricks)<br/>
@@ -685,7 +685,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to SQL Server
+## Assign SQL Server mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure SQL Server](https://docs.microsoft.com/en-us/azure/azure-sql/) <br/>
@@ -718,7 +718,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to Load Balancer
+## Assign Load Balancer mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Load Balancer](https://docs.microsoft.com/en-us/azure/load-balancer/load-balancer-overview)<br/>
@@ -751,7 +751,7 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
-## Assign mandatory tags to MySQL Database
+## Assign MySQL Database mandatory tags
 **Risk: High**<br/>
 
 **Operates on:** [Azure Database for MySQL](https://docs.microsoft.com/en-us/azure/mysql/overview)<br/>
