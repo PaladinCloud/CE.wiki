@@ -6,6 +6,8 @@
 1. [**Encrypt OpenSearch data in transit**](#encrypt-opensearch-data-in-transit)
 1. [**Use Customer Managed Key to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
 1. [**Enable EMR data encryption**](#enable-emr-data-encryption)
+1. [**Declare OpenSearch standard region**](#declare-opensearch-standard-region)
+1. [**Declare EMR standard region**](#declare-emr-standard-region)
 
 </details>
 <details>
@@ -21,11 +23,14 @@
 1. [**Deny EC2 public access on port 8080**](#deny-ec2-public-access-on-port-8080)
 1. [**Deny EC2 public access on ALL ports**](#deny-ec2-public-access-on-all-ports)
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
+1. [**Declare EC2 standard region**](#declare-ec2-standard-region)
+1. [**Declare Lambda standard region**](#declare-lambda-standard-region)
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
 
 1. [**Remove Expired ACM Certificates**](#remove-expired-acm-certificates)
+1. [**Declare KMS standard region**](#declare-kms-standard-region)
 
 </details>
 <details>
@@ -36,12 +41,24 @@
 1. [**Deny public access to RDS database**](#deny-public-access-to-rds-database)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
+1. [**Declare Dynamodb standard region**](#declare-dynamodb-standard-region
+1. [**Declare RDS Snapshot standard region**](#declare-rds-snapshot-standard-region)
+1. [**Declare RDS standard region**](#declare-rds-standard-region)
+1. [**Declare RedShift standard region**](#declare-redshift-standard-region)
+
+</details>
+<details>
+  <summary>Front-End Web & Mobile</summary>
+
+1. [**Declare SNSTopic standard region**](#declare-snstopic-standard-region)
+
 </details>
 <details>
   <summary>Management and Governance</summary>
 
 1. [**Enable Multi Region CloudTrail**](#enable-multi-region-cloudtrail)
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
+
 </details>
 <details>
   <summary>Networking & Content Delivery</summary>
@@ -55,6 +72,16 @@
 1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 1. [**Enable CLB Secure Listener**](#enable-clb-secure-listener)
+1. [**Declare API standard region**](#declare-api-standard-region)
+1. [**Declare ALB standard region**](#declare-alb-standard-region)
+1. [**Declare ASG standard region**](#declare-asg-standard-region)
+1. [**Declare CLB standard region**](#declare-ckb-standard-region
+1. [**Declare ElasticIP standard region**](#declare-elastic-ip-standard-region)
+1. [**Declare ENI standard region**](#declare-eni-standard-region)
+1. [**Declare LaunchConfig standard region**](#declare-launchconfig-standard-region)
+1. [**Declare SecurityGroup standard region**](#declare-securitygroup-standard-region)
+1. [**Declare Subnet standard region**](#declare-subnet-standard-region)
+1. [**Declare VPC standard region**](#declare-vpc-standard-region)
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
@@ -69,6 +96,9 @@
 
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
+1. [**Declare EBS standard region**](#declare-ebs-standard-region)
+1. [**Declare EFS standard region**](#declare-efs-standard-region)
+1. [**Declare S3 standard region**](#declare-s3-standard-region)
 </details>
 
 <details>
@@ -99,7 +129,6 @@
 1. [**Assign VPN mandatory tags**](#assign-vpn-mandatory-tags)
 
 </details>
-
 
 ## Enable MFA for Root User
 **Risk: Critical**
