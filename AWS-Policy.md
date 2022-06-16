@@ -6,8 +6,8 @@
 1. [**Encrypt OpenSearch data in transit**](#encrypt-opensearch-data-in-transit)
 1. [**Use Customer Managed Key to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
 1. [**Enable EMR data encryption**](#enable-emr-data-encryption)
-1. [**Declare OpenSearch standard region**](#declare-opensearch-standard-region)
-1. [**Declare EMR standard region**](#declare-emr-standard-region)
+1. [**Restrict OpenSearch to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict EMR to standard region**](#restrict-resource-to-default-region)
 
 </details>
 <details>
@@ -23,14 +23,14 @@
 1. [**Deny EC2 public access on port 8080**](#deny-ec2-public-access-on-port-8080)
 1. [**Deny EC2 public access on ALL ports**](#deny-ec2-public-access-on-all-ports)
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
-1. [**Declare EC2 standard region**](#declare-ec2-standard-region)
-1. [**Declare Lambda standard region**](#declare-lambda-standard-region)
+1. [**Restrict EC2 to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict Lambda to standard region**](#restrict-resource-to-default-region)
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
 
 1. [**Remove Expired ACM Certificates**](#remove-expired-acm-certificates)
-1. [**Declare KMS standard region**](#declare-kms-standard-region)
+1. [**Restrict KMS to standard region**](#restrict-resource-to-default-region)
 
 </details>
 <details>
@@ -41,16 +41,16 @@
 1. [**Deny public access to RDS database**](#deny-public-access-to-rds-database)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
-1. [**Declare Dynamodb standard region**](#declare-dynamodb-standard-region
-1. [**Declare RDS Snapshot standard region**](#declare-rds-snapshot-standard-region)
-1. [**Declare RDS standard region**](#declare-rds-standard-region)
-1. [**Declare RedShift standard region**](#declare-redshift-standard-region)
+1. [**Restrict Dynamodb to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict RDS Snapshot to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict RDS to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict RedShift to standard region**](#restrict-resource-to-default-region)
 
 </details>
 <details>
   <summary>Front-End Web & Mobile</summary>
 
-1. [**Declare SNSTopic standard region**](#declare-snstopic-standard-region)
+1. [**Restrict SNS Topic to standard region**](#restrict-resource-to-default-region)
 
 </details>
 <details>
@@ -68,20 +68,23 @@
 1. [**Deny Security Group public access to RDP port 3389**](#deny-security-group-public-access-to-rdp-port-3389)
 1. [**Deny Security Group public access on Redis port 6379**](#deny-security-group-public-access-on-redis-port-6379)
 1. [**Deny Security Group public access on Memcached port 11211**](#deny-security-group-public-access-on-memcached-port-11211)
-1. [**Delete unused Security Groups**](#delete-unused-security-groups)
+1. [**Unused Security Group**](#unused-security-group)
+1. [**Unused ALB**](#unused-alb)
+1. [**Unused CLB**](#unused-clb)
+1. [**Unused ElasticIP**](#unused-elasticip)
 1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 1. [**Enable CLB Secure Listener**](#enable-clb-secure-listener)
-1. [**Declare API standard region**](#declare-api-standard-region)
-1. [**Declare ALB standard region**](#declare-alb-standard-region)
-1. [**Declare ASG standard region**](#declare-asg-standard-region)
-1. [**Declare CLB standard region**](#declare-ckb-standard-region
-1. [**Declare ElasticIP standard region**](#declare-elastic-ip-standard-region)
-1. [**Declare ENI standard region**](#declare-eni-standard-region)
-1. [**Declare LaunchConfig standard region**](#declare-launchconfig-standard-region)
-1. [**Declare SecurityGroup standard region**](#declare-securitygroup-standard-region)
-1. [**Declare Subnet standard region**](#declare-subnet-standard-region)
-1. [**Declare VPC standard region**](#declare-vpc-standard-region)
+1. [**Restrict API to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict ALB to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict ASG to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict CLB to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict ElasticIP to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict ENI to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict LaunchConfig to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict SecurityGroup to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict Subnet to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict VPC to standard region**](#restrict-resource-to-default-region)
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
@@ -96,10 +99,10 @@
 
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
-1. [**Declare EBS standard region**](#declare-ebs-standard-region)
-1. [**Declare EFS standard region**](#declare-efs-standard-region)
-1. [**Declare S3 standard region**](#declare-s3-standard-region)
-</details>
+1. [**Restrict EBS to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict EFS to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict S3 to standard region**](#restrict-resource-to-default-region)
+1. [**Unused EBS**](#unused-ebs)</details>
 
 <details>
   <summary>Tagging</summary>
@@ -197,16 +200,16 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Delete unused Security Groups 
+## Unused Security Groups 
 **Risk:** Medium
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
-Cleaning up un-used Security Groups is best practice to keep the Security Groups up to date, relevant and avoid mis-use.
+Cleaning up unused Security Groups is best practice to keep the Security Groups up to date, relevant and avoid misuse.
 
 **Resolution:**
-[Delete the unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
+[Delete unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
 
 
 ## Deny public access in Default Security Group
@@ -1366,5 +1369,59 @@ Tag value: Apache Httpd
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.
 
 
+## Restrict Resource to default Region
+**Risk: medium**
 
+**Target:** All Resources<br/>
+
+**Description**<br/>
+restrict resource execution to default regions to avoid latency and cross region execution
+
+**Resolution**<br/>
+[Choose Default Region](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/select-region.html)
+Update identified resource region
+
+## Unused ALB
+**Risk:** Medium
+
+**Target:** [Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)
+
+**Description**<br/>
+Cleaning up unused ALB saves money and prevents misuse.
+
+**Resolution:**
+[Delete ALB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
+
+## Unused CLB
+**Risk:** Medium
+
+**Target:** [Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/introduction.html)
+
+**Description**<br/>
+Cleaning up unused CLB saves money and prevents misuse.
+
+**Resolution:**
+[Delete CLB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
+
+## Unused EBS
+**Risk:** medium
+
+**Target:** [EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)
+
+**Description**<br/>
+Cleaning up unused EBS saves money and prevents misuse.
+
+**Resolution:**
+[Delete EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-deleting-volume.html)
+
+## Unused ElasticIP
+**Risk: high** 
+
+**Target:** [ElasticIP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
+
+**Description**<br/>
+Cleaning up unused ElasticIP saves money and prevents misuse.
+
+**Resolution:**
+[Disassociate an ElasticIP](https://docs.aws.amazon.com/cli/latest/reference/ec2/disassociate-address.html)
 
