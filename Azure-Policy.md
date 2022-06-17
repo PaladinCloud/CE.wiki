@@ -27,6 +27,7 @@
 1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Enable SQL Advance Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advance Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
+1. [**Encrypt Database with Customer Managed Key**](#encrypt-database-with-customer-managed-key)
 </details>
 
 <details>
@@ -541,7 +542,7 @@ Avoid IP forwarding on a Virtual Machine to avoid having the machine act as a ro
 
 
 ## Disable App Service Remote Debugging
-**Risk: Medium**<br/>
+**Risk:** Medium<br/>
 
 **Target:** [App Service](https://docs.microsoft.com/en-us/azure/app-service/)<br/>
 **Requires:** [Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/debugger/remote-debugging?view=vs-2019)
@@ -551,6 +552,19 @@ Prevent unauthorized access by disabling Remote Debugging when not needed.  Azur
 
 **Resolution**<br/>
 [disable Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/azure/vs-azure-tools-debug-cloud-services-virtual-machines?view=vs-2022)
+
+
+## Encrypt Database with Customer Managed Key
+**Risk: High**<br/>
+
+**Target:** [Azure Databases](https://docs.microsoft.com/en-us/azure/?product=databases)<br/>
+**Requires:** [Customer Managed Keys](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
+
+**Description**
+Azure Storage encrypts all data in a storage account at rest. By default, data is encrypted with Microsoft-managed keys. For additional control over encryption keys, you can manage your own keys. 
+
+**Resolution**<br/>
+[Configure Customer Managed Keys](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
 
 
 ## Assign Mandatory Tags
@@ -583,3 +597,4 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
+
