@@ -54,6 +54,12 @@
 
 </details>
 <details>
+  <summary>Machine Learning</summary>
+
+1. [**Encrypt Comprehend analysis Results**](#encrypt-comprehend-analysis-results)
+
+</details>
+<details>
   <summary>Management and Governance</summary>
 
 1. [**Enable Multi Region CloudTrail**](#enable-multi-region-cloudtrail)
@@ -1413,3 +1419,26 @@ Cleaning up unused ElasticIP saves money and prevents misuse.
 **Resolution:**
 [Disassociate an ElasticIP](https://docs.aws.amazon.com/cli/latest/reference/ec2/disassociate-address.html)
 
+
+## Encrypt Comprehend analysis Results
+**Risk:** medium
+
+**Target:** [Comprehend](https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html)
+
+**Description**<br/>
+Ensure that AWS Comprehend analysis job results stored in Amazon S3 are encrypted at rest.
+
+**Resolution:**
+[Enable Encryption](https://docs.aws.amazon.com/comprehend/latest/dg/kms-in-comprehend.html)
+
+
+## Unused ElasticIP
+**Risk: high** 
+
+**Target:** [ElasticIP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
+
+**Description**<br/>
+Cleaning up unused ElasticIP saves money and prevents misuse.
+
+**Resolution:**
+[Disassociate an ElasticIP](https://docs.aws.amazon.com/cli/latest/reference/ec2/disassociate-address.html)
