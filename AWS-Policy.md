@@ -701,8 +701,8 @@ Tag name: Application <br/>
 Tag value: Rebellion
 
 Tag name: Environment <br/>
-Tag value: Production | Staging | Test | Performance | Demo 
-OR
+Tag value: Production | Staging | Test | Performance | Demo <br/>
+OR <br/>
 Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonProd::Demo
 
 Tag name: Role 
