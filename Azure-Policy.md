@@ -16,6 +16,7 @@
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
+1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
 </details>
 <details>
   <summary>Databases</summary>
@@ -537,6 +538,19 @@ Avoid IP forwarding on a Virtual Machine to avoid having the machine act as a ro
 
 **Resolution**<br/>
 [Disable IP forwarding](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface#enable-or-disable-ip-forwarding)
+
+
+## Disable App Service Remote Debugging
+**Risk: Medium**<br/>
+
+**Target:** [App Service](https://docs.microsoft.com/en-us/azure/app-service/)<br/>
+**Requires:** [Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/debugger/remote-debugging?view=vs-2019)
+
+**Description**
+Prevent unauthorized access by disabling Remote Debugging when not needed.  Azure will automatically disable after 48 hours.
+
+**Resolution**<br/>
+[disable Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/azure/vs-azure-tools-debug-cloud-services-virtual-machines?view=vs-2022)
 
 
 ## Assign Mandatory Tags
