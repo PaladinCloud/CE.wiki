@@ -69,14 +69,13 @@
 1. [**Deny Security Group public access on Redis port 6379**](#deny-security-group-public-access-on-redis-port-6379)
 1. [**Deny Security Group public access on Memcached port 11211**](#deny-security-group-public-access-on-memcached-port-11211)
 1. [**Unused Security Group**](#unused-security-group)
-1. [**Unused ALB**](#unused-alb)
-1. [**Unused CLB**](#unused-clb)
+1. [**Unused ELB**](#unused-elb)
 1. [**Unused ElasticIP**](#unused-elasticip)
 1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 1. [**Enable CLB Secure Listener**](#enable-clb-secure-listener)
 1. [**Restrict API to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict ALB to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict ELB to standard region**](#restrict-resource-to-default-region)
 1. [**Restrict ASG to standard region**](#restrict-resource-to-default-region)
 1. [**Restrict CLB to standard region**](#restrict-resource-to-default-region)
 1. [**Restrict ElasticIP to standard region**](#restrict-resource-to-default-region)
@@ -1381,27 +1380,16 @@ restrict resource execution to default regions to avoid latency and cross region
 [Choose Default Region](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/select-region.html)
 Update identified resource region
 
-## Unused ALB
+## Unused ELB
 **Risk:** Medium
 
-**Target:** [Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)
+**Target:** Elastic Load Balancer](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
 
 **Description**<br/>
-Cleaning up unused ALB saves money and prevents misuse.
+Cleaning up unused ELB resources saves money and prevents misuse.
 
 **Resolution:**
-[Delete ALB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
-
-## Unused CLB
-**Risk:** Medium
-
-**Target:** [Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/introduction.html)
-
-**Description**<br/>
-Cleaning up unused CLB saves money and prevents misuse.
-
-**Resolution:**
-[Delete CLB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
+[Delete ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
 
 ## Unused EBS
 **Risk:** medium
