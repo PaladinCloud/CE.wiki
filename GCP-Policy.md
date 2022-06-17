@@ -1,9 +1,26 @@
 <details>
+  <summary>Compute</summary>
+
+1. [**Deny public access to Virtual Machine**](#deny-public-access-to-virtual-machine)
+</details>
+
+<details>
   <summary>Tagging</summary>
 
 1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
-
 </details>
+
+## Deny public access to Virtual Machine
+**Risk: Critical**<br/>
+
+**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+
+**Description**<br/>
+Restrict firewall rule to maintain the principle of least privilege
+  
+**Resolution:**<br/>
+[Restrict firewall](https://cloud.google.com/vpc/docs/firewalls#alwaysallowed)
+
 
 ## Assign Mandatory Tags
 **Risk: High**<br/>
