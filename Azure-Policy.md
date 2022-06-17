@@ -50,7 +50,7 @@
 <details>
   <summary>Storage</summary>
 
-1. [**Enable 'boot' volume Disk Encryption**](#enable-boot-volume-disk-encryption)
+1. [**Encrypt 'boot' Disk**](#encrypt-boot-disk)
 </details>
 
 <details>
@@ -376,7 +376,7 @@ Identifies security issues
 **Resolution**<br/>
 
 
-## Enable 'boot' volume Disk Encryption
+## Encrypt 'boot' Disk
 **Risk: High**
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
