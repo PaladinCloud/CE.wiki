@@ -1,5 +1,5 @@
-[**AWS Policy (61)**](https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy)
+[**AWS Policy**](https://github.com/PaladinCloud/Rev1/wiki/AWS-Policy)
 
-[**Azure Policy (45)**](https://github.com/PaladinCloud/Rev1/wiki/Azure-Policy)
+[**Azure Policy**](https://github.com/PaladinCloud/Rev1/wiki/Azure-Policy)
 
-[**GCP Policy (0)**](https://github.com/PaladinCloud/Rev1/wiki/GCP-Policy)
+[**GCP Policy**](https://github.com/PaladinCloud/Rev1/wiki/GCP-Policy)
