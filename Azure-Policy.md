@@ -45,8 +45,8 @@
 <details>
   <summary>Network</summary>
 
-1. [**Deny NSG public access to RDP port 3389**](#deny-nsg-public-access-to-rdp-port-3389)
-1. [**Deny NSG public UDP access**](#deny-nsg-public-udp-access)</details>
+1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
+1. [**Deny public UDP access**](#deny-public-udp-access)</details>
 
 <details>
   <summary>Storage</summary>
