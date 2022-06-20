@@ -27,7 +27,7 @@
 1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advanced Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
-1. [**Encrypt Database with Customer Managed Key**](#encrypt-database-with-customer-managed-key)
+1. [**Use CMK to Encrypt Database**](#use-cmk-to-encrypt-database)
 </details>
 
 <details>
@@ -554,7 +554,7 @@ Prevent unauthorized access by disabling Remote Debugging when not needed.  Azur
 [disable Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/azure/vs-azure-tools-debug-cloud-services-virtual-machines?view=vs-2022)
 
 
-## Encrypt Database with Customer Managed Key
+## Use CMK to Encrypt Database
 **Risk: High**<br/>
 
 **Target:** [Azure Databases](https://docs.microsoft.com/en-us/azure/?product=databases)<br/>
