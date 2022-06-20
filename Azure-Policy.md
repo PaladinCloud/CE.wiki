@@ -12,7 +12,7 @@
 1. [**Deny public UDP access**](#deny-public-udp-access)
 1. [**Disable IP Forwarding**](#disable-ip-forwarding)
 1. [**Disable Password Authentication**](#disable-password-authentication)
-1. [**Enable VM Just In Time access control**](#enable-vm-just-in-time-access-control)
+1. [**Enable JIT Network Access Control**](#enable-jit-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
@@ -325,7 +325,7 @@ SSH keys provide a level of authorization that can only be fulfilled by privileg
 Remember store your keys in a vault 
 
 
-## Enable VM Just In Time access control
+## Enable JIT Network access Control
 **Risk: High**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
