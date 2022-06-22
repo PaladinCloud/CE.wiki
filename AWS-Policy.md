@@ -705,10 +705,10 @@ Tag value: Production | Staging | Test | Performance | Demo <br/>
 OR <br/>
 Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonProd::Demo
 
-Tag name: Role 
+Tag name: Role <br/>
 Tag value: Web Server
 
-Tag name: Stack 
+Tag name: Stack <br/>
 Tag value: Apache Httpd
 
 **Resolution**<br/>
