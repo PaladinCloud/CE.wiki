@@ -18,6 +18,7 @@
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
 1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
 1. [**Close management ports on your Virtual Machines**](#close-management-ports-on-your-virtual-machines)
+1. [**Harden Network Security Group rules of publicly accessible Virtual Machines**](#harden-network-security-group-rules-of-publicly-accessible-virtual-machines)
 </details>
 <details>
   <summary>Databases</summary>
@@ -610,5 +611,23 @@ Management ports usually consist of the ports that you have used to connect to y
 
 **Remediation:**<br/>
 Disable direct RDP and SSH access to your Azure virtual machines from the internet or even better do not allow VMs to have NICs with Public IP addresses.
+
+## Harden Network Security Group rules of publicly accessible Virtual Machines
+**Risk: Critical**<br/>
+
+**Target:** [Network Security](https://docs.microsoft.com/en-us/azure/security/fundamentals/network-overview)<br/>
+**Requires:** [Virtual Machine inventory](https://docs.microsoft.com/en-us/azure/automation/change-tracking/manage-inventory-vms)<br/>
+
+**Description**<br/>
+Adaptive network hardening is an agentless feature of Microsoft Defender for Cloud - this does not require any installation on your machines to benefit from this network hardening tool
+
+**Remediation:**<br/>
+The Adaptive Network Hardening recommendations should be applied on internet facing virtual machines. The recommendation opens with your network VMs grouped into three tabs:
+1.VMs that currently have recommendations and alerts that were triggered by running the adaptive network hardening algorithm.
+2.VMs without alerts and recommendations.
+3.VMs that the adaptive network hardening algorithm cannot be run on because of one of the following reasons:
+VMs are Classic VMs: Only Azure Resource Manager VMs are supported.
+Not enough data is available: In order to generate accurate traffic hardening recommendations, Defender for Cloud requires at least 30 days of traffic data.
+VM is not protected by Microsoft Defender for Servers: Only VMs protected with [Microsoft Defender for Servers](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-servers-introduction) are eligible for this feature.
 
 
