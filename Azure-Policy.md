@@ -17,6 +17,7 @@
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
 1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
+1. [**Close management ports on your Virtual Machines**](#close-management-ports-on-your-virtual-machines)
 </details>
 <details>
   <summary>Databases</summary>
