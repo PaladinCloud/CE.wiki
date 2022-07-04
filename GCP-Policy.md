@@ -3,14 +3,22 @@
 
 1. [**Deny public access to Big Query**](#deny-public-access-to-big-query)
 1. [**Use CMEK to encrypt Big Query**](#use-cmek-to-encrypt-big-query)
+1. [**Use CMEK to encrypt Pub/Sub**](#use-cmek-to-encrypt-pubsub)
 </details>
 
 <details>
   <summary>Compute</summary>
 
 1. [**Deny public access to Virtual Machine**](#deny-public-access-to-virtual-machine)
+1. [**Enable MFA for OS login**](#enable-mfa-for-os-login)
 1. [**Use CMEK to encrypt VM Disk**](#use-cmek-to-encrypt-vm-disk)
 1. [**Use CSEK to encrypt VM Disk**](#use-csek-to-encrypt-vm-disk)
+</details>
+
+<details>
+  <summary>Database</summary>
+
+1. [**Use CMEK to encrypt Cloud SQL**](#use-cmek-to-encrypt-cloud-sql)
 </details>
 
 <details>
@@ -23,13 +31,20 @@
 1. [**Deny Firewall public access to MySQL port 3306**](#deny-firewall-public-access-to-mysql-port-3306)
 1. [**Deny Firewall public access to Oracle port 1521**](#deny-firewall-public-access-to-oracle-port-1521)
 1. [**Deny Firewall public access to PostgreSQL port 5432**](#deny-firewall-public-access-to-postgresql-port-5432)
-1. [**Deny Firewall public access to RPC port 135**](#deny-firewall-public-access-to-rpc-port-135)
 1. [**Deny Firewall public access to RDP port 3389**](#deny-firewall-public-access-to-rdp-port-3389)
+1. [**Deny Firewall public access to RPC port 135**](#deny-firewall-public-access-to-rpc-port-135)
 1. [**Deny Firewall public access to SMTP port 25**](#deny-firewall-public-access-to-smtp-port-25)
 1. [**Deny Firewall public access to SQL port 1433**](#deny-firewall-public-access-to-sql-port-1433)
 1. [**Deny Firewall public access to SSH port 22**](#deny-firewall-public-access-to-ssh-port-22)
 1. [**Deny Firewall public access to uncommon ports**](#deny-firewall-public-access-to-uncommon-ports)
+1. [**Deny Firewall outbound traffic to public**](#deny-firewall-outbound-traffic-to-public)
+</details>
 
+<details>
+  <summary>Storage</summary>
+
+1. [**Deny public access to Cloud Storage**](#deny-public-access-to-cloud-storage)
+1. [**Use CMEK to encrypt Cloud Storage**](#use-cmek-to-encrypt-cloud-storage)
 </details>
 
 <details>
@@ -273,4 +288,77 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on SQ
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Use CMEK to encrypt Cloud SQL
+
+**Risk:** High
+
+**Target:** [Cloud SQL](https://cloud.google.com/sql/docs/introduction)<br/>
+
+**Description:** <br/>
+Ensure Cloud SQL is encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-at-rest.
+
+**Resolution:**<br/>
+[Encrypt Cloud SQL](https://cloud.google.com/sql/docs/mysql/configure-cmek)
+
+## Enable MFA for OS Login
+
+**Risk:** High
+
+**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+
+**Description:** <br/>
+Enable Operating System Multi-Factor Authentication for maximum protection.
+
+**Resolution:**<br/>
+[Setup MFA](https://cloud.google.com/compute/docs/oslogin/setup-two-factor-authentication)
+
+## Use CMEK to encrypt Pub/Sub
+
+**Risk:** High
+
+**Target:** [Pub/Sub](https://cloud.google.com/pubsub/docs/overview)
+
+**Description:**<br/>
+Ensure that Pub/Sub messages are encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-in-transit.
+
+**Resolution:**<br/>
+[Encrypt Data Set](https://cloud.google.com/pubsub/docs/encryption)
+
+## Use CMEK to encrypt Cloud Storage
+
+**Risk:** High
+
+**Target:** [Cloud Storage](https://cloud.google.com/storage/docs/introduction)
+
+**Description:**<br/>
+Ensure that Cloud Storage is encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-at-rest.
+
+**Resolution:**<br/>
+[Encrypt with CMEK](https://cloud.google.com/storage/docs/encryption/customer-managed-keys)
+
+
+## Deny public access to Cloud Storage
+**Risk: Critical**<br/>
+
+**Target:** [Cloud Storage](https://cloud.google.com/storage/docs/introduction)<br/>
+
+**Description**<br/>
+Do not allow public access to Cloud Storage to protect you data-at-rest
+  
+**Resolution:**<br/>
+[Restrict IAM for Cloud Storage](https://cloud.google.com/storage/docs/access-control/iam-reference)
+
+## Deny Firewall outbound traffic to public
+
+**Risk:** high
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rule with unrestricted outbound (i.e. 0.0.0.0/0) traffic. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
 
