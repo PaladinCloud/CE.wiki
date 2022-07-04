@@ -24,7 +24,7 @@
 <details>
   <summary>Network</summary>
 
-1. [**Deny Firewall public access to all ports**](#deny-firewall-public-access-to-all-ports)
+1. [**Deny Firewall outbound traffic to public**](#deny-firewall-outbound-traffic-to-public)
 1. [**Deny Firewall public access to DNS port 53**](#deny-firewall-public-access-to-dns-port-53)
 1. [**Deny Firewall public access to FTP ports 20 and 21**](#deny-firewall-public-access-to-ftp-ports-20-and-21)
 1. [**Deny Firewall public access to ICMP**](#deny-firewall-public-access-to-icmp)
@@ -37,7 +37,6 @@
 1. [**Deny Firewall public access to SQL port 1433**](#deny-firewall-public-access-to-sql-port-1433)
 1. [**Deny Firewall public access to SSH port 22**](#deny-firewall-public-access-to-ssh-port-22)
 1. [**Deny Firewall public access to uncommon ports**](#deny-firewall-public-access-to-uncommon-ports)
-1. [**Deny Firewall outbound traffic to public**](#deny-firewall-outbound-traffic-to-public)
 </details>
 
 <details>
