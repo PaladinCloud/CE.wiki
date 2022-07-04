@@ -19,6 +19,8 @@
 1. [**Deny Firewall public access to RDP port 3389**](#deny-firewall-public-access-to-rdp-port-3389)
 1. [**Deny Firewall public access to SSH port 22**](#deny-firewall-public-access-to-ssh-port-22)
 1. [**Deny Firewall public access to DNS port 53**](#deny-firewall-public-access-to-dns-port-53)
+1. [**Deny Firewall public access to FTP ports 20 and 21**](#deny-firewall-public-access-to-ftp-ports-20-and-21)
+1. [**Deny Firewall public access to ICMP**](#deny-firewall-public-access-to-icmp)
 </details>
 
 <details>
@@ -149,9 +151,32 @@ Do not allow public access to Big Query.  Granting permissions to "allUsers" and
 
 **Target:** [Big Query](https://cloud.google.com/vpc/docs/firewalls)
 
-**Description:**
+**Description:**<br/>
 Ensure that Big Query dataset is encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-at-rest.
-
 
 **Resolution:**<br/>
 [Encrypt Data Set](https://cloud.google.com/bigquery/docs/encryption-at-rest)
+
+## Deny Firewall public access to FTP ports 20 and 21
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TCP port 20 and 21 in order to restrict File Transfer Protocol (FTP) traffic to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Deny Firewall public access to ICMP
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) to restrict Internet Control Message Protocol (ICMP) traffic to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
