@@ -24,7 +24,7 @@
 <details>
   <summary>Network</summary>
 
-1. [**Deny Firewall outbound traffic to public**](#deny-firewall-outbound-traffic-to-public)
+1. [**Deny Firewall public egress on all ports**](#deny-firewall-public-egress-on-all-ports)
 1. [**Deny Firewall public access to DNS port 53**](#deny-firewall-public-access-to-dns-port-53)
 1. [**Deny Firewall public access to FTP ports 20 and 21**](#deny-firewall-public-access-to-ftp-ports-20-and-21)
 1. [**Deny Firewall public access to ICMP**](#deny-firewall-public-access-to-icmp)
@@ -348,14 +348,14 @@ Do not allow public access to Cloud Storage to protect you data-at-rest
 **Resolution:**<br/>
 [Restrict IAM for Cloud Storage](https://cloud.google.com/storage/docs/access-control/iam-reference)
 
-## Deny Firewall outbound traffic to public
+## Deny Firewall public egress on all ports
 
 **Risk:** high
 
 **Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
 
 **Description:**
-Do not allow firewall rule with unrestricted outbound (i.e. 0.0.0.0/0) traffic. 
+Do not allow firewall rule with unrestricted outbound (i.e. 0.0.0.0/0) traffic on any ports. 
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
