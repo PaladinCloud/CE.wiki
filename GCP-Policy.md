@@ -16,11 +16,20 @@
 <details>
   <summary>Network</summary>
 
-1. [**Deny Firewall public access to RDP port 3389**](#deny-firewall-public-access-to-rdp-port-3389)
-1. [**Deny Firewall public access to SSH port 22**](#deny-firewall-public-access-to-ssh-port-22)
+1. [**Deny Firewall public access to all ports**](#deny-firewall-public-access-to-all-ports)
 1. [**Deny Firewall public access to DNS port 53**](#deny-firewall-public-access-to-dns-port-53)
 1. [**Deny Firewall public access to FTP ports 20 and 21**](#deny-firewall-public-access-to-ftp-ports-20-and-21)
 1. [**Deny Firewall public access to ICMP**](#deny-firewall-public-access-to-icmp)
+1. [**Deny Firewall public access to MySQL port 3306**](#deny-firewall-public-access-to-mysql-port-3306)
+1. [**Deny Firewall public access to Oracle port 1521**](#deny-firewall-public-access-to-oracle-port-1521)
+1. [**Deny Firewall public access to PostgreSQL port 5432**](#deny-firewall-public-access-to-postgresql-port-5432)
+1. [**Deny Firewall public access to RPC port 135**](#deny-firewall-public-access-to-rpc-port-135)
+1. [**Deny Firewall public access to RDP port 3389**](#deny-firewall-public-access-to-rdp-port-3389)
+1. [**Deny Firewall public access to SMTP port 25**](#deny-firewall-public-access-to-smtp-port-25)
+1. [**Deny Firewall public access to SQL port 1433**](#deny-firewall-public-access-to-sql-port-1433)
+1. [**Deny Firewall public access to SSH port 22**](#deny-firewall-public-access-to-ssh-port-22)
+1. [**Deny Firewall public access to uncommon ports**](#deny-firewall-public-access-to-uncommon-ports)
+
 </details>
 
 <details>
@@ -169,14 +178,99 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TC
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to ICMP
+## Deny Firewall public access to uncommon ports
 
 **Risk: Critical**
 
 **Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
 
 **Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) to restrict Internet Control Message Protocol (ICMP) traffic to reduce the attack surface. 
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) to restrict to uncommon ports  to reduce the attack surface. 
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Deny Firewall public access to MySQL port 3306
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on MySQL port 3306 in order to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Deny Firewall public access to Oracle port 1521
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on Oracle port 1521 in order to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Deny Firewall public access to all ports
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) to restrict to any  ports to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Deny Firewall public access to PostgreSQL port 5432
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on PostgreSQL port 5432 to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Deny Firewall public access to RPC port 135
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on RPC port 135 in order to restrict Remote Procedure Call (RPC) traffic to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Deny Firewall public access to SMTP port 25
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on SMTP port 25 in order to restrict Simple Mail Transfer Protocol (SMTP) traffic to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
+## Deny Firewall public access to SQL port 1433
+
+**Risk: Critical**
+
+**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+
+**Description:**
+Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on SQL port 1433in order to reduce the attack surface. 
+
+**Resolution:**<br/>
+[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+
