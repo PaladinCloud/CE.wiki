@@ -2,6 +2,7 @@
   <summary>Compute</summary>
 
 1. [**Deny public access to Virtual Machine**](#deny-public-access-to-virtual-machine)
+1. [**Use CMEK to encrypt VM Disk**](#use-cmek-to-encrypt-vm-disk)
 </details>
 
 <details>
@@ -52,3 +53,16 @@ Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
+
+
+## Use CMEK to encrypt VM Disk
+
+**Risk: High**
+
+**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+
+**Description:** <br/>
+Ensure that the disks attached to your Virtual Machine Instance are encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-at-rest.
+
+**Resolution:**<br/>
+[Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-managed-encryption)
