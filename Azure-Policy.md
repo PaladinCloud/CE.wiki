@@ -37,6 +37,7 @@
 1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advanced Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
+1.[**Provision SQL Server Active Directory Administrator**]
 </details>
 
 <details>
