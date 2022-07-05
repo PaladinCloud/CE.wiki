@@ -44,13 +44,23 @@
 <details>
   <summary>DevOps</summary>
 
-1. [**Enable Create, Update, Delete SQL Server Firewall Rule Log Alert**](#enable-create-update-delete-sql-server-firewall-rule-log-alert)
-1. [**Enable Create or Update MySQL Database Log Alert**](#enable-create-or-update-mysql-database-log-alert)
-1. [**Enable Create or Update PostgreSQL Database Log Alert**](#enable-create-or-update-postgreSQL-database-log-alert)
-1. [**Enable Create or Update NSG Rule Log Alert**](#enable-create-or-update-nsg-rule-log-alert)
-1. [**Enable Create or Update Virtual Machine Log Alert**](#enable-create-or-update-virtual-machine-log-alert)
-1. [**Enable Update Key Vault Log Alert**](#enable-update-key-vault-log-alert)
-1. [**Enable Update Security Policy Log Alert**](#enable-update-security-policy-log-alert)
+1. [**Enable Create, Update, Delete SQL Server Firewall Rule Log Alert**](#enable-log-alert)
+1. [**Enable Create or Update MySQL Database Log Alert**](#enable-log-alert)
+1. [**Enable Create or Update PostgreSQL Database Log Alert**](#enable-log-alert)
+1. [**Enable Create or Update Network Security Group Rule Log Alert**](#enable-log-alert)
+1. [**Enable Create or Update Virtual Machine Log Alert**](#enable-log-alert)
+1. [**Enable Delete Load Balancer Log Alert**](#enable-log-alert)
+1. [**Enable Delete MySQL Database Log Alert**](#enable-log-alert)
+1. [**Enable Delete Policy Assignment Log Alert**](#enable-log-alert)
+1. [**Enable Delete PostgreSQL Database Log Alert**](#enable-log-alert)
+1. [**Enable Delete Security Group Rule Log Alert**](#enable-log-alert)
+1. [**Enable Delete Security Solution Log Alert**](#enable-log-alert)
+1. [**Enable Delete Storage Account Log Alert**](#enable-log-alert)
+1. [**Enable Delete Virtual Machine Log Alert**](#enable-log-alert)
+1. [**Enable Power Off Virtual Machine Log Alert**](#enable-log-alert)
+1. [**Enable Network Security Group Rule Log Alert**](#enable-log-alert)
+1. [**Enable Update Key Vault Log Alert**](#enable-log-alert)
+1. [**Enable Update Security Policy Log Alert**](#enable-log-alert)
 </details>
 
 <details>
@@ -394,104 +404,6 @@ Always protect your in-transit data <br/>
 **Resolution**<br/>
 [Enable Azure Cache for Redis SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
 
-
-## Enable Create or Update Virtual Machine Log Alert
-**Risk: high**   
-
-**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-Enable alerts for Create, Update and Delete activities
-[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-
-## Enable Create, Update, Delete SQL Server Firewall Rule Log Alert
-**Risk: High**
-
-**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-
-## Enable Create or Update PostgreSQL Database Log Alert
-**Risk: High**
-
-**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-
-## Enable Create or Update MySQL Database Log Alert
-**Risk: High**
-
-**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-
-## Enable Create, Update, Delete SQL Database Activity Log Alert
-**Risk: High**
-
-**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-
-## Enable Create or Update NSG Rule Log Alert
-**Risk: High**
-
-**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-
-## Enable Update Security Policy Log Alert
-**Risk: High**
-
-**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Enable Update Log Alert](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-
-## Enable Update Key Vault Log Alert
-**Risk: High**
-
-**Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Enable Log Alert](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-
 ## Deny NSG public access to RDP port 3389
 **Risk:** **Critical**
 
@@ -505,7 +417,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Block inbound port 3389](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 ## Deny NSG public UDP access
-**Risk: Crtical**<br/>
+**Risk: Critical**<br/>
 
 **Target:** [Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
@@ -693,15 +605,14 @@ Diagnostic logs provide valuable operational information but are overly descript
 **Resolution:**<br/>
 [Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging?tabs=azure-cli)
 
-## Disable Service Bus diagnostic logs
-**Risk:** medium<br/>
+## Enable Log Alert
+**Risk: high**   
 
-**Target:**<br/>
-[Service Bus](https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)<br/>
+**Target:** [Azure Monitor](https://docs.microsoft.com/en-us/azure/azure-monitor/overview)
 
 **Description**<br/>
-Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
-**Resolution:**<br/>
-[Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus-reference)
+**Resolution**<br/>
+[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
