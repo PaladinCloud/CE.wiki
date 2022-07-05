@@ -2,13 +2,13 @@
   <summary>Compute</summary>
 
 1. [**Deny public access to FTP ports 20 and 21**](#deny-public-access-to-ftp-ports-20-and-21)
-1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
+1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
+1. [**Deny public access to Oracle port 1521**](#deny-public-access-to-oracle-port-1521)
+1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
+1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
 1. [**Deny public access to RPC port 135**](#deny-public-access-to-rpc-port-135)
 1. [**Deny public access to SQL Server port 1433**](#deny-public-access-to-sql-server-port-1433)
-1. [**Deny public access to Oracle port 1521**](#deny-public-access-to-oracle-port-1521)
-1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
-1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
-1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
+1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
 1. [**Deny public UDP access**](#deny-public-udp-access)
 1. [**Disable IP Forwarding**](#disable-ip-forwarding)
 1. [**Disable Password Authentication**](#disable-password-authentication)
