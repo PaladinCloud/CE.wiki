@@ -55,7 +55,7 @@
 <details>
   <summary>Network</summary>
 
-1. nothing yet
+1. [**Unused Subnet**](#unused-subnet)
 </details>
 
 <details>
@@ -69,19 +69,21 @@
   <summary>Tagging</summary>
 
 1. [**Assign Blob Container mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Disk Storage mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Storage Account mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Resource Group mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Security Center mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Network Interface mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Network Security Group mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Virtual Network mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
-1. [**Assign SQL Database mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Databricks mandatory tags**](#assign-mandatory-tags)
-1. [**Assign SQL Server mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Disk Storage mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Load Balancer mandatory tags**](#assign-mandatory-tags)
 1. [**Assign MySQL Server mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Network Interface mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Network Security Group mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Resource Group mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Security Center mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Resource Group mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Security Center mandatory tags**](#assign-mandatory-tags)
+1. [**Assign SQL Database mandatory tags**](#assign-mandatory-tags)
+1. [**Assign SQL Server mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Storage Account mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Virtual Network mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
 </details>
 
 
@@ -615,3 +617,15 @@ Protect your data by making Blob Container private
 
 **Resolution:**<br/>
 [Make your Container private](https://docs.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent)
+
+## Unused Subnet
+**Risk:** medium<br/>
+
+**Target:**<br/>
+[Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/network-overview)<br/>
+
+**Description**<br/>
+Unused subnets should be deleted to prevent reuse, misuse and potential security risks.
+
+**Resolution:**<br/>
+Use the resourceID to find the subnet in the Azure console and delete it
