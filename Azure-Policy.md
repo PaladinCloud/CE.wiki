@@ -44,13 +44,13 @@
 <details>
   <summary>DevOps</summary>
 
-1. [**Enable Create, Update, Delete SQL Server Firewall Rule Activity Log Alert**](#enable-create-update-delete-sql-server-firewall-rule-activity-log-alert)
-1. [**Enable Create, Update, Delete MySQL Database Activity Log Alert**](#enable-create-update-delete-mysql-database-activity-log-alert)
-1. [**Enable Create, Update, Delete PostgreSQL Database Activity Log Alert**](#enable-create-update-delete-postgreSQL-database-activity-log-alert)
-1. [**Enable Create, Update, Delete NSG Rule Activity Log Alert**](#enable-create-update-delete-nsg-rule-activity-log-alert)
-1. [**Enable Create, Delete Virtual Machine Activity Log Alert**](#enable-create-update-delete-virtual-machine-activity-log-alert)
-1. [**Enable Update Key Vault Activity Log Alert**](#enable-update-key-vault-activity-log-alert)
-1. [**Enable Update Security Policy Activity Log Alert**](#enable-update-security-policy-activity-log-alert)
+1. [**Enable Create, Update, Delete SQL Server Firewall Rule Log Alert**](#enable-create-update-delete-sql-server-firewall-rule-log-alert)
+1. [**Enable Create or Update MySQL Database Log Alert**](#enable-create-or-update-mysql-database-log-alert)
+1. [**Enable Create or Update PostgreSQL Database Log Alert**](#enable-create-or-update-postgreSQL-database-log-alert)
+1. [**Enable Create or Update NSG Rule Log Alert**](#enable-create-or-update-nsg-rule-log-alert)
+1. [**Enable Create or Update Virtual Machine Log Alert**](#enable-create-or-update-virtual-machine-log-alert)
+1. [**Enable Update Key Vault Log Alert**](#enable-update-key-vault-log-alert)
+1. [**Enable Update Security Policy Log Alert**](#enable-update-security-policy-log-alert)
 </details>
 
 <details>
@@ -395,7 +395,7 @@ Always protect your in-transit data <br/>
 [Enable Azure Cache for Redis SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
 
 
-## Enable Create, Delete Virtual Machine Activity Log Alert
+## Enable Create or Update Virtual Machine Log Alert
 **Risk: high**   
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -408,7 +408,7 @@ Enable alerts for Create, Update and Delete activities
 [Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 
-## Enable Create, Update, Delete SQL Server Firewall Rule Activity Log Alert
+## Enable Create, Update, Delete SQL Server Firewall Rule Log Alert
 **Risk: High**
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -417,10 +417,10 @@ Enable alerts for Create, Update and Delete activities
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
 **Resolution**<br/>
-[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 
-## Enable Create, Update, Delete PostgreSQL Database Activity Log Alert
+## Enable Create or Update PostgreSQL Database Log Alert
 **Risk: High**
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -429,10 +429,10 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
 **Resolution**<br/>
-[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 
-## Enable Create, Update, Delete MySQL Database Activity Log Alert
+## Enable Create or Update MySQL Database Log Alert
 **Risk: High**
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -441,7 +441,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
 **Resolution**<br/>
-[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 
 ## Enable Create, Update, Delete SQL Database Activity Log Alert
@@ -456,7 +456,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 [Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 
-## Enable Create, Update, Delete NSG Rule Activity Log Alert
+## Enable Create or Update NSG Rule Log Alert
 **Risk: High**
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -465,10 +465,10 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
 **Resolution**<br/>
-[Enable Create, Update and Delete Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 
-## Enable Update Security Policy Activity Log Alert
+## Enable Update Security Policy Log Alert
 **Risk: High**
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -480,7 +480,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 [Enable Update Log Alert](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 
-## Enable Update Key Vault Activity Log Alert
+## Enable Update Key Vault Log Alert
 **Risk: High**
 
 **Target:** [Azure alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview)
@@ -489,7 +489,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
 **Resolution**<br/>
-[Enable Update Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+[Enable Log Alert](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 
 ## Deny NSG public access to RDP port 3389
