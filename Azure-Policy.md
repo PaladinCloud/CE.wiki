@@ -62,6 +62,7 @@
   <summary>Storage</summary>
 
 1. [**Encrypt 'boot' Disk**](#encrypt-boot-disk)
+1. [**Deny public access to Blob Container**](#deny-public-access-to-blob-container)
 </details>
 
 <details>
@@ -603,3 +604,14 @@ Enable SQL Server auditing to retain, report, and analyze database activity.<br/
 **Resolution:**<br/>
 [Enable Auditing](https://docs.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql#setup-auditing)
 
+## Deny public access to Blob Container
+**Risk: Critical**<br/>
+
+**Target:**<br/>
+[Blob Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)<br/>
+
+**Description**<br/>
+Protect your data by making Blob Container private
+
+**Resolution:**<br/>
+[Make your Container private](https://docs.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent)
