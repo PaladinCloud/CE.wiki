@@ -1,6 +1,7 @@
 <details>
   <summary>Compute</summary>
 
+1. [**Deny access to Virtual Machine Management Ports**](#deny-access-to-virtual-machine-management-ports)
 1. [**Deny public access to FTP ports 20 and 21**](#deny-public-access-to-ftp-ports-20-and-21)
 1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
 1. [**Deny public access to Oracle port 1521**](#deny-public-access-to-oracle-port-1521)
@@ -10,14 +11,13 @@
 1. [**Deny public access to SQL Server port 1433**](#deny-public-access-to-sql-server-port-1433)
 1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
 1. [**Deny public UDP access**](#deny-public-udp-access)
+1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
 1. [**Disable IP Forwarding**](#disable-ip-forwarding)
 1. [**Disable Password Authentication**](#disable-password-authentication)
+1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Enable JIT Network Access Control**](#enable-jit-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
-1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
-1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
-1. [**Close management ports on your Virtual Machines**](#close-management-ports-on-your-virtual-machines)
 1. [**Harden Network Security Group rules of publicly accessible Virtual Machines**](#harden-network-security-group-rules-of-publicly-accessible-virtual-machines)
 </details>
 <details>
@@ -600,7 +600,7 @@ Tag value: Apache Httpd
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
 
-## Close management ports on your Virtual Machines
+## Deny access to Virtual Machine Management Ports
 **Risk: Critical**<br/>
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
