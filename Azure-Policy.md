@@ -23,6 +23,7 @@
 1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
 1. [**Deny public UDP access**](#deny-public-udp-access)
 1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
+1. [**Disable Batch diagnostic logs**](#disable-batch-diagnostic-logs)
 1. [**Disable IP Forwarding**](#disable-ip-forwarding)
 1. [**Disable Password Authentication**](#disable-password-authentication)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
@@ -53,6 +54,13 @@
 </details>
 
 <details>
+  <summary>Integration</summary>
+
+1. [**Disable Logic App diagnostic logs**](#disable-logic-app-diagnostic-logs)
+1. [**Disable Service Bus diagnostic logs**](#disable-service-bus-diagnostic-logs)
+</details>
+
+<details>
   <summary>Network</summary>
 
 1. [**Unused Subnet**](#unused-subnet)
@@ -62,6 +70,7 @@
   <summary>Security</summary>
 
 1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
+1. [**Disable Key Vault diagnostic logs**](#disable-key-vault-diagnostic-logs)
 </details>
 
 <details>
@@ -648,4 +657,51 @@ The identified policy principle has very permissive access to Key Permissions, S
 **Resolution:**<br/>
 [Restrict Vault Privilege](https://docs.microsoft.com/en-us/azure/key-vault/general/rbac-guide?tabs=azure-cli)
 
+## Disable Batch diagnostic logs
+**Risk:** medium<br/>
+
+**Target:**<br/>
+[Batch](https://docs.microsoft.com/en-us/azure/batch/batch-technical-overview)<br/>
+
+**Description**<br/>
+Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
+
+**Resolution:**<br/>
+[Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/batch/batch-diagnostics)
+
+## Disable Key Vault diagnostic logs
+**Risk:** medium<br/>
+
+**Target:**<br/>
+[Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/overview)<br/>
+
+**Description**<br/>
+Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
+
+**Resolution:**<br/>
+[Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging)
+
+## Disable Logic App diagnostic logs
+**Risk:** medium<br/>
+
+**Target:**<br/>
+[Logic App](https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)<br/>
+
+**Description**<br/>
+Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
+
+**Resolution:**<br/>
+[Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging?tabs=azure-cli)
+
+## Disable Service Bus diagnostic logs
+**Risk:** medium<br/>
+
+**Target:**<br/>
+[Service Bus](https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)<br/>
+
+**Description**<br/>
+Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
+
+**Resolution:**<br/>
+[Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus-reference)
 
