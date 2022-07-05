@@ -5,6 +5,7 @@
 1. [**Deny public Oracle database access**]( #deny-public-oracle-database-access)
 1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Use CMK to Encrypt Database**](#use-cmk-to-encrypt-database)
+1. [**Deny public UDP access**](#deny-public-udp-access)</details>
 
 </details>
 
@@ -52,8 +53,6 @@
 <details>
   <summary>Network</summary>
 
-1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
-1. [**Deny public UDP access**](#deny-public-udp-access)</details>
 
 <details>
   <summary>Storage</summary>
