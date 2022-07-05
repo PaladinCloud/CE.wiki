@@ -618,3 +618,14 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 **Resolution**<br/>
 [Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
+## Enable Microsoft Defender
+**Risk: high**   
+
+**Target:** [Microsoft Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
+
+**Description**<br/>
+Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
+
+**Resolution**<br/>
+[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+
