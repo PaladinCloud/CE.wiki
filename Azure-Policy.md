@@ -1,12 +1,12 @@
 <details>
   <summary>Not implemented?</summary>
-1. [**Deny public SQL database access**]( #deny-public-sql-database-access)
-1. [**Deny public MySQL database access**]( #deny-public-mysql-database-access)
+
+1. [**Deny public SQL database access**](#deny-public-sql-database-access)
+1. [**Deny public MySQL database access**](#deny-public-mysql-database-access)
 1. [**Deny public Oracle database access**]( #deny-public-oracle-database-access)
 1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Use CMK to Encrypt Database**](#use-cmk-to-encrypt-database)
 1. [**Deny public UDP access**](#deny-public-udp-access)</details>
-
 </details>
 
 <details>
@@ -36,6 +36,7 @@
 
 1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advanced Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
+1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
 </details>
 
 <details>
@@ -53,6 +54,8 @@
 <details>
   <summary>Network</summary>
 
+1. nothing yet
+</details>
 
 <details>
   <summary>Storage</summary>
@@ -90,10 +93,6 @@
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses
 only.  
 
-**Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  File Transfer Protocol (FTP) TCP
-ports 20 and 21 are used for data transfer and communications by FTP clients.  If Port 20 and 21 are open to the
-Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
 **Remediation:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
@@ -108,9 +107,6 @@ Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to trusted IP addresses only.  
 
-**Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  TCP port 22 is used for secure remote login by connecting an SSH client application with an SSH server.  If Port 22 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
-
 **Resolution:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
@@ -124,9 +120,6 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to trusted IP addresses only.  
-
-**Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  Remote Procedure Call (RPC) TCP port 135 is used by Microsoft Message queuing (MSMQ) and other Microsoft Server software.  If Port 135 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack. <br/>
 
 **Remediation:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
@@ -143,9 +136,6 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 t
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
-**Reason:**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  TCP port 1433 is used to gain access to Microsoft Azure SQL Server.  If Port 1433 is open to the internet (0.0.0.0/0) your SQL Server is vulnerable to attack. <br/>
-
 **Resolution:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
@@ -158,9 +148,6 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  <br/>
-
-**Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  TCP port 1521 is used by Oracle Database Server, if Port 1521 is open to the Internet (0.0.0.0/0) your Oracle Database Server is vulnerable to attack. <br/>
 
 **Resolution:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
@@ -175,10 +162,6 @@ Reduces your attack surface by implementing the principle of least privilege.  T
 **Description:**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 to trusted IP addresses only.   <br/>
 
-**Reason:**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  TCP port 3306 is used to access
-MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) your MySQL Database Server is vulnerable to attack.<br/>
-
 **Remediation:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
@@ -192,9 +175,6 @@ MySQL Database Servers.  If Port 3306 is open to the Internet (0.0.0.0/0) your M
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 to trusted IP addresses only.  <br/>
 
-**Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  Remote Desktop Protocol (RDP) TCP port 3389 is used for secure remote GUI login to Virtual Machines.  If Port 3389 is open to the Internet (0.0.0.0/0) your Virtual Machine is vulnerable to attack.<br/>
-
 **Remediation:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
@@ -207,9 +187,6 @@ Reduces your attack surface by implementing the principle of least privilege.  R
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  <br/>
-
-**Reason**<br/>
-Reduces your attack surface by implementing the principle of least privilege.  TCP port 5432 is used to access PostgreSQL Database Servers.  If Port 5432 is open to the Internet (0.0.0.0/0) your PostgreSQL Database Virtual Machines are vulnerable to attack.<br/>
 
 **Remediation:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
@@ -283,9 +260,6 @@ Reduce attack surface by implementing the principle of least privilege.  UDP pro
 **Description**<br/>
 Advanced Threat Protection is part of the Microsoft Defender for SQL offering, which is a unified package for advanced SQL security capabilities.<br/>
 
-**Reason**<br/>
-Advanced Threat Protection for Azure SQL Database detects anomalous activities indicating unusual and potentially harmful attempts to access or exploit databases. Advanced Threat Protection can identify Potential SQL injection, Access from unusual location or data center, Access from unfamiliar principal or potentially harmful application, and Brute force SQL credentials.
-
 **Resolution:**<br/>
 [Configure Advanced Threat Protection](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
 
@@ -304,9 +278,6 @@ Advanced Threat Protection for Azure SQL Database detects anomalous activities i
 **Description**<br/>
 Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
 
-**Reason**<br/>
-Advanced Threat Protection provides a new layer of security, which enables customers to detect and respond to potential threats as they occur by providing security alerts on anomalous activities. Users receive an alert upon suspicious database activities, potential vulnerabilities, and SQL injection attacks, as well as anomalous database access and queries patterns. 
-
 **Remediation:**<br/>
 [Configure email alerts](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
 
@@ -321,9 +292,6 @@ Advanced Threat Protection provides a new layer of security, which enables custo
 
 **Description**<br/>
 SSH keys are the best way to secure your Linux virtual machines<br/>
-
-**Reason**<br/>
-SSH keys provide a level of authorization that can only be fulfilled by privileged users who have the private key associated with the public key created on these virtual machines. An attacker may be able to get access to the virtual machine’s public key, but without the private key will not be to gain access to the server.
 
 **Remediation:**<br/>
 [Create and use SSH keys for Linux VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/mac-create-ssh-keys)
@@ -392,9 +360,6 @@ Identifies security issues
 **Description**<br/>
 Use disk encryption for Virtual Machine 'boot' volume
 
-**Reason**
-Disk Encryption helps protect and safeguard your data to meet your organizational security and compliance commitments.
-
 **Resolution**<br/>
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
 
@@ -406,9 +371,6 @@ Disk Encryption helps protect and safeguard your data to meet your organizationa
 
 **Description**<br/>
 Always protect your in-transit data <br/>
-
-**Reason**
-Enforcing an SSL connection helps prevent unauthorized users from reading sensitive data that is intercepted as it travels through the network
 
 **Resolution**<br/>
 [Enable Azure Cache for Redis SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
@@ -614,7 +576,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 Management ports usually consist of the ports that you have used to connect to your Azure virtual machines i.e. Remote Desktop Protocol (RDP) and the Secure Shell (SSH) protocol. These protocols enable admins to manage VMs from remote locations and are common management ports
 
 **Remediation:**<br/>
-Disable direct RDP and SSH access to your Azure virtual machines from the internet or even better do not allow VMs to have NICs with Public IP addresses.
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 ## Harden Network Security Group rules of publicly accessible Virtual Machines
 **Risk: Critical**<br/>
@@ -626,12 +588,17 @@ Disable direct RDP and SSH access to your Azure virtual machines from the intern
 Adaptive network hardening is an agentless feature of Microsoft Defender for Cloud - this does not require any installation on your machines to benefit from this network hardening tool
 
 **Remediation:**<br/>
-The Adaptive Network Hardening recommendations should be applied on internet facing virtual machines. The recommendation opens with your network VMs grouped into three tabs:
-1.VMs that currently have recommendations and alerts that were triggered by running the adaptive network hardening algorithm.
-2.VMs without alerts and recommendations.
-3.VMs that the adaptive network hardening algorithm cannot be run on because of one of the following reasons:
-VMs are Classic VMs: Only Azure Resource Manager VMs are supported.
-Not enough data is available: In order to generate accurate traffic hardening recommendations, Defender for Cloud requires at least 30 days of traffic data.
-VM is not protected by Microsoft Defender for Servers: Only VMs protected with [Microsoft Defender for Servers](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-servers-introduction) are eligible for this feature.
+[Setup Network Hardening](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-network-hardening)
 
+## Enable SQL Server Auditing
+**Risk:** High<br/>
+
+**Target:**<br/>
+[Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
+
+**Description**<br/>
+Enable SQL Server auditing to retain, report, and analyze database activity.<br/>
+
+**Resolution:**<br/>
+[Enable Auditing](https://docs.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql#setup-auditing)
 
