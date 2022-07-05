@@ -82,8 +82,8 @@
 1. [**Assign SQL Database mandatory tags**](#assign-mandatory-tags)
 1. [**Assign SQL Server mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Storage Account mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Virtual Network mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Virtual Network mandatory tags**](#assign-mandatory-tags)
 </details>
 
 
