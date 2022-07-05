@@ -1,4 +1,13 @@
 <details>
+  <summary>Not implemented?</summary>
+1. [**Deny public SQL database access**]( #deny-public-sql-database-access)
+1. [**Deny public MySQL database access**]( #deny-public-mysql-database-access)
+1. [**Deny public Oracle database access**]( #deny-public-oracle-database-access)
+1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
+
+</details>
+
+<details>
   <summary>Compute</summary>
 
 1. [**Deny access to Virtual Machine Management Ports**](#deny-access-to-virtual-machine-management-ports)
@@ -23,12 +32,6 @@
 <details>
   <summary>Databases</summary>
 
-1. [**Deny public SQL database access**]( #deny-public-sql-database-access)
-1. [**Deny public MySQL database access**]( #deny-public-mysql-database-access)
-1. [**Deny public Oracle database access**]( #deny-public-oracle-database-access)
-
-
-1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advanced Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 1. [**Use CMK to Encrypt Database**](#use-cmk-to-encrypt-database)
