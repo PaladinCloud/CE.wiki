@@ -59,6 +59,12 @@
 </details>
 
 <details>
+  <summary>Security</summary>
+
+1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
+</details>
+
+<details>
   <summary>Storage</summary>
 
 1. [**Encrypt 'boot' Disk**](#encrypt-boot-disk)
@@ -629,3 +635,17 @@ Unused subnets should be deleted to prevent reuse, misuse and potential security
 
 **Resolution:**<br/>
 Use the resourceID to find the subnet in the Azure console and delete it
+
+## Deny administrator full access to Key Vault
+**Risk:** high<br/>
+
+**Target:**<br/>
+[Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/overview)<br/>
+
+**Description**<br/>
+The identified policy principle has very permissive access to Key Permissions, Secret Permissions and Certificate Permissions.  Follow the principle of least privilege and restrict access to only the resources and activities needed.
+
+**Resolution:**<br/>
+[Restrict Vault Privilege](https://docs.microsoft.com/en-us/azure/key-vault/general/rbac-guide?tabs=azure-cli)
+
+
