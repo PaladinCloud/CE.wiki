@@ -97,6 +97,7 @@
 
 1. [**Encrypt App-Tier Disk Volumes**](#encrypt-apptier-disk-volume)
 1. [**Encrypt 'boot' Disk**](#encrypt-boot-disk)
+1. [**Encrypt Unattached Disk**](#encrypt-unattached-disk)
 1. [**Deny public access to Blob Container**](#deny-public-access-to-blob-container)
 1. [**Use CMK to encrypt Azure Storage**](#use-cmk-to-encrypt-azure-storage)
 </details>
