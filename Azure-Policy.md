@@ -36,10 +36,13 @@
 <details>
   <summary>Databases</summary>
 
+1. [**Enable In-transit encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
+1. [**Enable In-transit encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
 1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advanced Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
 1. [**Encrypt Unattached Disk Volumes**](#encrypt-unattached-disk-volumes)
+
 1. [**Provision SQL Server Active Directory Administrator**](#provision-sql-server-active-directory-administrator)
 
 </details>
@@ -664,3 +667,26 @@ Always encrypt your disk storage.
 
 **Resolution**<br/>
 [Enable Encryption](https://docs.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql&tabs=azure-portal)
+
+## Enable In-transit encryption for PostgreSQL Server
+**Risk: High**
+
+**Target:** [PostgreSQL Server](https://docs.microsoft.com/en-us/azure/postgresql/single-server/concepts-security)
+
+**Description**<br/>
+Encrypt data in-transit with SSL/TLS. 
+
+**Resolution**<br/>
+[Enable in-transit encryption](https://docs.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security#information-protection-and-encryption)
+
+## Enable In-transit encryption for Redis Cache Server
+**Risk: High**
+
+**Target:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-overview)
+
+**Description**<br/>
+Encrypt data in-transit with SSL/TLS. 
+
+**Resolution**<br/>
+[Enable in-transit encryption](https://docs.microsoft.com/en-us/security/benchmark/azure/baselines/azure-cache-for-redis-security-baseline#44-encrypt-all-sensitive-information-in-transit)
+
