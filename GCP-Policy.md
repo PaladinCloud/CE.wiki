@@ -73,8 +73,6 @@ Restrict firewall rule to maintain the principle of least privilege
 All cloud assets should be tagged with following mandatory tags: 
 * Application
 * Environment
-* Role
-* Stack 
 
 Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
 
@@ -85,12 +83,6 @@ Tag name: Environment <br/>
 Tag value: Production | Staging | Test | Performance | Demo <br/>
 OR <br/>
 Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonProd::Demo
-
-Tag name: Role 
-Tag value: Web Server
-
-Tag name: Stack 
-Tag value: Apache Httpd
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
