@@ -32,23 +32,30 @@
 1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
 1. [**Harden Network Security Group rules of publicly accessible Virtual Machines**](#harden-network-security-group-rules-of-publicly-accessible-virtual-machines)
 </details>
+
 <details>
   <summary>Databases</summary>
 
 1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advanced Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
-1.[**Provision SQL Server Active Directory Administrator**]
+1. [**Encrypt Unattached Disk Volumes**](#encrypt-unattached-disk-volumes)
+1. [**Provision SQL Server Active Directory Administrator**](#provision-sql-server-active-directory-administrator)
+
 </details>
 
 <details>
   <summary>DevOps</summary>
 
+1. [**Enable Create Policy Assignment Log Alert**](#enable-log-alert)
 1. [**Enable Create, Update, Delete SQL Server Firewall Rule Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update MySQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update PostgreSQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update Network Security Group Log Alert**](#enable-log-alert)
+1. [**Enable Create or Update Security Solution Log Alert**](#enable-log-alert)
+1. [**Enable Create or Update Storage Account Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update Virtual Machine Log Alert**](#enable-log-alert)
+1. [**Enable Deallocate Virtual Machine Log Alert**](#enable-log-alert)
 1. [**Enable Delete Load Balancer Log Alert**](#enable-log-alert)
 1. [**Enable Delete MySQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Delete Network Security Group Log Alert**](#enable-log-alert)
@@ -88,8 +95,10 @@
 <details>
   <summary>Storage</summary>
 
+1. [**Encrypt App-Tier Disk Volumes**](#encrypt-apptier-disk-volume)
 1. [**Encrypt 'boot' Disk**](#encrypt-boot-disk)
 1. [**Deny public access to Blob Container**](#deny-public-access-to-blob-container)
+1. [**Use CMK to encrypt Azure Storage**](#use-cmk-to-encrypt-azure-storage)
 </details>
 
 <details>
@@ -618,14 +627,38 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 **Resolution**<br/>
 [Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
-## Enable Microsoft Defender
+## Use CMK to encrypt Azure Storage
 **Risk: high**   
 
-**Target:** [Microsoft Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
+**Target:**<br/>
+[Azure Storage](https://docs.microsoft.com/en-us/azure/storage/common/storage-introduction)<br/>
+[Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/basic-concepts)
 
 **Description**<br/>
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
 
 **Resolution**<br/>
-[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
+[Use Customer Managed Key](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
 
+## Encrypt App-Tier Disk Volumes
+**Risk: High**
+
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+
+**Description**<br/>
+Use disk encryption to protect App-Tier data
+
+**Resolution**<br/>
+[Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
+
+## Encrypt Unattached Disk Volumes
+**Risk: High**
+
+**Target:** [SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?toc=%2Fazure%2Fvirtual-machines%2Fwindows%2Ftoc.json&view=azuresql#overview)<br/>
+
+**Description**<br/>
+Always encrypt your SQL database.
+
+**Resolution**<br/>
+[Enable Encryption](https://docs.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql&tabs=azure-portal)
