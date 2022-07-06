@@ -655,10 +655,11 @@ Use disk encryption to protect App-Tier data
 ## Encrypt Unattached Disk Volumes
 **Risk: High**
 
-**Target:** [SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?toc=%2Fazure%2Fvirtual-machines%2Fwindows%2Ftoc.json&view=azuresql#overview)<br/>
+**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
 
 **Description**<br/>
-Always encrypt your SQL database.
+Always encrypt your disk storage.
 
 **Resolution**<br/>
 [Enable Encryption](https://docs.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql&tabs=azure-portal)
