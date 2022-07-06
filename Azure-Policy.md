@@ -1,12 +1,7 @@
 <details>
   <summary>Not implemented?</summary>
 
-1. [**Deny public SQL database access**](#deny-public-sql-database-access)
-1. [**Deny public MySQL database access**](#deny-public-mysql-database-access)
-1. [**Deny public Oracle database access**]( #deny-public-oracle-database-access)
-1. [**Enable Redis Cache SSL**](#enable-redis-cache-ssl)
 1. [**Use CMK to Encrypt Database**](#use-cmk-to-encrypt-database)
-1. [**Deny public UDP access**](#deny-public-udp-access)</details>
 </details>
 
 <details>
@@ -29,8 +24,8 @@
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Enable JIT Network Access Control**](#enable-jit-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
-1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
-1. [**Harden Network Security Group rules of publicly accessible Virtual Machines**](#harden-network-security-group-rules-of-publicly-accessible-virtual-machines)
+1. [**Harden Network Security Group rules of publicly accessible Virtual Machines**](#harden-network-security-1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
+group-rules-of-publicly-accessible-virtual-machines)
 </details>
 
 <details>
@@ -67,6 +62,7 @@
 1. [**Enable Delete PostgreSQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Delete Security Group Rule Log Alert**](#enable-log-alert)
 1. [**Enable Delete Security Solution Log Alert**](#enable-log-alert)
+1. [**Enable Delete SQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Delete Storage Account Log Alert**](#enable-log-alert)
 1. [**Enable Delete Virtual Machine Log Alert**](#enable-log-alert)
 1. [**Enable Power Off Virtual Machine Log Alert**](#enable-log-alert)
@@ -277,19 +273,6 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 [Update network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 
-## Deny public UDP access
-**Risk: High**
-
-**Target:** [Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
-**Requires:** [Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
-
-**Description**<br/>
-Reduce attack surface by implementing the principle of least privilege.  UDP protocol is communication protocol used across the Internet for time-sensitive transmissions such as video streaming or DNS lookups.  If UDP open to the Internet (0.0.0.0/0) anyone can access your Virtual Machine.
-
-**Resolution**<br/>
-[Disable UDP](https://support.microsoft.com/en-us/topic/how-to-disable-inbound-udp-for-azure-services-a853b461-a8b7-2951-ab3a-c7b818ffd0b0)
-
-
 ## Enable Azure SQL Advanced Threat Detection
 **Risk: Critical**<br/>
 
@@ -408,17 +391,6 @@ Use disk encryption for Virtual Machine 'boot' volume
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
 
 
-## Enable Redis Cache SSL
-**Risk: High**
-
-**Target:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/)
-
-**Description**<br/>
-Always protect your in-transit data <br/>
-
-**Resolution**<br/>
-[Enable Azure Cache for Redis SSL](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
-
 ## Deny NSG public access to RDP port 3389
 **Risk:** **Critical**
 
@@ -431,7 +403,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 **Resolution**<br/>
 [Block inbound port 3389](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
-## Deny NSG public UDP access
+## Deny public UDP access
 **Risk: Critical**<br/>
 
 **Target:** [Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
@@ -688,5 +660,5 @@ Encrypt data in-transit with SSL/TLS.
 Encrypt data in-transit with SSL/TLS. 
 
 **Resolution**<br/>
-[Enable in-transit encryption](https://docs.microsoft.com/en-us/security/benchmark/azure/baselines/azure-cache-for-redis-security-baseline#44-encrypt-all-sensitive-information-in-transit)
+[Enable in-transit encryption](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
 
