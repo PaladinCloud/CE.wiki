@@ -24,8 +24,9 @@
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
 1. [**Enable JIT Network Access Control**](#enable-jit-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
-1. [**Harden Network Security Group rules of publicly accessible Virtual Machines**](#harden-network-security-1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
-group-rules-of-publicly-accessible-virtual-machines)
+1. [**Harden Network Security Group rules of publicly accessible Virtual Machines**](#harden-network-security-group-rules-of-publicly-accessible-virtual-machines)
+1. [**Resolve App Service Health check issues**](#resolve-app-service-health-check-issues)
+
 </details>
 
 <details>
@@ -94,6 +95,7 @@ group-rules-of-publicly-accessible-virtual-machines)
 <details>
   <summary>Storage</summary>
 
+1. [**Enable Storage Account Secure Transfer**](#enable-storage-account-secure-transfer)
 1. [**Encrypt App-Tier Disk Volumes**](#encrypt-apptier-disk-volume)
 1. [**Encrypt 'boot' Disk**](#encrypt-boot-disk)
 1. [**Encrypt Unattached Disk**](#encrypt-unattached-disk)
@@ -545,7 +547,7 @@ Unused subnets should be deleted to prevent reuse, misuse and potential security
 Use the resourceID to find the subnet in the Azure console and delete it
 
 ## Deny administrator full access to Key Vault
-**Risk:** high<br/>
+**Risk:** high
 
 **Target:**<br/>
 [Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/overview)<br/>
@@ -593,7 +595,7 @@ Diagnostic logs provide valuable operational information but are overly descript
 [Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging?tabs=azure-cli)
 
 ## Enable Log Alert
-**Risk: high**   
+**Risk: **High
 
 **Target:** [Azure Monitor](https://docs.microsoft.com/en-us/azure/azure-monitor/overview)
 
@@ -604,7 +606,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 [Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
 ## Use CMK to encrypt Azure Storage
-**Risk: high**   
+**Risk: **High
 
 **Target:**<br/>
 [Azure Storage](https://docs.microsoft.com/en-us/azure/storage/common/storage-introduction)<br/>
@@ -617,7 +619,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 [Use Customer Managed Key](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
 
 ## Encrypt App-Tier Disk Volumes
-**Risk: High**
+**Risk: **High
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
@@ -629,7 +631,7 @@ Use disk encryption to protect App-Tier data
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
 
 ## Encrypt Unattached Disk Volumes
-**Risk: High**
+**Risk: **High
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
@@ -641,7 +643,7 @@ Always encrypt your disk storage.
 [Enable Encryption](https://docs.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql&tabs=azure-portal)
 
 ## Enable In-transit encryption for PostgreSQL Server
-**Risk: High**
+**Risk: **High
 
 **Target:** [PostgreSQL Server](https://docs.microsoft.com/en-us/azure/postgresql/single-server/concepts-security)
 
@@ -652,7 +654,7 @@ Encrypt data in-transit with SSL/TLS.
 [Enable in-transit encryption](https://docs.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security#information-protection-and-encryption)
 
 ## Enable In-transit encryption for Redis Cache Server
-**Risk: High**
+**Risk: **High
 
 **Target:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-overview)
 
@@ -661,4 +663,15 @@ Encrypt data in-transit with SSL/TLS.
 
 **Resolution**<br/>
 [Enable in-transit encryption](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
+
+## Enable Storage Account Secure Transfer
+**Risk:** High
+
+**Target:** [Azure Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview)
+
+**Description**<br/>
+Encrypt data in-transit. 
+
+**Resolution**<br/>
+[Enable secure transfer](https://docs.microsoft.com/en-us/azure/storage/common/storage-require-secure-transfer)
 
