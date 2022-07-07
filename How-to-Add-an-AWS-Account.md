@@ -8,7 +8,7 @@
       "Statement":[
        {"Effect":"Allow",
        "Principal":{
-         "AWS":["arn:aws:iam::Base_Account_ID:role/paladin_ro"]
+         "AWS":["arn:aws:iam::Base_Account_ID:role/paladincloud_ro"]
          },
          "Action":"sts:AssumeRole"
          }]
@@ -23,7 +23,7 @@
         {"Sid":"",
         "Effect":"Allow",
         "Action":"sts:AssumeRole",
-        "Resource":["arn:aws:iam::Client_Account_ID_1:role/pacman_ro","arn:aws:iam::Client_Account_ID_2:role/pacbot_ro"]
+        "Resource":["arn:aws:iam::Client_Account_ID_1:role/paladincloud_ro","arn:aws:iam::Client_Account_ID_2:role/paladincloud_ro"]
         }]
     }
     ```

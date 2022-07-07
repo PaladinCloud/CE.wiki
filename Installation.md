@@ -29,28 +29,30 @@ Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticS
 ## Steps to Install
 The python installer script will launch the above listed AWS resources and configure them as required for the Paladin application. This will also build the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.
 
-* [Prerequisites](https://github.com/tmobile/pacbot/wiki/Install#prerequisites)
-* [Install](https://github.com/tmobile/pacbot/wiki/Install#install-and-deploy-pacbot)
-* [Limitations](https://github.com/tmobile/pacbot/wiki/Install#limitations)
+* [Prerequisites](https://github.com/PaladinCloud/CE/wiki/Installation#prerequisites)
+* [Install](https://github.com/PaladinCloud/CE/wiki/Installation#install-and-deploy-paladin)
+* [Limitations](https://github.com/PaladinCloud/CE/wiki/Installation#limitations)
 ## Prerequisites
 Paladin installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly.
 
 * Software Dependencies:
-  1. Python supported version is 3.4 or above and 
-  1. Following python packages are required.
-    * docker-py (1.10)
-    * python-terraform (0.10)
-    * boto3 (1.9)
-  1. Install the latest version of Terraform from https://learn.hashicorp.com/terraform/getting-started/install.html
-  1. Install node version 8.15.0 or higher
-  1. Install npm version 6.4.1 or higher
-  1. Install the following npm packages
-    * Install Angular-CLI version 7.1.4 or higher
-    * Install bower version 1.8.4 or higher
-  1. Install java version openjdk1.8
-  1. Install mvn(Maven) version 3.0 or higher
-  1. Install docker version 18.06 or higher
-  1. Install MySQL version 15.1 or higher
+  1.  Python supported version is 3.4 or above
+  2.  Following python packages are required.
+     - docker-py (1.10)]
+     - python-terraform (0.10)
+     - boto3 (1.9)
+     - gitpython
+  3.  Install the Terraform from https://releases.hashicorp.com/terraform/0.11.15/terraform_0.11.15_linux_amd64.zip
+  4.  Install `node` version 8.15.0 or higher (max 14.x.x)
+  5.  Install `npm` version 6.4.1 or higher
+  6.  Install the following npm packages
+     - Install `Angular-CLI` version 7.1.4 or higher
+     - Install `yarn`
+  7. Install `java` version openjdk1.8 or higher
+  8. Install `mvn`(Maven) version 3.0 or higher
+  9. Install `docker` version 18.06 or higher
+  10. Install `MySQL` version 15.1 or higher
+  11. Install Git
 
 * AWS IAM Permission Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account with full access to above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the IAM account.
 
@@ -58,57 +60,81 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
 
+* you can also install the dependencies using the provision.sh script.
+
+  Run the shell script from the installer directory:
+```
+   chmod +x provison.sh
+   ./provison.sh
+```
 ## System Setup To Run Installer
 1. Installer System:
 ```
     Recommended to use Amazon Linux / CentOS 7 / Ubuntu
 ```
-1. System Configurations:
+2. System Configurations:
 ```
-    Recommended instance type: t2.medium (Minimum 4GB memory)
-    VPC: Same as where PacBot is desired to be installed. This is required for installer script to connect to MySQL DB
+    Recommended instance type: t2.large (Minimum 8GB memory) or more
+    VPC: Same as where Paladin Cloud is desired to be installed. This is required for installer script to connect to MySQL DB
 ```
-1. Install Git
+3. Install Git
+
 ```
     sudo yum install git
 ```
-1. Install Pip & required modules
+
+4. Install Pip & required modules
 ```
     sudo yum install -y epel-release python3-pip
     sudo pip3 install -r requirements.txt
 ```
-* Install other dependencies
+
+5. Install other dependencies
 ```
      sudo yum -y install java-1.8.0-openjdk docker maven unzip mysql
      sudo systemctl start docker
 ```
-1. To install terraform, download the latest version
+
+6. To install terraform, download the latest version
 ```
-     wget https://releases.hashicorp.com/terraform/0.11.11/terraform_0.11.11_linux_amd64.zip
-     unzip terraform_0.11.11_linux_amd64.zip
+     wget https://releases.hashicorp.com/terraform/0.11.15/terraform_0.11.15_linux_amd64.zip
+     unzip terraform_0.11.15_linux_amd64.zip
      mv terraform /usr/bin/
 ```
-1. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/Rev1/wiki/How-to-Dev-and-Build-the-UI)
+
+7. To install Node 14.X (instructions for Amazon Linux 2)
+```
+     sudo yum -y install curl
+     curl -sL https://rpm.nodesource.com/setup_14.x | sudo -E bash -
+     sudo yum install -y nodejs
+```
+
+8. To install yarn
+
+```
+     sudo npm install -g yarn
+```
+9. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
 ## Install and Deploy Paladin
-Cl1. one the repo
+1. Clone the repo
 ```
      git clone git@github.com:paladincloud/rev1.git
 ```
-1. Go to pacbot-installer directory
+2. Go to installer directory
 
-1. Create settings/local.py file by copying from settings/default.local.py
+3. Create settings/local.py file by copying from settings/default.local.py
 
-1. Update settings/local.py file with the required values - Mandatory Changes
+4. Update settings/local.py file with the required values - Mandatory Changes
 ```
    VPC ID
    VPC CIDR
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
 ```
-1. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+5. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
 ```
     sudo python3 manager.py install
 ```
-1. Installation logs will be available in logs directory
+6. Installation logs will be available in logs directory
 ```
     tail -f logs/debug.log -> To see the debug log
     tail -f logs/error.log -> To see the error log
@@ -117,8 +143,8 @@ Cl1. one the repo
 ```
 **Once the installation is complete, go to the Paladin ELB URL to access the web application. Use the default credentials**
 
-Admin User : admin@pacbot.org / pacman<br/>
-Readonly User : user@pacbot.org / user
+Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
+Readonly User : user@paladincloud.io / PaladinUser!!
 
 ## Redeploy
 Use this process if you want to update without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
@@ -148,42 +174,42 @@ You can secure Paladin by enabling SSL. To enable this you have to follow the be
 
 * Set **ALB_PROTOCOL** to **HTTPS**
 * Set **SSL_CERTIFICATE_ARN** with the ARN obtained from ACM
-* Set **PACBOT_DOMAIN** if you have any else remove it.
+* Set **PALADINCLOUD_DOMAIN** if you have any else remove it.
 
 Example 1: With self signed AWS internal URL
 ```
   ALB_PROTOCOL = "HTTPS" 
   SSL_CERTIFICATE_ARN = "arn:aws:acm:us-east-1:account_id:certificate/54d327ce-5f17-4a3a-9cb3-77dc10fa8371"
-  PACBOT_DOMAIN = ""
+  PALADINCLOUD_DOMAIN = ""
 ```
 
 Example 2: With external domain
 ```
   ALB_PROTOCOL = "HTTPS" 
   SSL_CERTIFICATE_ARN = "arn:aws:acm:us-east-1:account_id:certificate/54d327ce-5f17-4a3a-9cb3-77dc10fa8371"
-  PACBOT_DOMAIN = "pacbot.com"
+  PALADINCLOUD_DOMAIN = "paladincloud.com"
 ```
 After making the above changes, you can run install command if you are installing for first time or redeploy command if you already installed Paladin
 
 ## Configure SSL with AWS internal URL
-If you don't have any domain for PacBot and want to use AWS internal URL with https, follow the below steps
+If you don't have any domain for Paladin and want to use AWS internal URL with https, follow the below steps
 
 1. Create a self signed certificate for the internal URL
-1. Upload it in AWS ACM (Certificate Manager) and copy ARN of that certificate
-1. Update local.py to have the ALB_PROTOCOL=HTTPS and SSL_CERTIFICATE_ARN=< copied-arn-value >
-1. Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed PacBot
-1. Refer Example 1
+2. Upload it in AWS ACM (Certificate Manager) and copy ARN of that certificate
+3. Update local.py to have the ALB_PROTOCOL=HTTPS and SSL_CERTIFICATE_ARN=< copied-arn-value >
+4. Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed Paladin
+5. Refer Example 1
 
 ## Configure SSL for specific domain
-1. Create a domain for PacBot
-1. Obtain SSL certificate for the domain Or Create a self signed certificate
-1. Upload it in AWS ACM (Certificate Manager) and copy ARN of that certificate
-1. Update local.py to have the
+1. Create a domain for Paladin
+2. Obtain SSL certificate for the domain Or Create a self signed certificate
+3. Upload it in AWS ACM (Certificate Manager) and copy ARN of that certificate
+4. Update local.py to have the
 * **ALB_PROTOCOL**=**HTTPS**
 * **SSL_CERTIFICATE_ARN**=< copied-arn-value >
-* **PACBOT_DOMAIN**=< created-domain-name >
-1. Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed PacBot
-1. Refer Example 2
+* **PALADINCLOUD_DOMAIN**=< created-domain-name >
+5. Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed Paladin
+6. Refer Example 2
 
 ### Learn more about...<br/>
 [How to Connect to an AWS Account](https://github.com/PaladinCloud/Rev1/wiki/How-to-Connect-an-AWS-Account)<br/>
@@ -198,7 +224,7 @@ Paladin's default instance type for RDS-MySQL is **db.t2.medium**, consider a la
 
 Go to local.py file
 1. Set RDS_INSTANCE_TYPE to a type you require.
-1. RDS_INSTANCE_TYPE = **db.t2.large**
+2. RDS_INSTANCE_TYPE = **db.t2.large**
    ```
    Run the command, sudo python3 manager.py upgrade to upgrade the server instance type
    ```
@@ -208,9 +234,16 @@ Paladin's default instance type for Elasticsearch cluster is **m4.large.elastics
 
 Go to local.py file
 1. Set ES_INSTANCE_TYPE to an instance type you require.
-1. ES_INSTANCE_TYPE = **m4.xlarge.elasticsearch**
+2. ES_INSTANCE_TYPE = **m4.xlarge.elasticsearch**
    ```
    Run the command, sudo python3 manager.py upgrade to upgrade the server instance type
    ```
+### changing the scheduler interval for running the jobs and rules
+* To change the scheduler interval, follow the below steps:
+  1. Go to local.py file
+  2. Set JOB_SCHEDULER_INTERVAL_IN_HOURS to the required interval in hours.
+  3. JOB_SCHEDULER_INTERVAL_IN_HOURS = **6**
+  4. Default value is **6** hours.
+
 ### Limitations:
 AWS Fargate is not available in all AWS regions. Please visit AWS Region Table for more information on AWS regions and services.
