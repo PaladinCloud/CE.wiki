@@ -45,7 +45,6 @@ Asset groups are not for just setting the scope of the data shown in the UI. It 
 * AWS ECS & ECR - For hosting UI and APIs
 * AWS Batch - For rules and resource collection jobs
 * AWS CloudWatch Rules - For rule trigger, scheduler
-* AWS Redshift - Data warehouse for all the inventory collected from multiple sources
 * AWS Elastic Search - Primary data store used by the web application
 * AWS RDS - For admin CRUD functionalities
 * AWS S3 - For storing inventory files and persistent storage of historical data
@@ -74,12 +73,12 @@ Paladin Cloud installer automatically launches all of these services and configu
 **insert Asset Group Selection**
 
 # Installation
-Detailed installation instructions are available [here](https://github.com/paladincloud/rev1/wiki/Install)
+Detailed installation instructions are available [here](https://github.com/PaladinCloud/CE/wiki/Installation)
 
 Usage
-The installer will launch required AWS services listed in the [installation instructions](https://github.com/paladincloud/rev1/wiki/Install). After successful installation hit the UI load balancer URL. Log into the application using the credentials supplied during the installation. The results from the policy evaluation will start getting populated within 20 minutes. Trend line widgets will be populated when there are at least two data points.
+The installer will launch required AWS services listed in the [installation instructions](https://github.com/PaladinCloud/CE/wiki/Installation). After successful installation hit the UI load balancer URL. Log into the application using the credentials supplied during the installation. The results from the policy evaluation will start getting populated within 30 minutes. Trend line widgets will be populated when there are at least two data points.
 
-`When you install Paladin Cloud, the AWS account where you install is the **source** account. Paladin Cloud can then monitor other **target** AWS accounts. Refer to the instructions [here](https://github.com/tmobile/paladincloud/rev1/Install) to add new accounts to Paladin Cloud. By default the **source** account will be monitored by Paladin Cloud.`
+`When you install Paladin Cloud, the AWS account where you install is the **source** account. Paladin Cloud can then monitor other **target** AWS accounts. Refer to the instructions [here](https://github.com/PaladinCloud/CE/wiki/Installation) to add new accounts to Paladin Cloud. By default the **source** account will be monitored by Paladin Cloud.`
 
 Login as Admin user and go to the Admin page from the top menu. In the Admin section, you can
 
