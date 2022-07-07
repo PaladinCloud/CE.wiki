@@ -212,9 +212,9 @@ If you don't have any domain for Paladin and want to use AWS internal URL with h
 6. Refer Example 2
 
 ### Learn more about...<br/>
-[How to Connect to an AWS Account](https://github.com/PaladinCloud/Rev1/wiki/How-to-Connect-an-AWS-Account)<br/>
-[How to Connect to an Azure Account](https://github.com/PaladinCloud/Rev1/wiki/How-to-Connect-an-Azure-Account)<br/>
-[How to Connect to a  GCP Account](https://github.com/PaladinCloud/Rev1/wiki/How-to-Connect-a-GCP-Account)<br/>
+[How to Connect to an AWS Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-AWS-Account)<br/>
+[How to Connect to an Azure Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-Azure-Account)<br/>
+[How to Connect to a  GCP Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)<br/>
 
 ## How to scale up Paladin infrastructure ?
 Paladin is capable of monitoring thousands of AWS, Azure and GCP accounts. As you add more accounts the infrastructure may need scaled to support the increased data volume. If you are experiencing performance issues consider below:
