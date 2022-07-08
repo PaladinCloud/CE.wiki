@@ -55,6 +55,7 @@
 1. [**Enable Create or Update Storage Account Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update Virtual Machine Log Alert**](#enable-log-alert)
 1. [**Enable Deallocate Virtual Machine Log Alert**](#enable-log-alert)
+1. [**Enable Delete Key Vault Log Alert**](#enable-log-alert)
 1. [**Enable Delete Load Balancer Log Alert**](#enable-log-alert)
 1. [**Enable Delete MySQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Delete Network Security Group Log Alert**](#enable-log-alert)
