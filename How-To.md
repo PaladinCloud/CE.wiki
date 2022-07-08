@@ -9,7 +9,10 @@
 [**Add Users if not using AD**](how-to-add-user-if-not-using-ad)<br/>
 
 [**Write your own Rules**](Rules-Tutorial)<br/>
-[**Write an Autofix**](AutoFix-Tutorial)<br/>
+[**Write an Autofix**](Write-AutoFix-Tutorial)<br/>
+[**Enable an Autofix**](Enable-AutoFix-Tutorial)<br/>
+
+[**Setup Notifications**](Rules-Tutorial)<br/>
 
 [**Configure the UI**](How-to-Configure-the-UI)<br/>
 [**Dev and Build UI**](How-to-Dev-and-Build-the-UI)<br/>
