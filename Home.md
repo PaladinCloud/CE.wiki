@@ -52,29 +52,35 @@ Paladin Cloud installer automatically launches all of these services and configu
 
 # Paladin Cloud User Interface
 
-**insert Overview Screen**
- 
-**insert Violation List View**
+**Overview Screen**
+<img src=./wiki/images/compliance_compliance-dashboard-Readme.png>
+---
 
-**insert Violation Trend View by category**
+**Violation List View**
+<img src=./wiki/images/violations-list.png>
+---
 
-**insert Asset Dashboard**
+**Asset Detail View**
+<img src=./wiki/images/Asset-360-Readme.png>
+---
 
-**insert Asset Detail View**
+**Search results**
+<img src=./wiki/images/Search-Results-Readme.png>
+---
 
-**insert Recommendations**
+**Category Summary**
+<img src=./wiki/images/category-compliance-readme.png>
+---
 
-**insert Search results**
-
-**insert Category Summary** 
-
-**insert Asset Group Selection**
+**Asset Group Selection**
+<img src=./wiki/images/asset-group-selection-Readme.png>
+---
 
 # Installation
 Detailed installation instructions are available [here](https://github.com/PaladinCloud/CE/wiki/Installation)
 
 # Usage
-The installer will launch required AWS services listed in the [installation instructions](https://github.com/PaladinCloud/CE/wiki/Installation). After successful installation hit the UI load balancer URL. Log into the application using the credentials supplied during the installation. The results from the policy evaluation will start getting populated within 30 minutes. Trend line widgets will be populated when there are at least two data points.
+The installer will launch the required AWS services listed in the [installation instructions](https://github.com/PaladinCloud/CE/wiki/Installation). After successful installation hit the UI load balancer URL. Log into the application using the credentials supplied during the installation. The results from the policy evaluation will start getting populated within 30 minutes. Trend line widgets will be populated when there are at least two data points.
 
 When you install Paladin Cloud, the AWS account where you install is the **source** account. Paladin Cloud can then monitor other **target** AWS accounts. Refer to the instructions [here](https://github.com/PaladinCloud/CE/wiki/Installation) to add new accounts to Paladin Cloud. By default the **source** account will be monitored by Paladin Cloud.
 
