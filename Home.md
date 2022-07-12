@@ -57,23 +57,23 @@ Paladin Cloud installer automatically launches all of these services and configu
 ---
 
 **Violation List View**
-<img src=./wiki/images/violations-list.png>
+<img src=./images/violations-list.png>
 ---
 
 **Asset Detail View**
-<img src=./wiki/images/Asset-360-Readme.png>
+<img src=./images/Asset-360-Readme.png>
 ---
 
 **Search results**
-<img src=./wiki/images/Search-Results-Readme.png>
+<img src=./images/Search-Results-Readme.png>
 ---
 
 **Category Summary**
-<img src=./wiki/images/category-compliance-readme.png>
+<img src=./images/category-compliance-readme.png>
 ---
 
 **Asset Group Selection**
-<img src=./wiki/images/asset-group-selection-Readme.png>
+<img src=./images/asset-group-selection-Readme.png>
 ---
 
 # Installation
