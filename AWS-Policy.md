@@ -13,18 +13,18 @@
 <details>
   <summary>Compute</summary>
 
-1. [**Deny EC2 public access on SSH port 22**](#deny-ec2-public-access-on-ssh-port-22)
-1. [**Deny EC2 public access on HTTP port 80**](#deny-ec2-public-access-on-http-port-80)
-1. [**Deny EC2 public access on NETBIOS port 138**](#deny-ec2-public-access-on-port-138)
-1. [**Deny EC2 public access on SQL port 1434**](#deny-ec2-public-access-on-sql-port-1434)
-1. [**Deny EC2 public access on MySQL port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
-1. [**Deny EC2 public access on RDP port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
-1. [**Deny EC2 public access on PostgreSQL port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
-1. [**Deny EC2 public access on port 8080**](#deny-ec2-public-access-on-port-8080)
 1. [**Deny EC2 public access on ALL ports**](#deny-ec2-public-access-on-all-ports)
+1. [**Deny EC2 public access on HTTP port 80**](#deny-ec2-public-access-on-http-port-80)
+1. [**Deny EC2 public access on MySQL port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
+1. [**Deny EC2 public access on NETBIOS port 138**](#deny-ec2-public-access-on-port-138)
+1. [**Deny EC2 public access on port 8080**](#deny-ec2-public-access-on-port-8080)
+1. [**Deny EC2 public access on PostgreSQL port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
+1. [**Deny EC2 public access on RDP port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
+1. [**Deny EC2 public access on SQL port 1434**](#deny-ec2-public-access-on-sql-port-1434)
+1. [**Deny EC2 public access on SSH port 22**](#deny-ec2-public-access-on-ssh-port-22)
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
-1. [**Restrict EC2 to standard region**](#assign-resource-standard-region)
-1. [**Restrict Lambda to standard region**](#assign-resource-standard-region)
+1. [**Assign EC2 standard region**](#assign-resource-standard-region)
+1. [**Assign Lambda standard region**](#assign-resource-standard-region)
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
