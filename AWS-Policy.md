@@ -69,50 +69,43 @@
 <details>
   <summary>Networking & Content Delivery</summary>
 
+1. [**Assign API standard region**](#assign-resource-standard-region)
+1. [**Assign ELB standard region**](#assign-resource-standard-region)
+1. [**Assign ASG standard region**](#assign-resource-standard-region)
+1. [**Assign ElasticIP standard region**](#assign-resource-standard-region)
+1. [**Assign ENI standard region**](#assign-resource-standard-region)
+1. [**Assign LaunchConfig standard region**](#assign-resource-standard-region)
+1. [**Assign SecurityGroup standard region**](#assign-resource-standard-region)
+1. [**Assign Subnet standard region**](#assign-resource-standard-region)
+1. [**Assign VPC to standard region**](#assign-resource-standard-region)
+1. [**Protect public API with key source**](#protect-public-api-with-key-source)
+1. [**Enable CLB Secure Listener**](#enable-clb-secure-listener)
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
-1. [**Deny Security Group public access to SSH port 22**](#deny-security-group-public-access-to-ssh-port-22)
-1. [**Deny Security Group public access to RDP port 3389**](#deny-security-group-public-access-to-rdp-port-3389)
-1. [**Deny Security Group public access on Redis port 6379**](#deny-security-group-public-access-on-redis-port-6379)
-1. [**Deny Security Group public access on Memcached port 11211**](#deny-security-group-public-access-on-memcached-port-11211)
 1. [**Unused Security Group**](#unused-security-group)
 1. [**Unused ELB**](#unused-elb)
 1. [**Unused ElasticIP**](#unused-elasticip)
-1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
-1. [**Protect public API with key source**](#protect-public-api-with-key-source)
-1. [**Enable CLB Secure Listener**](#enable-clb-secure-listener)
-1. [**Restrict API to standard region**](#assign-resource-standard-region)
-1. [**Restrict ELB to standard region**](#assign-resource-standard-region)
-1. [**Restrict ASG to standard region**](#assign-resource-standard-region)
-1. [**Restrict CLB to standard region**](#assign-resource-standard-region)
-1. [**Restrict ElasticIP to standard region**](#assign-resource-standard-region)
-1. [**Restrict ENI to standard region**](#assign-resource-standard-region)
-1. [**Restrict LaunchConfig to standard region**](#assign-resource-standard-region)
-1. [**Restrict SecurityGroup to standard region**](#assign-resource-standard-region)
-1. [**Restrict Subnet to standard region**](#assign-resource-standard-region)
-1. [**Restrict VPC to standard region**](#assign-resource-standard-region)
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
 
+1. [**Enable IAM password policy**](#enable-iam-password-policy)
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
 1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
-1. [**Enable IAM password policy**](#enable-iam-password-policy)
-1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 </details>
 <details>
   <summary>Storage</summary>
 
-1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
+1. [**Assign EBS standard region**](#assign-resource-standard-region)
+1. [**Assign EFS standard region**](#assign-resource-standard-region)
+1. [**Assign S3 standard region**](#assign-resource-standard-region)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
-1. [**Restrict EBS to standard region**](#assign-resource-standard-region)
-1. [**Restrict EFS to standard region**](#assign-resource-standard-region)
-1. [**Restrict S3 to standard region**](#assign-resource-standard-region)
-1. [**Unused EBS**](#unused-ebs)</details>
+1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
+1. [**Unused EBS Volume**](#unused-ebs-volume)</details>
 
 <details>
   <summary>Tagging</summary>
 
-1. [**Assign ASG mandatory tags to ASG**](#assign-mandatory-tags)
+1. [**Assign ASG mandatory tags**](#assign-mandatory-tags)
 1. [**Assign CloudFormation mandatory tags**](#assign-mandatory-tags)
 1. [**Assign CloudFront mandatory tags**](#assign-mandatory-tags)
 1. [**Assign DynamoDB mandatory tags**](#assign-mandatory-tags) 
@@ -121,8 +114,8 @@
 1. [**Assign EC2 Instance mandatory tags**](#assign-mandatory-tags)
 1. [**Assign EFS mandatory tags**](#assign-mandatory-tags)
 1. [**Assign ElastiCache mandatory tags**](#assign-mandatory-tags)
-1. [**Assign ELB mandatory tags to ELB**](#assign-mandatory-tags)
-1. [**Assign EMR mandatory tags to EMR**](#assign-mandatory-tags)
+1. [**Assign ELB mandatory tags**](#assign-mandatory-tags)
+1. [**Assign EMR mandatory tags**](#assign-mandatory-tags)
 1. [**Assign KMS mandatory tags to KMS**](#assign-mandatory-tags)
 1. [**Assign Lambda mandatory tags**](#assign-mandatory-tags)
 1. [**Assign OpenSearch mandatory tags**](#assign-mandatory-tags)
@@ -134,7 +127,7 @@
 1. [**Assign SQL Server mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Subnet mandatory tags**](#assign-mandatory-tags)
 1. [**Assign VPC mandatory tags**](#assign-mandatory-tags)
-1. [**Assign VPN mandatory tags**](#assign-mandatory-tags)
+1. [**Assign VPN Gateway mandatory tags**](#assign-mandatory-tags)
 </details>
 
 ## Enable MFA for Root User
@@ -636,7 +629,7 @@ Cleaning up unused ELB resources saves money and prevents misuse.
 **Resolution:**
 [Delete ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
 
-## Unused EBS
+## Unused EBS Volume
 **Risk:** medium
 
 **Target:** [EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)
