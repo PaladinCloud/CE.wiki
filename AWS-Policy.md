@@ -1,12 +1,12 @@
 <details>
   <summary>Analytics</summary>
 
+1. [**Assign OpenSearch standard region**](#assign-resource-standard-region)
+1. [**Assign EMR standard region**](#assign-resource-standard-region)
 1. [**Deny public access to OpenSearch**](#deny-public-access-to-opensearch)
 1. [**Encrypt OpenSearch data at rest**](#encrypt-opensearch-data-at-rest)
 1. [**Encrypt OpenSearch data in transit**](#encrypt-opensearch-data-in-transit)
 1. [**Encrypt EMR data**](#ncrypt-emr-data)
-1. [**Restrict OpenSearch to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict EMR to standard region**](#restrict-resource-to-default-region)
 1. [**Use CMK to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
 
 </details>
@@ -23,14 +23,14 @@
 1. [**Deny EC2 public access on port 8080**](#deny-ec2-public-access-on-port-8080)
 1. [**Deny EC2 public access on ALL ports**](#deny-ec2-public-access-on-all-ports)
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
-1. [**Restrict EC2 to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict Lambda to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict EC2 to standard region**](#assign-resource-standard-region)
+1. [**Restrict Lambda to standard region**](#assign-resource-standard-region)
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
 
 1. [**Remove Expired ACM Certificates**](#remove-expired-acm-certificates)
-1. [**Restrict KMS to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict KMS to standard region**](#assign-resource-standard-region)
 
 </details>
 <details>
@@ -41,16 +41,16 @@
 1. [**Deny public access to RDS database**](#deny-public-access-to-rds-database)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
-1. [**Restrict Dynamodb to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict RDS Snapshot to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict RDS to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict RedShift to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict Dynamodb to standard region**](#assign-resource-standard-region)
+1. [**Restrict RDS Snapshot to standard region**](#assign-resource-standard-region)
+1. [**Restrict RDS to standard region**](#assign-resource-standard-region)
+1. [**Restrict RedShift to standard region**](#assign-resource-standard-region)
 
 </details>
 <details>
   <summary>Front-End Web & Mobile</summary>
 
-1. [**Restrict SNS Topic to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict SNS Topic to standard region**](#assign-resource-standard-region)
 
 </details>
 <details>
@@ -80,16 +80,16 @@
 1. [**Deny public access in Default Security Group**](#deny-public-access-in-default-security-group)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 1. [**Enable CLB Secure Listener**](#enable-clb-secure-listener)
-1. [**Restrict API to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict ELB to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict ASG to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict CLB to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict ElasticIP to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict ENI to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict LaunchConfig to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict SecurityGroup to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict Subnet to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict VPC to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict API to standard region**](#assign-resource-standard-region)
+1. [**Restrict ELB to standard region**](#assign-resource-standard-region)
+1. [**Restrict ASG to standard region**](#assign-resource-standard-region)
+1. [**Restrict CLB to standard region**](#assign-resource-standard-region)
+1. [**Restrict ElasticIP to standard region**](#assign-resource-standard-region)
+1. [**Restrict ENI to standard region**](#assign-resource-standard-region)
+1. [**Restrict LaunchConfig to standard region**](#assign-resource-standard-region)
+1. [**Restrict SecurityGroup to standard region**](#assign-resource-standard-region)
+1. [**Restrict Subnet to standard region**](#assign-resource-standard-region)
+1. [**Restrict VPC to standard region**](#assign-resource-standard-region)
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
@@ -104,9 +104,9 @@
 
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
-1. [**Restrict EBS to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict EFS to standard region**](#restrict-resource-to-default-region)
-1. [**Restrict S3 to standard region**](#restrict-resource-to-default-region)
+1. [**Restrict EBS to standard region**](#assign-resource-standard-region)
+1. [**Restrict EFS to standard region**](#assign-resource-standard-region)
+1. [**Restrict S3 to standard region**](#assign-resource-standard-region)
 1. [**Unused EBS**](#unused-ebs)</details>
 
 <details>
@@ -613,13 +613,13 @@ Always use Customer Managed Keys to secure OpenSearch
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
 
 
-## Restrict Resource to default Region
+## Assign Resource Standard Region
 **Risk: medium**
 
 **Target:** All Resources<br/>
 
 **Description**<br/>
-restrict resource execution to default regions to avoid latency and cross region execution
+Restrict resource execution to default regions to avoid latency and cross region execution
 
 **Resolution**<br/>
 [Choose Default Region](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/select-region.html)
