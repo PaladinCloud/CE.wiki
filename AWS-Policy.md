@@ -1,8 +1,8 @@
 <details>
   <summary>Analytics</summary>
 
-1. [**Assign OpenSearch standard region**](#assign-resource-standard-region)
 1. [**Assign EMR standard region**](#assign-resource-standard-region)
+1. [**Assign OpenSearch standard region**](#assign-resource-standard-region)
 1. [**Deny public access to OpenSearch**](#deny-public-access-to-opensearch)
 1. [**Encrypt OpenSearch data at rest**](#encrypt-opensearch-data-at-rest)
 1. [**Encrypt OpenSearch data in transit**](#encrypt-opensearch-data-in-transit)
