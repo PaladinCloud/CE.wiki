@@ -44,6 +44,7 @@
 1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
+1. [**Encrypt DynamoDB Accelerator(DAX) Cluster**](#encrypt-dynamodb-acceleratordax-cluster)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 
 </details>
@@ -64,6 +65,12 @@
 
 1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
+
+</details>
+<details>
+  <summary>Migration & Transfer</summary>
+
+1. [**Deny public access to DMS**](#deny-public-access-to-dms)
 
 </details>
 <details>
@@ -233,6 +240,18 @@ An EBS snapshot may contain sensitive or customer information. Best practice is 
 [Make the snapshot private](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-modifying-snapshot-permissions.html)
 
 
+## Deny public access to DMS
+**Risk: Critical**
+
+**Target:** [Data Migration Service](https://docs.aws.amazon.com/dms/?id=docs_gateway) 
+
+**Description**<br/>
+Protect your data in-transit and at-rest when using this service.
+
+**Resolution**<br/>
+[Make the snapshot private](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Security.html)
+
+
 ## Deny public access to RDS snapshots
 **Risk:** High
 
@@ -255,6 +274,19 @@ An RDS snapshot may contain sensitive or customer information. Best practice is 
 
 **Resolution**<br/>
 [Encrypt the snapshot](https://aws.amazon.com/premiumsupport/knowledge-center/encrypt-rds-snapshots/)
+
+
+## Encrypt DynamoDB Accelerator(DAX) Cluster
+**Risk:** High
+
+**Target:** [DynamoDB Accelerator](https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/DAX.html) 
+
+**Description**<br/>
+DAX may contain sensitive or customer information. Best practice is encrypt to prevent data exfiltration.
+
+**Resolution**<br/>
+[Encrypt data at-rest](https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/DAXEncryptionAtRest.html)
+[Encrypt data in-transit](https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/DAXEncryptionInTransit.html)
 
 
 ## Enable VPC Flow Logs
