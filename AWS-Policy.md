@@ -4,7 +4,7 @@
 1. [**Deny public access to OpenSearch**](#deny-public-access-to-opensearch)
 1. [**Encrypt OpenSearch data at rest**](#encrypt-opensearch-data-at-rest)
 1. [**Encrypt OpenSearch data in transit**](#encrypt-opensearch-data-in-transit)
-1. [**Use Customer Managed Key to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
+1. [**Use CMK to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
 1. [**Enable EMR data encryption**](#enable-emr-data-encryption)
 1. [**Restrict OpenSearch to standard region**](#restrict-resource-to-default-region)
 1. [**Restrict EMR to standard region**](#restrict-resource-to-default-region)
