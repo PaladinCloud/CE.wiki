@@ -13,6 +13,8 @@
 <details>
   <summary>Compute</summary>
 
+1. [**Assign EC2 Instance standard region**](#assign-resource-standard-region)
+1. [**Assign Lambda Instance standard region**](#assign-resource-standard-region)
 1. [**Deny EC2 public access on ALL ports**](#deny-ec2-public-access-on-all-ports)
 1. [**Deny EC2 public access on HTTP port 80**](#deny-ec2-public-access-on-http-port-80)
 1. [**Deny EC2 public access on MySQL port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
@@ -23,8 +25,6 @@
 1. [**Deny EC2 public access on SQL port 1434**](#deny-ec2-public-access-on-sql-port-1434)
 1. [**Deny EC2 public access on SSH port 22**](#deny-ec2-public-access-on-ssh-port-22)
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
-1. [**Assign EC2 standard region**](#assign-resource-standard-region)
-1. [**Assign Lambda standard region**](#assign-resource-standard-region)
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
