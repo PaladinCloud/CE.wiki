@@ -29,8 +29,8 @@
 <details>
   <summary>Cryptography and PKI</summary>
 
+1. [**Assign KMS standard region**](#assign-resource-standard-region)
 1. [**Remove Expired ACM Certificates**](#remove-expired-acm-certificates)
-1. [**Restrict KMS to standard region**](#assign-resource-standard-region)
 
 </details>
 <details>
