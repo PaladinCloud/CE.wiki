@@ -36,15 +36,15 @@
 <details>
   <summary>Database</summary>
 
-1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
-1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
+1. [**Assign Dynamodb standard region**](#assign-resource-standard-region)
+1. [**Assign RDS Snapshot standard region**](#assign-resource-standard-region)
+1. [**Assign RDS standard region**](#assign-resource-standard-region)
+1. [**Assign RedShift standard region**](#assign-resource-standard-region)
 1. [**Deny public access to RDS database**](#deny-public-access-to-rds-database)
-1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
+1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
-1. [**Restrict Dynamodb to standard region**](#assign-resource-standard-region)
-1. [**Restrict RDS Snapshot to standard region**](#assign-resource-standard-region)
-1. [**Restrict RDS to standard region**](#assign-resource-standard-region)
-1. [**Restrict RedShift to standard region**](#assign-resource-standard-region)
+1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
+1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 
 </details>
 <details>
