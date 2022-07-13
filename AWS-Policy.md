@@ -36,7 +36,7 @@
 <details>
   <summary>Database</summary>
 
-1. [**Assign Dynamodb standard region**](#assign-resource-standard-region)
+1. [**Assign DynamoDB standard region**](#assign-resource-standard-region)
 1. [**Assign RDS Snapshot standard region**](#assign-resource-standard-region)
 1. [**Assign RDS standard region**](#assign-resource-standard-region)
 1. [**Assign RedShift standard region**](#assign-resource-standard-region)
