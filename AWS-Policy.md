@@ -62,7 +62,7 @@
 <details>
   <summary>Management and Governance</summary>
 
-1. [**Enable Multi Region CloudTrail**](#enable-multi-region-cloudtrail)
+1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
 
 </details>
@@ -160,7 +160,7 @@ Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic B
 **Resolution**<br/>
 [Enable EBS Encryption](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
 
-## Enable Multi Region CloudTrail
+## Enable CloudTrail Multi Region Support
 **Risk:** Medium
 
 **Description**<br/>
