@@ -4,7 +4,7 @@
 1. [**Deny public access to OpenSearch**](#deny-public-access-to-opensearch)
 1. [**Encrypt OpenSearch data at rest**](#encrypt-opensearch-data-at-rest)
 1. [**Encrypt OpenSearch data in transit**](#encrypt-opensearch-data-in-transit)
-1. [**Enable EMR data encryption**](#enable-emr-data-encryption)
+1. [**Encrypt EMR data**](#ncrypt-emr-data)
 1. [**Restrict OpenSearch to standard region**](#restrict-resource-to-default-region)
 1. [**Restrict EMR to standard region**](#restrict-resource-to-default-region)
 1. [**Use CMK to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
@@ -485,7 +485,7 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 [Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
 
 
-## Enable EMR data encryption
+## Encrypt EMR data
 **Risk:** High
 
 **Target:** [Elastic map Reduce](https://docs.aws.amazon.com/emr/?id=docs_gateway)
