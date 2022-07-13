@@ -38,7 +38,7 @@
 
 1. [**Assign DynamoDB standard region**](#assign-resource-standard-region)
 1. [**Assign RDS Snapshot standard region**](#assign-resource-standard-region)
-1. [**Assign RDS standard region**](#assign-resource-standard-region)
+1. [**Assign RDS Database standard region**](#assign-resource-standard-region)
 1. [**Assign RedShift standard region**](#assign-resource-standard-region)
 1. [**Deny public access to RDS database**](#deny-public-access-to-rds-database)
 1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
