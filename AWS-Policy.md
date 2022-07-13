@@ -50,7 +50,7 @@
 <details>
   <summary>Front-End Web & Mobile</summary>
 
-1. [**Restrict SNS Topic to standard region**](#assign-resource-standard-region)
+1. [**Assign SNS Topic standard region**](#assign-resource-standard-region)
 
 </details>
 <details>
