@@ -49,6 +49,12 @@
 <details>
   <summary>Tagging</summary>
 
+1. [**Assign Big Query Dataset mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Big Query Table mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Cloud SQL mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Cloud Storage mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Firewall mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Pub/Sub mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
 </details>
 
