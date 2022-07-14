@@ -108,6 +108,7 @@
 1. [**Assign S3 standard region**](#assign-resource-standard-region)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
+1. [**Encrypt EFS**](#encrypt-efs)
 1. [**Unused EBS Volume**](#unused-ebs-volume)</details>
 
 <details>
@@ -160,6 +161,19 @@ Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic B
 
 **Resolution**<br/>
 [Enable EBS Encryption](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
+
+## Encrypt EFS
+**Risk: Critical**
+
+**Target:** [Elastic File System](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEFS.html)<br/>
+
+**Description**<br/>
+Amazon EFS supports two forms of encryption for file systems, encryption of data in transit and encryption at rest. You can enable encryption of data at rest when creating an Amazon EFS file system. You can enable encryption of data in transit when you mount the file system.
+
+**Resolution**<br/>
+[Encrypt EFS data at rest](https://docs.aws.amazon.com/efs/latest/ug/encryption-at-rest.html)
+[Encrypt EFS data in transit](https://docs.aws.amazon.com/efs/latest/ug/encryption-in-transit.html)
+
 
 ## Enable CloudTrail Multi Region Support
 **Risk:** Medium
