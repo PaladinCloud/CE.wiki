@@ -65,7 +65,7 @@
 
 1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
-
+dedicated-accountis-default-event-bus)
 </details>
 <details>
   <summary>Migration & Transfer</summary>
@@ -76,9 +76,8 @@
 <details>
   <summary>Networking & Content Delivery</summary>
 
-1. [**Access log should be enabled to App ELB and attached to mentioned bucket**](#Access-log-should-be-enabled-to-app-elb-and-attached-to-mentioned-bucket)
-1. [**Access log should be enabled to Classic ELB and attached to mentioned bucket**](#Access-log-should-be-enabled-to-classic-elb-and-attached-to-mentioned-bucket)
-1. [**Access log should be enabled to CloudFront and attached to mentioned bucket**](#Access-log-should-be-enabled-to-cloudfront-and-attached-to-mentioned-bucket)
+1. [**Enable ELB Access Logs**](#enable-elb-access-logs)
+1. [**Enable CloudFront Access Logs**](#Enable CloudFront Logs)
 1. [**Assign API standard region**](#assign-resource-standard-region)
 1. [**Assign ELB standard region**](#assign-resource-standard-region)
 1. [**Assign ASG standard region**](#assign-resource-standard-region)
@@ -762,33 +761,27 @@ Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonP
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
 
-## Access log should be enabled to App ELB and attached to mentioned bucket
-Risk: medium 
+## Enable ELB Access Logs
+**Risk:** medium 
 
-**Target:** [App ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)
-
-**Description**<br/>
-Enable App ELB access logs and attach an S3 bucket
-
-**Resolution:**
-[Enable access logs](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-access-logs.html)
-
-
-
-## Access log should be enabled to Classic ELB and attached to mentioned bucket
-Risk: medium 
-
-**Target:** [Classic ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/introduction.html)
+**Target:** 
+[Application ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)
+[Classic ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/introduction.html)
+[Network ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)
 
 **Description**<br/>
-Enable Classic ELB access logs and attach an S3 bucket
+Enable ELB access logs and attach an S3 bucket
 
 **Resolution:**
-[Enable access logs](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/enable-access-logs.html)
+Enable Access Logs for 
+[Applciation ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-access-logs.html)
+[Classic ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/enable-access-logs.html)
+[Network ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/load-balancer-access-logs.html#enable-disable-access-logging)
 
 
-## Access log should be enabled to CloudFront and attached to mentioned bucket
-Risk: medium 
+
+## Enable CloudFront Access Logs
+**Risk:** high
 
 **Target:** [CloudFront](https://docs.aws.amazon.com/cloudfront/index.html)
 
