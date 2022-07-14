@@ -76,6 +76,9 @@
 <details>
   <summary>Networking & Content Delivery</summary>
 
+1. [**Access log should be enabled to App ELB and attached to mentioned bucket**](#Access-log-should-be-enabled-to-app-elb-and-attached-to-mentioned-bucket)
+1. [**Access log should be enabled to Classic ELB and attached to mentioned bucket**](#Access-log-should-be-enabled-to-classic-elb-and-attached-to-mentioned-bucket)
+1. [**Access log should be enabled to CloudFront and attached to mentioned bucket**](#Access-log-should-be-enabled-to-cloudfront-and-attached-to-mentioned-bucket)
 1. [**Assign API standard region**](#assign-resource-standard-region)
 1. [**Assign ELB standard region**](#assign-resource-standard-region)
 1. [**Assign ASG standard region**](#assign-resource-standard-region)
@@ -681,7 +684,7 @@ Update identified resource region
 ## Unused ELB
 **Risk:** Medium
 
-**Target:** Elastic Load Balancer](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
+**Target:** [Elastic Load Balancer](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
 
 **Description**<br/>
 Cleaning up unused ELB resources saves money and prevents misuse.
@@ -701,7 +704,7 @@ Cleaning up unused EBS saves money and prevents misuse.
 [Delete EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-deleting-volume.html)
 
 ## Unused ElasticIP
-**Risk: high** 
+**Risk:** High 
 
 **Target:** [ElasticIP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
 
@@ -725,7 +728,7 @@ Ensure that AWS Comprehend analysis job results stored in Amazon S3 are encrypte
 
 
 ## Unused ElasticIP
-**Risk: high** 
+**Risk:** High
 
 **Target:** [ElasticIP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
 
@@ -737,7 +740,7 @@ Cleaning up unused ElasticIP saves money and prevents misuse.
 
 
 ## Assign Mandatory Tags
-**Risk: High**<br/>
+**Risk:** High
 
 **Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
 
@@ -758,3 +761,41 @@ Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonP
 
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
+
+## Access log should be enabled to App ELB and attached to mentioned bucket
+Risk: medium 
+
+**Target:** [App ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)
+
+**Description**<br/>
+Enable App ELB access logs and attach an S3 bucket
+
+**Resolution:**
+[Enable access logs](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-access-logs.html)
+
+
+
+## Access log should be enabled to Classic ELB and attached to mentioned bucket
+Risk: medium 
+
+**Target:** [Classic ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/introduction.html)
+
+**Description**<br/>
+Enable Classic ELB access logs and attach an S3 bucket
+
+**Resolution:**
+[Enable access logs](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/enable-access-logs.html)
+
+
+## Access log should be enabled to CloudFront and attached to mentioned bucket
+Risk: medium 
+
+**Target:** [CloudFront](https://docs.aws.amazon.com/cloudfront/index.html)
+
+**Description**<br/>
+Enable CloudFront access logs and attach an S3 bucket
+
+**Resolution:**
+[Enable access logs](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/AccessLogs.html)
+
+
