@@ -6,7 +6,7 @@
 [**Update an Asset Group**](how-to-update-an-asset-group)<br/>
 [**Delete an Asset Group**](how-to-delete-an-asset-group)<br/>
 
-[**Add Users if not using AD**](how-to-add-user-if-not-using-ad)<br/>
+[**Add IAM User**](how-to-iam-user)<br/>
 
 [**Write your own Rules**](Rules-Tutorial)<br/>
 [**Write an Autofix**](Write-AutoFix-Tutorial)<br/>
