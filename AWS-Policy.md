@@ -25,6 +25,7 @@
 1. [**Deny EC2 public access on SQL port 1434**](#deny-ec2-public-access-on-sql-port-1434)
 1. [**Deny EC2 public access on SSH port 22**](#deny-ec2-public-access-on-ssh-port-22)
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
+1. [**Unused EC2**](#unused-asset)
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
@@ -792,3 +793,13 @@ Enable CloudFront access logs and attach an S3 bucket
 [Enable access logs](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/AccessLogs.html)
 
 
+## Unused Asset
+**Risk:** high
+
+**Target:** All Services
+
+**Description**<br/>
+Unused resource incur costs without providing value 
+
+**Resolution:**
+Delete your unused resources
