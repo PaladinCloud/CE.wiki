@@ -85,9 +85,10 @@
 1. [**Assign SecurityGroup standard region**](#assign-resource-standard-region)
 1. [**Assign Subnet standard region**](#assign-resource-standard-region)
 1. [**Assign VPC to standard region**](#assign-resource-standard-region)
-1. [**Protect public API with key source**](#protect-public-api-with-key-source)
-1. [**Enable CLB Secure Listener**](#enable-clb-secure-listener)
+1. [**Deny public access to ELB**](#deny-public-access-to-elb)
+1. [**Enable Secure Listener**](#enable-secure-listener)
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
+1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 1. [**Unused Security Group**](#unused-security-group)
 1. [**Unused ELB**](#unused-elb)
 1. [**Unused ElasticIP**](#unused-elasticip)
@@ -586,17 +587,30 @@ Your default Security Group should practice the principle of least privilege.
 [Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
 
 
-## Enable CLB Secure Listener
-**Risk:** **Critical**
+## Deny public access to ELB
+**Risk:  Critical**
 
-**Target:** [Classic Load Balancer]
-(https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/introduction.html)
+**Target:** [Elastic Load Balancer]
+(https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
 
 **Description**<br/>
-Use HTTPs or TLS to access your classic load balancer
+Do not open you ELB up to the internet.
 
 **Resolution**<br/>
-[Secure CLB Listenerp](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-create-https-ssl-load-balancer.html)
+[Config internal only ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html)
+
+
+## Enable Secure Listener
+**Risk:** **Critical**
+
+**Target:** [Elastic Load Balancer]
+(https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
+
+**Description**<br/>
+Use HTTPs to access your elastic load balancer, include Classic, Application, Network and all versions
+
+**Resolution**<br/>
+[Secure Listener](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html)
 
 
 ## Encrypt OpenSearch data at rest
