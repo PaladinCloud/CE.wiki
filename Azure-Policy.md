@@ -35,6 +35,7 @@
   <summary>Databases</summary>
 
 1. [**Configure SQL Audit Action Groups**](#configure-sql-audit-action-groups)
+1. [**Deny public access to SQL Database**](#deny-public-access-to-sql-database)
 1. [**Enable In-transit encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
 1. [**Enable In-transit encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
 1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
@@ -592,6 +593,18 @@ Diagnostic logs provide valuable operational information but are overly descript
 **Resolution:**<br/>
 [Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging?tabs=azure-cli)
 
+## Disable Service Bus diagnostic logs
+**Risk:** medium<br/>
+
+**Target:**<br/>
+[Service Bus](https://docs.microsoft.com/en-us/azure/service-bus-messaging/)
+
+**Description**<br/>
+Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
+
+**Resolution:**<br/>
+[Disable diagnostic logging](https://docs.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings?tabs=portal)
+
 ## Enable Log Alert
 **Risk: **High
 
@@ -695,4 +708,15 @@ Subnets should be protected by Network Security Groups
 
 **Resolution:**<br/>
 [Associate Network Security Group to Subnet](https://docs.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic#associate-network-security-group-to-subnet)
+
+## Deny public access to SQL Database
+**Risk: Critical**
+
+**Target:** [Azure SQL](https://docs.microsoft.com/en-us/azure/azure-sql/)
+
+**Description**<br/>
+do not allow public access to SQL Database to prevent data exfiltration
+
+**Resolution**<br/>
+[Deny public access](https://docs.microsoft.com/en-us/azure/azure-sql/database/connectivity-settings?view=azuresql#deny-public-network-access)
 
