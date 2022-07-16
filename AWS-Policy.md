@@ -46,9 +46,10 @@
 1. [**Deny public access to RDS database**](#deny-public-access-to-rds-database)
 1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
-1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
+1. [**Encrypt DocumentDB**](#encrypt-documentdb)
 1. [**Encrypt DynamoDB Accelerator(DAX) Cluster**](#encrypt-dynamodb-acceleratordax-cluster)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
+1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
 
 </details>
 <details>
@@ -295,6 +296,18 @@ An RDS snapshot may contain sensitive or customer information. Best practice is 
 
 **Resolution**<br/>
 [Encrypt the snapshot](https://aws.amazon.com/premiumsupport/knowledge-center/encrypt-rds-snapshots/)
+
+
+## Encrypt DocumentDB
+**Risk:** High
+
+**Target:** [DocumentDB](https://docs.aws.amazon.com/documentdb/?id=docs_gateway) 
+
+**Description**<br/>
+A DocumentDB may contain sensitive or customer information. Best practice is encrypt to prevent data exfiltration.
+
+**Resolution**<br/>
+[Encrypt DocumentDB](https://docs.aws.amazon.com/documentdb/latest/developerguide/encryption-at-rest.html)
 
 
 ## Encrypt DynamoDB Accelerator(DAX) Cluster
