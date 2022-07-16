@@ -39,8 +39,8 @@
 1. [**Deny public access to SQL Database**](#deny-public-access-to-sql-database)
 1. [**Enable In-transit encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
 1. [**Enable In-transit encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
-1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
-1. [**Enable SQL Advanced Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
+1. [**Enable Azure Defender for SQL Database**](#enable-azure-defender-for-sql-database)
+1. [**Enable Azure Defender Alerts for SQL Database**](#enable-azure-defender-alerts-for-sql-database)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
 1. [**Encrypt Unattached Disk Volumes**](#encrypt-unattached-disk-volumes)
 1. [**Provision SQL Server Active Directory Administrator**](#provision-sql-server-active-directory-administrator)
@@ -335,45 +335,29 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 
 <!--- policy --->
 
-## Enable Azure SQL Advanced Threat Detection
+## Enable Azure Defender for SQL Database
 **Risk: Critical**<br/>
 
 **Target:**<br/>
-[Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)<br/>
-[Azure SQL Managed instance](https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)<br/>
-[Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
-[Azure Arc-enabled SQL Server](https://docs.microsoft.com/en-us/sql/sql-server/azure-arc/overview)<br/>
-
-**Requires**<br/>
-[Microsoft Defender for SQL](https://docs.microsoft.com/en-us/azure/security-center/defender-for-sql-introduction)<br/>
+[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
 
 **Description**<br/>
-Advanced Threat Protection is part of the Microsoft Defender for SQL offering, which is a unified package for advanced SQL security capabilities.<br/>
 
 **Resolution**<br/>
-[Configure Advanced Threat Protection](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
+[Enable Defender for SQL Database](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
+(https://docs.microsoft.com/en-us/azure/defender-for-cloud/alerts-reference#alerts-sql-db-and-warehouse)
 
 <!--- policy --->
 
-## Enable Azure SQL Advanced Threat Detection alerts
+## Enable Azure Defender Alerts for SQL Database
 **Risk: Critical**<br/>
 
-**Target:**<br/>
-[Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)<br/>
-[Azure SQL Managed instance](https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)<br/>
-[Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
-[Azure Arc-enabled SQL Server](https://docs.microsoft.com/en-us/sql/sql-server/azure-arc/overview)<br/>
-
-**Requires**<br/>
-[Microsoft Defender for SQL](https://docs.microsoft.com/en-us/azure/security-center/defender-for-sql-introduction)<br/>
+[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
 
 **Description**<br/>
-Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
 
-**Remediation**<br/>
-[Configure email alerts](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
-
-**Open Questions:** – none  
+**Resolution**<br/>
+[Enable Defender Alerts for SQL Database](https://docs.microsoft.com/en-us/azure/defender-for-cloud/alerts-reference#alerts-sql-db-and-warehouse)
 
 <!--- policy --->
 
