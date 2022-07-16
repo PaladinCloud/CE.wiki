@@ -32,13 +32,13 @@
 <details>
   <summary>Databases</summary>
 
+1. [**Configure SQL Audit Action Groups**](#configure-sql-audit-action-groups)
 1. [**Enable In-transit encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
 1. [**Enable In-transit encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
 1. [**Enable SQL Advanced Threat Detection**](#enable-azure-sql-advanced-threat-detection)
 1. [**Enable SQL Advanced Threat Detection alerts**](#enable-azure-sql-advanced-threat-detection-alerts)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
 1. [**Encrypt Unattached Disk Volumes**](#encrypt-unattached-disk-volumes)
-
 1. [**Provision SQL Server Active Directory Administrator**](#provision-sql-server-active-directory-administrator)
 
 </details>
@@ -667,3 +667,13 @@ Encrypt data in-transit.
 **Resolution**<br/>
 [Enable secure transfer](https://docs.microsoft.com/en-us/azure/storage/common/storage-require-secure-transfer)
 
+## Configure SQL Audit Action Groups
+**Risk:** High
+
+**Target:** [Azure SQL](https://docs.microsoft.com/en-us/azure/azure-sql/?view=azuresql)
+
+**Description**<br/>
+Capturing Audit information is critical for operational and incident management support.  Set SUCCESSFUL_DATABASE_AUTHENTICATION_GROUP, FAILED_DATABASE_AUTHENTICATION_GROUP, and BATCH_COMPLETED_GROUP to ensure thorough audit logging.
+
+**Resolution**<br/>
+[Configure Audit Action Group](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-ver16)
