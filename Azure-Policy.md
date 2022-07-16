@@ -131,215 +131,260 @@
 1. [**Assign Virtual Network mandatory tags**](#assign-mandatory-tags)
 </details>
 
+<!--- policy --->
 
 ## Deny public access to FTP ports 20 and 21
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/> 
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+
+**Requires**<br/>
+[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses
 only.  
 
-
-**Remediation:**<br/>
+**Remediation**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
+<!--- policy --->
 
 ## Deny public access to SSH port 22
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires**<br/>
+[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to trusted IP addresses only.  
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
-
+<!--- policy --->
 
 ## Deny public access to RPC port 135
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires**<br/>[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to trusted IP addresses only.  
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
-**Open Questions** – is this any VM or only VM hosting RPC?<br/>
-
+<!--- policy --->
 
 ## Deny public access to SQL Server port 1433
 **Risk: Critical**<br/> 
 
-**Description:**<br/>
+**Target:**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+
+**Requires:**<br/>[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+
+**Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
-
-**Resolution:**<br/>
+**Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
+<!--- policy --->
 
 ## Deny public access to Oracle port 1521
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+
+**Requires**<br/>
+[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  <br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 to trusted IP addresses only.  
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
+<!--- policy --->
 
 ## Deny public access to MySQL Server port 3306
-**Risk:   Critical** <br/>
+**Risk: Critical** <br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target:**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
 
-**Description:**<br/>
+**Requires:**<br/>
+[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+
+**Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 to trusted IP addresses only.   <br/>
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
+<!--- policy --->
 
 ## Deny public access to RDP port 3389
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires:**<br/>
+[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 to trusted IP addresses only.  <br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 to trusted IP addresses only.  
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
+<!--- policy --->
 
 ## Deny public access to PostgreSQL Server port 5432
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires:**<br/>
+[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  <br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
+<!--- policy --->
 
 ## Deny public SQL database access
 **Risk: Critical**<br/>
 
-**Target:** [SQL database](https://azure.microsoft.com/en-us/products/azure-sql/database/)<br/>
-**Requires:** [Firewall](https://docs.microsoft.com/en-us/azure/firewall/overview)<br/>
+**Target**<br/>
+[SQL database](https://azure.microsoft.com/en-us/products/azure-sql/database/)
+
+**Requires:**<br/>
+[Firewall](https://docs.microsoft.com/en-us/azure/firewall/overview)
 
 **Description**<br/>
 Restrict associated Firewalls to IP addresses from specific, authorized networks.  Reduce your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Update Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/firewall-create-server-level-portal-quickstart?view=azuresql)
 
+<!--- policy --->
 
 ## Deny public MySQL database access
 **Risk: Critical**<br/>
 
-**Target:** [MySQL database](https://docs.microsoft.com/en-us/azure/mysql/concepts-security)<br/>
-**Requires:** [Firewall](https://docs.microsoft.com/en-us/azure/firewall/overview)<br/>
+**Target**<br/>
+[MySQL database](https://docs.microsoft.com/en-us/azure/mysql/concepts-security)
+
+**Requires:**<br/>[Firewall](https://docs.microsoft.com/en-us/azure/firewall/overview)
 
 **Description**<br/>
 Restrict associated Firewalls to IP addresses from specific, authorized networks.  Reduce your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Update Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/firewall-create-server-level-portal-quickstart?view=azuresql)
 
+<!--- policy --->
 
 ## Deny public Oracle database access
 **Risk: Critical**<br/>
 
-**Target:** [Oracle database](https://docs.microsoft.com/en-us/azure/virtual-machines/workloads/oracle/oracle-overview)<br/>
-**Requires:**<br/>
+**Target**<br/>
+[Oracle database](https://docs.microsoft.com/en-us/azure/virtual-machines/workloads/oracle/oracle-overview)
+
+**Requires**<br/>
 [Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
 [Virtual machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 
 **Description**<br/>
-????<br/>
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Update network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
+<!--- policy --->
 
 ## Enable Azure SQL Advanced Threat Detection
 **Risk: Critical**<br/>
 
-**Target:** 
+**Target:**<br/>
 [Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)<br/>
 [Azure SQL Managed instance](https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)<br/>
 [Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
 [Azure Arc-enabled SQL Server](https://docs.microsoft.com/en-us/sql/sql-server/azure-arc/overview)<br/>
 
-**Requires:** [Microsoft Defender for SQL](https://docs.microsoft.com/en-us/azure/security-center/defender-for-sql-introduction)<br/>
+**Requires**<br/>
+[Microsoft Defender for SQL](https://docs.microsoft.com/en-us/azure/security-center/defender-for-sql-introduction)<br/>
 
 **Description**<br/>
 Advanced Threat Protection is part of the Microsoft Defender for SQL offering, which is a unified package for advanced SQL security capabilities.<br/>
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Configure Advanced Threat Protection](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
 
+<!--- policy --->
 
 ## Enable Azure SQL Advanced Threat Detection alerts
 **Risk: Critical**<br/>
 
-**Target:** 
+**Target:**<br/>
 [Azure SQL Database](https://docs.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)<br/>
 [Azure SQL Managed instance](https://docs.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql)<br/>
 [Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
 [Azure Arc-enabled SQL Server](https://docs.microsoft.com/en-us/sql/sql-server/azure-arc/overview)<br/>
 
-**Requires:** [Microsoft Defender for SQL](https://docs.microsoft.com/en-us/azure/security-center/defender-for-sql-introduction)<br/>
+**Requires**<br/>
+[Microsoft Defender for SQL](https://docs.microsoft.com/en-us/azure/security-center/defender-for-sql-introduction)<br/>
 
 **Description**<br/>
 Enable Advanced Threat Protection service to email appropriate threat response team member(s) when abnormal activities are detected on Azure SQL database servers. <br/>
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Configure email alerts](https://docs.microsoft.com/en-us/azure/azure-sql/database/threat-detection-configure?view=azuresql)
 
 **Open Questions:** – none  
 
+<!--- policy --->
 
 ## Disable Password Authentication
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/>[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
 SSH keys are the best way to secure your Linux virtual machines<br/>
 
-**Remediation:**<br/>
-[Create and use SSH keys for Linux VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/mac-create-ssh-keys)
-[Create and use SSH keys for Windows VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/ssh-from-windows)
-Remember store your keys in a vault 
+**Remediation**<br/>
+[Create and use SSH keys for Linux VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/mac-create-ssh-keys)<br/>
+[Create and use SSH keys for Windows VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/ssh-from-windows)<br/>
+Remember to store your keys in a vault 
 
+<!--- policy --->
 
 ## Enable JIT Network access Control
 **Risk: High**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires**<br/>
+[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
 Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traffic to your Azure VMs, reducing exposure to attacks while providing easy access to connect to VMs when needed.
@@ -347,24 +392,32 @@ Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traf
 **Resolution**<br/>
 [Enable JIT](https://docs.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-usage?tabs=jit-config-asc%2Cjit-request-asc)
 
+<!--- policy --->
 
 ## Enable Network Security Groups on Virtual Machines
 **Risk: High**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires:**<br/>
+[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
 Always use NSG to secure your Virtual Machines
 
 **Resolution**<br/>
 
+<!--- policy --->
 
 ## Enable Adaptive Application Controls
 **Risk: High**
 
-**Target:** [Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
+**Target**<br/>
+[Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires**<br/>
+[Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
 
 **Description**<br/>
 Application control helps you deal with malicious and/or unauthorized software, by allowing only specific applications to run on your VMs and Computers.
@@ -372,13 +425,16 @@ Application control helps you deal with malicious and/or unauthorized software, 
 **Resolution**<br/>
 [Enable Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
 
+<!--- policy --->
 
 ## Resolve App Service Health check issues  
 **Risk: High**
 
-**Target:** [App Service](https://docs.microsoft.com/en-us/azure/app-service/)<br/>
-**Requires:** 
-[Health check](https://docs.microsoft.com/en-us/azure/app-service/monitor-instances-health-check?tabs=dotnet#enable-health-check)
+**Target:**<br/>
+[App Service](https://docs.microsoft.com/en-us/azure/app-service/)
+
+**Requires:**<br/>
+[Health check](https://docs.microsoft.com/en-us/azure/app-service/monitor-instances-health-check?tabs=dotnet#enable-health-check)<br/>
 [Monitoring Best Practices](https://docs.microsoft.com/en-us/azure/architecture/framework/resiliency/monitor-best-practices)
 
 **Description**<br/>
@@ -386,12 +442,16 @@ Identifies security issues
 
 **Resolution**<br/>
 
+<!--- policy --->
 
 ## Encrypt Boot Disk
 **Risk: High**
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Target:**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires:**<br/>
+[Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
 
 **Description**<br/>
 Use disk encryption for Virtual Machine boot volume
@@ -399,12 +459,13 @@ Use disk encryption for Virtual Machine boot volume
 **Resolution**<br/>
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
 
+<!--- policy --->
 
 ## Deny NSG public access to RDP port 3389
 **Risk:** **Critical**
 
-**Target:** [Network Security Group]
-(https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+**Target:**<br/>
+[Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
 Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as RDP to port 3389.
@@ -412,10 +473,13 @@ Block public access to ports to prevent network attacks and abuse associated wit
 **Resolution**<br/>
 [Block inbound port 3389](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
+<!--- policy --->
+
 ## Deny public UDP access
 **Risk: Critical**<br/>
 
-**Target:** [Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Target:**<br/>
+[Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 
 **Description**<br/>
 Do not allow inbound UDP access from the public internet
@@ -423,49 +487,61 @@ Do not allow inbound UDP access from the public internet
 **Resolution**<br/>
 [Update Security Rules](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview#security-rules)
 
+<!--- policy --->
 
 ## Disable IP Forwarding
 **Risk: High**<br/>
 
-**Target:** [Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target**<br/>
+[Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
 
-**Description**
+**Description**<br/>
 Avoid IP forwarding on a Virtual Machine to avoid having the machine act as a router and send traffic addressed to other destinations. 
 
 **Resolution**<br/>
 [Disable IP forwarding](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface#enable-or-disable-ip-forwarding)
 
+<!--- policy --->
 
 ## Disable App Service Remote Debugging
 **Risk:** Medium<br/>
 
-**Target:** [App Service](https://docs.microsoft.com/en-us/azure/app-service/)<br/>
-**Requires:** [Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/debugger/remote-debugging?view=vs-2019)
+**Target**<br/>
+[App Service](https://docs.microsoft.com/en-us/azure/app-service/)
 
-**Description**
+**Requires:**<br/>
+[Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/debugger/remote-debugging?view=vs-2019)
+
+**Description**<br/>
 Prevent unauthorized access by disabling Remote Debugging when not needed.  Azure will automatically disable after 48 hours.
 
 **Resolution**<br/>
 [disable Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/azure/vs-azure-tools-debug-cloud-services-virtual-machines?view=vs-2022)
 
+<!--- policy --->
 
 ## Use CMK to Encrypt Database
 **Risk: High**<br/>
 
-**Target:** [Azure Databases](https://docs.microsoft.com/en-us/azure/?product=databases)<br/>
-**Requires:** [Customer Managed Keys](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
+**Target**<br/>
+[Azure Databases](https://docs.microsoft.com/en-us/azure/?product=databases)
 
-**Description**
+**Requires:**<br/>
+[Customer Managed Keys](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
+
+**Description**<br/>
 Azure Storage encrypts all data in a storage account at rest. By default, data is encrypted with Microsoft-managed keys. For additional control over encryption keys, you can manage your own keys. 
 
 **Resolution**<br/>
 [Configure Customer Managed Keys](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
 
+<!--- policy --->
 
 ## Assign Mandatory Tags
 **Risk: High**<br/>
 
-**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+**Requires**<br/>
+[AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
 
 **Description**
 All cloud assets should be tagged with following mandatory tags: 
@@ -485,130 +561,158 @@ Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonP
 **Resolution**<br/>
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
 
+<!--- policy --->
+
 ## Deny access to Virtual Machine Management Ports
 **Risk: Critical**<br/>
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Virtual Machine inventory](https://docs.microsoft.com/en-us/azure/automation/change-tracking/manage-inventory-vms)<br/>
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires:**<br/>
+[Virtual Machine inventory](https://docs.microsoft.com/en-us/azure/automation/change-tracking/manage-inventory-vms)
 
 **Description**<br/>
 Management ports usually consist of the ports that you have used to connect to your Azure virtual machines i.e. Remote Desktop Protocol (RDP) and the Secure Shell (SSH) protocol. These protocols enable admins to manage VMs from remote locations and are common management ports
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
+
+<!--- policy --->
 
 ## Harden Network Security Group rules of publicly accessible Virtual Machines
 **Risk: Critical**<br/>
 
-**Target:** [Network Security](https://docs.microsoft.com/en-us/azure/security/fundamentals/network-overview)<br/>
-**Requires:** [Virtual Machine inventory](https://docs.microsoft.com/en-us/azure/automation/change-tracking/manage-inventory-vms)<br/>
+**Target**<br/>
+[Network Security](https://docs.microsoft.com/en-us/azure/security/fundamentals/network-overview)
+
+**Requires** [Virtual Machine inventory](https://docs.microsoft.com/en-us/azure/automation/change-tracking/manage-inventory-vms)<br/>
 
 **Description**<br/>
 Adaptive network hardening is an agentless feature of Microsoft Defender for Cloud - this does not require any installation on your machines to benefit from this network hardening tool
 
-**Remediation:**<br/>
+**Remediation**<br/>
 [Setup Network Hardening](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-network-hardening)
+
+<!--- policy --->
 
 ## Enable SQL Server Auditing
 **Risk:** High<br/>
 
-**Target:**<br/>
+**Target**<br/>
 [Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
 
 **Description**<br/>
 Enable SQL Server auditing to retain, report, and analyze database activity.<br/>
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Enable Auditing](https://docs.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql#setup-auditing)
+
+<!--- policy --->
 
 ## Deny public access to Blob Container
 **Risk: Critical**<br/>
 
-**Target:**<br/>
+**Target**<br/>
 [Blob Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)<br/>
 
 **Description**<br/>
 Protect your data by making Blob Container private
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Make your Container private](https://docs.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent)
+
+<!--- policy --->
 
 ## Unused Subnet
 **Risk:** medium<br/>
 
-**Target:**<br/>
+**Target**<br/>
 [Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/network-overview)<br/>
 
 **Description**<br/>
 Unused subnets should be deleted to prevent reuse, misuse and potential security risks.
 
-**Resolution:**<br/>
+**Resolution**<br/>
 Use the resourceID to find the subnet in the Azure console and delete it
+
+<!--- policy --->
 
 ## Deny administrator full access to Key Vault
 **Risk:** high
 
-**Target:**<br/>
+**Target**<br/>
 [Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/overview)<br/>
 
 **Description**<br/>
 The identified policy principle has very permissive access to Key Permissions, Secret Permissions and Certificate Permissions.  Follow the principle of least privilege and restrict access to only the resources and activities needed.
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Restrict Vault Privilege](https://docs.microsoft.com/en-us/azure/key-vault/general/rbac-guide?tabs=azure-cli)
+
+<!--- policy --->
 
 ## Disable Batch diagnostic logs
 **Risk:** medium<br/>
 
-**Target:**<br/>
+**Target**<br/>
 [Batch](https://docs.microsoft.com/en-us/azure/batch/batch-technical-overview)<br/>
 
 **Description**<br/>
 Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/batch/batch-diagnostics)
+
+<!--- policy --->
 
 ## Disable Key Vault diagnostic logs
 **Risk:** medium<br/>
 
-**Target:**<br/>
+**Target**<br/>
 [Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/overview)<br/>
 
 **Description**<br/>
 Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging)
+
+<!--- policy --->
 
 ## Disable Logic App diagnostic logs
 **Risk:** medium<br/>
 
-**Target:**<br/>
+**Target**<br/>
 [Logic App](https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)<br/>
 
 **Description**<br/>
 Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging?tabs=azure-cli)
+
+<!--- policy --->
 
 ## Disable Service Bus diagnostic logs
 **Risk:** medium<br/>
 
-**Target:**<br/>
+**Target**<br/>
 [Service Bus](https://docs.microsoft.com/en-us/azure/service-bus-messaging/)
 
 **Description**<br/>
 Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Disable diagnostic logging](https://docs.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings?tabs=portal)
+
+<!--- policy --->
 
 ## Enable Log Alert
 **Risk: **High
 
-**Target:** [Azure Monitor](https://docs.microsoft.com/en-us/azure/azure-monitor/overview)
+**Target**<br/>
+[Azure Monitor](https://docs.microsoft.com/en-us/azure/azure-monitor/overview)
 
 **Description**<br/>
 Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
@@ -616,11 +720,15 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 **Resolution**<br/>
 [Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
 
+<!--- policy --->
+
 ## Use CMK to encrypt Azure Storage
 **Risk: **High
 
-**Target:**<br/>
+**Target**<br/>
 [Azure Storage](https://docs.microsoft.com/en-us/azure/storage/common/storage-introduction)<br/>
+
+**Requires**<br/>
 [Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/basic-concepts)
 
 **Description**<br/>
@@ -629,11 +737,16 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 **Resolution**<br/>
 [Use Customer Managed Key](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
 
+<!--- policy --->
+
 ## Encrypt App-Tier Disk Volumes
 **Risk: **High
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Target**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+
+**Requires**<br/>
+[Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
 
 **Description**<br/>
 Use disk encryption to protect App-Tier data
@@ -641,10 +754,13 @@ Use disk encryption to protect App-Tier data
 **Resolution**<br/>
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
 
+<!--- policy --->
+
 ## Encrypt Unattached Disk Volumes
 **Risk: **High
 
-**Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
 
 **Description**<br/>
@@ -652,6 +768,8 @@ Always encrypt your disk storage.
 
 **Resolution**<br/>
 [Enable Encryption](https://docs.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql&tabs=azure-portal)
+
+<!--- policy --->
 
 ## Enable In-transit encryption for PostgreSQL Server
 **Risk: **High
@@ -664,6 +782,8 @@ Encrypt data in-transit with SSL/TLS.
 **Resolution**<br/>
 [Enable in-transit encryption](https://docs.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security#information-protection-and-encryption)
 
+<!--- policy --->
+
 ## Enable In-transit encryption for Redis Cache Server
 **Risk: **High
 
@@ -674,6 +794,8 @@ Encrypt data in-transit with SSL/TLS.
 
 **Resolution**<br/>
 [Enable in-transit encryption](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
+
+<!--- policy --->
 
 ## Enable Storage Account Secure Transfer
 **Risk:** High
@@ -686,6 +808,8 @@ Encrypt data in-transit.
 **Resolution**<br/>
 [Enable secure transfer](https://docs.microsoft.com/en-us/azure/storage/common/storage-require-secure-transfer)
 
+<!--- policy --->
+
 ## Configure SQL Audit Action Groups
 **Risk:** High
 
@@ -697,22 +821,26 @@ Capturing Audit information is critical for operational and incident management 
 **Resolution**<br/>
 [Configure Audit Action Group](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-ver16)
 
+<!--- policy --->
+
 ## Assign Network Security Group to Subnet
 **Risk:** high<br/>
 
-**Target:**<br/>
+**Target**<br/>
 [Subnet](https://docs.microsoft.com/en-us/rest/api/virtualnetwork/subnets)
 
 **Description**<br/>
 Subnets should be protected by Network Security Groups
 
-**Resolution:**<br/>
+**Resolution**<br/>
 [Associate Network Security Group to Subnet](https://docs.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic#associate-network-security-group-to-subnet)
+
+<!--- policy --->
 
 ## Deny public access to SQL Database
 **Risk: Critical**
 
-**Target:** [Azure SQL](https://docs.microsoft.com/en-us/azure/azure-sql/)
+**Target**<br/>[Azure SQL](https://docs.microsoft.com/en-us/azure/azure-sql/)
 
 **Description**<br/>
 do not allow public access to SQL Database to prevent data exfiltration
