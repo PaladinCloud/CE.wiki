@@ -47,13 +47,14 @@
   <summary>DevOps</summary>
 
 1. [**Enable Create Policy Assignment Log Alert**](#enable-log-alert)
-1. [**Enable Create, Update, Delete SQL Server Firewall Rule Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update MySQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update PostgreSQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update Network Security Group Log Alert**](#enable-log-alert)
+1. [**Enable Create or Delete SQL Database Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update Security Solution Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update Storage Account Log Alert**](#enable-log-alert)
 1. [**Enable Create or Update Virtual Machine Log Alert**](#enable-log-alert)
+1. [**Enable Create, Update, Delete SQL Server Firewall Rule Log Alert**](#enable-log-alert)
 1. [**Enable Deallocate Virtual Machine Log Alert**](#enable-log-alert)
 1. [**Enable Delete Load Balancer Log Alert**](#enable-log-alert)
 1. [**Enable Delete MySQL Database Log Alert**](#enable-log-alert)
