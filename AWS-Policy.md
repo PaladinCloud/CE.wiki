@@ -29,6 +29,12 @@
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
 1. [**Unused EC2**](#unused-asset)
 </details>
+</details>
+<details>
+  <summary>Containers</summary>
+
+1. [**Enable Envelope Encryption for EKS Secrets**](#enable-envelope-encryption-for-eks-secrets)
+</details>
 <details>
   <summary>Cryptography and PKI</summary>
 
@@ -832,3 +838,15 @@ Unused resource incur costs without providing value, they may also create a secu
 
 **Resolution:**
 Delete your unused resources
+
+## Enable Envelope Encryption for EKS Secrets
+**Risk:** high
+
+**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+
+**Description**<br/>
+Encrypting secrets is a best practice
+
+**Resolution:**
+[Encrypt Secrets](https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html)
+
