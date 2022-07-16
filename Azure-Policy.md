@@ -25,6 +25,8 @@
 1. [**Disable IP Forwarding**](#disable-ip-forwarding)
 1. [**Disable Password Authentication**](#disable-password-authentication)
 1. [**Enable Adaptive Application Controls**](#enable-adaptive-application-controls)
+1. [**Enable Azure Defender for App Service**](#enable-azure-defender-for-app-service)
+1. [**Enable Azure Defender for Virtual Machine**](#enable-azure-defender-for-virtual-machines)
 1. [**Enable JIT Network Access Control**](#enable-jit-network-access-control)
 1. [**Enable Network Security Groups on Virtual Machines**](#enable-network-security-groups-on-virtual-machines)
 1. [**Harden Network Security Group rules of publicly accessible Virtual Machines**](#harden-network-security-group-rules-of-publicly-accessible-virtual-machines)
@@ -39,8 +41,8 @@
 1. [**Deny public access to SQL Database**](#deny-public-access-to-sql-database)
 1. [**Enable In-transit encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
 1. [**Enable In-transit encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
-1. [**Enable Azure Defender for SQL Database**](#enable-azure-defender-for-sql-database)
-1. [**Enable Azure Defender Alerts for SQL Database**](#enable-azure-defender-alerts-for-sql-database)
+1. [**Enable Azure Defender for SQL**](#enable-azure-defender-for-sql)
+1. [**Enable Azure Defender Alerts for SQL**](#enable-azure-defender-alerts-for-sql)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
 1. [**Encrypt Unattached Disk Volumes**](#encrypt-unattached-disk-volumes)
 1. [**Provision SQL Server Active Directory Administrator**](#provision-sql-server-active-directory-administrator)
@@ -103,6 +105,7 @@
 <details>
   <summary>Storage</summary>
 
+1. [**Enable Azure Defender for Storage Account**](#enable-azure-defender-for-storage-account)
 1. [**Enable Storage Account Secure Transfer**](#enable-storage-account-secure-transfer)
 1. [**Encrypt App-Tier Disk Volumes**](#encrypt-apptier-disk-volume)
 1. [**Encrypt Boot Disk**](#encrypt-boot-disk)
@@ -335,7 +338,33 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 
 <!--- policy --->
 
-## Enable Azure Defender for SQL Database
+## Enable Azure Defender for App Service
+**Risk: Critical**<br/>
+
+**Target:**<br/>
+[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-app-service-introduction)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Enable Defender for App Service](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
+
+<!--- policy --->
+
+## Enable Azure Defender for Storage Account
+**Risk: Critical**<br/>
+
+**Target:**<br/>
+[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Enable Defender for Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/azure-defender-storage-configure?toc=%2Fazure%2Fdefender-for-cloud%2Ftoc.json&tabs=azure-security-center#set-up-microsoft-defender-for-cloud)
+
+<!--- policy --->
+
+## Enable Azure Defender for SQL
 **Risk: Critical**<br/>
 
 **Target:**<br/>
@@ -344,20 +373,32 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 **Description**<br/>
 
 **Resolution**<br/>
-[Enable Defender for SQL Database](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
-(https://docs.microsoft.com/en-us/azure/defender-for-cloud/alerts-reference#alerts-sql-db-and-warehouse)
+[Enable Defender for App Service](https://docs.microsoft.com/en-us/azure/defender-for-cloud/enable-enhanced-security)
 
 <!--- policy --->
 
-## Enable Azure Defender Alerts for SQL Database
+## Enable Azure Defender Alerts for SQL
 **Risk: Critical**<br/>
 
-[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
+[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-introduction)
 
 **Description**<br/>
 
 **Resolution**<br/>
 [Enable Defender Alerts for SQL Database](https://docs.microsoft.com/en-us/azure/defender-for-cloud/alerts-reference#alerts-sql-db-and-warehouse)
+
+<!--- policy --->
+
+## Enable Azure Defender for Virtual Machines
+**Risk:** high<br/>
+
+**Target:**<br/>
+[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-servers-introduction)
+
+**Description**<br/>
+
+**Resolution**<br/>
+[Enable Defender for Servers](https://docs.microsoft.com/en-us/azure/defender-for-cloud/enable-enhanced-security#enable-enhanced-security-features-from-the-azure-portal)
 
 <!--- policy --->
 
