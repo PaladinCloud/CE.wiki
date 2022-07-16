@@ -100,7 +100,7 @@
 
 1. [**Enable Storage Account Secure Transfer**](#enable-storage-account-secure-transfer)
 1. [**Encrypt App-Tier Disk Volumes**](#encrypt-apptier-disk-volume)
-1. [**Encrypt 'boot' Disk**](#encrypt-boot-disk)
+1. [**Encrypt Boot Disk**](#encrypt-boot-disk)
 1. [**Encrypt Unattached Disk**](#encrypt-unattached-disk)
 1. [**Deny public access to Blob Container**](#deny-public-access-to-blob-container)
 1. [**Use CMK to encrypt Azure Storage**](#use-cmk-to-encrypt-azure-storage)
@@ -383,14 +383,14 @@ Identifies security issues
 **Resolution**<br/>
 
 
-## Encrypt 'boot' Disk
+## Encrypt Boot Disk
 **Risk: High**
 
 **Target:** [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
 **Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
 
 **Description**<br/>
-Use disk encryption for Virtual Machine 'boot' volume
+Use disk encryption for Virtual Machine boot volume
 
 **Resolution**<br/>
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
