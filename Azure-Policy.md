@@ -17,6 +17,7 @@
 1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
 1. [**Deny public access to RPC port 135**](#deny-public-access-to-rpc-port-135)
 1. [**Deny public access to SQL Server port 1433**](#deny-public-access-to-sql-server-port-1433)
+1. [**Deny public access to SQL Server port 1434**](#deny-public-access-to-sql-server-port-1434)
 1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
 1. [**Deny public UDP access**](#deny-public-udp-access)
 1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
@@ -194,6 +195,22 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to
 
 **Description**<br/>
 Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
+
+**Resolution**<br/>
+[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
+
+<!--- policy --->
+
+## Deny public access to SQL Server port 1434
+**Risk: Critical**<br/> 
+
+**Target:**<br/>
+[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+
+**Requires:**<br/>[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+
+**Description**<br/>
+Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1434 to trusted IP addresses only.  
 
 **Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
