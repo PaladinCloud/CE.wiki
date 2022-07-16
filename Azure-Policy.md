@@ -70,6 +70,7 @@
 1. [**Enable Delete Virtual Machine Log Alert**](#enable-log-alert)
 1. [**Enable Power Off Virtual Machine Log Alert**](#enable-log-alert)
 1. [**Enable Network Security Group Rule Log Alert**](#enable-log-alert)
+1. [**Enable Rename Azure SQL Database Log Alert Log Alert**](#enable-log-alert)
 1. [**Enable Update Key Vault Log Alert**](#enable-log-alert)
 1. [**Enable Update Security Policy Log Alert**](#enable-log-alert)
 </details>
