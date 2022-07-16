@@ -1,8 +1,10 @@
+<!--- comment out
 <details>
   <summary>Not implemented?</summary>
 
 1. [**Use CMK to Encrypt Database**](#use-cmk-to-encrypt-database)
 </details>
+--->
 
 <details>
   <summary>Compute</summary>
@@ -85,6 +87,7 @@
 <details>
   <summary>Network</summary>
 
+1. [**Assign Network Security Group to Subnet**](#assign-network-security-group-to-subnet)
 1. [**Unused Subnet**](#unused-subnet)
 </details>
 
@@ -680,3 +683,16 @@ Capturing Audit information is critical for operational and incident management 
 
 **Resolution**<br/>
 [Configure Audit Action Group](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-ver16)
+
+## Assign Network Security Group to Subnet
+**Risk:** high<br/>
+
+**Target:**<br/>
+[Subnet](https://docs.microsoft.com/en-us/rest/api/virtualnetwork/subnets)
+
+**Description**<br/>
+Subnets should be protected by Network Security Groups
+
+**Resolution:**<br/>
+[Associate Network Security Group to Subnet](https://docs.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic#associate-network-security-group-to-subnet)
+
