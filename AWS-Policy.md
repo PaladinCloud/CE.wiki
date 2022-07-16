@@ -1,3 +1,5 @@
+<!-- a normal html comment -->
+
 <details>
   <summary>Analytics</summary>
 
@@ -112,6 +114,7 @@ dedicated-accountis-default-event-bus)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Encrypt EFS**](#encrypt-efs)
+1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
 1. [**Unused EBS Volume**](#unused-ebs-volume)</details>
 
 <details>
@@ -160,7 +163,7 @@ The 'root' user account is the most privileged user in an AWS account. Multi-fac
 **Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)<br/>
 
 **Description**<br/>
-Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic Block Store (EBS) service. While disabled by default, forcing encryption at EBS volume creation is supported.  Enable Encryption and use a Customer Managed KMS key.
+Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic Block Store (EBS) service. While disabled by default, forcing encryption at EBS volume creation is supported.  
 
 **Resolution**<br/>
 [Enable EBS Encryption](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
@@ -657,13 +660,26 @@ Secure your clusters by enabling secure node to node communications
 
 
 ## Use Customer Managed Key to encrypt OpenSearch data at rest
-**Risk:** **Critical**
+**Risk:** **high**
 
 **Target:** [Open Search]
 (https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
 
 **Description**<br/>
 Always use Customer Managed Keys to secure OpenSearch
+
+**Resolution**<br/>
+[Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
+
+
+## Use Customer Managed Key to encrypt EFS
+**Risk:** **high**
+
+**Target:** [Elastic File System]
+(https://docs.aws.amazon.com/efs/index.html)
+
+**Description**<br/>
+Always use Customer Managed Keys to secure EFS
 
 **Resolution**<br/>
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
@@ -799,7 +815,7 @@ Enable CloudFront access logs and attach an S3 bucket
 **Target:** All Services
 
 **Description**<br/>
-Unused resource incur costs without providing value 
+Unused resource incur costs without providing value, they may also create a security risk
 
 **Resolution:**
 Delete your unused resources
