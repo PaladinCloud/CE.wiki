@@ -18,6 +18,7 @@ Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticS
   * Elasticsearch version 5.5
 * Batch
   * Compute environments, Job Definitions and Job Queues
+  * AWS Batch dynamically provisions the optimal quantity and type of compute resources (e.g., CPU or memory optimized instances) based on the volume and specific resource requirements of the batch jobs submitted. The number of assets monitored will influence the quantity and type of EC2 instances created.
 * Elastic Container Registry
   * Repositories - for batch job, API and UI
 * Elastic Container Service - [AWS Fargate](https://aws.amazon.com/fargate/)
