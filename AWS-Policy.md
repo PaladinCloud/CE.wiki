@@ -27,6 +27,7 @@
 1. [**Deny EC2 public access on SQL port 1434**](#deny-ec2-public-access-on-sql-port-1434)
 1. [**Deny EC2 public access on SSH port 22**](#deny-ec2-public-access-on-ssh-port-22)
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
+1. [**Underutilized EC2**](#underutilized-ec2)
 1. [**Unused EC2**](#unused-asset)
 </details>
 </details>
@@ -73,9 +74,8 @@
 <details>
   <summary>Management and Governance</summary>
 
-1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
-dedicated-accountis-default-event-bus)
+1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
 </details>
 <details>
   <summary>Migration & Transfer</summary>
@@ -101,7 +101,6 @@ dedicated-accountis-default-event-bus)
 1. [**Enable Secure Listener**](#enable-secure-listener)
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
-1. [**Unused Security Group**](#unused-security-group)
 1. [**Unused ELB**](#unused-elb)
 1. [**Unused ElasticIP**](#unused-elasticip)
 </details>
@@ -121,9 +120,10 @@ dedicated-accountis-default-event-bus)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Encrypt EFS**](#encrypt-efs)
+1. [**Underutilized EBS**](#underutilized-ebs)
+1. [**Unused EBS Volume**](#unused-ebs-volume)
 1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
-1. [**Unused EBS Volume**](#unused-ebs-volume)</details>
-
+</details>
 <details>
   <summary>Tagging</summary>
 
@@ -827,6 +827,30 @@ Enable CloudFront access logs and attach an S3 bucket
 **Resolution:**
 [Enable access logs](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/AccessLogs.html)
 
+
+## Underutilized EBS
+**Risk:** medium
+
+**Target:**<br/>
+[EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)
+
+**Description**<br/>
+EBS volume with < 1 IOPS per day for the past 7 days 
+
+**Resolution:**
+Consider creating a snapshot and deleting the volume to reduce costs.
+
+## Underutilized EC2
+**Risk:** medium
+
+**Target:**<br/>
+[EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+
+**Description**<br/>
+EC2 instances running at < 10% CPU and network I/O of 5MB or less for the past 4 or more days will be identiifed.  
+
+**Resolution:**
+Consider a smaller machine or moving the workload to a shared server.
 
 ## Unused Asset
 **Risk:** high
