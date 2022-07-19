@@ -57,6 +57,7 @@
 1. [**Encrypt DynamoDB Accelerator(DAX) Cluster**](#encrypt-dynamodb-acceleratordax-cluster)
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
+1. [**Idle RDS DB Instance**](#idle-rds-db-instance)
 
 </details>
 <details>
@@ -874,3 +875,14 @@ Encrypting secrets is a best practice
 **Resolution:**
 [Encrypt Secrets](https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html)
 
+## Idle RDS DB Instance
+**Risk:** medium
+
+**Target:**<br/>
+[RDS](https://docs.aws.amazon.com/rds/index.html)
+
+**Description**<br/>
+If a DB instance has not had a connection for a prolonged period of time, you can delete the instance to reduce costs. If persistent storage is needed for data on the instance, you can use lower-cost options such as taking and retaining a DB snapshot. Manually created DB snapshots are retained until you delete them.
+
+**Resolution:**
+Consider taking a snapshot and deleting
