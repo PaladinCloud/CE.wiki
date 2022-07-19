@@ -58,7 +58,7 @@
 1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
 1. [**Idle RDS DB Instance**](#idle-rds-db-instance)
-
+1. [**Underutilized Redshift Cluster**](#underutilized-redshift-cluster)
 </details>
 <details>
   <summary>Front-End Web & Mobile</summary>
@@ -886,3 +886,15 @@ If a DB instance has not had a connection for a prolonged period of time, you ca
 
 **Resolution:**
 Consider taking a snapshot and deleting
+
+## Underutilized Redshift Cluster
+**Risk:** medium
+
+**Target:**<br/>
+[Redshift](https://docs.aws.amazon.com/redshift/index.html)
+
+**Description**<br/>
+A running cluster has less than 5% cluster-wide average CPU utilization for 99% of the last 7 days.
+
+**Resolution:**
+Consider taking a snapshot and shutting down, or downsize the cluster.
