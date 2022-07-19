@@ -119,7 +119,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 ## Install and Deploy Paladin
 1. Clone the repo
 ```
-     git clone https://github.com/PaladinCloud/CE/releases/tag/1.0.1
+     git clone git@github.com:PaladinCloud/CE.git
 ```
 2. Go to installer directory
 
