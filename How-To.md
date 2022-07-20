@@ -1,6 +1,6 @@
 [**Add an AWS Account**](How-to-Add-an-AWS-Account)<br/>
 [**Add an Azure Account**](How-to-Add-an-Azure-Account)<br/>
-[**Add a GCP Account**](How-to-Add-an-GCP-Account)<br/>
+[**Add a GCP Account**](How-to-Add-a-GCP-Account)<br/>
 
 [**Create an Asset Group**](how-to-create-an-asset-group)<br/>
 [**Update an Asset Group**](how-to-update-an-asset-group)<br/>
