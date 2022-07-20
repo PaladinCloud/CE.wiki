@@ -27,10 +27,14 @@
         }]
     }
     ```
-1. **Cloudwatch Rule Changes**
+2. **Cloudwatch Rule Changes**
 
   * Update "**accountinfo**" value (in Constant (JSON text) of cloudwatch rule) with new client account ids in cloudwatch rule named "**AWS-Data-Collector**".
 
     Sample configuration is:
 
+```
         {"encrypt":false,"value":"Base_Account_ID,Client_Account_ID_1,Client_Account_ID_2","key":"accountinfo"}
+```
+
+3. Please note the default job interval for running the collector is **6** hours unless it is changed during the installation. You can see the job schedule in the cloudwatch rule "**AWS-Data-Collector**".
