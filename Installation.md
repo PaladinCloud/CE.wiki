@@ -117,25 +117,23 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 ```
 9. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
 ## Install and Deploy Paladin
-1. Clone the repo
-```
-     git clone https://github.com/PaladinCloud/CE.git
-```
-2. Go to installer directory
+1. Navigate to releases and download the latest stable source code as a zip file from [here](https://github.com/PaladinCloud/CE/releases/latest) 
+2. Unzip the archive in a directory.
+3. Go to installer directory, once the zip file is extracted
 
-3. Create settings/local.py file by copying from settings/default.local.py
+4. Create settings/local.py file by copying from settings/default.local.py
 
-4. Update settings/local.py file with the required values - Mandatory Changes
+5. Update settings/local.py file with the required values - Mandatory Changes
 ```
    VPC ID
    VPC CIDR
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
 ```
-5. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+6. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
 ```
     sudo python3 manager.py install
 ```
-6. Installation logs will be available in logs directory
+7. Installation logs will be available in logs directory
 ```
     tail -f logs/debug.log -> To see the debug log
     tail -f logs/error.log -> To see the error log
