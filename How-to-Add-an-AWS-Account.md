@@ -13,7 +13,7 @@
          "Action":"sts:AssumeRole"
          }]
     }
-  * Base Account Change: Fetch client account **paladincloud_ro**role arn and update **paladincloud_ro** policy which is associated with pacman_role in Base account.
+  * Base Account Change: Fetch client account **paladincloud_ro** role arn and update **paladincloud_ro** policy which is associated with paladincloud_ro in the Base account.
 
     Sample **paladincloud_ro** policy:
     ```
