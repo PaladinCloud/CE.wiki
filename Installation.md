@@ -147,7 +147,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
 Readonly User : user@paladincloud.io / PaladinUser!!
 
-9. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#troubleshooting).
+9. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
 ## Redeploy
 Use this process if you want to update without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
