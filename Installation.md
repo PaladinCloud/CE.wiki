@@ -184,12 +184,14 @@ If you don't have any domain for Paladin and want to use AWS internal URL with h
 5. Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed Paladin
 6. Refer Example 2
 
-### Learn more about...<br/>
+### Monitoring other Cloud Providers<br/>
+Paladin Cloud can monitor multiple AWS accounts. It can also monitor your Azure or GCP clouds. For enabling these please review the below guides.
+
 [How to Connect to an AWS Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-AWS-Account)<br/>
 [How to Connect to an Azure Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-Azure-Account)<br/>
 [How to Connect to a  GCP Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)<br/>
 
-## How to scale up Paladin infrastructure ?
+## How to scale up Paladin infrastructure?
 Paladin is capable of monitoring thousands of AWS, Azure and GCP accounts. As you add more accounts the infrastructure may need scaled to support the increased data volume. If you are experiencing performance issues consider below:
 
 ### Upgrade RDS instance
