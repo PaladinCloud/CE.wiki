@@ -25,3 +25,4 @@
         'client_x509_cert_url': 'https://www.googleapis.com/robot/v1/metadata/x509/client-email'
         }
         ```
+    * After making the above changes, you can run the install command if you are installing it for the first time or redeploy command if you already installed Paladin Cloud.
