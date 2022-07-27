@@ -169,7 +169,7 @@ This process will terminate all the AWS resources created during installation.
 ```
 ## Troubleshooting
 * Verify Permission required by the installer is correct.
-* Verify Dependencies are installer properly
+* Verify Dependencies are installed properly
 * Please look at the common causes of the failures in the FAQs document [here](https://github.com/PaladinCloud/CE/wiki/Installation-FAQs).
 * If you are still having problems contact CommunitySupport@PaladinCloud.io or raise an issue [here](https://github.com/PaladinCloud/CE/issues/new/choose).
 
