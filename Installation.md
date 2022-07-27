@@ -13,7 +13,7 @@ Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticS
 * IAM Policies
 * S3 Bucket
 * RDS
-  * MySQL 5.6.X
+  * MySQL 5.7.X
 * Elasticsearch Service
   * Elasticsearch version 5.5
 * Batch
