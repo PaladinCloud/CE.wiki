@@ -37,7 +37,7 @@ The python installer script will launch the above listed AWS resources and confi
 Paladin installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly.
 
 * Software Dependencies:
-  1.  Python supported version is 3.7 (There is an open issue with 3.9 and we will fx in next release)
+  1.  Python supported version is 3.7 (There is an open issue with 3.9 and we will fix in next release)
   2.  Following python packages are required.
      - docker-py (1.10)]
      - python-terraform (0.10)
