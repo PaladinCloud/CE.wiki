@@ -125,7 +125,7 @@ Use this process if you want to update the Paladin Cloud version without changin
 
 * Navigate to releases and download the latest stable source code as a zip file from [here](https://github.com/PaladinCloud/CE/releases/latest)
 
-* Go to paladin-installer directory
+* Go to the installer directory
 
 1. Run the below command to redeploy the application
 ```
