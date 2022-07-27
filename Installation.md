@@ -100,14 +100,14 @@ Make the below change in the settings/local.py
 ```
 MAKE_ALB_INTERNAL = False
 ```
-3. If you want to monitor Azure or GCP, please review the documentation [here](https://github.com/PaladinCloud/CE/wiki/Installation#monitoring-other-cloud-providers).
-3. Review other values in the local.py and update them, if needed.
+4. If you want to monitor Azure or GCP, please review the documentation [here](https://github.com/PaladinCloud/CE/wiki/Installation#monitoring-other-cloud-providers).
+5. Review other values in the local.py and update them, if needed.
 
-4. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+6. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
 ```
     sudo python3 manager.py install
 ```
-5. Installation logs will be available in the log directory
+7. Installation logs will be available in the log directory
 ```
     tail -f log/debug.log -> To see the debug log
     tail -f log/error.log -> To see the error log
@@ -119,7 +119,7 @@ MAKE_ALB_INTERNAL = False
 Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
 Readonly User : user@paladincloud.io / PaladinUser!!
 
-6. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
+8. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
 ## Redeploy
 Use this process if you want to update the Paladin Cloud version without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
