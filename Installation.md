@@ -61,13 +61,6 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
 
-* you can also install the dependencies using the provision.sh script for Amazon Linux 2.
-
-  Run the shell script from the installer directory:
-```
-   chmod +x provison.sh
-   ./provison.sh
-```
 ## System Setup To Run Installer
 1. Installer System:
 ```
@@ -80,70 +73,40 @@ Paladin installer is developed using Python and Terraform. For the installer to 
     VPC: Same as where Paladin Cloud is desired to be installed. 
     This is required for the installer script to connect to MySQL DB
 ```
-3. Install Git
+3. Navigate to releases and download the latest stable source code as a zip file from [here](https://github.com/PaladinCloud/CE/releases/latest) 
+3. Unzip the archive in a directory.
+4. Go to the installer directory inside of repo, once the zip file is extracted
+5. Please install the dependencies using the provision.sh script for Amazon Linux 2.
 
+  Run the shell script:
 ```
-    sudo yum install git
+   chmod +x provison.sh
+   ./provison.sh
 ```
-
-4. Install Pip & required modules (from the install directory under the downloaded code)
-```
-    sudo yum install -y epel-release python3-pip
-    sudo pip3 install -r requirements.txt
-```
-
-5. Install other dependencies
-```
-     sudo yum -y install java-1.8.0-openjdk docker maven unzip mysql
-     sudo systemctl start docker
-```
-
-6. To install terraform, download the latest version
-```
-     wget https://releases.hashicorp.com/terraform/0.11.15/terraform_0.11.15_linux_amd64.zip
-     unzip terraform_0.11.15_linux_amd64.zip
-     sudo mv terraform /usr/bin/
-```
-
-7. To install Node 14.X (instructions for Amazon Linux 2)
-```
-     sudo yum -y install curl
-     curl -sL https://rpm.nodesource.com/setup_14.x | sudo -E bash -
-     sudo yum install -y nodejs
-```
-
-8. To install yarn
-
-```
-     sudo npm install -g yarn
-```
-9. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
+6. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
 ## Install and Deploy Paladin
-1. Navigate to releases and download the latest stable source code as a zip file from [here](https://github.com/PaladinCloud/CE/releases/latest) 
-2. Unzip the archive in a directory.
-3. Go to the installer directory, once the zip file is extracted
 
-4. Create settings/local.py file by copying from settings/default.local.py
+1. Create settings/local.py file by copying from settings/default.local.py
 
-5. Update settings/local.py file with the required values - Mandatory Changes
+2. Update settings/local.py file with the required values - Mandatory Changes
 ```
    VPC ID
    VPC CIDR
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
 ```
-6. By default Paladin Cloud application is not accessible from outside VPC. 
+3. By default Paladin Cloud application is not accessible from outside VPC. 
 If you need to make it publicly accessible (SECURITY RISK)
-Make below change in the settings/local.py
+Make the below change in the settings/local.py
 ```
 MAKE_ALB_INTERNAL = False
 ```
-7. Review other values in the local.py and update them, if needed.
+3. Review other values in the local.py and update them, if needed.
 
-8. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+4. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
 ```
     sudo python3 manager.py install
 ```
-9. Installation logs will be available in the log directory
+5. Installation logs will be available in the log directory
 ```
     tail -f log/debug.log -> To see the debug log
     tail -f log/error.log -> To see the error log
@@ -155,10 +118,10 @@ MAKE_ALB_INTERNAL = False
 Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
 Readonly User : user@paladincloud.io / PaladinUser!!
 
-10. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
+6. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
 ## Redeploy
-Use this process if you want to update Paladin Cloud version without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
+Use this process if you want to update the Paladin Cloud version without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
 
 * Navigate to releases and download the latest stable source code as a zip file from [here](https://github.com/PaladinCloud/CE/releases/latest)
 
