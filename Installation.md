@@ -158,12 +158,10 @@ Readonly User : user@paladincloud.io / PaladinUser!!
 10. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
 ## Redeploy
-Use this process if you want to update without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
+Use this process if you want to update Paladin Cloud version without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
 
-* Go to PaldinCloud/Rev1 source code and pull the latest changes
-```
-    git pull --rebase
-```
+* Navigate to releases and download the latest stable source code as a zip file from [here](https://github.com/PaladinCloud/CE/releases/latest)
+
 * Go to paladin-installer directory
 
 1. Run the below command to redeploy the application
