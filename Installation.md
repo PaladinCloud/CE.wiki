@@ -76,7 +76,8 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 2. System Configurations:
 ```
     Recommended instance type: t2.large (Minimum 8GB memory and 20GB disk space) or more
-    VPC: Same as where Paladin Cloud is desired to be installed. This is required for the installer script to connect to MySQL DB
+    VPC: Same as where Paladin Cloud is desired to be installed. 
+    This is required for the installer script to connect to MySQL DB
 ```
 3. Install Git
 
