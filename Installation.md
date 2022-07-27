@@ -131,13 +131,19 @@ Paladin installer is developed using Python and Terraform. For the installer to 
    VPC CIDR
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
 ```
-6. Review other values in the local.py and update them, if needed.
+6. By default Paladin Cloud application is not accessible from outside VPC. 
+If you need to make it publicly accessible (SECURITY RISK)
+Make below change in the settings/local.py
+```
+MAKE_ALB_INTERNAL = False
+```
+7. Review other values in the local.py and update them, if needed.
 
-7. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+8. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
 ```
     sudo python3 manager.py install
 ```
-8. Installation logs will be available in the log directory
+9. Installation logs will be available in the log directory
 ```
     tail -f log/debug.log -> To see the debug log
     tail -f log/error.log -> To see the error log
@@ -149,7 +155,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
 Readonly User : user@paladincloud.io / PaladinUser!!
 
-9. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
+10. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
 ## Redeploy
 Use this process if you want to update without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
