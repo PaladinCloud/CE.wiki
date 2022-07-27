@@ -1,4 +1,4 @@
-# Paladin Installation
+# Paladin Installation (on AWS cloud)
 ## Overview
 This page describes the steps to install Paladin Cloud. Paladin is built to be deployed in AWS mostly using managed services. There are 3 major components in Paladin.
 ```
