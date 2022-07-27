@@ -4,7 +4,7 @@
 
 Installation could fail due to various reasons. If an error occurs then detailed messages will be stored in log/error.log. You can check the log file and identify the issue.
 
-If Installation fails during any of the terraform states, you can resume the installation by running the "python3 manager.py redeploy". If installation fails before any of the terraform stages, please re-run the install command.
+If Installation fails during any of the terraform states, you can resume the installation by running the "sudo python3 manager.py redeploy". If installation fails before any of the terraform stages, please re-run the install command.
  
 Please verify the following steps before you proceed further if any error occurs.
 
