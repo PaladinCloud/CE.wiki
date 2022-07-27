@@ -83,7 +83,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
    chmod +x provison.sh
    ./provison.sh
 ```
-6. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
+7. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
 ## Install and Deploy Paladin
 
 1. Create settings/local.py file by copying from settings/default.local.py
