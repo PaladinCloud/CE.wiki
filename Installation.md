@@ -78,7 +78,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 4. Go to the installer directory inside of repo, once the zip file is extracted
 5. Please install the dependencies using the provision.sh script for Amazon Linux 2.
 
-  Run the shell script:
+   Run the shell script:
 ```
    chmod +x provison.sh
    ./provison.sh
