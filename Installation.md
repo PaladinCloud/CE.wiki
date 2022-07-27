@@ -100,6 +100,7 @@ Make the below change in the settings/local.py
 ```
 MAKE_ALB_INTERNAL = False
 ```
+3. If you want to monitor Azure or GCP, please review the documentation [here](https://github.com/PaladinCloud/CE/wiki/Installation#monitoring-other-cloud-providers).
 3. Review other values in the local.py and update them, if needed.
 
 4. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
@@ -184,7 +185,7 @@ If you don't have any domain for Paladin and want to use AWS internal URL with h
 5. Run sudo python manager.py install if you are installing for first time or sudo python manager.py redeploy if you already installed Paladin
 6. Refer Example 2
 
-### Monitoring other Cloud Providers<br/>
+## Monitoring other Cloud Providers<br/>
 Paladin Cloud can monitor multiple AWS accounts. It can also monitor your Azure or GCP clouds. For enabling these please review the below guides.
 
 [How to Connect to an AWS Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-AWS-Account)<br/>
