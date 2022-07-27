@@ -61,7 +61,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
 
-* you can also install the dependencies using the provision.sh script for Amazon Linux.
+* you can also install the dependencies using the provision.sh script for Amazon Linux 2.
 
   Run the shell script from the installer directory:
 ```
@@ -71,7 +71,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 ## System Setup To Run Installer
 1. Installer System:
 ```
-    Recommended to use Amazon Linux 
+    Recommended to use Amazon Linux 2 
     (It can also be installed on CentOS 7 and Ubuntu, but right now we do not have commands listed in the wiki)
 ```
 2. System Configurations:
