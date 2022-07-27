@@ -71,7 +71,8 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 ## System Setup To Run Installer
 1. Installer System:
 ```
-    Recommended to use Amazon Linux (It can also be installed on CentOS 7 and Ubuntu, but right now we do not have commands listed in the wiki)
+    Recommended to use Amazon Linux 
+    (It can also be installed on CentOS 7 and Ubuntu, but right now we do not have commands listed in the wiki)
 ```
 2. System Configurations:
 ```
