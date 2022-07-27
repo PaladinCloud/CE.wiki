@@ -21,3 +21,4 @@
       },
       ]
       ```
+  * After making the above changes, you can run the install command if you are installing it for the first time or redeploy command if you already installed Paladin Cloud.
