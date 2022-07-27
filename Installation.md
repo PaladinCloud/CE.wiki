@@ -61,7 +61,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
 
-* you can also install the dependencies using the provision.sh script.
+* you can also install the dependencies using the provision.sh script for Amazon Linux.
 
   Run the shell script from the installer directory:
 ```
