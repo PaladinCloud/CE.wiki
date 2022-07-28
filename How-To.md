@@ -6,7 +6,7 @@
 [**Update an Asset Group**](how-to-update-an-asset-group)<br/>
 [**Delete an Asset Group**](how-to-delete-an-asset-group)<br/>
 
-[**Add IAM User**](how-to-add-iam-user)<br/>
+[**Add Paladin Cloud User**](how-to-add-paladin-cloud-user)<br/>
 
 [**Write your own Rules**](Rules-Tutorial)<br/>
 [**Write an Autofix**](Write-AutoFix-Tutorial)<br/>
