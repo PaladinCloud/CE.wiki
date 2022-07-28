@@ -1,4 +1,4 @@
-If you are looking to add a new DB user please follow the below steps.
+If you are looking to add a new Paladin Cloud User please follow the below steps.
 
 1. Insert user to oauth_user table
   ```
