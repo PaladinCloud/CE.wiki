@@ -210,7 +210,7 @@ Go to local.py file
    ```
    Run the command, sudo python3 manager.py upgrade to upgrade the server instance type
    ```
-### changing the scheduler interval for running the jobs and rules
+### Changing the scheduler interval for running the jobs and rules
 * To change the scheduler interval, follow the below steps:
   1. Go to local.py file
   2. Set JOB_SCHEDULER_INTERVAL_IN_HOURS to the required interval in hours.
