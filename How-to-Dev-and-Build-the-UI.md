@@ -3,8 +3,6 @@ You need to set up your development environment before you can do anything.
 
 Install Node.js® and npm if they are not already on your machine.
 
-> Verify that you are running at least node 6.9.x and npm 3.x.x by running node -v and npm -v in a terminal/console window. Older versions produce errors, but newer versions are fine.
-
 Then install the Angular CLI globally. You can install angular cli using npm:
 
 ```
