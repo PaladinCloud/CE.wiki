@@ -94,12 +94,8 @@ Paladin installer is developed using Python and Terraform. For the installer to 
    VPC CIDR
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
 ```
-3. By default Paladin Cloud application is not accessible from outside VPC. 
-If you need to make it publicly accessible (SECURITY RISK)
-Make the below change in the settings/local.py
-```
-MAKE_ALB_INTERNAL = False
-```
+3. By default Paladin Cloud application is not accessible from outside VPC. If you need to make it publicly accessible (SECURITY RISK) please follow your organization's policy to expose a website to the Internet.
+
 4. If you want to monitor Azure or GCP, please review the documentation [here](https://github.com/PaladinCloud/CE/wiki/Installation#monitoring-other-cloud-providers).
 5. Review other values in the local.py and update them, if needed.
 
