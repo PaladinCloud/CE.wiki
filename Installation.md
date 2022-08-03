@@ -80,8 +80,8 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 
    Run the shell script:
 ```
-   chmod +x provison.sh
-   ./provison.sh
+   chmod +x provision.sh
+   ./provision.sh
 ```
 7. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
 ## Install and Deploy Paladin
