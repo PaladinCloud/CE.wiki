@@ -29,15 +29,16 @@ Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticS
 * CloudWatch Rules
 ## Steps to Install
 The python installer script will launch the above listed AWS resources and configure them as required for the Paladin Cloud application. This will also build the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.
+**Please review the release notes on the release page before starting the installation**.
 
 * [Prerequisites](https://github.com/PaladinCloud/CE/wiki/Installation#prerequisites)
 * [Install](https://github.com/PaladinCloud/CE/wiki/Installation#install-and-deploy-paladin)
 * [Limitations](https://github.com/PaladinCloud/CE/wiki/Installation#limitations)
 ## Prerequisites
-Paladin installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly.
+Paladin installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly. This is for informational purposes only. These will be installed as part of the next steps.
 
-* Software Dependencies:
-  1.  Python supported version is 3.7 (There is an open issue with 3.9 and we will fix in next release)
+* Software Dependencies: 
+  1.  Python supported version is 3.7 (There is an open issue with 3.9 and we will fix it in the next release)
   2.  Following python packages are required.
      - docker-py (1.10)]
      - python-terraform (0.10)
