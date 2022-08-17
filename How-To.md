@@ -13,7 +13,9 @@
 [**Write an Autofix**](Write-AutoFix-Tutorial)<br/>
 [**Enable an Autofix**](Enable-AutoFix-Tutorial)<br/>
 
-[**Setup Notifications**](Rules-Tutorial)<br/>
+[**Setup Notifications**](setup-notifications)<br/>
+
+[**Connect to Jira**](connect-to-jira)<br/>
 
 [**Configure the UI**](How-to-Configure-the-UI)<br/>
 [**Dev and Build UI**](How-to-Dev-and-Build-the-UI)<br/>
