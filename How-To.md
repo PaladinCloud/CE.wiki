@@ -6,8 +6,8 @@
 [**Update an Asset Group**](how-to-update-an-asset-group)<br/>
 [**Delete an Asset Group**](how-to-delete-an-asset-group)<br/>
 
-[**Add Paladin Cloud User**](how-to-add-paladin-cloud-user)<br/>
 [**Enable Azure Active Directory**](enable-azure-active-directory)<br/>
+[**Add Paladin Cloud User**](how-to-add-paladin-cloud-user)<br/>
 
 [**Write your own Rules**](Rules-Tutorial)<br/>
 [**Write an Autofix**](Write-AutoFix-Tutorial)<br/>
