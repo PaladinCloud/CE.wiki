@@ -1,12 +1,21 @@
 # Paladin Cloud Login using Azure AD
 ## To Enable Azure AD based Login, we need to configure below properties in local.py file 
 ```
-AUTHENTICATION_TYPE = "AZURE_AD"	 
-AD_TENANT_ID = "xxxx- xxxxx_xxxx"  
-AD_CLIENT_ID = "xxx-xxx-xxxx"  
-AD_SECRET_KEY = "xxxxyyyyzzz"  
-AD_ENCRY_SECRET_KEY = "xxyssxxxzz" 
+AUTHENTICATION_TYPE = "AZURE_AD"	 // login type value any one of this "AZURE_AD or DB "
+AD_TENANT_ID = "<Tenant ID>"  
+AD_CLIENT_ID = "<Client ID>"  
+AD_SECRET_KEY = "<Secret key>"  
+AD_ENCRY_SECRET_KEY = "<Encrypted secret key using bcrypt>"  use the link to generate encrypted secret key https://bcrypt-generator.com/ 
 AD_PUBLIC_KEY_URL = "https://login.microsoftonline.com/common/discovery/v2.0/keys"
 AD_PUBLIC_KEY = "ssyyssdddd" 
-AD_ADMIN_USER_ID = "adminuser" 
+AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)" 
 ```
+
+## To generate Public key 
+•	Go to https://login.microsoftonline.com/common/discovery/v2.0/keys
+•	From the Json object present in the link, copy any one of the ‘json object’ (image-1)
+•	Go to https://8gwifi.org/jwkconvertfunctions.jsp
+•	Paste the object in the input section ’JWK-to-PEM’ (image-2)
+•	Click on Submit
+•	From the generated text, copy the key in between the header(-----BEGIN PUBLIC KEY-----) and footer (-----END PUBLIC KEY-----) –(image-3)
+•	Remove any ‘nextline’ or ‘space’ from the copied key (image-4)
