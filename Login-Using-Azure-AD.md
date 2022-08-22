@@ -24,7 +24,7 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"
 ![image](https://user-images.githubusercontent.com/104547029/185960811-6321e39e-58de-454b-b22e-f36517ba72c7.png)
  
 **Image-2**                                         
-![image](https://user-images.githubusercontent.com/104547029/185962042-a30465dd-165f-444a-bb7d-2772e5dda830.png)
+![image](https://user-images.githubusercontent.com/104547029/185964014-e8454ecf-4291-4b6a-b047-3ce8225010e3.png)
 
 **Image-3**                                          
 ![image](https://user-images.githubusercontent.com/104547029/185963232-eef35b58-ebbd-499a-9469-2fa006b2b571.png)
