@@ -13,12 +13,12 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"
 
 ## How to generate public key 
 - Go to https://login.microsoftonline.com/common/discovery/v2.0/keys
-- From the Json object present in the link, copy any one of the ‘json object’ (image-1)
+- From the Json object present in the link, copy any one of the ‘json object’ (Image-1)
 - Go to https://8gwifi.org/jwkconvertfunctions.jsp
-- Paste the object in the input section ’JWK-to-PEM’ (image-2)
+- Paste the object in the input section ’JWK-to-PEM’ (Image-2)
 - Click on Submit
-- From the generated text, copy the key in between the header(-----BEGIN PUBLIC KEY-----) and footer (-----END PUBLIC KEY-----) –(image-3)
-- Remove any ‘nextline’ or ‘space’ from the copied key (image-4)
+- From the generated text, copy the key in between the header(-----BEGIN PUBLIC KEY-----) and footer (-----END PUBLIC KEY-----) –(Image-3)
+- Remove any ‘nextline’ or ‘space’ from the copied key (Image-4)
 
 ![image](https://user-images.githubusercontent.com/104547029/185960811-6321e39e-58de-454b-b22e-f36517ba72c7.png)
-(image-1)
+##(Image-1)
