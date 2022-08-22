@@ -21,4 +21,4 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"
 - Remove any ‘nextline’ or ‘space’ from the copied key (Image-4)
 
 ![image](https://user-images.githubusercontent.com/104547029/185960811-6321e39e-58de-454b-b22e-f36517ba72c7.png)
-##(Image-1)
+                                            ## (Image-1)
