@@ -8,7 +8,7 @@ AD_SECRET_KEY = "<Secret key>"
 AD_ENCRY_SECRET_KEY = "<Encrypted secret key using bcrypt>"  use the link to generate encrypted secret key https://bcrypt-generator.com/ 
 AD_PUBLIC_KEY_URL = "https://login.microsoftonline.com/common/discovery/v2.0/keys"
 AD_PUBLIC_KEY = "<PUBLIC KEY>"                    // Refer How to generate public key section 
-AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)" 
+AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is assigned with **USER Role** in Paladin Cloud. 
 ```
 
 ## How to generate public key 
