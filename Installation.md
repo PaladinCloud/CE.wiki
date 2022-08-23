@@ -137,14 +137,37 @@ Readonly User : user@paladincloud.io / PaladinUser!!
 ## Redeploy
 Use this process if you want to update the Paladin Cloud version without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
 
-* Navigate to releases and download the latest stable source code as a zip file from [here](https://github.com/PaladinCloud/CE/releases/latest)
+If you have installed previously using a downloaded zip file, please follow the below steps:
+   * Create a new directory for the Paladin Cloud installation process. This would remain as an installation/Redeploy directory going forward.
+   * Clone the repo and fetch tags
+   ```
+   git clone https://github.com/PaladinCloud/CE.git
+   git fetch --tags
+   ```
+   * Navigate to the Release page and copy the latest release number
+   * Checkout to the tag
+   ```
+   git checkout <tag#>
+   ```
+   * Either get the installer/data contents from the previous installation directory or from the Paladin Cloud S3 bucket. Terraform backup file name is **paladincloud-terraform-installer-backup.zip**.
+   * Replace the /installer/data directory in the current installation folder with the contents from the above step.
+   * Run the below command to redeploy the application
+   ```
+     sudo python3 manager.py redeploy
+   ```
 
-* Go to the installer directory
-
-1. Run the below command to redeploy the application
-```
-    sudo python3 manager.py redeploy
-```
+If you have installed it by cloning the git repo already, you can follow the below steps to redeploy:
+   * Navigate to the Release page and copy the latest release number
+   * Run the below commands, from the same installation directory:
+    ```
+      git pull
+      git fetch --tags
+      git checkout <latest tag#>
+    ```
+   * Run the below command to redeploy the application
+   ```
+       sudo python3 manager.py redeploy
+   ```
 ## Uninstall
 This process will terminate all the AWS resources created during installation.
 ```
