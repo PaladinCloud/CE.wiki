@@ -77,12 +77,21 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 3. Navigate to releases and copy the latest released(tag) number [here](https://github.com/PaladinCloud/CE/releases/latest) 
 4. Install the Git.
 5. Clone the repo using:
-   `git clone https://github.com/PaladinCloud/CE.git`
+   ```
+   git clone https://github.com/PaladinCloud/CE.git
+   ```
 6. Fetch the tags:
-   `git fetch --tags`
+   ```
+   git fetch --tags
+   ```
 7. Checkout to the tag number copied in step no 3:
-   `Git checkout <tag no>`
-   E.g: `Git checkout 1.1.0`
+   ```
+   git checkout <tag no>
+   ```
+   E.g: 
+   ```
+   git checkout 1.1.0
+   ```
 8. Go to the installer directory inside of repo.
 9. Please install the dependencies using the provision.sh script for Amazon Linux 2.
 
