@@ -72,19 +72,26 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 ```
     Recommended instance type: t2.large (Minimum 8GB memory and 20GB disk space) or more
     VPC: Same as where Paladin Cloud is desired to be installed. 
-    This is required for the installer script to connect to MySQL DB
+    **This is required for the installer script to connect to MySQL DB**
 ```
-3. Navigate to releases and download the latest stable source code as a zip file from [here](https://github.com/PaladinCloud/CE/releases/latest) 
-3. Unzip the archive in a directory.
-4. Go to the installer directory inside of repo, once the zip file is extracted
-5. Please install the dependencies using the provision.sh script for Amazon Linux 2.
+3. Navigate to releases and copy the latest released(tag) number [here](https://github.com/PaladinCloud/CE/releases/latest) 
+4. Install the Git.
+5. Clone the repo using:
+   `git clone https://github.com/PaladinCloud/CE.git`
+6. Fetch the tags:
+   `git fetch --tags`
+7. Checkout to the tag number copied in step no 3:
+   `Git checkout <tag no>`
+   E.g: `Git checkout 1.1.0`
+8. Go to the installer directory inside of repo.
+9. Please install the dependencies using the provision.sh script for Amazon Linux 2.
 
    Run the shell script:
 ```
    chmod +x provision.sh
    ./provision.sh
 ```
-7. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
+10. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
 ## Install and Deploy Paladin
 
 1. Create settings/local.py file by copying from settings/default.local.py
