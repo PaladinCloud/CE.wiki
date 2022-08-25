@@ -37,5 +37,5 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
 ## Azure Portal changes
 In the App Registration, under Authentication> Platform (web)
 - We need to specify the Paladin Cloud URL
-   - if DNS is configured we need to specify DNS URL or Load balancer URL 
+   - if DNS is configured then we need to specify DNS URL are else Load balancer URL 
 - Select both access and ID tokens under “Implicit grants and Hybrid flows”.
