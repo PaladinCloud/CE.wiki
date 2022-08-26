@@ -57,6 +57,12 @@
 1. [**Assign Pub/Sub mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
 </details>
+<details>
+  <summary>Security</summary>
+
+1. [**Disable Contained Database AuthenticationFlag for SQL Server Database Instances**](#Disable-Contained-Database-AuthenticationFlag-for-SQL-Server-Database-Instances)
+</details>
+
 
 ## Deny public access to Virtual Machine
 **Risk: Critical**<br/>
