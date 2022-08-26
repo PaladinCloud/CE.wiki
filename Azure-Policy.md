@@ -100,7 +100,7 @@
 
 1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
 1. [**Disable Key Vault diagnostic logs**](#disable-key-vault-diagnostic-logs)
-1. [**Enable the web app has Client Certificates**](#Enable-the-web-app-has-Client-Certificates)
+1. [**Enable the web app Client Certificates**](#Enable-the-web-app-Client-Certificates)
 
 </details>
 
@@ -893,7 +893,7 @@ do not allow public access to SQL Database to prevent data exfiltration
 [Deny public access](https://docs.microsoft.com/en-us/azure/azure-sql/database/connectivity-settings?view=azuresql#deny-public-network-access)
 
 <!--- policy --->
-## Enable the web app has Client Certificates
+## Enable the web app Client Certificates
 **Risk: medium**
 
 **Target**<br/>[Web App]
@@ -902,8 +902,8 @@ do not allow public access to SQL Database to prevent data exfiltration
 Ensure that your Microsoft Azure App Service web applications are configured to request an SSL certificate for all incoming requests, for security and compliance purposes. Once the certificate is implemented, only web clients that have this valid SSL certificate will be able to reach your application. By default, incoming client certificates are disabled for Azure App Service web applications.
 
 **Resolution**<br/>
-1.Go to Azure portal 
-2.navigate to Appservice
-3.select the webapp and In the navigation panel, under Settings, select TLS/SSL settings to access the TLS/SSL configuration settings available for the selected web application.
-4.On the TLS/SSL settings panel, in the Protocol Settings section, select On next to Incoming client certificates to enable the "Incoming client certificates" feature for the selected application. Once the feature becomes active, the Azure Management Console should display the following confirmation message: "Successfully enabled client certificate".
+1.Go to Azure portal <br/>
+2.navigate to Appservice<br/>
+3.select the webapp and In the navigation panel, under Settings, select TLS/SSL settings to access the TLS/SSL configuration settings available for the selected web application.<br/>
+4.On the TLS/SSL settings panel, in the Protocol Settings section, select On next to Incoming client certificates to enable the "Incoming client certificates" feature for the selected application. Once the feature becomes active, the Azure Management Console should display the following confirmation message: "Successfully enabled client certificate".<br/>
 
