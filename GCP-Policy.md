@@ -374,15 +374,15 @@ Do not allow firewall rule with unrestricted outbound (i.e. 0.0.0.0/0) traffic o
 Ensure contained database authentication database flag is disabled for your Google Cloud SQL Server database instances.
 
 **Resolution:**<br/>
-1.Sign in to Google Cloud Management Console.
-2.Navigate to Cloud SQL Instances
-3.Click inside the Filter tree box, select Type and SQL Server then press Enter, to display only the SQL Server instances available for the selected project.
-4.Click on the name/ID of the database instance that you want to reconfigure.
-5.In the navigation panel, select Overview to access the configuration details of the selected instance.
-6.Click on the Edit button from the dashboard top menu to access the instance edit mode.
-7.In the Customize your instance section, click on Flags and parameters to expand the panel with the database flags configured for the selected instance.
-8.Find the contained database authentication flag and turn it off by selecting off from the flag configuration dropdown list. If the flag has not been set on the selected instance before, click Add item, choose the contained database authentication flag from the Choose one dropdown menu, and set its value to off. Click Close to close the panel.
-9.Click Save to apply the configuration changes.
+1.Sign in to Google Cloud Management Console.<br/>
+2.Navigate to Cloud SQL Instances<br/>
+3.Click inside the Filter tree box, select Type and SQL Server then press Enter, to display only the SQL Server instances available for the selected project.<br/>
+4.Click on the name/ID of the database instance that you want to reconfigure.<br/>
+5.In the navigation panel, select Overview to access the configuration details of the selected instance.<br/>
+6.Click on the Edit button from the dashboard top menu to access the instance edit mode.<br/>
+7.In the Customize your instance section, click on Flags and parameters to expand the panel with the database flags configured for the selected instance.<br/>
+8.Find the contained database authentication flag and turn it off by selecting off from the flag configuration dropdown list. If the flag has not been set on the selected instance before, click Add item, choose the contained database authentication flag from the Choose one dropdown menu, and set its value to off. Click Close to close the panel.<br/>
+9.Click Save to apply the configuration changes.<br/>
 
 **Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
 
