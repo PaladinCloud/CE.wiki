@@ -100,7 +100,7 @@
 
 1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
 1. [**Disable Key Vault diagnostic logs**](#disable-key-vault-diagnostic-logs)
-1. [**Enable the web app Client Certificates**](#Enable-the-web-app-Client-Certificates)
+1. [**Enable  web app Client Certificates**](#Enable-web-app-Client-Certificates)
 
 </details>
 
@@ -893,7 +893,7 @@ do not allow public access to SQL Database to prevent data exfiltration
 [Deny public access](https://docs.microsoft.com/en-us/azure/azure-sql/database/connectivity-settings?view=azuresql#deny-public-network-access)
 
 <!--- policy --->
-## Enable the web app Client Certificates
+## Enable web app Client Certificates
 **Risk: medium**
 
 **Target**<br/>[Web App]
