@@ -894,10 +894,9 @@ do not allow public access to SQL Database to prevent data exfiltration
 
 <!--- policy --->
 ## Enable web app Client Certificates
-**Risk: medium**
+**Risk: Medium**
 
-**Target**<br/>[Web App]
-
+**Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
 **Description**<br/>
 Ensure that your Microsoft Azure App Service web applications are configured to request an SSL certificate for all incoming requests, for security and compliance purposes. Once the certificate is implemented, only web clients that have this valid SSL certificate will be able to reach your application. By default, incoming client certificates are disabled for Azure App Service web applications.
 
