@@ -366,12 +366,12 @@ Do not allow firewall rule with unrestricted outbound (i.e. 0.0.0.0/0) traffic o
 
 
 ## Disable Contained Database Authentication Flag for SQL Server Database Instances
-**Risk: medium**<br/>
+**Risk: Medium**<br/>
 
-**Target:** [SQL SERVER](https://cloud.google.com/storage/docs/introduction)<br/>
+**Target:** [SQL SERVER](https://cloud.google.com/sql/docs/sqlserver)<br/>
 
 **Description:**
-Ensure contained database authentication database flag is disabled for your Google Cloud SQL Server database instances.
+Ensure contained database authentication  flag is disabled for your Google Cloud SQL Server database instances.
 
 **Resolution:**<br/>
 1.Sign in to Google Cloud Management Console.<br/>
