@@ -101,7 +101,7 @@
 1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
 1. [**Disable Key Vault diagnostic logs**](#disable-key-vault-diagnostic-logs)
 1. [**Enable  web app Client Certificates**](#Enable-web-app-Client-Certificates)
-1. [**Enable Incoming client certificates for function app**](#Enable-function-app-Client-Certificates)
+1. [**Enable Incoming client certificates for function app**](#enable-incoming-client-certificates-for-function-app)
 
 </details>
 
