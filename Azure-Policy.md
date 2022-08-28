@@ -101,6 +101,7 @@
 1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
 1. [**Disable Key Vault diagnostic logs**](#disable-key-vault-diagnostic-logs)
 1. [**Enable  web app Client Certificates**](#Enable-web-app-Client-Certificates)
+1. [**Enable Incoming client certificates for function app**](#Enable-function-app-Client-Certificates)
 
 </details>
 
@@ -907,3 +908,17 @@ Ensure that your Microsoft Azure App Service web applications are configured to 
 3.select the webapp and In the navigation panel, under Settings, select TLS/SSL settings to access the TLS/SSL configuration settings available for the selected web application.<br/>
 4.On the TLS/SSL settings panel, in the Protocol Settings section, select On next to Incoming client certificates to enable the "Incoming client certificates" feature for the selected application. Once the feature becomes active, the Azure Management Console should display the following confirmation message: "Successfully enabled client certificate".<br/>
 
+<!--- policy --->
+## Enable Incoming client certificates for function app
+**Risk: Medium**
+
+**Target**<br/>[Function App](https://docs.microsoft.com/en-us/azure/app-service/)
+
+**Description**<br/>
+Ensure that function apps have client certificates enabled for incoming request. Client certificates allow for the app to request a certificate for incoming requests. Only clients with valid certificates can reach the app.
+
+**Resolution**<br/>
+1. Go to function app in azure portal
+2. Select your function app
+3. Select Configuration->General Settings
+4. In Client certificate mode, select Require and click Save.<br/>
