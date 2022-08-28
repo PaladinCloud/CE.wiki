@@ -61,7 +61,7 @@
   <summary>Security</summary>
 
 1. [**Disable Contained Database Authentication Flag for SQL Server Database Instances**](#Disable-Contained-Database-Authentication-Flag-for-SQL-Server-Database-Instances)
-1. [**Disable Database Remote Access flag for SQL Server Instances**](#Disable Database Remote Access flag for SQL Server Instances)
+1. [**Disable Database Remote Access flag for SQL Server Instances**](#disable-database-remote-access-flag-for-sql-server-instances)
 
 </details>
 
