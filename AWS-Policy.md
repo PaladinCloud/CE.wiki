@@ -111,6 +111,9 @@
 1. [**Enable IAM password policy**](#enable-iam-password-policy)
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
 1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
+1. [**Deny customer managed policy with full administrative privileges**](#deny-customer-managed-policy-with-full-administrative-privileges)
+1. [**Detach customer managed policy with full access from IAM role**](#detach-customer-managed-policy-with-full-access-from-iam-role)
+1. [**Detach customer managed policy with full access from IAM user**](#detach-customer-managed-policy-with-full-access-from-iam-user)
 </details>
 <details>
   <summary>Storage</summary>
@@ -550,6 +553,41 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 **Resolution**<br/>
 [Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
 
+## Deny customer managed policy with full administrative privileges
+**Risk:** Medium
+
+**Target:** [IAM Customer Managed Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html#customer-managed-policies)
+
+**Description**<br/>
+IAM customer managed that allow full '* : *' administrative privileges should not be created.
+
+**Resolution**<br/>
+[Update the customer managed policy to revoke the access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-edit.html#edit-managed-policy-console)
+
+**Resolution**<br/>
+[Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
+
+## Detach customer managed policy with full access from IAM role
+**Risk:** Medium
+
+**Target:** [IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
+
+**Description**<br/>
+IAM customer managed or inline policies that allow full '* : *' administrative privileges should not be attached to roles.
+
+**Resolution**<br/>
+[Detach policy from role](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)
+
+## Detach customer managed policy with full access from IAM user
+**Risk:** Medium
+
+**Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
+
+**Description**<br/>
+IAM customer managed or inline policies that allow full '* : *' administrative privileges should not be attached to user or user's group.
+
+**Resolution**<br/>
+[Detach policy from user or group](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)
 
 ## Encrypt EMR data
 **Risk:** High
