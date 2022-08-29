@@ -564,9 +564,6 @@ IAM customer managed that allow full '* : *' administrative privileges should no
 **Resolution**<br/>
 [Update the customer managed policy to revoke the access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-edit.html#edit-managed-policy-console)
 
-**Resolution**<br/>
-[Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
-
 ## Detach customer managed policy with full access from IAM role
 **Risk:** Medium
 
