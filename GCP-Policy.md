@@ -63,7 +63,7 @@
 1. [**Disable Contained Database Authentication Flag for SQL Server Database Instances**](#Disable-Contained-Database-Authentication-Flag-for-SQL-Server-Database-Instances)
 1. [**Disable Database Remote Access flag for SQL Server Instances**](#disable-database-remote-access-flag-for-sql-server-instances)
 1. [**Disable Database 3625 flag for SQL Server Instances**](#disable-database-3625trace-flag-flag-for-sql-server-instances)
-1. [**Enforce cloud SQL incoming Connections To Use SSL**](#Enforce-cloud-SQL-incoming-Connections-To-Use-SSL)
+1. [**Enforce Cloud SQL incoming Connections To Use SSL**](#Enforce-cloud-SQL-incoming-Connections-To-Use-SSL)
 
 </details>
 
@@ -432,7 +432,7 @@ Ensure that "3625(trace flag)" database flag is disabled for your Google Cloud S
 
 **Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
 
-## Enforce cloud SQL incoming Connections To Use SSL
+## Enforce Cloud SQL incoming Connections To Use SSL
 **Risk: Medium**<br/>
 
 **Target:** [Cloud SQL](https://cloud.google.com/sql/docs)<br/>
