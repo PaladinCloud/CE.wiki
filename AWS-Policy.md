@@ -114,6 +114,8 @@
 1. [**Deny customer managed policy with full administrative privileges**](#deny-customer-managed-policy-with-full-administrative-privileges)
 1. [**Detach customer managed policy with full access from IAM role**](#detach-customer-managed-policy-with-full-access-from-iam-role)
 1. [**Detach customer managed policy with full access from IAM user**](#detach-customer-managed-policy-with-full-access-from-iam-user)
+1. [**Configure dedicated IAM role for AWS support access**](#configure-dedicated-iam-role-for-aws-support-access)
+1. [**Enable hardware MFA for root account**](#enable-hardware-mfa-for-root-account)
 </details>
 <details>
   <summary>Storage</summary>
@@ -585,6 +587,32 @@ IAM customer managed or inline policies that allow full '* : *' administrative p
 
 **Resolution**<br/>
 [Detach policy from user or group](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)
+
+## Configure dedicated IAM role for AWS support access
+**Risk:** Medium
+
+**Target:**<br/>
+[Account](https://docs.aws.amazon.com/accounts/latest/reference/accounts-welcome.html)<br/>
+[IAM role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
+
+**Description**<br/>
+Create a dedicated support role to manage incidents with AWS Support.
+
+**Resolution**<br/>
+[Create separate support role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user.html)<br/>
+[Attach AWSSupportAccess to the role](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)<br/>
+[Use the role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use.html)
+
+## Enable hardware MFA for root account
+**Risk:** High
+
+**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/accounts-welcome.html)
+
+**Description**<br/>
+Enable hardware MFA(Multi-Factor Authentication) for root account to secure access to AWS resources
+
+**Resolution**<br/>
+[Install and configure a hardware MFA device for the root account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa_enable_physical.html)
 
 ## Encrypt EMR data
 **Risk:** High
