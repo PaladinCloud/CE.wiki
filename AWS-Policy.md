@@ -116,6 +116,8 @@
 1. [**Detach customer managed policy with full access from IAM user**](#detach-customer-managed-policy-with-full-access-from-iam-user)
 1. [**Configure dedicated IAM role for AWS support access**](#configure-dedicated-iam-role-for-aws-support-access)
 1. [**Enable hardware MFA for root account**](#enable-hardware-mfa-for-root-account)
+1. [**Use single access key for IAM user**](#use-single-access-key-for-iam-user)
+1. [**Remove expired IAM certificates**](#remove-expired-iam-certificates)
 </details>
 <details>
   <summary>Storage</summary>
@@ -613,6 +615,28 @@ Enable hardware MFA(Multi-Factor Authentication) for root account to secure acce
 
 **Resolution**<br/>
 [Install and configure a hardware MFA device for the root account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa_enable_physical.html)
+
+## Use single access key for IAM user
+**Risk:** Medium
+
+**Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
+
+**Description**<br/>
+Only one active access key should be available for any single IAM user
+
+**Resolution**<br/>
+[Update to make the key inactive or delete the access keys which are no longer used](https://aws.amazon.com/blogs/security/how-to-find-update-access-keys-password-mfa-aws-management-console/)
+
+## Remove expired IAM certificates
+**Risk:** Medium
+
+**Target:** [IAM Certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html)
+
+**Description**<br/>
+All the expired SSL/TLS certificates stored in AWS IAM should be removed to conform IAM security best practices
+
+**Resolution**<br/>
+[Remove the expired IAM certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html#delete-server-certificate)
 
 ## Encrypt EMR data
 **Risk:** High
