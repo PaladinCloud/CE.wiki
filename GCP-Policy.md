@@ -438,7 +438,7 @@ Ensure that "3625(trace flag)" database flag is disabled for your Google Cloud S
 **Target:** [Cloud SQL](https://cloud.google.com/sql/docs)<br/>
 
 **Description:**
-Enforce all incoming connections to your Cloud SQL database instances to use SSL/TLS only. If the SSL/TLS protocol is not enforced for all Cloud SQL connections, clients without a valid certificate are allowed to connect to the database.
+Enforce all incoming connections to your Cloud SQL database instances to use SSL/TLS only. If the SSL/TLS protocol is not enforced for all Cloud SQL connections, clients without a valid certificate are not allowed to connect to the database.
 
 **Resolution:**<br/>
 1.Go to GCP portal<br/>
