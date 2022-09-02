@@ -63,6 +63,8 @@
 1. [**Disable Contained Database Authentication Flag for SQL Server Database Instances**](#Disable-Contained-Database-Authentication-Flag-for-SQL-Server-Database-Instances)
 1. [**Disable Database Remote Access flag for SQL Server Instances**](#disable-database-remote-access-flag-for-sql-server-instances)
 1. [**Disable Database 3625 flag for SQL Server Instances**](#disable-database-3625trace-flag-flag-for-sql-server-instances)
+1. [**Enforce Cloud SQL incoming Connections To Use SSL**](#Enforce-cloud-SQL-incoming-Connections-To-Use-SSL)
+
 </details>
 
 
@@ -429,3 +431,21 @@ Ensure that "3625(trace flag)" database flag is disabled for your Google Cloud S
 9.Click Save to apply the configuration changes.<br/>
 
 **Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
+
+## Enforce Cloud SQL incoming Connections To Use SSL
+**Risk: Medium**<br/>
+
+**Target:** [Cloud SQL](https://cloud.google.com/sql/docs)<br/>
+
+**Description:**
+Enforce all incoming connections to your Cloud SQL database instances to use SSL/TLS only. If the SSL/TLS protocol is not enforced for all Cloud SQL connections, clients without a valid certificate are not allowed to connect to the database.
+
+**Resolution:**<br/>
+1.Go to GCP portal<br/>
+2.navigate to Cloud SQL Instances<br/>
+3.select database instance that you want to examine<br/>
+4.In the navigation panel, select Connections to access the connectivity configuration details available for the selected instance.<br/>
+5.In the SSL section, under SSL connections, check the configuration status of the SSL Connections feature. If the feature status is set to "Unsecured connections are allowed to connect to this instance.", the selected Cloud SQL database instance is not configured to require all incoming connections to use SSL/TLS.<br/>
+
+**Reference:** https://cloud.google.com/sql/docs/mysql/configure-ssl-instance
+
