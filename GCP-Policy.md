@@ -63,7 +63,7 @@
 1. [**Disable Contained Database Authentication Flag for SQL Server Database Instances**](#Disable-Contained-Database-Authentication-Flag-for-SQL-Server-Database-Instances)
 1. [**Disable Database Remote Access flag for SQL Server Instances**](#disable-database-remote-access-flag-for-sql-server-instances)
 1. [**Disable Database 3625 flag for SQL Server Instances**](#disable-database-3625trace-flag-flag-for-sql-server-instances)
-1. [**Enable keyvault delete protection**](#Enable-keyvault-delete-protection)
+1. [**Enforce cloud SQL incoming Connections To Use SSL**](#Enforce-cloud-SQL-incoming-Connections-To-Use-SSL)
 
 </details>
 
