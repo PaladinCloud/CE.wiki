@@ -934,10 +934,10 @@ Ensure that function apps have client certificates enabled for incoming request.
 Ensure that production Azure Key Vaults are recoverable in order to prevent permanent deletion/purging of encryption keys, secrets and certificates stored within these vaults. To make your Azure Key Vault instances recoverable, you need to enable both "Soft Delete" and "Do Not Purge" 
 
 **Resolution**<br/>
-1.Go to azure portal
-2.navigate to keyvault
-3.click on create new keyvault
-4.select enable Purge protection and by default Soft-delete will be enabled
+1.Go to azure portal<br/>
+2.navigate to keyvault<br/>
+3.click on create new keyvault<br/>
+4.select enable Purge protection and by default Soft-delete will be enabled<br/>
 5.save the changes and click on create Keyvault<br/>
 
-**Reference** : https://docs.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview <br/>
+**Reference** :[Key vaults soft delete] (https://docs.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview) <br/>
