@@ -940,4 +940,4 @@ Ensure that production Azure Key Vaults are recoverable in order to prevent perm
 4.select enable Purge protection and by default Soft-delete will be enabled<br/>
 5.save the changes and click on create Keyvault<br/>
 
-**Reference** :[Key vaults soft delete] (https://docs.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview) <br/>
+**Reference** : [Key vaults soft delete](https://docs.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview) <br/>
