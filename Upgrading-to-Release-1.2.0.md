@@ -5,6 +5,8 @@
 * Custom event bus creation for each cloud provider
 * New Microservice (job-scheduler)
 
+The whole process may take around 1.5hrs.
+
 ### Steps for upgrading Paladin Cloud to 1.2.0:
 * ssh to the installer box (where you have installed the previous version of the Paladin)
 * If you have installed previously using a downloaded zip file, please follow the below steps to clone the repo:
