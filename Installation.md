@@ -76,7 +76,10 @@ Paladin installer is developed using Python and Terraform. For the installer to 
     **This is required for the installer script to connect to MySQL DB**
 ```
 3. Navigate to releases and copy the latest released(tag) number [here](https://github.com/PaladinCloud/CE/releases/latest) 
-4. Install the Git.
+4. Install the git using:
+   ```
+   sudo yum install git -y
+   ```
 5. Clone the repo using:
    ```
    git clone https://github.com/PaladinCloud/CE.git
