@@ -35,7 +35,8 @@ The python installer script will launch the above listed AWS resources and confi
 * [Install](https://github.com/PaladinCloud/CE/wiki/Installation#install-and-deploy-paladin)
 * [Limitations](https://github.com/PaladinCloud/CE/wiki/Installation#limitations)
 ## Prerequisites
-Paladin installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly. This is for informational purposes only. These will be installed as part of the next steps.
+Paladin installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly. 
+**This is for informational purposes only. These will be installed as part of the next steps.**
 
 * Software Dependencies: 
   1.  Python supported version is 3.7 (There is an open issue with 3.9 and we will fix it in the next release)
@@ -44,17 +45,17 @@ Paladin installer is developed using Python and Terraform. For the installer to 
      - python-terraform (0.10)
      - boto3 (1.9)
      - gitpython
-  3.  Install the Terraform from https://releases.hashicorp.com/terraform/0.11.15/terraform_0.11.15_linux_amd64.zip
-  4.  Install `node` version >=8.15.0 and <= 14.x.x
-  5.  Install `npm` version 6.4.1 or higher
-  6.  Install the following npm packages
-     - Install `Angular-CLI` version 7.1.4 or higher
-     - Install `yarn`
-  7. Install `java` version openjdk1.8 or higher
-  8. Install `mvn`(Maven) version 3.0 or higher
-  9. Install `docker` version 18.06 or higher
-  10. Install `MySQL` version 15.1 or higher
-  11. Install Git
+  3.  Terraform 1.2.8
+  4.  `node` version >=8.15.0 and <= 14.x.x
+  5.  `npm` version 6.4.1 or higher
+  6.  Following npm packages
+     - `Angular-CLI` version 7.1.4 or higher
+     - `yarn`
+  7. `java` version openjdk1.8 or higher
+  8. `mvn`(Maven) version 3.0 or higher
+  9. `docker` version 18.06 or higher
+  10. `MySQL` version 15.1 or higher
+  11. Git
 
 * AWS IAM Permission Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account with full access to above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the IAM account.
 
@@ -135,9 +136,11 @@ Readonly User : user@paladincloud.io / PaladinUser!!
 8. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
 ## Redeploy
+**If you are planning to upgrade to release 1.2.0, please follow this [link](https://github.com/PaladinCloud/CE/wiki/Upgrading-to-Release-1.2.0). For versions other than 1.2.0, please follow the below steps.**
+
 Use this process if you want to update the Paladin Cloud version without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
 
-If you have installed previously using a downloaded zip file, please follow the below steps:
+### If you have installed previously using a downloaded zip file, please follow the below steps:
    * Create a new directory for the Paladin Cloud installation process. This would remain as an installation/Redeploy directory going forward.
    * Clone the repo and fetch tags
    ```
@@ -156,7 +159,7 @@ If you have installed previously using a downloaded zip file, please follow the 
      sudo python3 manager.py redeploy
    ```
 
-If you have installed it by cloning the git repo already, you can follow the below steps to redeploy:
+### If you have installed it by cloning the git repo already, you can follow the below steps to redeploy:
    * Navigate to the Release page and copy the latest release number
    * Run the below commands, from the same installation directory:
     ```
@@ -251,10 +254,10 @@ Go to local.py file
    Run the command, sudo python3 manager.py upgrade to upgrade the server instance type
    ```
 ### Changing the scheduler interval for running the jobs and rules
-* To change the scheduler interval, follow the below steps:
+* To change the scheduler interval, follow the below steps before install or redeploy process:
   1. Go to local.py file
   2. Set JOB_SCHEDULER_INTERVAL_IN_HOURS to the required interval in hours.
-  3. JOB_SCHEDULER_INTERVAL_IN_HOURS = **6**
+  3. JOB_SCHEDULE_INTERVAL = **6**
   4. Default value is **6** hours.
 
 ### Limitations:
