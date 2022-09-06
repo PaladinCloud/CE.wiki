@@ -118,6 +118,7 @@
 1. [**Enable hardware MFA for root account**](#enable-hardware-mfa-for-root-account)
 1. [**Use single access key for IAM user**](#use-single-access-key-for-iam-user)
 1. [**Remove expired IAM certificates**](#remove-expired-iam-certificates)
+1. [**Assign user permissions only through IAM groups**](#assign-user-permissions-only-through-iam-groups)
 </details>
 <details>
   <summary>Storage</summary>
@@ -637,6 +638,18 @@ All the expired SSL/TLS certificates stored in AWS IAM should be removed to conf
 
 **Resolution**<br/>
 [Remove the expired IAM certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html#delete-server-certificate)
+
+## Assign user permissions only through IAM groups
+**Risk:** Medium
+
+**Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
+
+**Description**<br/>
+To ensure the principle of least privilege, provide permissions to IAM users only though IAM groups.
+
+**Resolution**<br/>
+[Create an IAM group and attach policies and add user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups_create.html)<br/>
+[Detach the policy from user](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html#remove-policies-console)
 
 ## Encrypt EMR data
 **Risk:** High
