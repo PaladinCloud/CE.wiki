@@ -469,14 +469,14 @@ Ensure that  GCP projects are not using the default VPC network, in order to fol
 
 
 &emsp; &emsp; a.Provide a name for the new subnet in the Name box.<br/>
-&nbsp &nbsp b.Select the GCP region where you want to deploy your subnet, from the Region dropdown list.<br/>
-&nbsp &nbsp c.In the IP address range box, enter the IPv4 range for this subnet, in CIDR notation. You can use a standard private VPC &nbsp &nbspnetwork address 
-&nbsp &nbsp  range such as 10.0.0.0/9. This is the primary IPv4 range for this subnet.<br/>
-&nbsp &nbsp d.For Private Google access configuration option, set whether virtual machines (VMs) created in this subnet can access Google &nbsp &nbsp Cloud 
-&nbsp &nbsp  services without assigning external IP addresses.<br/>
-&nbsp &nbsp e.For the Flow logs option, choose whether to enable the VPC Flow Logs feature at subnet creation or enable it later by editing &nbsp &nbsp the VPC 
-&nbsp &nbsp   subnet configuration.<br/>
-&nbsp &nbsp f.Click Done to create the custom subnet.<br/></pre>
+&emsp; &emsp; b.Select the GCP region where you want to deploy your subnet, from the Region dropdown list.<br/>
+&emsp; &emsp; c.In the IP address range box, enter the IPv4 range for this subnet, in CIDR notation. You can use a standard private VPC &emsp; &emsp; network address 
+&emsp; &emsp; range such as 10.0.0.0/9. This is the primary IPv4 range for this subnet.<br/>
+&emsp; &emsp; d.For Private Google access configuration option, set whether virtual machines (VMs) created in this subnet can access Google &emsp; &emsp; Cloud 
+&emsp; &emsp;  services without assigning external IP addresses.<br/>
+&emsp; &emsp; e.For the Flow logs option, choose whether to enable the VPC Flow Logs feature at subnet creation or enable it later by &emsp; &emsp; editing the VPC 
+&emsp; &emsp;   subnet configuration.<br/>
+&emsp; &emsp; f.Click Done to create the custom subnet.<br/></pre>
 
 6.Under Firewall rules, select any existing firewall rules you would like to add to the configuration. You can add additional rules after the VPC is created.<br/>
 7.For Dynamic routing mode, choose whether to use Regional or Global dynamic routing for your new VPC network. The Regional dynamic routing mode (default) uses Cloud Routers to learn routes only in the region in which they were created. If you are using an internal load balancer with a dedicated interconnect or a VPN on this VPC network, use the Regional dynamic routing. The Global dynamic routing mode lets you dynamically learn routes to and from all GCP regions with a single VPN or dedicated interconnect, and a Cloud Router.<br/>
