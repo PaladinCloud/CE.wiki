@@ -139,7 +139,7 @@ Readonly User : user@paladincloud.io / PaladinUser!!
 **Use the default credential to access Database **<br/>
 
 User: pacbot<br/>
-Password: <p>***REMOVED***</p><br/>
+Password: ***REMOVED***  <br/>
 
 
 8. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
