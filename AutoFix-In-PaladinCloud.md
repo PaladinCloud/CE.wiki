@@ -11,3 +11,9 @@ Select the rule and choose “Edit” option from “Action” dropdown
 Check the “Enable Autofix” radio button and update 
 ![image](https://user-images.githubusercontent.com/104547029/188762361-193b79b5-08de-4d29-a3a9-63a808427788.png)
 This will enable the autofix for the rule and it’ll be executed as per the autofix execution plan
+
+## List of Rules provided with Autofix 
+* ### AWS
+1. [Unused Security Groups](https://github.com/PaladinCloud/CE/wiki/AWS-Policy#unused-security-groups)
+* ### Azure
+* ### GCP
