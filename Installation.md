@@ -1,4 +1,4 @@
-# Paladin Installation (on AWS cloud)
+> # Paladin Installation (on AWS cloud)
 ## Overview
 This page describes the steps to install Paladin Cloud. Paladin is built to be deployed in AWS mostly using managed services. There are 3 major components in Paladin.
 ```
@@ -135,6 +135,11 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 
 Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
 Readonly User : user@paladincloud.io / PaladinUser!!
+
+**Use the default credential to access Database and make sure to connect to VPN**
+User: pacbot
+Password: ***REMOVED***
+
 
 8. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
