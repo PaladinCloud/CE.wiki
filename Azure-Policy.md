@@ -957,7 +957,6 @@ Ensure that  Storage account is configured to deny access to traffic from all ne
 2. Navigate to Storage Accounts<br/>
 3. In the navigation panel, under Settings, select Networking.<br/>
 4. the Firewalls and virtual networks page select Enabled from selected virtual networks and IP addresses option for Public Network acccess.
-5. Save the Changes<br/>
-
+5. Save the Changes<br/><br/>
 **Reference** : [FireWall and Virtual Networks](https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security?tabs=azure-portal) <br/>
 
