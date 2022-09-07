@@ -460,9 +460,9 @@ Enforce all incoming connections to your Cloud SQL database instances to use SSL
 Ensure that  GCP projects are not using the default VPC network, in order to follow security best practices and meet networking requirements.
 
 **Resolution:**<br/>
-1. Go to GCP portal<br/>
-2. navigate VPC Network dashboard <br/>
-3. click on create  VPC network button from the dashboard top menu to initiate the setup process<br/>
+1.Go to GCP portal<br/>
+2.navigate VPC Network dashboard <br/>
+3.click on create  VPC network button from the dashboard top menu to initiate the setup process<br/>
 4.In the Name box, enter a name for your new VPC network.<br/>
 5.Under Subnets, choose Custom to manually define the VPC network subnets. The custom mode network type provides you with complete control over its subnets and IPv4 address ranges. You decide which subnets to create within Google Cloud regions that you choose by using IPv4 ranges that you specify.<br/>
 In the New subnet section, provide the following configuration parameters:<br/>
