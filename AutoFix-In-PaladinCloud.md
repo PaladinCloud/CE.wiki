@@ -13,7 +13,7 @@ Check the “Enable Autofix” radio button and update
 This will enable the autofix for the rule and it’ll be executed as per the autofix execution plan
 
 ## List of Rules provided with Autofix 
-* ### AWS
-1. [Unused Security Groups](https://github.com/PaladinCloud/CE/wiki/AWS-Policy#unused-security-groups)
-* ### Azure
-* ### GCP
+ * ### AWS
+   1. [Unused Security Groups](https://github.com/PaladinCloud/CE/wiki/AWS-Policy#unused-security-groups)
+ * ### Azure
+ * ### GCP
