@@ -27,9 +27,9 @@ By default AutoFix for a policy is disabled, [Use How to enable Autofix ](https:
 
      **IAM Role Changes**
 
-       The account where PacBot is installed is called base account. The accounts that are monitored by PacBot is called client account.
+       The account where PaladinCloud is installed is called base account. The accounts that are monitored by PaladinCloud is called client account.
 
-        **Client Account Change:**
+        Client Account Change:
           Create an IAM role named paladincloud and attach an Inline policy to delete security group. Allow paladincloud from the base account to 
            assume  this role. Sample Inline policy and trust configuration for paladincloud role is here
 
@@ -59,7 +59,7 @@ By default AutoFix for a policy is disabled, [Use How to enable Autofix ](https:
                  }]
               }`
 
-        **Base Account Change:** Fetch client account paladincloud role arn and update / add paladincloud policy which is associated with paladincloud role in Base account. Sample paladincloud policy
+        Base Account Change: Fetch client account paladincloud role arn and update / add paladincloud policy which is associated with paladincloud role in Base account. Sample paladincloud policy
           
          `{
            "Version":"2012-10-17",
