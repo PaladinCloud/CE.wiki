@@ -137,8 +137,9 @@ Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
 Readonly User : user@paladincloud.io / PaladinUser!!
 
 **Use the default credential to access Database **<br/>
-User: pacbot
-Password: ***REMOVED***
+
+User: pacbot<br/>
+Password: ***REMOVED***<br/>
 
 
 8. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
