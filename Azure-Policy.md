@@ -953,10 +953,11 @@ Ensure that production Azure Key Vaults are recoverable in order to prevent perm
 Ensure that  Storage account is configured to deny access to traffic from all networks which results in adding new  layer of security, since the default action is to accept connections from clients on any network.
 
 **Resolution**<br/>
-1. Go to azure portal <br>
-2. Navigate to Storage Accounts<br>
-3. In the navigation panel, under Settings, select Networking.<br>
+1. Go to azure portal <br/>
+2. Navigate to Storage Accounts<br/>
+3. In the navigation panel, under Settings, select Networking.<br/>
 4. the Firewalls and virtual networks page select Enabled from selected virtual networks and IP addresses option for Public Network acccess.
-5. Save the Changes<br>
+5. Save the Changes<br/>
+
 **Reference** : [FireWall and Virtual Networks](https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security?tabs=azure-portal) <br/>
 
