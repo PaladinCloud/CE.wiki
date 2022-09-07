@@ -136,7 +136,7 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
 Readonly User : user@paladincloud.io / PaladinUser!!
 
-**Use the default credential to access Database and make sure to connect to VPN**
+**Use the default credential to access Database **<br/>
 User: pacbot
 Password: ***REMOVED***
 
