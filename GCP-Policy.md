@@ -467,6 +467,7 @@ Ensure that  GCP projects are not using the default VPC network, in order to fol
 5.Under Subnets, choose Custom to manually define the VPC network subnets. The custom mode network type provides you with complete control over its subnets and IPv4 address ranges. You decide which subnets to create within Google Cloud regions that you choose by using IPv4 ranges that you specify.<br/>
 In the New subnet section, provide the following configuration parameters:<br/>
 
+<pre>
  a.Provide a name for the new subnet in the Name box.<br/>
  b.Select the GCP region where you want to deploy your subnet, from the Region dropdown list.<br/>
  c.In the IP address range box, enter the IPv4 range for this subnet, in CIDR notation. You can use a standard private VPC network address 
@@ -475,7 +476,7 @@ In the New subnet section, provide the following configuration parameters:<br/>
   services without assigning external IP addresses.<br/>
  e.For the Flow logs option, choose whether to enable the VPC Flow Logs feature at subnet creation or enable it later by editing the VPC 
    subnet configuration.<br/>
- f.Click Done to create the custom subnet.<br/>
+ f.Click Done to create the custom subnet.<br/></pre>
 
 6.Under Firewall rules, select any existing firewall rules you would like to add to the configuration. You can add additional rules after the VPC is created.<br/>
 7.For Dynamic routing mode, choose whether to use Regional or Global dynamic routing for your new VPC network. The Regional dynamic routing mode (default) uses Cloud Routers to learn routes only in the region in which they were created. If you are using an internal load balancer with a dedicated interconnect or a VPN on this VPC network, use the Regional dynamic routing. The Global dynamic routing mode lets you dynamically learn routes to and from all GCP regions with a single VPN or dedicated interconnect, and a Cloud Router.<br/>
