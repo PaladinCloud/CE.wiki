@@ -4,7 +4,7 @@ By default AutoFix for a policy is disabled, [Use How to enable Autofix ](https:
 
 ## List of Policies provided with AutoFix 
  * ### AWS
-     1. [Unused Security Groups](https://github.com/PaladinCloud/CE/wiki/AWS-Policy#unused-security-groups)
+     1. [Unused Security Groups](https://github.com/PaladinCloud/CE/wiki/AutoFix-In-PaladinCloud#unused-security-groups)
  * ### Azure
  * ### GCP
 
