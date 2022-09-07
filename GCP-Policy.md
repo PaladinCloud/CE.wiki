@@ -465,10 +465,10 @@ Ensure that  GCP projects are not using the default VPC network, in order to fol
 3.click on create  VPC network button from the dashboard top menu to initiate the setup process<br/>
 4.In the Name box, enter a name for your new VPC network.<br/>
 5.Under Subnets, choose Custom to manually define the VPC network subnets. The custom mode network type provides you with complete control over its subnets and IPv4 address ranges. You decide which subnets to create within Google Cloud regions that you choose by using IPv4 ranges that you specify.<br/>
-#####In the New subnet section, provide the following configuration parameters:<br/>
+##### In the New subnet section, provide the following configuration parameters:<br/>
 
 
-&nbsp &nbsp a.Provide a name for the new subnet in the Name box.<br/>
+&emsp; &emsp; a.Provide a name for the new subnet in the Name box.<br/>
 &nbsp &nbsp b.Select the GCP region where you want to deploy your subnet, from the Region dropdown list.<br/>
 &nbsp &nbsp c.In the IP address range box, enter the IPv4 range for this subnet, in CIDR notation. You can use a standard private VPC &nbsp &nbspnetwork address 
 &nbsp &nbsp  range such as 10.0.0.0/9. This is the primary IPv4 range for this subnet.<br/>
