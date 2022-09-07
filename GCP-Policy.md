@@ -460,27 +460,26 @@ Enforce all incoming connections to your Cloud SQL database instances to use SSL
 Ensure that  GCP projects are not using the default VPC network, in order to follow security best practices and meet networking requirements.
 
 **Resolution:**<br/>
-1. Go to GCP portal
-2. navigate VPC Network dashboard 
-3. click on create  VPC network button from the dashboard top menu to initiate the setup process
-4.In the Name box, enter a name for your new VPC network.
-5.Under Subnets, choose Custom to manually define the VPC network subnets. The custom mode network type provides you with complete control over its subnets and IPv4 address ranges. You decide which subnets to create within Google Cloud regions that you choose by using IPv4 ranges that you specify.
-In the New subnet section, provide the following configuration parameters:
- a.Provide a name for the new subnet in the Name box.
- b.Select the GCP region where you want to deploy your subnet, from the Region dropdown list.
- c.In the IP address range box, enter the IPv4 range for this subnet, in CIDR notation. You can use a standard private VPC network address range such as 10.0.0.0/9. This is the primary IPv4 range for this subnet.
-d.For Private Google access configuration option, set whether virtual machines (VMs) created in this subnet can access Google Cloud services without assigning external IP addresses.
-e.For the Flow logs option, choose whether to enable the VPC Flow Logs feature at subnet creation or enable it later by editing the VPC subnet configuration.
-Click Done to create the custom subnet.
+1. Go to GCP portal<br/>
+2. navigate VPC Network dashboard <br/>
+3. click on create  VPC network button from the dashboard top menu to initiate the setup process<br/>
+4.In the Name box, enter a name for your new VPC network.<br/>
+5.Under Subnets, choose Custom to manually define the VPC network subnets. The custom mode network type provides you with complete control over its subnets and IPv4 address ranges. You decide which subnets to create within Google Cloud regions that you choose by using IPv4 ranges that you specify.<br/>
+In the New subnet section, provide the following configuration parameters:<br/>
+ a.Provide a name for the new subnet in the Name box.<br/>
+ b.Select the GCP region where you want to deploy your subnet, from the Region dropdown list.<br/>
+ c.In the IP address range box, enter the IPv4 range for this subnet, in CIDR notation. You can use a standard private VPC network address range such as 10.0.0.0/9. This is the primary IPv4 range for this subnet.<br/>
+d.For Private Google access configuration option, set whether virtual machines (VMs) created in this subnet can access Google Cloud services without assigning external IP addresses.<br/>
+e.For the Flow logs option, choose whether to enable the VPC Flow Logs feature at subnet creation or enable it later by editing the VPC subnet configuration.<br/>
+f.Click Done to create the custom subnet.<br/>
 
-6.Under Firewall rules, select any existing firewall rules you would like to add to the configuration. You can add additional rules after the VPC is created.
-7.For Dynamic routing mode, choose whether to use Regional or Global dynamic routing for your new VPC network. The Regional dynamic routing mode (default) uses Cloud Routers to learn routes only in the region in which they were created. If you are using an internal load balancer with a dedicated interconnect or a VPN on this VPC network, use the Regional dynamic routing. The Global dynamic routing mode lets you dynamically learn routes to and from all GCP regions with a single VPN or dedicated interconnect, and a Cloud Router.
-8.Click Create to deploy your new, non-default Virtual Private Cloud (VPC) network.
-9.Once the new VPC network is created, access the network configuration settings page, select Firewall rules tab and use the Add firewall rule button to create firewall rules that allow or deny traffic between the resources inside the network, such as communication between VM instances. You can also use network firewall rules to control what traffic leaves or enters the VPC network to and from the Internet.
-10.At this point you can migrate your cloud applications from the default VPC network to the newly created non-default VPC network.
-11.Now that the default Virtual Private Cloud (VPC) network is not in use anymore, follow the cloud security best practices and remove it from your GCP project. Before you can delete a VPC network, you must delete all GCP resources in all of its subnets, and all the resources that reference the network. Resources that reference the network include Cloud VPN gateways, Cloud Routers, firewall rules, and custom static routes. On the VPC networks page, click on the name of the default VPC to access the network configuration settings.
-12.On the selected VPC network configuration page, click DELETE VPC NETWORK to remove the default Virtual Private Cloud (VPC) network from the selected GCP project. Inside Delete a network confirmation box, choose DELETE to confirm the removal action.
+6.Under Firewall rules, select any existing firewall rules you would like to add to the configuration. You can add additional rules after the VPC is created.<br/>
+7.For Dynamic routing mode, choose whether to use Regional or Global dynamic routing for your new VPC network. The Regional dynamic routing mode (default) uses Cloud Routers to learn routes only in the region in which they were created. If you are using an internal load balancer with a dedicated interconnect or a VPN on this VPC network, use the Regional dynamic routing. The Global dynamic routing mode lets you dynamically learn routes to and from all GCP regions with a single VPN or dedicated interconnect, and a Cloud Router.<br/>
+8.Click Create to deploy your new, non-default Virtual Private Cloud (VPC) network.<br/>
+9.Once the new VPC network is created, access the network configuration settings page, select Firewall rules tab and use the Add firewall rule button to create firewall rules that allow or deny traffic between the resources inside the network, such as communication between VM instances. You can also use network firewall rules to control what traffic leaves or enters the VPC network to and from the Internet.<br/>
+10.At this point you can migrate your cloud applications from the default VPC network to the newly created non-default VPC network.<br/>
+11.Now that the default Virtual Private Cloud (VPC) network is not in use anymore, follow the cloud security best practices and remove it from your GCP project. Before you can delete a VPC network, you must delete all GCP resources in all of its subnets, and all the resources that reference the network. Resources that reference the network include Cloud VPN gateways, Cloud Routers, firewall rules, and custom static routes. On the VPC networks page, click on the name of the default VPC to access the network configuration settings.<br/>
+12.On the selected VPC network configuration page, click DELETE VPC NETWORK to remove the default Virtual Private Cloud (VPC) network from the selected GCP project. Inside Delete a network confirmation box, choose DELETE to confirm the removal action.<br/>
 
-**Reference:** https://cloud.google.com/vpc/docs/create-modify-vpc-networks
-
+**Reference:**[Create and Modify VPC networks](https://[cloud.google.com/vpc/docs](https://cloud.google.com/vpc/docs/create-modify-vpc-networks))<br/> 
 
