@@ -470,7 +470,7 @@ Ensure that  GCP projects are not using the default VPC network, in order to fol
 
 &emsp; &emsp; a.Provide a name for the new subnet in the Name box.<br/>
 &emsp; &emsp; b.Select the GCP region where you want to deploy your subnet, from the Region dropdown list.<br/>
-&emsp; &emsp; c.In the IP address range box, enter the IPv4 range for this subnet, in CIDR notation. You can use a standard private  &emsp; &emsp; VPC  network address  range such as 10.0.0.0/9. This is the primary IPv4 range for this subnet.<br/>
+&emsp; &emsp; c.In the IP address range box, enter the IPv4 range for this subnet, in CIDR notation. You can use a standard private  &emsp; &emsp; &emsp; VPC  network address  range such as 10.0.0.0/9. This is the primary IPv4 range for this subnet.<br/>
 &emsp; &emsp; d.For Private Google access configuration option, set whether virtual machines (VMs) created in this subnet can access  &emsp; &emsp; Google Cloud 
 &emsp; &emsp;  services without assigning external IP addresses.<br/>
 &emsp; &emsp; e.For the Flow logs option, choose whether to enable the VPC Flow Logs feature at subnet creation or enable it later by  &emsp; &emsp;  editing the VPC subnet configuration.<br/>
