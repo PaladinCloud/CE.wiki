@@ -489,7 +489,7 @@ Ensure that  GCP projects are not using the default VPC network, in order to fol
 ## Enable Uniform Bucket-Level Access for cloud storage Buckets
 **Risk: Medium**<br/>
 
-**Target:** [cloudstorage](https://cloud.google.com/docs/cloudstorage)<br/>
+**Target:** [cloudstorage](https://cloud.google.com/cloudstorage/docs)<br/>
 
 **Description:**
 Ensure that uniform bucket-level access is enabled for all your Google Cloud Storage buckets. With this level of access, object access is controlled entirely through bucket-level permissions (IAM) to ensure uniform access to all the objects within a storage bucket.
@@ -506,5 +506,5 @@ b)Select the Add project role ACLs to the bucket IAM policy checkbox to ensure t
 c)Click SAVE to apply the changes and enable uniform bucket-level access for the selected Google Cloud Storage bucket.<br/>
 
 
-**Reference:** https://docs.google.com/document/d/1v3xImc_LQCwlHcIEFEqoTBZj2KIfdSz4ZtuFDSHDLAU/edit
+**Reference:** https://cloud.google.com/storage/docs/uniform-bucket-level-access
 
