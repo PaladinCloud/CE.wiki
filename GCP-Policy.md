@@ -486,3 +486,25 @@ Ensure that  GCP projects are not using the default VPC network, in order to fol
 
 **Reference:**[Create and Modify VPC networks](https://[cloud.google.com/vpc/docs](https://cloud.google.com/vpc/docs/create-modify-vpc-networks))<br/> 
 
+## Enable Uniform Bucket-Level Access for cloud storage Buckets
+**Risk: Medium**<br/>
+
+**Target:** [cloudstorage](https://cloud.google.com/docs/cloudstorage)<br/>
+
+**Description:**
+Ensure that uniform bucket-level access is enabled for all your Google Cloud Storage buckets. With this level of access, object access is controlled entirely through bucket-level permissions (IAM) to ensure uniform access to all the objects within a storage bucket.
+
+**Resolution:**<br/>
+1.Go to Google Cloud Management Console.<br/>
+2.Select the Google Cloud Platform (GCP) project that you want to access from the console top navigation bar and navigate to Cloud Storage dashboard at https://console.cloud.google.com/storage.<br/>
+3.In the navigation panel, select Browser to access the list with all the Cloud Storage buckets provisioned for the selected project and Click on the name of the storage bucket that you want to reconfigure.<br/>
+4.Select the Permissions tab to access the permissions available for selected bucket.<br/>
+5.On the Permissions panel, click on the Edit button inside the box with the following description: "This bucket uses fine-grained access control, allowing you to specify access to individual objects. To control access uniformly at the bucket level, switch to uniform access control", to enter the edit access control mode.<br/>
+6.Inside the Edit access control configuration box, -<br/>
+a)Select Uniform to enable uniform access to all objects available in the selected bucket by using only bucket-level permissions (IAM).<br/>
+b)Select the Add project role ACLs to the bucket IAM policy checkbox to ensure that the users who rely on project owner, editor, and viewer roles can still access the bucket's objects.<br/>
+c)Click SAVE to apply the changes and enable uniform bucket-level access for the selected Google Cloud Storage bucket.<br/>
+
+
+**Reference:** https://docs.google.com/document/d/1v3xImc_LQCwlHcIEFEqoTBZj2KIfdSz4ZtuFDSHDLAU/edit
+
