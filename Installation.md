@@ -44,13 +44,13 @@ You can use the same to launch the installer machine. Please use the below confi
     VPC: Same as where Paladin Cloud is desired to be installed. 
     **This is required for the installer script to connect to MySQL DB**
 ```
-* if the AMI, **PaladinCloud-Installer** is not available in your region, please copy the AMI from **us-east-1** region before launching the machine. 
+* If the AMI, **PaladinCloud-Installer** is not available in your region, please copy the AMI from **us-east-1** region before launching the machine. 
 
 * If you are not using the AMI, please make sure you install [these](https://github.com/PaladinCloud/CE/wiki/Prerequisities) dependencies correctly.
 
-* AWS IAM Permission Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account with full access to above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the IAM account.
+* AWS IAM Permission Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account with full access to the above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the IAM account.
 
-* Make sure that docker service is running during the installation time.
+* Make sure that the docker service is running during the installation time.
 
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
 
