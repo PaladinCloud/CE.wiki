@@ -510,3 +510,15 @@ c)Click SAVE to apply the changes and enable uniform bucket-level access for the
 
 ## Subnet mode for VPC should not be legacy
 
+**Risk: Medium**<br/>
+
+**Target:** [networks](https://cloud.google.com/vpc/docs)<br/>
+
+**Description:**
+Ensure Legacy Networks Do Not Exist for Older Projects
+
+**Resolution:**<br/>
+1. Create a new VPC with subnet mode as CUSTOM <br/>
+2. Migrate the old VPC to this newly created VPC
+
+**Reference:** https://cloud.google.com/vpc/docs/using-legacy
