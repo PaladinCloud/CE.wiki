@@ -65,7 +65,7 @@
 1. [**Disable Database 3625 flag for SQL Server Instances**](#disable-database-3625trace-flag-flag-for-sql-server-instances)
 1. [**Enforce Cloud SQL incoming Connections To Use SSL**](#Enforce-cloud-SQL-incoming-Connections-To-Use-SSL)
 1. [**Default Network should Not Exist in a Project**](#Default-Network-should-Not-Exist-in-a-Project)
-
+1. [**Subnet mode for VPC should not be legacy**](#Subnet-mode-for-VPC-should-not-be-legacy)
 
 </details>
 
@@ -507,4 +507,6 @@ c)Click SAVE to apply the changes and enable uniform bucket-level access for the
 
 
 **Reference:** https://cloud.google.com/storage/docs/uniform-bucket-level-access
+
+## Subnet mode for VPC should not be legacy
 
