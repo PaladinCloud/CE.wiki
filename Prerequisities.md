@@ -1,6 +1,7 @@
 ## Prerequisites
 
-To begin the installation, EC2 machine should be having the below:
+To begin the installation, EC2 machine should be having the below dependencies.
+You can run the `installer/provision.sh` script to install these on an Amazon Linux machine.
 1.  Python supported version is 3.7 (There is an open issue with 3.9 and we will fix it in the next release)
 2.  Following python packages are required.
     - docker-py (1.10)]
