@@ -225,7 +225,7 @@ Go to local.py file
 ### Changing the scheduler interval for running the jobs and rules
 * To change the scheduler interval, follow the below steps before install or redeploy process:
   1. Go to local.py file
-  2. Set JOB_SCHEDULER_INTERVAL_IN_HOURS to the required interval in hours.
+  2. Set JOB_SCHEDULE_INTERVAL to the required interval in hours.
   3. JOB_SCHEDULE_INTERVAL = **6**
   4. Default value is **6** hours.
 
