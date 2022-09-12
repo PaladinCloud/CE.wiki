@@ -35,27 +35,18 @@ The python installer script will launch the above listed AWS resources and confi
 * [Install](https://github.com/PaladinCloud/CE/wiki/Installation#install-and-deploy-paladin)
 * [Limitations](https://github.com/PaladinCloud/CE/wiki/Installation#limitations)
 ## Prerequisites
-Paladin installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly. 
-**This is for informational purposes only. These will be installed as part of the next steps.**
+Paladin installer is developed using Python and Terraform. You need an EC2 instance to start the installation.
+We have a public AMI **PaladinCloud-Installer** with all the required prerequisites installed. 
+You can use the same to launch the installer machine. Please use the below configuration:
 
-* Software Dependencies: 
-  1.  Python supported version is 3.7 (There is an open issue with 3.9 and we will fix it in the next release)
-  2.  Following python packages are required.
-     - docker-py (1.10)]
-     - python-terraform (0.10)
-     - boto3 (1.9)
-     - gitpython
-  3.  Terraform 1.2.8
-  4.  `node` version >=8.15.0 and <= 14.x.x
-  5.  `npm` version 6.4.1 or higher
-  6.  Following npm packages
-     - `Angular-CLI` version 7.1.4 or higher
-     - `yarn`
-  7. `java` version openjdk1.8 or higher
-  8. `mvn`(Maven) version 3.0 or higher
-  9. `docker` version 18.06 or higher
-  10. `MySQL` version 15.1 or higher
-  11. Git
+```
+    Recommended instance type: t2.large (Minimum 8GB memory and 20GB disk space) or more
+    VPC: Same as where Paladin Cloud is desired to be installed. 
+    **This is required for the installer script to connect to MySQL DB**
+```
+* if the AMI, **PaladinCloud-Installer** is not available in your region, please copy the AMI from **us-east-1** region before launching the machine. 
+
+* If you are not using the AMI, please make sure you install [these](https://github.com/PaladinCloud/CE/wiki/Prerequisities) dependencies correctly.
 
 * AWS IAM Permission Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account with full access to above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the IAM account.
 
@@ -63,80 +54,55 @@ Paladin installer is developed using Python and Terraform. For the installer to 
 
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
 
-## System Setup To Run Installer
-1. Installer System:
-```
-    Recommended to use Amazon Linux 2 
-    (It can also be installed on CentOS 7 and Ubuntu, but right now we do not have commands listed in the wiki)
-```
-2. System Configurations:
-```
-    Recommended instance type: t2.large (Minimum 8GB memory and 20GB disk space) or more
-    VPC: Same as where Paladin Cloud is desired to be installed. 
-    **This is required for the installer script to connect to MySQL DB**
-```
-3. Navigate to releases and copy the latest released(tag) number [here](https://github.com/PaladinCloud/CE/releases/latest) 
-4. Install the git using:
-   ```
-   sudo yum install git -y
-   ```
-5. Clone the repo using:
-   ```
-   git clone https://github.com/PaladinCloud/CE.git
-   ```
-6. Fetch the tags:
+## Install and Deploy Paladin
+1. SSH into the installer EC2 machine.
+ 
+2. Navigate to releases and copy the latest released(tag) number [here](https://github.com/PaladinCloud/CE/releases/latest)
+
+3. Fetch the tags:
    ```
    git fetch --tags
    ```
-7. Checkout to the tag number copied in step no 3:
+4. Checkout to the tag number copied in step no 1:
    ```
    git checkout <tag no>
    ```
-   E.g: 
+   E.g:
    ```
-   git checkout 1.1.0
+   git checkout 1.2.0
    ```
-8. Go to the installer directory inside of repo.
-9. Please install the dependencies using the provision.sh script for Amazon Linux 2.
+5. Create settings/local.py file by copying from settings/default.local.py
 
-   Run the shell script:
-```
-   chmod +x provision.sh
-   ./provision.sh
-```
-10. To install UI build dependencies, please click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Dev-and-Build-the-UI)
-## Install and Deploy Paladin
-
-1. Create settings/local.py file by copying from settings/default.local.py
-
-2. Update settings/local.py file with the required values - Mandatory Changes
-```
+6. Update settings/local.py file with the required values - Mandatory Changes
+    ```
    VPC ID
    VPC CIDR
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
-```
-3. By default Paladin Cloud application is not accessible from outside VPC. If you need to make it publicly accessible (SECURITY RISK) please follow your organization's policy to expose a website to the Internet.
+    ```
+   Also, specify the mandatory tags as per your organization policy in the local.py. So that all the installation resources will be tagged accordingly.
+7. By default, Paladin Cloud application is not accessible from outside VPC. If you need to make it publicly accessible (SECURITY RISK) please follow your organization's policy to expose a website to the Internet.
 
-4. If you want to monitor Azure or GCP, please review the documentation [here](https://github.com/PaladinCloud/CE/wiki/Installation#monitoring-other-cloud-providers).
-5. Review other values in the local.py and update them, if needed.
+8. If you want to monitor Azure or GCP, please review the documentation [here](https://github.com/PaladinCloud/CE/wiki/Installation#monitoring-other-cloud-providers).
+ 
+9. Review other values in the local.py and update them, if needed.
 
-6. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
-```
-    sudo python3 manager.py install
-```
-7. Installation logs will be available in the log directory
-```
+10. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+     ```
+     sudo python3 manager.py install
+     ```
+11. Installation logs will be available in the log directory
+    ```
     tail -f log/debug.log -> To see the debug log
     tail -f log/error.log -> To see the error log
     tail -f log/terraform_install.log -> To see Terraform Installation log
     tail -f log/terraform_destroy.log -> To see Terraform Destroy log
-```
-**Once the installation is complete, go to the Paladin ELB URL to access the web application. Use the default credentials**
+    ```
+    **Once the installation is complete, go to the Paladin ELB URL to access the web application. Use the default credentials**
+    
+    Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
+    Readonly User : user@paladincloud.io / PaladinUser!!
 
-Admin User : admin@paladincloud.io / PaladinAdmin!!<br/>
-Readonly User : user@paladincloud.io / PaladinUser!!
-
-8. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
+12. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
 ## Redeploy
 **If you are planning to upgrade to release 1.2.0, please follow this [link](https://github.com/PaladinCloud/CE/wiki/Upgrading-to-Release-1.2.0). For versions other than 1.2.0, please follow the below steps.**
