@@ -522,3 +522,23 @@ Ensure Legacy Networks Do Not Exist for Older Projects
 2. Migrate the old VPC to this newly created VPC
 
 **Reference:** https://cloud.google.com/vpc/docs/using-legacy
+
+## Enable Compute Engine using instance-level SSH keys
+
+**Risk: Medium**<br/>
+
+**Target:** [Virtual Machine](https://cloud.google.com/vpc/docs)<br/>
+
+**Description:**
+To improve the security of your instances, access them with instance-specific SSH key(s) instead of common/shared project-wide SSH key(s).
+
+**Resolution:**<br/>
+1.In the [Google Cloud Console](https://console.cloud.google.com/compute/instances), go to the VM instances page.<br/>
+2.Select the VM instance.<br/>
+3.Click EDIT.Under Security and access navigate to SSH Keys.<br/>
+4.Enable Block project-wide SSH keys.<br/>
+5.Alternatively,under Metadata Click on Add Item.<br/>
+6.Add a new entry that uses the key block-project-wide-ssh-keys and value true.<br/>
+7.Click on Save to save the applied changes.<br/>
+
+**Reference:** https://cloud.google.com/compute/docs/connect/restrict-ssh-keys<br/>
