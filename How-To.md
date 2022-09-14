@@ -20,5 +20,5 @@
 [**Configure the UI**](How-to-Configure-the-UI)<br/>
 [**Dev and Build UI**](How-to-Dev-and-Build-the-UI)<br/>
 
-[**Scale Paladin Cloud Infrastructure**](How-to-Scale-Paladin-Infrastructure)
+[**Scale Paladin Cloud Infrastructure**](How-to-Scale-Paladin-Infrastructure)<br/>
 [**Configure mandatory tags**](How-to-Configure-Mandatory-Tags)
