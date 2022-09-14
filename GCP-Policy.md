@@ -131,6 +131,25 @@ Ensure that the disks attached to your Virtual Machine Instance are encrypted wi
 **Resolution:**<br/>
 [Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-supplied-encryption)
 
+## Enable Shielded VM for compute instances
+
+**Risk:** Medium
+
+**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+
+**Description:** <br/>
+Google compute engines should be configured to use Shielded VM Security feature
+
+**Resolution:**<br/>
+1. Select the VM instance you want to reconfigure
+2. Stop the VM
+3. Click Edit to enter the Edit mode
+4. Under "Shielded VM" : select "turn on vTPM" , "Turn on Integrity Monitoring" and "Turn on Secure Boot "
+5. Click on Save
+6. Click on Start
+[Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-supplied-encryption)
+
+
 ## Deny Firewall public access to RDP port 3389
 
 **Risk: Critical**
