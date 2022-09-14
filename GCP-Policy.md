@@ -13,7 +13,7 @@
 1. [**Enable MFA for OS login**](#enable-mfa-for-os-login)
 1. [**Use CMEK to encrypt VM Disk**](#use-cmek-to-encrypt-vm-disk)
 1. [**Use CSEK to encrypt VM Disk**](#use-csek-to-encrypt-vm-disk)
-1. [**Enable Shielded VM for compute instances**](#enable-shielded-vm-for-compute-instance)
+1. [**Enable Shielded VM for compute instances**](#enable-shielded-vm-for-compute-instances)
 </details>
 
 <details>
