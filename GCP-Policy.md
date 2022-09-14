@@ -147,8 +147,8 @@ Google compute engines should be configured to use Shielded VM Security feature
 4. Under "Shielded VM" : select "turn on vTPM" , "Turn on Integrity Monitoring" and "Turn on Secure Boot "
 5. Click on Save
 6. Click on Start
-[Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-supplied-encryption)
 
+Reference: https://cloud.google.com/compute/shielded-vm/docs/modifying-shielded-vm
 
 ## Deny Firewall public access to RDP port 3389
 
