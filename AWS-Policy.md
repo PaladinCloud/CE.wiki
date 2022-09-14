@@ -104,6 +104,8 @@
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 1. [**Unused ELB**](#unused-elb)
 1. [**Unused ElasticIP**](#unused-elasticip)
+1. [**Deny unrestricted inbound traffic on remote server administration port 22**](#deny-unrestricted-inbound-traffic-on-remote-server-administration-port-22)
+1. [**Deny unrestricted inbound traffic on remote server administration port 3389**](#deny-unrestricted-inbound-traffic-on-remote-server-administration-port-3389)
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
@@ -118,7 +120,7 @@
 1. [**Enable hardware MFA for root account**](#enable-hardware-mfa-for-root-account)
 1. [**Use single access key for IAM user**](#use-single-access-key-for-iam-user)
 1. [**Remove expired IAM certificates**](#remove-expired-iam-certificates)
-1. [**Assign user permissions only through IAM groups**](#assign-user-permissions-only-through-iam-groups)
+1. [**Only use IAM groups to assign User Permissions**](#only-use-iam-groups-to-assign-user-permissions)
 </details>
 <details>
   <summary>Storage</summary>
@@ -639,7 +641,7 @@ All the expired SSL/TLS certificates stored in AWS IAM should be removed to conf
 **Resolution**<br/>
 [Remove the expired IAM certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html#delete-server-certificate)
 
-## Assign user permissions only through IAM groups
+## Only use IAM groups to assign User Permissions
 **Risk:** Medium
 
 **Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
@@ -850,6 +852,27 @@ Cleaning up unused ElasticIP saves money and prevents misuse.
 **Resolution:**
 [Disassociate an ElasticIP](https://docs.aws.amazon.com/cli/latest/reference/ec2/disassociate-address.html)
 
+## Deny unrestricted inbound traffic on remote server administration port 22
+**Risk:** High 
+
+**Target:** [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+
+**Description**<br/>
+Network ACL should not allow public access to administration server ports.
+
+**Resolution:**
+[Update or delete the inbound rules to deny the unrestricted inbound traffic](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html#Rules)
+
+## Deny unrestricted inbound traffic on remote server administration port 3389
+**Risk:** High 
+
+**Target:** [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+
+**Description**<br/>
+Network ACL should not allow public access to administration server ports.
+
+**Resolution:**
+[Update or delete the inbound rules to deny the unrestricted inbound traffic](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html#Rules)
 
 ## Encrypt Comprehend analysis Results
 **Risk:** medium
