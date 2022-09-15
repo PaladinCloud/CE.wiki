@@ -1,11 +1,19 @@
 ## Redeploying from versions <=1.1.0 to 1.2.0:
 
-### We have major infra changes in the current version. Which includes:
+### We have significant infra changes done in 1.2.0, Which include:
 * Terraform version from 0.11 to 1.2.8
 * Custom event bus creation for each cloud provider
 * New Microservice (job-scheduler)
 
-The whole process may take around 1.5hrs.
+The whole process may take around 1.5 hrs.
+### if you are upgrading from 1.0.2 or earlier:
+* Please read the release notes for 1.1.0 [here](https://github.com/PaladinCloud/CE/releases/tag/1.1.0)
+* We have upgraded the Angular version in this release so, please delete the following folders/files:
+   * webapp/node-modules
+   * webapp/dist
+   * webapp/package-lock.json
+   * dist
+* Please follow the below upgrade steps to upgrade to 1.2.0
 
 ### Steps for upgrading Paladin Cloud to 1.2.0:
 * ssh to the installer box (where you have installed the previous version of the Paladin)
