@@ -105,7 +105,7 @@ You can use the same to launch the installer machine. Please use the below confi
 12. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation#troubleshooting).
 
 ## Redeploy
-**If you are planning to upgrade to release 1.2.0, please follow this [link](https://github.com/PaladinCloud/CE/wiki/Upgrading-to-Release-1.2.0). For versions other than 1.2.0, please follow the below steps.**
+**If you are planning to upgrade to release 1.2.0 or later, please follow this [link](https://github.com/PaladinCloud/CE/wiki/Upgrading-to-Release-1.2.0). For versions lower than 1.2.0, please follow the below steps.**
 
 Use this process if you want to update the Paladin Cloud version without changing your endpoints and URL AND don't want to lose your existing data. Please follow the below steps to redeploy Paladin
 
