@@ -21,10 +21,10 @@ The whole process may take around 1.5hrs.
    * Replace the /installer/data directory in the current installation folder with the contents from the above step
  
 * If you have already cloned the git repository previously:
-```
-git pull 
-git fetch --tags
-```
+   ```
+   git pull 
+   git fetch --tags
+   ```
 
 * Below are steps to start the upgrade process:
 
@@ -32,23 +32,23 @@ git fetch --tags
    * Upgrade Terraform to 0.13 version	
    ```
    wget https://releases.hashicorp.com/terraform/0.13.5/terraform_0.13.5_linux_amd64.zip
-   sudo unzip [terraform_0.13.5_linux_amd64.zip](https://releases.hashicorp.com/terraform/0.13.5/terraform_0.13.5_linux_amd64.zip) -d /usr/bin/
+   sudo unzip terraform_0.13.5_linux_amd64.zip -d /usr/bin/
    ```
    * checkout to branch tf-upgrade-on-1.1.0
    ```
    git pull
-   git checkout tf-upgrade-on-1.1.0
+   git checkout chore/tf-upgrade-on-1.1.0
    ```
    * run the command 
    ```
-   sudo python3 manger.py upgrade 
+   sudo python3 manager.py upgrade 
    ```
    * The above step would take about 20-25 minutes.
 
    * Now upgrade the Terraform to 1.2.8
    ```
-   wget [https://releases.hashicorp.com/terraform/1.2.8/terraform_1.2.8_linux_amd64.zip](https://releases.hashicorp.com/terraform/0.13.5/terraform_0.13.5_linux_amd64.zip)
-   sudo unzip [terraform_1.2.8_linux_amd64.zip](https://releases.hashicorp.com/terraform/0.13.5/terraform_0.13.5_linux_amd64.zip) -d /usr/bin/
+   wget https://releases.hashicorp.com/terraform/1.2.8/terraform_1.2.8_linux_amd64.zip
+   sudo unzip terraform_1.2.8_linux_amd64.zip -d /usr/bin/
    ```	
    * checkout to the latest release 
    ```
@@ -56,7 +56,7 @@ git fetch --tags
    ```
    * run the command 
    ```
-   sudo python3 manger.py upgrade 
+   sudo python3 manager.py upgrade 
    ```
    * The above command would take around 5 mins.
 	
