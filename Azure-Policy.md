@@ -977,4 +977,11 @@ Ensure that latest version of TLS encryption protocol to secure the applications
 4.In the navigation panel, under Settings, select TLS/SSL settings to access the Transport Layer Security (TLS)/Secure Sockets Layer (SSL) configuration settings available for the selected app.<br/>
 5.On the TLS/SSL settings panel, under Protocol Settings, check the Minimum TLS Version configuration to determine the TLS version used by the application. If Minimum TLS Version setting value is not set to 1.2, the selected Microsoft Azure App Service web application is not configured to use the latest version of TLS protocol (i.e. TLS 1.2) to encrypt data in transit.<br/>
 
+**Target**<br/>[Storage Account](https://docs.microsoft.com/en-us/azure/storage/)
 
+**Resolution**<br/>
+1.Go to Azure portal <br/>
+2.Navigate to App Services blade at https://portal.azure.com/#blade/HubsExtension/BrowseResourceBlade/resourceType/Microsoft.Storage%2FStorageAccounts.<br/>
+3.Click on the name of the Azure Storage accoun  that you want to examine. <br/>
+4.In the navigation panel, under Settings, choose Configuration to access the selected storage account configuration settings.<br/>
+5.On the Configuration page, under Minimum TLS Version, select Version 1.2 to enable the latest version of the TLS protocol (TLS version 1.2) for the selected Microsoft Azure Storage account. Choose Save to apply the changes.<br/>
