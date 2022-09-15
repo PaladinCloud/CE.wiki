@@ -4,7 +4,7 @@
 AUTHENTICATION_TYPE = "AZURE_AD"	 // login type value any one of this "AZURE_AD or DB "
 AD_TENANT_ID = "<Tenant ID>"  
 AD_CLIENT_ID = "<Client ID>"  
-AD_SECRET_KEY = "<Secret key>"  
+AD_SECRET_KEY = "<Secret key>"          // secret.value
 AD_ENCRY_SECRET_KEY = "<Encrypted secret key using bcrypt>"  // Refer How to generate encrypted secret key section  
 AD_PUBLIC_KEY_URL = "https://login.microsoftonline.com/common/discovery/v2.0/keys"
 AD_PUBLIC_KEY = "<PUBLIC KEY>"                    // Refer How to generate public key section 
