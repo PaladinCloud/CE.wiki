@@ -6,7 +6,7 @@
 * New Microservice (job-scheduler)
 
 The whole process may take around 1.5 hrs.
-### if you are upgrading from 1.0.2 or earlier:
+### If you are upgrading from 1.0.2 or earlier please follow the below steps else continue to the next section to upgrade to 1.2.0:
 * Please read the release notes for 1.1.0 [here](https://github.com/PaladinCloud/CE/releases/tag/1.1.0)
 * We have upgraded the Angular version in this release so, please delete the following folders/files:
    * webapp/node-modules
