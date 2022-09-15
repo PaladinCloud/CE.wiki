@@ -985,3 +985,12 @@ Ensure that latest version of TLS encryption protocol to secure the applications
 3.Click on the name of the Azure Storage accoun  that you want to examine. <br/>
 4.In the navigation panel, under Settings, choose Configuration to access the selected storage account configuration settings.<br/>
 5.On the Configuration page, under Minimum TLS Version, select Version 1.2 to enable the latest version of the TLS protocol (TLS version 1.2) for the selected Microsoft Azure Storage account. Choose Save to apply the changes.<br/>
+
+**Target**<br/>[MySQL Flexible server](https://docs.microsoft.com/en-us/azure/mysql/flexible-server/)
+
+**Resolution**<br/>
+1.Go to Azure portal <br/>
+2.Search for MySQL flexible server<br/>
+3.For each database , click on on Server parameters under Settings <br/>
+4.Type tls_version in search box.<br/>
+5.Select value as TLSV1.2<br/>
