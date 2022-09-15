@@ -967,7 +967,7 @@ Ensure that  Storage account is configured to deny access to traffic from all ne
 **Risk: Medium**
 
 **Description**<br/>
-Ensure that latest version of TLS encryption protocol to secure the applications traffic over the Internet and comply with the industry standards.<br/>
+Ensure that latest version of TLS encryption protocol to secure the applications traffic over the Internet and comply with the industry standards.<br/><br/>
 **Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
 
 **Resolution**<br/>
