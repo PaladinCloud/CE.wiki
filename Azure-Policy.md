@@ -104,6 +104,7 @@
 1. [**Enable Incoming client certificates for function app**](#enable-incoming-client-certificates-for-function-app)
 1. [**Enable keyvault delete protection**](#Enable-keyvault-delete-protection)
 1. [**Deny Default Network Access Rule for Storage Accounts**](#Deny-Default-Network-Access-Rule-for-Storage-Accounts)
+1. [**Enable latest TLS version**](#Enable-latest-TLS-version)
 
 </details>
 
