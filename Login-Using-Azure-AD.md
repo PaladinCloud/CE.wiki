@@ -5,7 +5,7 @@ AUTHENTICATION_TYPE = "AZURE_AD"	 // login type value any one of this "AZURE_AD 
 AD_TENANT_ID = "<Tenant ID>"  
 AD_CLIENT_ID = "<Client ID>"  
 AD_SECRET_KEY = "<Secret key>"  
-AD_ENCRY_SECRET_KEY = "<Encrypted secret key using bcrypt>"  use the link to generate encrypted secret key https://bcrypt-generator.com/ 
+AD_ENCRY_SECRET_KEY = "<Encrypted secret key using bcrypt>"  // Refer How to generate encrypted secret key section  
 AD_PUBLIC_KEY_URL = "https://login.microsoftonline.com/common/discovery/v2.0/keys"
 AD_PUBLIC_KEY = "<PUBLIC KEY>"                    // Refer How to generate public key section 
 AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is assigned with **USER Role** in Paladin Cloud. 
@@ -33,6 +33,11 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
 **Image-4**                                          
 ![image](https://user-images.githubusercontent.com/104547029/185962691-9bef579f-140b-4052-a4ab-6934f9a9c04a.png)
                                           
+## How to generate encrypted secret key 
+- Go to https://bcrypt-generator.com/
+- Enter the secret key in the Encrypt section text box and click on Encrypt button. It will generate an encrypted secret key.
+![image](https://user-images.githubusercontent.com/104547029/190308559-bc11766c-cd37-4e26-96ed-04e890558404.png)
+ 
 
 ## Azure Portal changes
 In the App Registration, under Authentication> Platform (web)
