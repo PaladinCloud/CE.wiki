@@ -962,3 +962,19 @@ Ensure that  Storage account is configured to deny access to traffic from all ne
 
 **Reference** : [FireWall and Virtual Networks](https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security?tabs=azure-portal) <br/>
 
+<!--- policy --->
+## Enable latest TLS version
+**Risk: Medium**
+
+**Description**<br/>
+Ensure that latest version of TLS encryption protocol to secure the applications traffic over the Internet and comply with the industry standards.
+**Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
+
+**Resolution**<br/>
+1.Go to Azure portal <br/>
+2.Navigate to App Services blade at https://portal.azure.com/#blade/HubsExtension/BrowseResourceBlade/resourceType/Microsoft.Web%2Fsites.<br/>
+3.Click on the name of the App Service web application that you want to examine. <br/>
+4.In the navigation panel, under Settings, select TLS/SSL settings to access the Transport Layer Security (TLS)/Secure Sockets Layer (SSL) configuration settings available for the selected app.<br/>
+5.On the TLS/SSL settings panel, under Protocol Settings, check the Minimum TLS Version configuration to determine the TLS version used by the application. If Minimum TLS Version setting value is not set to 1.2, the selected Microsoft Azure App Service web application is not configured to use the latest version of TLS protocol (i.e. TLS 1.2) to encrypt data in transit.<br/>
+
+
