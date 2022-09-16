@@ -27,14 +27,23 @@
         }]
     }
     ```
-2. **Cloudwatch Rule Changes**
+2. **AWS account setting in default.local.py**
 
-  * Update "**accountinfo**" value (in Constant (JSON text) of cloudwatch rule) with new client account ids in cloudwatch rule named "**AWS-Data-Collector**".
+* In the "default.local.py" file update "**AWS_ACCOUNT_DETAILS**" value with the base account and new client account. The JSON should be updated with the account ids and account names.
+
+  Sample configuration is:
+
+```
+   AWS_ACCOUNT_DETAILS =[ { 'accountId': "Base_Account_ID", 'accountName': "Base_Account_Name" }, { 'accountId': "Client_Account_ID_1", 'accountName': "Client_Account_Name_1" }, { 'accountId': "Client_Account_ID_2", 'accountName': "Client_Account_Name_2" } ]
+```
+3. **Cloudwatch Rule Changes**
+
+  * Update "**accountinfo**" value (in Constant (JSON text) of cloudwatch rule) with new client account info in cloudwatch rule named "**AWS-Data-Collector**". Account info should contain account id and account name.
 
     Sample configuration is:
 
 ```
-   {"encrypt":false,"value":"Base_Account_ID,Client_Account_ID_1,Client_Account_ID_2","key":"accountinfo"}
+   {"encrypt":false,"value":"Base_Account_ID:Base_Account_Name,Client_Account_ID_1:Client_Account_Name_1,Client_Account_ID_2:Client_Account_Name_2","key":"accountinfo"}
 ```
 
-3. Please note the default job interval for running the collector is **6** hours unless it is changed during the installation. You can see the job schedule in the cloudwatch rule "**AWS-Data-Collector**".
+4. Please note the default job interval for running the collector is **6** hours unless it is changed during the installation. You can see the job schedule in the cloudwatch rule "**AWS-Data-Collector**".
