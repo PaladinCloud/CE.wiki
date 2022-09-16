@@ -105,9 +105,7 @@
 1. [**Enable keyvault delete protection**](#Enable-keyvault-delete-protection)
 1. [**Deny Default Network Access Rule for Storage Accounts**](#Deny-Default-Network-Access-Rule-for-Storage-Accounts)
 1. [**Enable latest TLS version**](#Enable-latest-TLS-version)
-1. [**Enable soft delete for  Blob Storage**](#Enable-soft-delete-for-Blob-Storage)
-
-
+1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
 </details>
 
 <details>
@@ -119,7 +117,7 @@
 1. [**Encrypt Boot Disk**](#encrypt-boot-disk)
 1. [**Encrypt Unattached Disk**](#encrypt-unattached-disk)
 1. [**Deny public access to Blob Container**](#deny-public-access-to-blob-container)
-1. [**Use CMK to encrypt Azure Storage**](#use-cmk-to-encrypt-azure-storage)
+1. [**Enable soft delete for Blob Storage**](#Enable-soft-delete-for-Blob-Storage)
 </details>
 
 <details>
@@ -998,7 +996,7 @@ Ensure that latest version of TLS encryption protocol to secure the applications
 5.Select value as TLSV1.2<br/>
 
 <!--- policy --->
-## Enable soft delete for  Blob Storage
+## Enable soft delete for Blob Storage
 **Risk: Medium**
 
 **Description**<br/>
