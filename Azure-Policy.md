@@ -996,3 +996,20 @@ Ensure that latest version of TLS encryption protocol to secure the applications
 3.For each database , click on on Server parameters under Settings <br/>
 4.Type tls_version in search box.<br/>
 5.Select value as TLSV1.2<br/>
+
+<!--- policy --->
+## Enable soft delete for  Blob Storage
+**Risk: Medium**
+
+**Description**<br/>
+Ensure that Soft Delete feature is enabled for Microsoft Azure Storage blob objects which enables you to save and recover blob data in case your Azure Storage blobs or blob snapshots are deleted.
+
+**Target**<br/>[Blob Service](https://docs.microsoft.com/en-us/azure/storage/blobs/)
+
+**Resolution**<br/>
+1.Go to Azure portal<br/>
+2.Navigate to storage accounts<br/>
+3.select the storage account which needs to be configured<br/>
+4.under bob services click on enable soft delete<br/>
+5.check enable soft delete for blob and add 30 days<br/>
+6.save the changes<br/>
