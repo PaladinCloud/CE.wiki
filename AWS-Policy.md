@@ -808,7 +808,7 @@ Always use Customer Managed Keys to secure EFS
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
 
 ## Encrypt S3 buckets at rest
-**Risk:** **high**
+**Risk:** **High**
 
 **Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
 
