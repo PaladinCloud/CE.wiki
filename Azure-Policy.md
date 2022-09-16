@@ -998,6 +998,7 @@ Ensure that latest version of TLS encryption protocol to secure the applications
 5.Select value as TLSV1.2<br/>
 
 <!--- policy --->
+
 ## Enable soft delete for  Blob Storage
 **Risk: Medium**
 
