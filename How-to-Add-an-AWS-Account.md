@@ -27,11 +27,11 @@
         }]
     }
     ```
-2. **AWS account setting in default.local.py**
+2. **AWS account setting in settings/local.py**
 
-* In the "default.local.py" file update "**AWS_ACCOUNT_DETAILS**" value with the base account and new client account. The JSON should be updated with the account ids and account names.
+* In the "settings/local.py" file update "**AWS_ACCOUNT_DETAILS**" value with the base account and new client account. The JSON should be updated with the account ids and account names.
 
-  Sample configuration is:
+  A sample configuration is:
 
 ```
    AWS_ACCOUNT_DETAILS =[ { 'accountId': "Base_Account_ID", 'accountName': "Base_Account_Name" }, { 'accountId': "Client_Account_ID_1", 'accountName': "Client_Account_Name_1" }, { 'accountId': "Client_Account_ID_2", 'accountName': "Client_Account_Name_2" } ]
