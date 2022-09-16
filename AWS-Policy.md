@@ -134,6 +134,7 @@
 1. [**Underutilized EBS**](#underutilized-ebs)
 1. [**Unused EBS Volume**](#unused-ebs-volume)
 1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
+1. [**Encrypt S3 buckets at rest**](#encrypt-s3-buckets-at-rest)
 </details>
 <details>
   <summary>Tagging</summary>
@@ -805,6 +806,17 @@ Always use Customer Managed Keys to secure EFS
 
 **Resolution**<br/>
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
+
+## Encrypt S3 buckets at rest
+**Risk:** **high**
+
+**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+
+**Description**<br/>
+Encrypt all the s3 buckets at rest to protect the sensitive contents
+
+**Resolution**<br/>
+[Enable encryption for S3 buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-encryption.html)
 
 
 ## Assign Resource Standard Region
