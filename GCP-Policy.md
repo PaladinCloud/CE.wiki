@@ -57,6 +57,7 @@
 1. [**Assign Firewall mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Pub/Sub mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
+1. [**Enable OS Login for a project**](#Enable-OS-Login-for-a-project)
 </details>
 <details>
   <summary>Security</summary>
@@ -562,3 +563,21 @@ To improve the security of your instances, access them with instance-specific SS
 7.Click on Save to save the applied changes.<br/>
 
 **Reference:** https://cloud.google.com/compute/docs/connect/restrict-ssh-keys<br/>
+
+## Enable OS Login for a project
+
+**Risk:** Medium
+
+**Target:** [GCP Tagging](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing)
+
+**Description:**
+Ensure that the OS Login feature is enabled at the Google Cloud Platform  project level in order to provide you with centralized and automated SSH key pair management.
+
+**Resolution:**<br/>
+1.Go to GCP portal<br/>
+2.Navigate to Google Compute Engine<br/>
+3.In navigation panel under setting select Metadata for selected project<br/>
+4. click on edit and if enable-oslogin key exists and  value is set to false change the value to true.if the  enable-oslogin key is not addded click on Add item and add enable-oslogin key with value set to true<br/>
+5.save the changes. <br/>
+
+**Reference:** [OS LogIn](https://cloud.google.com/compute/docs/oslogin/set-up-oslogin#:~:text=In%20the%20Google%20Cloud%20console%2C%20go%20to%20the%20VM%20instances%20page.&text=Click%20the%20name%20of%20the,and%20the%20value%20to%20TRUE%20.)<br/>
