@@ -1,10 +1,47 @@
-* _Auth type:_ By default, if no values are set in Auth configuration, a login screen will ask for username and password, if you have added Paladin Cloud to your Azure AD, you can provide 'clientId' and 'tenant' values in configuration to enable SSO
+# Paladin Cloud Login using Azure AD
+## To Enable Azure AD based Login, we need to configure below properties in local.py file 
 ```
-auth: {
-        AD_AUTHENTICATION: '', // Expected values: true || false || ''. //Make this true once you add PacBot application to Azure AD
-        adConfig : {
-            tenant: '', // Expected values: Value expected if 'AD_AUTHENTICATION' is true. // Add the tenant value provided by Azure ad after adding your application
-            clientId: '' // Expected values: Value expected if 'AD_AUTHENTICATION' is true. // Add the clientId value provided by Azure ad after adding your application
-        }
-    }
+AUTHENTICATION_TYPE = "AZURE_AD"	 // login type value any one of this "AZURE_AD or DB "
+AD_TENANT_ID = "<Tenant ID>"  
+AD_CLIENT_ID = "<Client ID>"  
+AD_SECRET_KEY = "<Secret key>"          // secret.value
+AD_ENCRY_SECRET_KEY = "<Encrypted secret key using bcrypt>"  // Refer How to generate encrypted secret key section  
+AD_PUBLIC_KEY_URL = "https://login.microsoftonline.com/common/discovery/v2.0/keys"
+AD_PUBLIC_KEY = "<PUBLIC KEY>"                    // Refer How to generate public key section 
+AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is assigned with **USER Role** in Paladin Cloud. 
 ```
+
+## How to generate public key 
+- Go to https://login.microsoftonline.com/common/discovery/v2.0/keys
+- From the Json object present in the link, copy any one of the ‘json object’ (Image-1)
+- Go to https://8gwifi.org/jwkconvertfunctions.jsp
+- Paste the object in the input section ’JWK-to-PEM’ (Image-2)
+- Click on Submit
+- From the generated text, copy the key in between the header(-----BEGIN PUBLIC KEY-----) and footer (-----END PUBLIC KEY-----) –(Image-3)
+- Remove any ‘nextline’ or ‘space’ from the copied key (Image-4)
+
+**Image-1**
+![image](https://user-images.githubusercontent.com/104547029/185960811-6321e39e-58de-454b-b22e-f36517ba72c7.png)
+ 
+**Image-2**                                         
+![image](https://user-images.githubusercontent.com/104547029/185964257-564f1c7b-148c-48b4-bdcc-e8701ee4b319.png)
+
+**Image-3**                                          
+![image](https://user-images.githubusercontent.com/104547029/185963232-eef35b58-ebbd-499a-9469-2fa006b2b571.png)
+
+
+**Image-4**                                          
+![image](https://user-images.githubusercontent.com/104547029/185962691-9bef579f-140b-4052-a4ab-6934f9a9c04a.png)
+                                          
+## How to generate encrypted secret key 
+- Go to https://bcrypt-generator.com/
+- Enter the secret key in the Encrypt section text box and click on Encrypt button. It will generate an encrypted secret key.
+![image](https://user-images.githubusercontent.com/104547029/190308559-bc11766c-cd37-4e26-96ed-04e890558404.png)
+ 
+
+## Azure Portal changes
+In the App Registration, under Authentication> Platform (web)
+- We need to specify the Paladin Cloud URL
+   - if DNS is configured then we need to specify DNS URL are else Load balancer URL 
+- Select both access and ID tokens under “Implicit grants and Hybrid flows”.
+
