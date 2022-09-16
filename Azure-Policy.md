@@ -105,7 +105,7 @@
 1. [**Enable keyvault delete protection**](#Enable-keyvault-delete-protection)
 1. [**Deny Default Network Access Rule for Storage Accounts**](#Deny-Default-Network-Access-Rule-for-Storage-Accounts)
 1. [**Enable latest TLS version**](#Enable-latest-TLS-version)
-1. [**Enable soft delete for  Blob Storage**](#Enable-soft-delete-for-Blob Storage)
+1. [**Enable soft delete for  Blob Storage**](#Enable-soft-delete-for-Blob-Storage)
 
 
 </details>
