@@ -49,4 +49,4 @@
   * This step is not required if you are redeploying with the updated settings in step 2.
 
 
-4. Please note the default job interval for running the collector is **6** hours unless it is changed during the installation. You can see the job schedule in the cloudwatch rule "**AWS-Data-Collector**".
+4. Please note the default job interval for running the collector is **6** hours unless it is changed during the installation. You can see the job schedule interval in "settings/local.py".
