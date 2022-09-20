@@ -1029,4 +1029,37 @@ Ensure that your Microsoft Azure activity log storage container is encrypted wit
 5.Select the Encryption key and enter the appropriate setting value.<br/>
 6.Click Save.<br/>
 
+<!--- policy --->
+## Enforce Network Security Group Flow Log retention for more than 90 days
+**Risk: Medium**
+
+**Description**<br/>
+Ensure that Soft Delete feature is enabled for Microsoft Azure Storage blob objects which enables you to save and recover blob data in case your Azure Storage blobs or blob snapshots are deleted.
+
+**Target**<br/>[Blob Service](https://docs.microsoft.com/en-us/azure/storage/blobs/)
+
+**Resolution**<br/>
+1.Go to Azure portal<br/>
+2.Navigate to storage accounts<br/>
+3.select the storage account which needs to be configured<br/>
+4.under bob services click on enable soft delete<br/>
+5.check enable soft delete for blob and add 30 days<br/>
+6.save the changes<br/>
+
+## Use CMK to Encrypt Storage Account for Activity logs
+**Risk: Medium**
+
+**Description**<br/>
+Ensure that your Microsoft Azure activity log storage container is encrypted with BYOK (Bring Your Own Key) in order to protect your activity log data at rest with a key from your own Azure key vault. 
+
+**Target**<br/>Subscription
+
+**Resolution**<br/>
+1.Login to [Azure Portal](https://portal.azure.com/).<br/>
+2.Go to Storage Accounts.<br/>
+3.For each storage account, go to Encryption.<br/>
+4.Select Customer Managed Keys.<br/>
+5.Select the Encryption key and enter the appropriate setting value.<br/>
+6.Click Save.<br/>
+
 
