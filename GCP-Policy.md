@@ -590,7 +590,7 @@ Ensure that the OS Login feature is enabled at the Google Cloud Platform  projec
 
 **Target:** [Service account](https://cloud.google.com/iam/docs/service-accounts)
 
-**Description:**
+**Description:**<br/>
 Ensure that the OS Login feature is enabled at the Google Cloud Platform  project level in order to provide you with centralized and automated SSH key pair management.
 
 **Resolution:**<br/>
