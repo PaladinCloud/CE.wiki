@@ -107,6 +107,7 @@
 1. [**Enable latest TLS version**](#Enable-latest-TLS-version)
 1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
 1. [**Enable soft delete for Blob Storage**](#Enable-soft-delete-for-Blob-Storage)
+1. [**Enforce Network Security Group Flow Log retention for more than 90 days**](#Enforce-Network-Security-Group-Flow-Log-retention-for-more-than-90-days)
 </details>
 
 <details>
