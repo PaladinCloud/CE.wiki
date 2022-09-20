@@ -1036,7 +1036,7 @@ Ensure that your Microsoft Azure activity log storage container is encrypted wit
 **Description**<br/>
 Ensure that your Microsoft Azure Network Security Groups (NSGs) have a sufficient flow log retention period, i.e. greater than or equal to 90 days, configured for reliability and compliance purposes.
 
-**Target**<br/>[NSG](https://docs.microsoft.com/en-us/azure/storage/blobs/)
+**Target**<br/>[NSG](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
 
 **Resolution**<br/>
 1.Go to Azure console<br/>
