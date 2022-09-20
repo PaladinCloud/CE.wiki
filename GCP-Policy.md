@@ -68,7 +68,7 @@
 1. [**Enforce Cloud SQL incoming Connections To Use SSL**](#Enforce-cloud-SQL-incoming-Connections-To-Use-SSL)
 1. [**Default Network should Not Exist in a Project**](#Default-Network-should-Not-Exist-in-a-Project)
 1. [**Subnet mode for VPC should not be legacy**](#Subnet-mode-for-VPC-should-not-be-legacy)
-
+1. [**Disable User-Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
 </details>
 
 
@@ -581,3 +581,22 @@ Ensure that the OS Login feature is enabled at the Google Cloud Platform  projec
 5.save the changes. <br/>
 
 **Reference:** [OS LogIn](https://cloud.google.com/compute/docs/oslogin/set-up-oslogin#:~:text=In%20the%20Google%20Cloud%20console%2C%20go%20to%20the%20VM%20instances%20page.&text=Click%20the%20name%20of%20the,and%20the%20value%20to%20TRUE%20.)<br/>
+
+
+
+## Disable User-Managed Service Account Key Creation
+
+**Risk:** Medium
+
+**Target:** [Service account](https://cloud.google.com/iam/docs/service-accounts)
+
+**Description:**
+Ensure that the OS Login feature is enabled at the Google Cloud Platform  project level in order to provide you with centralized and automated SSH key pair management.
+
+**Resolution:**<br/>
+1.Go to GCP portal<br/>
+2.Navigate to Service account<br/>
+3.select the email account address of the user-managed service account which need to be configured.<br/>
+4.click on edit button to edit the changes<br/>
+5.Click on the delete icon next to each corresponding user-managed key ID to remove the key resource<br/>
+6.save the changes<br/>
