@@ -600,3 +600,20 @@ Ensure that the OS Login feature is enabled at the Google Cloud Platform  projec
 4.click on edit button to edit the changes<br/>
 5.Click on the delete icon next to each corresponding user-managed key ID to remove the key resource<br/>
 6.save the changes<br/>
+
+## Enforce 90 days rotation period of KMS encryption keys
+
+**Risk:** Medium
+
+**Target:** [kmsKeys](https://cloud.google.com/security-key-management)
+
+**Description:**<br/>
+Ensure that all your Cloud Key Management Service (KMS) keys are rotated within a period of 90 days in order to meet security and compliance requirements.
+
+**Resolution:**<br/>
+1.Log in to the GCP Console at https://console.cloud.google.com/.<br/>
+2.Navigate to [Cryptographic Keys](https://console.cloud.google.com/security/kms).<br/>
+3.Select the specific key ring.<br/>
+4.From the list of keys, select the specific key and Click on the blade (3 dots) on the right side of the pop up.<br/>
+5.Click Edit rotation period.<br/>
+6.On the pop-up window, Select a new rotation period in days; this should be less than 90 days. Then select a Starting on date; this is when the rotation period begins.<br/>
