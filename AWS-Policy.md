@@ -135,6 +135,7 @@
 1. [**Unused EBS Volume**](#unused-ebs-volume)
 1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
 1. [**Encrypt S3 buckets at rest**](#encrypt-s3-buckets-at-rest)
+1. [**Deny HTTP requests to S3 bucket**](#deny-http-requests-to-s3-bucket)
 </details>
 <details>
   <summary>Tagging</summary>
@@ -817,6 +818,17 @@ Encrypt all the s3 buckets at rest to protect the sensitive contents
 
 **Resolution**<br/>
 [Enable encryption for S3 buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-encryption.html)
+
+## Deny HTTP requests to S3 bucket
+**Risk:** **High**
+
+**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+
+**Description**<br/>
+Set S3 Bucket Policy to deny HTTP requests
+
+**Resolution**<br/>
+[Create a bucket policy that explicitly denies access when SecureTransport:false](https://aws.amazon.com/premiumsupport/knowledge-center/s3-bucket-policy-for-config-rule/)
 
 
 ## Assign Resource Standard Region
