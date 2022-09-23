@@ -1048,3 +1048,20 @@ Ensure that your Microsoft Azure Network Security Groups (NSGs) have a sufficien
 7.Select your storage account in the Storage account field<br/>
 8.Select Save<br/>
 
+
+<!--- policy --->
+## Enable transparent data encryption for Sql Database
+**Risk: Medium**
+
+**Description**<br/>
+Ensure that Transparent Data Encryption (also known as encryption at rest) is enabled for all SQL databases available within your Microsoft Azure cloud account for protecting your data at rest.
+
+**Target**<br/>[SQL Database](https://azure.microsoft.com/en-us/products/azure-sql/database/)
+
+**Resolution**<br/>
+1.Login to Azure console and navigate to [SQL Databases](https://portal.azure.com/#create/Microsoft.SQLDatabase).<br/>
+2.For each DB instance, go to Security section from left pane.<br/>
+3.Click on Transparent data encryption.<br/>
+4.Set Transparent data encryption to On.<br/>
+5.Click Save.<br/>
+
