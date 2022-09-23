@@ -59,6 +59,8 @@
 1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
 1. [**Idle RDS DB Instance**](#idle-rds-db-instance)
 1. [**Underutilized Redshift Cluster**](#underutilized-redshift-cluster)
+1. [**Enable RDS Auto Minor Version Upgrade**](#enable-rds-auto-minor-version-upgrade)
+
 </details>
 <details>
   <summary>Front-End Web & Mobile</summary>
@@ -1045,3 +1047,15 @@ A running cluster has less than 5% cluster-wide average CPU utilization for 99% 
 
 **Resolution:**
 Consider taking a snapshot and shutting down, or downsize the cluster.
+
+## Enable RDS Auto Minor Version Upgrade
+**Risk:** Medium
+
+**Target:**<br/>
+[RDS DB](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)
+
+**Description**<br/>
+RDS database instances should have the Auto Minor Version Upgrade flag enabled to receive minor engine upgrades automatically.
+
+**Resolution:**
+[Set AutoUpgrade to true](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html#USER_UpgradeDBInstance.Upgrading.AutoMinorVersionUpgrades)
