@@ -1066,3 +1066,20 @@ Ensure that Transparent Data Encryption (also known as encryption at rest) is en
 4.Set Transparent data encryption to On.<br/>
 5.Click Save.<br/>
 
+<!--- policy --->
+## Include mandatory categories in the diagnostics setting
+**Risk: Medium**
+
+**Description**<br/>
+Selecting mandatory categories (Administrative, Alert, Policy, and Security) ensures alerting for activities performed within your Azure subscription
+
+**Target**<br/>[Diagnostic Settings](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
+
+**Resolution**<br/>
+1.Navigate to Azure monitor : https://portal.azure.com/#blade/Microsoft_Azure_Monitoring/AzureMonitoringBrowseBlade/overview<br/>
+2.Choose "Activity log" in left navigation bar<br/>
+3.Choose the subscription you want to examine<br/>
+4.Click on the "Export activity logs" in top menu<br/>
+5.Create a new diagnostic setting or Edit existing diagnostic setting<br/>
+6.Select "Administrative","Alert,"Policy","Security" in Category section<br/>
+7.Select Save<br/>
