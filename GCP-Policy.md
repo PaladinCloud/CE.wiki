@@ -617,3 +617,23 @@ Ensure that all your Cloud Key Management Service (KMS) keys are rotated within 
 4.From the list of keys, select the specific key and Click on the blade (3 dots) on the right side of the pop up.<br/>
 5.Click Edit rotation period.<br/>
 6.On the pop-up window, Select a new rotation period in days; this should be less than 90 days. Then select a Starting on date; this is when the rotation period begins.<br/>
+
+
+## Disable connecting to Serial Ports for VM Instance
+
+**Risk:** Medium
+
+**Target:** [Virtual Machine](https://cloud.google.com/vpc/docs)<br/>
+
+**Description:**<br/>
+Ensure that "Enable connecting to serial ports" configuration setting is disabled for all your production Google Compute Engine instances.If you enable the interactive serial console on an instance, clients can attempt to connect to that instance from any IP address. Therefore interactive serial console support should be disable.
+
+**Resolution:**<br/>
+1.Login to Google Cloud console<br/>
+2.Go to Computer Engine<br/>
+3.Go to VM instances<br/>
+4.Click on the Specific VM<br/>
+5.Click EDIT<br/>
+6.Unselect Enable connecting to serial ports below Remote access block.<br/>
+7.Click Save<br/>
+
