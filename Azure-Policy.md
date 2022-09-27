@@ -1073,7 +1073,7 @@ Ensure that Transparent Data Encryption (also known as encryption at rest) is en
 **Description**<br/>
 Selecting mandatory categories (Administrative, Alert, Policy, and Security) ensures alerting for activities performed within your Azure subscription
 
-**Target**<br/>[Diagnostic Settings](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
+**Target**<br/>[Diagnostic Settings](https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings?tabs=portal)
 
 **Resolution**<br/>
 1.Navigate to Azure monitor : https://portal.azure.com/#blade/Microsoft_Azure_Monitoring/AzureMonitoringBrowseBlade/overview<br/>
