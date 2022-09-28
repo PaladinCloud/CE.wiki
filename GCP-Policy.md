@@ -69,6 +69,7 @@
 1. [**Default Network should Not Exist in a Project**](#Default-Network-should-Not-Exist-in-a-Project)
 1. [**Subnet mode for VPC should not be legacy**](#Subnet-mode-for-VPC-should-not-be-legacy)
 1. [**Disable User-Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
+1. [**Deny admin Privileges to service accounts**](#Deny-admin-Privileges-to-service-accounts)
 </details>
 
 
@@ -636,4 +637,16 @@ Ensure that "Enable connecting to serial ports" configuration setting is disable
 5.Click EDIT<br/>
 6.Unselect Enable connecting to serial ports below Remote access block.<br/>
 7.Click Save<br/>
+
+## Deny admin Privileges to service accounts
+
+**Risk:** Medium
+
+**Target:** [Service account](https://cloud.google.com/iam/docs/service-accounts)
+
+**Description:**<br/>
+Service accounts should not be given admin privilege to avoid to prevent any accidental or intentional modifications that may lead to data loss or data leaks
+
+**Resolution:**<br/>
+Delete the Admin/ Owner/Editor role for the service accounts
 
