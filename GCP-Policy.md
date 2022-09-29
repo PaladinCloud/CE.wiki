@@ -58,6 +58,7 @@
 1. [**Assign Pub/Sub mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
 1. [**Enable OS Login for a project**](#Enable-OS-Login-for-a-project)
+1. [**Enable Cloud Asset Inventory**](#Enable-Cloud-Asset-Inventory)
 </details>
 <details>
   <summary>Security</summary>
