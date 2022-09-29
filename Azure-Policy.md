@@ -109,6 +109,7 @@
 1. [**Enable soft delete for Blob Storage**](#Enable-soft-delete-for-Blob-Storage)
 1. [**Enforce Network Security Group Flow Log retention for more than 90 days**](#Enforce-Network-Security-Group-Flow-Log-retention-for-more-than-90-days)
 1. [**Include mandatory categories in the diagnostics setting**](#Include-mandatory-categories-in-the-diagnostics-setting)
+1. [**Enable Active Directory on AppServices**](#Enable-Active-Directory-on-AppServices)
 </details>
 
 <details>
@@ -1083,3 +1084,19 @@ Selecting mandatory categories (Administrative, Alert, Policy, and Security) ens
 5.Create a new diagnostic setting or Edit existing diagnostic setting<br/>
 6.Select "Administrative","Alert,"Policy","Security" in Category section<br/>
 7.Select Save<br/>
+
+<!--- policy --->
+## Enable Active Directory on AppServices
+**Risk: Medium**
+
+**Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
+
+**Description**<br/>
+Active directory needs to be enabled for app services so that user's application can connect to other azure cloud services without need of credentials like user names and password
+
+**Resolution**<br/>
+1.Navigate to App services<br/>
+2.Select the webapp you want to configure<br/>
+3.Under Settings, select identity<br/>
+4.On the identity panel, select On for the Status configuration setting to enable system assigned manged identity<br/>
+
