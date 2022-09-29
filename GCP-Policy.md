@@ -71,6 +71,7 @@
 1. [**Subnet mode for VPC should not be legacy**](#Subnet-mode-for-VPC-should-not-be-legacy)
 1. [**Disable User-Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
 1. [**Deny admin Privileges to service accounts**](#Deny-admin-Privileges-to-service-accounts)
+1. [**Deny usage of service accounts with full cloud API access for VM instances**](#Deny-usage-of-service-accounts-with-full-cloud-API-access-for-VM-instances)
 </details>
 
 
@@ -650,4 +651,17 @@ Service accounts should not be given admin privilege to avoid to prevent any acc
 
 **Resolution:**<br/>
 Delete the Admin/ Owner/Editor role for the service accounts
+
+## Deny usage of service accounts with full cloud API access for VM instances
+**Risk: medium**<br/>
+
+**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+
+**Description**<br/>
+Enforce the principle of least privilege to prevent privilege escalation, ensure that compute engine instances are not configured to use default service account with the cloud api access scope set to "Allow full acess to all cloud Apis"
+  
+**Resolution:**<br/>
+To ensure the principle of least privilege execute one of the two options:<br/>
+1.replace default service account with a secure and compliant service account<br/>
+2.change the access scope for default service account<br/>
 
