@@ -123,6 +123,7 @@
 1. [**Use single access key for IAM user**](#use-single-access-key-for-iam-user)
 1. [**Remove expired IAM certificates**](#remove-expired-iam-certificates)
 1. [**Only use IAM groups to assign User Permissions**](#only-use-iam-groups-to-assign-user-permissions)
+1. [**Remove Root User Account Access Key**](#remove-root-user-account-access-key)
 </details>
 <details>
   <summary>Storage</summary>
@@ -656,6 +657,17 @@ To ensure the principle of least privilege, provide permissions to IAM users onl
 **Resolution**<br/>
 [Create an IAM group and attach policies and add user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups_create.html)<br/>
 [Detach the policy from user](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html#remove-policies-console)
+
+## Remove Root User Account Access Key
+**Risk:** Medium
+
+**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
+
+**Description**<br/>
+Root user access keys should be removed so that it limits vectors by which the account can be compromised.
+
+**Resolution**<br/>
+[Delete Account access keys for Root user](https://docs.aws.amazon.com/general/latest/gr/aws-access-keys-best-practices.html)<br/>
 
 ## Encrypt EMR data
 **Risk:** High
