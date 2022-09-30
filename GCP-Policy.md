@@ -680,3 +680,23 @@ Ensure that Cloud Asset Inventory is enabled for all your GCP projects in order 
 2.Search for API & Services search box and search for Cloud Asset API.<br/>
 3.Click on Cloud Asset API entry to access the Cloud Asset API overview page.<br/>
 4.On the API overview page, choose ENABLE to enable the Google Cloud Asset API for the selected GCP project.<br/>
+
+## Deny usage of service accounts with full cloud API access for VM instances
+
+**Risk:** Medium
+
+**Target:** [VM Instance](https://cloud.google.com/compute/docs)<br/>
+
+**Description:**<br/>
+To enforce the principle of least privileges and prevent potential privilege escalation, ensure that your Google Compute Engine instances are not configured to use the default service account.
+
+**Resolution:**<br/>
+1.Go to  GCP portal.<br/>
+2.Navigate to VM instances.<br/>
+3.Select the impacted VM instance.<br/>
+4.If the instance is not stopped, click Stop. Wait for the instance to stop.<br/>
+5.Click Edit.<br/>
+6.Scroll down to the Service Account section.<br/>
+7.Select a different service account or ensure Allow full access to all Cloud APIs is not selected.<br/>
+8.To save your changes, click Save.<br/>
+9.Click start.<br/>
