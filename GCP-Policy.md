@@ -681,7 +681,7 @@ Ensure that Cloud Asset Inventory is enabled for all your GCP projects in order 
 3.Click on Cloud Asset API entry to access the Cloud Asset API overview page.<br/>
 4.On the API overview page, choose ENABLE to enable the Google Cloud Asset API for the selected GCP project.<br/>
 
-## Deny usage of service accounts with full cloud API access for VM instances
+## Deny usage of default service accounts for instances
 
 **Risk:** Medium
 
