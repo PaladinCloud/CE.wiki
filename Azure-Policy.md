@@ -1100,3 +1100,23 @@ Active directory needs to be enabled for app services so that user's application
 3.Under Settings, select identity<br/>
 4.On the identity panel, select On for the Status configuration setting to enable system assigned manged identity<br/>
 
+<!--- policy --->
+## Use CMK to Encrypt OS and Data disk
+**Risk: Medium**
+
+**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+
+**Description**<br/>
+Ensure that your Microsoft Azure Virtual Hard Disk (VHD) volumes are using Customer Managed Keys (CMKs) instead of Platform-Managed Keys (PMKs – default keys used by Microsoft Azure for disk encryption) in order to have full control over your VHD data encryption and decryption process.
+
+**Resolution**<br/>
+1.Go to Virtual machines<br/>
+2.For each virtual machine, go to Settings<br/>
+3.Click on Disks<br/>
+4.Click the ellipsis ( ... ), then click Detach to detach the disk from the VM<br/>
+5.Now search for Disks and locate the unattached disk<br/>
+6.Click the disk then select Encryption<br/>
+7.Change your encryption type, then select your encryption set<br/>
+8.Click Save<br/>
+9Go back to the VM and re-attach the disk<br/>
+
