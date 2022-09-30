@@ -72,6 +72,7 @@
 1. [**Disable User-Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
 1. [**Deny admin Privileges to service accounts**](#Deny-admin-Privileges-to-service-accounts)
 1. [**Deny usage of service accounts with full cloud API access for VM instances**](#Deny-usage-of-service-accounts-with-full-cloud-API-access-for-VM-instances)
+1. [**Deny usage of default service accounts for instances**](#Deny-usage-of-default-service-accounts-for-instances)
 </details>
 
 
