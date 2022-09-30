@@ -139,6 +139,7 @@
 1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
 1. [**Encrypt S3 buckets at rest**](#encrypt-s3-buckets-at-rest)
 1. [**Deny HTTP requests to S3 bucket**](#deny-http-requests-to-s3-bucket)
+1. [**Enable MFA Delete on S3 Bucket**](#enable-mfa-delete-on-s3-bucket)
 </details>
 <details>
   <summary>Tagging</summary>
@@ -843,6 +844,17 @@ Set S3 Bucket Policy to deny HTTP requests
 
 **Resolution**<br/>
 [Create a bucket policy that explicitly denies access when SecureTransport:false](https://aws.amazon.com/premiumsupport/knowledge-center/s3-bucket-policy-for-config-rule/)
+
+## Enable MFA Delete on S3 Bucket
+**Risk:** **Low**
+
+**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+
+**Description**<br/>
+Enabling MFA Delete on S3 buckets can help prevent accidental bucket deletions
+
+**Resolution**<br/>
+[Enable MFA Delete on S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/MultiFactorAuthenticationDelete.html)
 
 
 ## Assign Resource Standard Region
