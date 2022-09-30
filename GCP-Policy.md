@@ -666,3 +666,17 @@ To ensure the principle of least privilege execute one of the two options:<br/>
 1.replace default service account with a secure and compliant service account<br/>
 2.change the access scope for default service account<br/>
 
+## Enable Cloud Asset Inventory
+
+**Risk:** Medium
+
+**Target:** [GCP Tagging](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing)<br/>
+
+**Description:**<br/>
+Ensure that Cloud Asset Inventory is enabled for all your GCP projects in order to efficiently manage the history and the inventory of your cloud resources.
+
+**Resolution:**<br/>
+1.Go to GCP portal <br/>
+2.Search for API & Services search box and search for Cloud Asset API.<br/>
+3.Click on Cloud Asset API entry to access the Cloud Asset API overview page.<br/>
+4.On the API overview page, choose ENABLE to enable the Google Cloud Asset API for the selected GCP project.<br/>
