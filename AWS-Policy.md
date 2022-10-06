@@ -79,6 +79,8 @@
 
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
 1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
+1. [**Enable Validation for CloudTrail log file**](#enable-validation-for-cloudtrail-log-file)
+
 </details>
 <details>
   <summary>Migration & Transfer</summary>
@@ -213,6 +215,16 @@ AWS CloudTrail is an AWS service that helps you enable governance, compliance, a
 
 **Resolution**<br/>
 Set ```IsMultiRegionTrail:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
+
+
+## Enable Validation for CloudTrail log file
+**Risk:** Medium
+
+**Description**<br/>
+Enabling validation for CloudTrail log file can be used to determine whether a log file was changed, deleted, or unchanged after CloudTrail delivered the log.
+
+**Resolution**<br/>
+Set ```logfilevalidationenabled:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-enabling.html) configuration
 
 
 ## Enable CloudTrail Global Services
