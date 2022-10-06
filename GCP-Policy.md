@@ -74,6 +74,7 @@
 1. [**Deny usage of service accounts with full cloud API access for VM instances**](#Deny-usage-of-service-accounts-with-full-cloud-API-access-for-VM-instances)
 1. [**Deny usage of default service accounts for instances**](#Deny-usage-of-default-service-accounts-for-instances)
 1. [**Enable Confidential Computing for Compute Instance**](#Enable-Confidential-Computing-for-Compute-Instance)
+1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
 </details>
 
 
