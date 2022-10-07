@@ -464,7 +464,7 @@ Ensure that "3625(trace flag)" database flag is disabled for your Google Cloud S
 **Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
 
 ## Disable Local_infile DB Flag for Cloud SQL
-**Risk: Medium**<br/>
+**Risk: Low**<br/>
 
 **Target:** [MySQL SERVER](https://cloud.google.com/sql/docs/mysql/features)<br/>
 
@@ -482,6 +482,26 @@ Ensure that the "local_infile" database flag is disabled for your Google Cloud M
 8.Click Save to apply the configuration changes.<br/>
 
 **Reference:** https://cloud.google.com/sql/docs/mysql/flags
+
+## Enable Log_connections DB Flag for PostgreSQL
+**Risk: Low**<br/>
+
+**Target:** [Postgres SERVER](https://cloud.google.com/sql/docs/postgres/features)<br/>
+
+**Description:**
+Ensure that "log_connections" database flag is enabled for your Google Cloud PostgreSQL database instances. The "log_connections" flag causes each attempted connection to the database instance to be logged, including successful client authentication request
+
+**Resolution:**<br/>
+1.Navigate cloud sql instances at https://console.cloud.google.com/sql/instancess<br/>
+2.Click Filter tree box, select Type and PostGres <br/>
+3.Click the database you want to reconfigure<br/>
+4.In the navigation panel, select Overview<br/>
+5.Click on Edit button<br/>
+6.In the Configuration options, click on Flags<br/>
+7.Find the Log_connections flag and turn it off by selecting off from the flag configuration dropdown list<br/>
+8.Click Save to apply the configuration changes.<br/>
+
+**Reference:** https://cloud.google.com/sql/docs/postgres/flags
 
 ## Enforce Cloud SQL incoming Connections To Use SSL
 **Risk: Medium**<br/>
