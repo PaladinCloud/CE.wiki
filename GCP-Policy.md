@@ -75,6 +75,7 @@
 1. [**Deny usage of default service accounts for instances**](#Deny-usage-of-default-service-accounts-for-instances)
 1. [**Enable Confidential Computing for Compute Instance**](#Enable-Confidential-Computing-for-Compute-Instance)
 1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
+1. [**Disable IP forwarding for Compute Engine  Instances**](#Disable-IP-forwarding-for-Compute-Engine-Instances)
 </details>
 
 
