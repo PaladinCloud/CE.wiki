@@ -75,6 +75,7 @@
 1. [**Deny usage of default service accounts for instances**](#Deny-usage-of-default-service-accounts-for-instances)
 1. [**Enable Confidential Computing for Compute Instance**](#Enable-Confidential-Computing-for-Compute-Instance)
 1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
+1. [**Enable log_hostname DB Flag for Postgres Cloud SQL**](#Enable-log-hostname-DB-Flag-for-Postgres-SQL)
 1. [**Disable IP forwarding for Compute Engine  Instances**](#Disable-IP-forwarding-for-Compute-Engine-Instances)
 1. [**Enable Log_connections DB Flag for PostgreSQL**](#Enable-Log_connections-DB-Flag-for-PostgreSQL)
 1. [**Enforce user Connections Database Flag for Sql Server Instance is Set to Non-limiting Value**](#Enforce-user-Connections-Database-Flag-for-Sql-Server-Instance-is-Set-to-Non-limiting-Value)
@@ -483,6 +484,27 @@ Ensure that the "local_infile" database flag is disabled for your Google Cloud M
 8.Click Save to apply the configuration changes.<br/>
 
 **Reference:** https://cloud.google.com/sql/docs/mysql/flags
+
+## Enable log_hostname DB Flag for Postgres Cloud SQL
+**Risk: Low**<br/>
+
+**Target:** [Postgres SERVER](https://cloud.google.com/sql/docs/postgres/features)<br/>
+
+**Description:**
+Ensure that the "log_hostname" database flag is disabled for your Google Cloud Postgres database instances, in order to follow data security best practices
+
+**Resolution:**<br/>
+1.Navigate cloud sql instances at https://console.cloud.google.com/sql/instances<br/>
+2.Click Filter tree box, select Type and Postgres<br/>
+3.Click the database you want to reconfigure<br/>
+4.In the navigation panel, select Overview<br/>
+5.Click on Edit button<br/>
+6.In the Configuration options, click on Flags<br/>
+7.Find the log_hostname flag and turn it on by selecting on from the flag configuration dropdown list<br/>
+8.Click Save to apply the configuration changes.<br/>
+
+**Reference:** https://cloud.google.com/sql/docs/postgres/flags
+
 
 ## Enable Log_connections DB Flag for PostgreSQL
 **Risk: Low**<br/>
