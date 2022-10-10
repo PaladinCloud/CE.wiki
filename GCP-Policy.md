@@ -77,6 +77,7 @@
 1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
 1. [**Disable IP forwarding for Compute Engine  Instances**](#Disable-IP-forwarding-for-Compute-Engine-Instances)
 1. [**Enable Log_connections DB Flag for PostgreSQL**](#Enable-Log_connections-DB-Flag-for-PostgreSQL)
+1. [**Enforce user Connections Database Flag for Sql Server Instance is Set to Non-limiting Value**](#Enforce-user-Connections-Database-Flag-for-Sql-Server-Instance-is-Set-to-Non-limiting-Value)
 </details>
 
 
