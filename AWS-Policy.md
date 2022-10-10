@@ -80,6 +80,7 @@
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
 1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
 1. [**Enable Validation for CloudTrail log file**](#enable-validation-for-cloudtrail-log-file)
+1. [**Encrypt CloudTrail to use KMS CMKs**](#encrypt-cloudtrail-to-use-kms-cmks)
 
 </details>
 <details>
@@ -225,6 +226,16 @@ Enabling validation for CloudTrail log file can be used to determine whether a l
 
 **Resolution**<br/>
 Set ```logfilevalidationenabled:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-enabling.html) configuration
+
+
+## Encrypt CloudTrail to use KMS CMKs
+**Risk:** Medium
+
+**Description**<br/>
+Configuring CloudTrail to use SSE-KMS provides additional confidentiality controls on log data
+
+**Resolution**<br/>
+[Configure CloudTrail to use SSE KMS](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/encrypting-cloudtrail-log-files-with-aws-kms.html)
 
 
 ## Enable CloudTrail Global Services
