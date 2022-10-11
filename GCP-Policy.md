@@ -767,3 +767,5 @@ To enforce the principle of least privileges and prevent potential privilege esc
 7.Select a different service account or ensure Allow full access to all Cloud APIs is not selected.<br/>
 8.To save your changes, click Save.<br/>
 9.Click start.<br/>
+
+## Enable Log_disconnections DB Flag for PostgreSQL
