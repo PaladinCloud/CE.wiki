@@ -1,32 +1,65 @@
 > # Paladin Installation (on AWS cloud)
 ## Overview
-This page describes the steps to install Paladin Cloud. Paladin is built to be deployed in AWS mostly using managed services. There are 3 major components in Paladin.
+These instructions will install Paladin on AWS Cloud. Currently, Paladin is built to be deployed in AWS using managed services. There are 34 major components in Paladin:
+* Paladin Rule Engine
+* Paladin Web Application (UI & APIs)
+* Paladin Inventory Collector
+* Paladin Data Management
 ```
-Paladin Rule Engine                  : CloudWatch Rules, Lambda, AWS Batch, AWS ElasticSearch
+Paladin Rule Engine                  : CloudWatch Rules, Lambda, AWS Batch
 
-Paladin Web Application (UI & APIs)  : AWS ECS, Fargate, AWS ElasticSearch, RDS
+Paladin Web Application (UI & APIs)  : AWS ECS, Fargate
 
-Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSearch, RDS
+Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch
+
+Paladin Data Management              : AWS ElasticSearch, RDS, S3
 ```
-## List of AWS resources that will be created by the installer.
-* IAM Roles
-* IAM Policies
-* S3 Bucket
-* RDS
-  * MySQL 5.7.X
-* Elasticsearch Service
-  * Elasticsearch version 5.5
-* Batch
-  * Compute environments, Job Definitions and Job Queues
-  * AWS Batch dynamically provisions the optimal quantity and type of compute resources (e.g., CPU or memory optimized instances) based on the volume and specific resource requirements of the batch jobs submitted. The number of assets monitored will influence the quantity and type of EC2 instances created.
-* Elastic Container Registry
-  * Repositories - for batch job, API and UI
-* Elastic Container Service - [AWS Fargate](https://aws.amazon.com/fargate/)
-  * Clusters - for APIs, UI and Batch
-  * Task Definitions - for APIs and UI
-* Lambda Functions
-  * SubmitBatchJob and SubmitRuleJob
-* CloudWatch Rules
+## Prerequisites
+* The Paladin installer is developed using Python and Terraform. You need an EC2 instance to start the installation. We have a public AMI 
+  **PaladinCloud-Installer** with all the required prerequisites installed. Refer to the table below for region-specific AMI ids. Please use the same 
+  to launch the installer machine. 
+* If the AMI, **PaladinCloud-Installer** is not available in your region, please copy the AMI from any of the regions (listed in the table below) 
+  before launching the machine. 
+
+|Region | AMI ID |
+|:----: | :---:  |
+| Us-east-1(N. Virginia) | ami-08fe6537d003e100d |
+| Us-east-2(Ohio) | ami-0c72761d90a289a72 |
+| Us-west-1(N. California) | ami-0a27b07625c74cf3c |
+| Us-west-2(Oregon) | ami-03e2babb4296bdd60 |
+
+* Use the following configuration:
+
+* AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS 
+  services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account.
+* Make sure that the docker service is running during the installation time.
+* The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB.
+**Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket.
+## Install and Deploy Paladin
+The python installer script launches the above-listed AWS resources and configures them as required for the Paladin Cloud application. This also builds the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.   
+**Note:** Please review the release notes on the release [page](https://github.com/PaladinCloud/CE/releases/latest) before starting the installation.
+
+### Create EC2 Instance from AMI
+1. Go to the AWS Management Console.
+2. Login using your credentials.
+3. In the navigation bar at the top of the screen, Search **EC2** in the search box and select **EC2** from the displayed results.
+This opens the EC2 dashboard.
+4. From the left pane, go to **Images -> AMIs**
+5. In the search bar on top, enter the AMI ID that you selected from the region-specific AMI ID table.
+6. Select the **AMI ID** from the displayed results and click **Launch Instance from AMI**.
+This opens the **Launch an Instance** page.
+7. Name the Instance under the **Name and Tag** text box.
+8. Scroll down to the **Application and OS Images (Amazon Machine Image)** section and select the AMI.
+9. Under **Instance Type**, select **t2.large** or any instance greater than **t2.large**.
+10. Scroll to **Key pair (Login)** section and click **Create new key pair**.
+11. For name, enter a descriptive name for the key pair.
+12. For **Key pair type**, choose **RSA**.
+13. For **Private Key file format**, choose **.pem** 
+14. Click **Create key pair**.
+15. Ensure that the configure storage is set to **25gb**.
+16. Click **Launch Instance**.
+
+
 ## Steps to Install
 The python installer script will launch the above listed AWS resources and configure them as required for the Paladin Cloud application. This will also build the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.
 **Please review the release notes on the release [page](https://github.com/PaladinCloud/CE/releases/latest) before starting the installation**.
