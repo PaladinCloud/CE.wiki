@@ -110,6 +110,7 @@
 1. [**Enforce Network Security Group Flow Log retention for more than 90 days**](#Enforce-Network-Security-Group-Flow-Log-retention-for-more-than-90-days)
 1. [**Include mandatory categories in the diagnostics setting**](#Include-mandatory-categories-in-the-diagnostics-setting)
 1. [**Enable Active Directory on AppServices**](#Enable-Active-Directory-on-AppServices)
+1. [**Ensure Web App Redirects All HTTP traffic to HTTPS**](#Ensure-Web-App-Redirects-All-HTTP-traffic-to-HTTPS)
 </details>
 
 <details>
