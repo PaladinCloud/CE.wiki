@@ -1,6 +1,6 @@
 > # Paladin Installation (on AWS cloud)
 ## Overview
-These instructions will install Paladin on AWS Cloud. Currently, Paladin is built to be deployed in AWS using managed services. There are 34 major components in Paladin:
+These instructions will install Paladin on AWS Cloud. Currently, Paladin is built to be deployed in AWS using managed services. There are 4 major components in Paladin:
 * Paladin Rule Engine
 * Paladin Web Application (UI & APIs)
 * Paladin Inventory Collector
