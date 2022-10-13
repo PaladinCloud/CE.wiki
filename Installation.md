@@ -30,6 +30,8 @@ Paladin Data Management              : AWS ElasticSearch, RDS, S3
 
 * Use the following configuration:
 
+![](https://github.com/PaladinCloud/CE/blob/master/wiki/images/Prerequisite_1.png)
+
 * AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS 
   services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account.
 * Make sure that the docker service is running during the installation time.
