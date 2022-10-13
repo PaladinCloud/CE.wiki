@@ -771,3 +771,4 @@ To enforce the principle of least privileges and prevent potential privilege esc
 9.Click start.<br/>
 
 ## Enable Log_disconnections DB Flag for PostgreSQL
+## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
