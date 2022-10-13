@@ -30,7 +30,11 @@ Paladin Data Management              : AWS ElasticSearch, RDS, S3
 
 * Use the following configuration:
 
-![](https://github.com/PaladinCloud/CE/blob/master/wiki/images/Prerequisite_1.png)
+```
+ Recommended instance type: t2.large (Minimum 8GB memory and 25GB disk space) or more
+    VPC: Same as where Paladin Cloud is desired to be installed. 
+    **This is required for the installer script to connect to MySQL DB**
+```
 
 * AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS 
   services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account.
