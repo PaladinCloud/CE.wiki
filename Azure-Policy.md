@@ -1105,7 +1105,7 @@ Active directory needs to be enabled for app services so that user's application
 ## Use CMK to Encrypt OS and Data disk
 **Risk: Medium**
 
-**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Target**<br/>(https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-email-notifications)
 
 **Description**<br/>
 Ensure that your Microsoft Azure Virtual Hard Disk (VHD) volumes are using Customer Managed Keys (CMKs) instead of Platform-Managed Keys (PMKs – default keys used by Microsoft Azure for disk encryption) in order to have full control over your VHD data encryption and decryption process.
@@ -1120,4 +1120,22 @@ Ensure that your Microsoft Azure Virtual Hard Disk (VHD) volumes are using Custo
 7.Change your encryption type, then select your encryption set<br/>
 8.Click Save<br/>
 9Go back to the VM and re-attach the disk<br/>
+
+
+<!--- policy --->
+## In MS defender, ensure That 'All users with the following roles' is set to 'Owner'
+**Risk: Medium**
+
+**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+
+**Description**<br/>
+In MS defender email notifications for security alerts for a subscription, 'All users with the following roles' should be set to 'Owner'.
+
+**Resolution**<br/>
+1.Login to Azure console and navigate to Microsoft defender for cloud.
+2.Click on Environment settings option.
+3.Click on the subscription.
+4.Click on Email Notifications.
+5. In the dropdown 'All users with following roles', select owner.
+
 
