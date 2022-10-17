@@ -64,6 +64,17 @@ This opens the **Launch an Instance** page.
 14. Click **Create key pair**.
 15. Ensure that the configure storage is set to **25gb**.
 16. Click **Launch Instance**.
+### Connect to EC2 Instance
+1. Once the instance is launched successfully, click **View all instances**.
+   This opens the **Instances **page.
+2. Select the Instance from the displayed list of Instances.
+3. Once the **Instance State** changes to **Running**, click **Connect**.
+   This opens the Connect to Instance page.
+4. Click **SSH client** and copy the **.pem **command.
+5. Open your Terminal and change the directory with command CD, where you downloaded your .pem file (generally, it is in the Downloads folder). 
+6. Paste the copied command under downloads and press **Enter**.
+7. After pressing **Enter**, a question will prompt to add the host to your known_hosts file. Enter **Yes**.
+8. You are now logged into your AWS Instance.
 
 ### Install Paladin
 1. Change the directory using the command CD to the CE directory.
