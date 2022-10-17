@@ -80,7 +80,7 @@
 1. [**Enable Log_connections DB Flag for PostgreSQL**](#Enable-Log_connections-DB-Flag-for-PostgreSQL)
 1. [**Enforce user Connections Database Flag for Sql Server Instance is Set to Non-limiting Value**](#Enforce-user-Connections-Database-Flag-for-Sql-Server-Instance-is-Set-to-Non-limiting-Value)
 1. [**Disable Log_min_duration_statement Database Flag for PostgreSQL Instance**](#Disable-Log_min_duration_statement-Database-Flag-for-PostgreSQL-Instance)
-
+1. [**Remove user options Database Flag for SQL sever Instance**](#Remove-user-options-Database-Flag-for-SQL-server-Instance)
 </details>
 
 
