@@ -41,7 +41,8 @@ Paladin Data Management              : AWS ElasticSearch, RDS, S3
 * Make sure that the docker service is running during the installation time.
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB.
 
-**Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket.
+**Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket [here](https://github.com/PaladinCloud/CE/issues/new/choose).
+
 ## Install and Deploy Paladin
 The python installer script launches the above-listed AWS resources and configures them as required for the Paladin Cloud application. This also builds the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.   
 **Note:** Please review the release notes on the release [page](https://github.com/PaladinCloud/CE/releases/latest) before starting the installation.
@@ -71,7 +72,7 @@ This opens the **Launch an Instance** page.
 2. Select the Instance from the displayed list of Instances.
 3. Once the **Instance State** changes to **Running**, click **Connect**.
    This opens the Connect to Instance page.
-4. Click **SSH client** and copy the **.pem ** command.
+4. Click **SSH client** and copy the **.pem** command.
 5. Open your Terminal and change the directory with command CD, where you downloaded your .pem file (generally, it is in the Downloads folder). 
 6. Paste the copied command under downloads and press **Enter**.
 7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
@@ -128,9 +129,6 @@ This opens the **Launch an Instance** page.
     tail -f log/terraform_destroy.log -> To see Terraform Destroy log
  ```
 12. Once the installation is complete, go to the Paladin ELB URL to access the web application.
-```
-     sudo python3 manager.py install
- ```
 13. Use the default credentials given at the end of the installer.
 14. In case of any failures, please check the troubleshooting steps here.
 ## Uninstall
