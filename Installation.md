@@ -37,9 +37,10 @@ Paladin Data Management              : AWS ElasticSearch, RDS, S3
 ```
 
 * AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS 
-  services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account.
+  services or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account.
 * Make sure that the docker service is running during the installation time.
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB.
+
 **Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket.
 ## Install and Deploy Paladin
 The python installer script launches the above-listed AWS resources and configures them as required for the Paladin Cloud application. This also builds the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.   
@@ -66,19 +67,19 @@ This opens the **Launch an Instance** page.
 16. Click **Launch Instance**.
 ### Connect to EC2 Instance
 1. Once the instance is launched successfully, click **View all instances**.
-   This opens the **Instances **page.
+   This opens the **Instances** page.
 2. Select the Instance from the displayed list of Instances.
 3. Once the **Instance State** changes to **Running**, click **Connect**.
    This opens the Connect to Instance page.
-4. Click **SSH client** and copy the **.pem **command.
+4. Click **SSH client** and copy the **.pem ** command.
 5. Open your Terminal and change the directory with command CD, where you downloaded your .pem file (generally, it is in the Downloads folder). 
 6. Paste the copied command under downloads and press **Enter**.
-7. After pressing **Enter**, a question will prompt to add the host to your known_hosts file. Enter **Yes**.
+7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
 8. You are now logged into your AWS Instance.
 
 ### Install Paladin
 1. Change the directory using the command CD to the CE directory.
-2. Navigate to Releases and copy the latest release(tag) number from here.
+2. Navigate to Releases and copy the latest release(tag) number from here [page](https://github.com/PaladinCloud/CE/releases/latest).
 3. Fetch the tags
 ```
    git fetch --tags
@@ -99,7 +100,7 @@ This opens the **Launch an Instance** page.
    VPC CIDR
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
 ```
-8. Make authentication changes in local.py as required.
+8. Make authentication changes in **local.py** as required.
 
 **Note:** Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged 
           accordingly.
