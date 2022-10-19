@@ -1139,3 +1139,39 @@ In MS defender email notifications for security alerts for a subscription, 'All 
 5. In the dropdown 'All users with following roles', select owner.
 
 
+<!--- policy --->
+## In MS defender, Ensure 'Additional email addresses' is Configured with a Security Contact Email
+**Risk: Medium**
+
+**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+
+**Description**<br/>
+Microsoft Defender for Cloud emails the subscription owners whenever a high-severity alert is triggered for their subscription. You should provide a security contact email address as an additional email address.
+
+**Resolution**<br/>
+1.Login to Azure console and navigate to Microsoft defender for cloud.
+2.Click on Environment settings option.
+3.Click on the subscription.
+4.Click on Email Notifications.
+5. In the input field 'Additional email addresses (separated by commas)', provide security contact email id.
+
+<!--- policy --->
+## In MS defender, Ensure That 'Notify about alerts with the following severity' is Set to 'High'
+**Risk: Medium**
+
+**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+
+**Description**<br/>
+Enables emailing security alerts to the subscription owner or other designated security contact.
+
+**Resolution**<br/>
+1.Login to Azure console and navigate to Microsoft defender for cloud.
+2.Click on Environment settings option.
+3.Click on the subscription.
+4.Click on Email Notifications.
+5. Select checkbox 'Notify about alerts with the following severity (or higher):' and select 'High' in the dropdown.
+
+
+
+
+
