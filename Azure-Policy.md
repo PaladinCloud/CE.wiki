@@ -111,6 +111,7 @@
 1. [**Include mandatory categories in the diagnostics setting**](#Include-mandatory-categories-in-the-diagnostics-setting)
 1. [**Enable Active Directory on AppServices**](#Enable-Active-Directory-on-AppServices)
 1. [**Ensure Web App Redirects All HTTP traffic to HTTPS**](#Ensure-Web-App-Redirects-All-HTTP-traffic-to-HTTPS)
+1. [**Ensure that Vulnerability Assessment (VA) setting Send scan reports to is configured for a SQL server**](#Ensure-that-Vulnerability-Assessment-setting-Send-scan-reports-to-is-configured-for-a-SQL-server)
 </details>
 
 <details>
