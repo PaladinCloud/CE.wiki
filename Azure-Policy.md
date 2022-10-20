@@ -112,6 +112,7 @@
 1. [**Enable Active Directory on AppServices**](#Enable-Active-Directory-on-AppServices)
 1. [**Ensure Web App Redirects All HTTP traffic to HTTPS**](#Ensure-Web-App-Redirects-All-HTTP-traffic-to-HTTPS)
 1. [**Ensure that Vulnerability Assessment (VA) setting Send scan reports to is configured for a SQL server**](#Ensure-that-Vulnerability-Assessment-setting-Send-scan-reports-to-is-configured-for-a-SQL-server)
+1. [**Enable Vulnerability Assessment Periodic Recurring Scans**](#Enable-Vulnerability-Assessment-Periodic-Recurring-Scans)
 </details>
 
 <details>
