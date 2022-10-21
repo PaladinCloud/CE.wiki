@@ -73,7 +73,7 @@ This opens the **Launch an Instance** page.
 3. Once the **Instance State** changes to **Running**, click **Connect**.
    This opens the Connect to Instance page.
 4. Click **SSH client** and copy the **.pem** command.
-5. Open your Terminal and change the directory with command CD, where you downloaded your .pem file (generally, it is in the Downloads folder). 
+5. Open your Terminal and change the directory with the command CD, where you downloaded your .pem file (generally, it is in the Downloads folder). 
 6. Paste the copied command under downloads and press **Enter**.
 7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
 8. You are now logged into your AWS Instance.
@@ -150,9 +150,9 @@ Run the following command to uninstall Paladin.
 ## Monitoring other Cloud Providers
 Paladin can monitor multiple AWS accounts. It can also monitor your Azure or GCP clouds. For enabling these, please review the below guides.
 
-* How to Connect to an AWS Account
-* How to Connect to an Azure Account
-* How to Connect to a GCP Account
+* [How to Connect to an AWS Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-AWS-Account)
+* [How to Connect to an Azure Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-Azure-Account)
+* [How to Connect to a GCP Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)
 
 ## Limitations
 AWS Fargate is not available in all AWS regions. Please visit AWS Region Table for more information
