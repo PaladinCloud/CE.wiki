@@ -115,7 +115,7 @@ This opens the **Launch an Instance** page.
 
 9. Update the AWS account details in **local.py**.
 
-**Note:** Setting up SSL before the installation will save up to thirty minutes of time. Click here for the steps to set up SSL before installation.
+**Note:** Setting up SSL before the installation will save up to thirty minutes of time. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl) for the steps to set up SSL before installation.
 
 10. Run the installer.
 
@@ -157,5 +157,11 @@ Paladin can monitor multiple AWS accounts. It can also monitor your Azure or GCP
 * [How to Connect to a GCP Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)
 
 ## Limitations
-AWS Fargate is not available in all AWS regions. Please visit [AWS Region Table](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#region-specific-ami-ids) for more information
-on AWS regions and services.
+AWS Fargate is not available in all AWS regions. Please visit [AWS Region Table](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#region-specific-ami-ids) for more information on AWS regions and services.
+
+## Important Links
+* [How to Setup SSL](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl)
+* [Upgrade Redeploy Paladin](https://github.com/PaladinCloud/CE/wiki/How-to-Upgrade-Redeploy-Paladin#upgraderedeploy-paladin)
+* [Scale Up Paladin Infrastructure](https://github.com/PaladinCloud/CE/wiki/How-to-Scale-Paladin-Infrastructure#how-to-scale-paladin-infrastructure)
+* [List of AWS Resources Created by the Installer](https://github.com/PaladinCloud/CE/wiki/List-of-AWS-Resources-Created-by-the-Installer#list-of-aws-resources-created-by-the-installer)
+* [Changing the Scheduler Interval for Running the Jobs and Rules](https://github.com/PaladinCloud/CE/wiki/Changing-the-Scheduler-Interval-for-Running-the-Jobs-and-Rules#changing-the-scheduler-interval-for-running-the-jobs-and-rules)
