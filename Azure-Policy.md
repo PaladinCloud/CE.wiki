@@ -113,6 +113,7 @@
 1. [**Ensure Web App Redirects All HTTP traffic to HTTPS**](#Ensure-Web-App-Redirects-All-HTTP-traffic-to-HTTPS)
 1. [**Ensure that Vulnerability Assessment (VA) setting Send scan reports to is configured for a SQL server**](#Ensure-that-Vulnerability-Assessment-setting-Send-scan-reports-to-is-configured-for-a-SQL-server)
 1. [**Enable Vulnerability Assessment Periodic Recurring Scans**](#Enable-Vulnerability-Assessment-Periodic-Recurring-Scans)
+1. [**Enable send email notifications to admins and subscription owners in vulnerability settings for sql server**](#Enable-send-email-notifications-to-admins-and-subscription-owners-in-vulnerability-settings-for-sql-server)
 </details>
 
 <details>
