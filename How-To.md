@@ -25,4 +25,4 @@
 
 [**Setup SSL**](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl)
 
-[**Upgrade/Redeploy Paladin**] (https://github.com/PaladinCloud/CE/wiki/How-to-Upgrade-Redeploy-Paladin#upgraderedeploy-paladin)
+[**Upgrade/Redeploy Paladin**](https://github.com/PaladinCloud/CE/wiki/How-to-Upgrade-Redeploy-Paladin#upgraderedeploy-paladin)
