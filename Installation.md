@@ -21,6 +21,8 @@ Paladin Data Management              : AWS ElasticSearch, RDS, S3
 * If the AMI, **PaladinCloud-Installer** is not available in your region, please copy the AMI from any of the regions (listed in the table below) 
   before launching the machine. 
 
+### Region-Specific AMI IDs
+
 |Region | AMI ID |
 |:----: | :---:  |
 | Us-east-1(N. Virginia) | ami-08fe6537d003e100d |
@@ -130,7 +132,7 @@ This opens the **Launch an Instance** page.
  ```
 12. Once the installation is complete, go to the Paladin ELB URL to access the web application.
 13. Use the default credentials given at the end of the installer.
-14. In case of any failures, please check the troubleshooting steps here.
+14. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#troubleshooting).
 ## Uninstall
 Run the following command to uninstall Paladin.
 ```
@@ -155,5 +157,5 @@ Paladin can monitor multiple AWS accounts. It can also monitor your Azure or GCP
 * [How to Connect to a GCP Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)
 
 ## Limitations
-AWS Fargate is not available in all AWS regions. Please visit AWS Region Table for more information
+AWS Fargate is not available in all AWS regions. Please visit [AWS Region Table](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#region-specific-ami-ids) for more information
 on AWS regions and services.
