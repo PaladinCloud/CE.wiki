@@ -22,3 +22,5 @@
 
 [**Scale Paladin Cloud Infrastructure**](How-to-Scale-Paladin-Infrastructure)<br/>
 [**Configure mandatory tags**](How-to-Configure-Mandatory-Tags)
+
+[**How to Setup SSL**](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl)
