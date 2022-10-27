@@ -43,6 +43,12 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
 - Create App Registration 
   - In Azure portal go to Azure Active Director and click on Add button and select App registration.
 <img width="721" alt="screenshot_1" src="https://user-images.githubusercontent.com/104547029/198285617-3c5baa6d-7e3a-4f15-87b6-f2d0b6993656.PNG">
+  - In App registration screen enter following details
+    - Name of the Application 
+    - Select the Application access type, Single tenant or multi tenant 
+    - In Redirect URI select Web from the dropdown and insert PaladinCloud DNS name  text box. 
+<img width="715" alt="screenshot_2" src="https://user-images.githubusercontent.com/104547029/198288328-8d02e323-68a4-44ff-a482-99c6da570584.PNG">
+
 
   
 In the App Registration, under Authentication> Platform (web)
