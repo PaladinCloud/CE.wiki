@@ -49,7 +49,8 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
     - Select the Application access type, single tenant or multi tenant 
     - In Redirect URI select Web from the dropdown and insert PaladinCloud DNS name in the text box. 
     - Click on Register Button.
-<img width="715" alt="screenshot_2" src="https://user-images.githubusercontent.com/104547029/198288328-8d02e323-68a4-44ff-a482-99c6da570584.PNG">
+<img width="715" alt="screenshot_2" src="https://user-images.githubusercontent.com/104547029/198294681-44f5c545-e240-4fef-9a2d-6f3cb7805152.PNG">
+
    
   - Once Application is registered we can find the  Client ID and Tenant ID. Copy those value and update in the local.py file.
 <img width="713" alt="screenshot_3" src="https://user-images.githubusercontent.com/104547029/198291054-f41c918a-af71-4337-bcd1-bbe285c4d860.PNG">
