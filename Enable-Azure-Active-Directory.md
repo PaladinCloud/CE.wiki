@@ -2,9 +2,9 @@
 ## To Enable Azure AD based Login, we need to configure below properties in local.py file 
 ```
 AUTHENTICATION_TYPE = "AZURE_AD"	 // login type value any one of this "AZURE_AD or DB "
-AD_TENANT_ID = "<Tenant ID>"  
-AD_CLIENT_ID = "<Client ID>"  
-AD_SECRET_KEY = "<Secret key>"          // secret.value
+AD_TENANT_ID = "<Tenant ID>"              // Refer Azure Portal changes  
+AD_CLIENT_ID = "<Client ID>"             // Refer Azure Portal changes
+AD_SECRET_KEY = "<Secret key>"          // Refer Azure Portal changes
 AD_ENCRY_SECRET_KEY = "<Encrypted secret key using bcrypt>"  // Refer How to generate encrypted secret key section  
 AD_PUBLIC_KEY_URL = "https://login.microsoftonline.com/common/discovery/v2.0/keys"
 AD_PUBLIC_KEY = "<PUBLIC KEY>"                    // Refer How to generate public key section 
@@ -40,6 +40,11 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
  
 
 ## Azure Portal changes
+- Create App Registration 
+  - In Azure portal go to Azure Active Director and click on Add button and select App registration.
+<img width="721" alt="screenshot_1" src="https://user-images.githubusercontent.com/104547029/198285617-3c5baa6d-7e3a-4f15-87b6-f2d0b6993656.PNG">
+
+  
 In the App Registration, under Authentication> Platform (web)
 - We need to specify the Paladin Cloud URL
    - if DNS is configured then we need to specify DNS URL are else Load balancer URL 
