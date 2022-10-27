@@ -46,14 +46,21 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
 
   - In App registration screen enter following details
     - Name of the Application 
-    - Select the Application access type, Single tenant or multi tenant 
-    - In Redirect URI select Web from the dropdown and insert PaladinCloud DNS name  text box. 
+    - Select the Application access type, single tenant or multi tenant 
+    - In Redirect URI select Web from the dropdown and insert PaladinCloud DNS name in the text box. 
+    - Add click on Register Button.
 <img width="715" alt="screenshot_2" src="https://user-images.githubusercontent.com/104547029/198288328-8d02e323-68a4-44ff-a482-99c6da570584.PNG">
+   
+  - Once Application is registered we can find the  Client ID and Tenant ID. Copy those value and update in the local.py file.
+<img width="713" alt="screenshot_3" src="https://user-images.githubusercontent.com/104547029/198291054-f41c918a-af71-4337-bcd1-bbe285c4d860.PNG">
+
 
 
   
-In the App Registration, under Authentication> Platform (web)
+In the App Registration, under Authentication > Platform (web)
 - We need to specify the Paladin Cloud URL
    - if DNS is configured then we need to specify DNS URL are else Load balancer URL 
 - Select both access and ID tokens under “Implicit grants and Hybrid flows”.
+
+
 
