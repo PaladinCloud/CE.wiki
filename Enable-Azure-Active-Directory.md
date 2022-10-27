@@ -48,19 +48,25 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
     - Name of the Application 
     - Select the Application access type, single tenant or multi tenant 
     - In Redirect URI select Web from the dropdown and insert PaladinCloud DNS name in the text box. 
-    - Add click on Register Button.
+    - Click on Register Button.
 <img width="715" alt="screenshot_2" src="https://user-images.githubusercontent.com/104547029/198288328-8d02e323-68a4-44ff-a482-99c6da570584.PNG">
    
   - Once Application is registered we can find the  Client ID and Tenant ID. Copy those value and update in the local.py file.
 <img width="713" alt="screenshot_3" src="https://user-images.githubusercontent.com/104547029/198291054-f41c918a-af71-4337-bcd1-bbe285c4d860.PNG">
 
+  - To generate a secret key click on "Certificates & secret" menu and click on New Client secret button 
+  - Now enter the secret key description and select the Expires data  for the secret key. 
+  - Click on Add button
+<img width="810" alt="screenshot_4" src="https://user-images.githubusercontent.com/104547029/198292543-ebb8a92c-b4c4-4b73-a504-a5d4a75da533.PNG">
+
+  - Secret key is generated. Copy the Secret value and update it local.py file.
+<img width="696" alt="screenshot_5" src="https://user-images.githubusercontent.com/104547029/198293633-ddc67dff-761c-4551-8b65-1f3adf5673e4.PNG">
 
 
-  
-In the App Registration, under Authentication > Platform (web)
-- We need to specify the Paladin Cloud URL
-   - if DNS is configured then we need to specify DNS URL are else Load balancer URL 
-- Select both access and ID tokens under “Implicit grants and Hybrid flows”.
+  - In Authentication menu select both access and ID tokens under “Implicit grants and Hybrid flows”. and click on save button.
+<img width="662" alt="screenshot_6" src="https://user-images.githubusercontent.com/104547029/198294393-0dfe9200-9af3-4e80-af9b-ffb4ab9ae485.PNG">
+
+
 
 
 
