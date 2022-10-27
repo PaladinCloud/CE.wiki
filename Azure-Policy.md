@@ -1174,6 +1174,20 @@ Enables emailing security alerts to the subscription owner or other designated s
 4.Click on Email Notifications.
 5. Select checkbox 'Notify about alerts with the following severity (or higher):' and select 'High' in the dropdown.
 
+<!--- policy --->
+## Enable role-based access control (RBAC) within Azure Kubernetes Services
+**Risk: Medium**
+
+**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+
+**Description**<br/>
+Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
+
+**Resolution**<br/>
+1. Login to Azure and navigate to Kubernetes Services.
+2. For each Kubernetes Services instance, click on Automation Script.
+3. Ensure that each variable "enableRBAC" is set to true.
+
 
 
 
