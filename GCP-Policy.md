@@ -82,6 +82,7 @@
 1. [**Disable Log_min_duration_statement Database Flag for PostgreSQL Instance**](#Disable-Log_min_duration_statement-Database-Flag-for-PostgreSQL-Instance)
 1. [**Remove user options Database Flag for SQL sever Instance**](#Remove-user-options-Database-Flag-for-SQL-server-Instance)
 1. [**Enable Integrity Monitoring for Shielded GKE Nodes**](#Enable-Integrity-Monitoring-for-Shielded-GKE-Nodes)
+1. [**Enable Secure Boot for Shielded GKE Nodes**](#Enable-Secure-Boot-for-Shielded-GKE-Nodes)
 1. [**Enable Auto-Upgrade for GKE nodes**](#Enable-Auto-Upgrade-for-GKE-nodes)
 </details>
 
