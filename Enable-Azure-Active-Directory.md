@@ -56,7 +56,6 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
      d. Click **Register**.
 
     <img height="400" alt="screenshot_2" src="https://user-images.githubusercontent.com/104547029/198294681-44f5c545-e240-4fef-9a2d-6f3cb7805152.PNG">
-
 3. Once the Application is registered, you can find the **Client ID** and **Tenant ID**. Copy both the values and update them in the **local.py** file.
 
     <img height="300" alt="screenshot_3" src="https://user-images.githubusercontent.com/104547029/198291054-f41c918a-af71-4337-bcd1-bbe285c4d860.PNG">
