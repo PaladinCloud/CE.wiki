@@ -1,3 +1,5 @@
+This document describes the process to authenticate Paladin Cloud using Azure AD.
+
 # Paladin Cloud Login Using Azure AD
 To enable Azure AD-based Login, you must configure the following properties in the **local.py** file.
 ```
