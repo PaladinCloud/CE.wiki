@@ -84,6 +84,7 @@
 1. [**Enable Integrity Monitoring for Shielded GKE Nodes**](#Enable-Integrity-Monitoring-for-Shielded-GKE-Nodes)
 1. [**Enable Secure Boot for Shielded GKE Nodes**](#Enable-Secure-Boot-for-Shielded-GKE-Nodes)
 1. [**Enable Auto-Upgrade for GKE nodes**](#Enable-Auto-Upgrade-for-GKE-nodes)
+1. [**Enable VPC-native for clusters**](#Enable-VPC-native-for-clusters)
 </details>
 
 
