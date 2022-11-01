@@ -21,6 +21,8 @@ Paladin Data Management              : AWS ElasticSearch, RDS, S3
 * If the AMI, **PaladinCloud-Installer** is not available in your region, please copy the AMI from any of the regions (listed in the table below) 
   before launching the machine. 
 
+**Note:** Please let us know if your region is not on the list. We will make it available for your region soon.
+
 ### Region-Specific AMI IDs
 
 |Region | AMI ID |
@@ -105,7 +107,7 @@ This opens the **Launch an Instance** page.
 ```
 8. Make authentication changes in **local.py** as required.
 
-**Note:** Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged 
+9. Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged 
           accordingly.
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
@@ -113,26 +115,26 @@ This opens the **Launch an Instance** page.
 
 **Note:** To monitor Azure or GCP, please review the documentation [here](https://github.com/PaladinCloud/CE/wiki/Installation#monitoring-other-cloud-providers).
 
-9. Update the AWS account details in **local.py**.
+10. Update the AWS account details in **local.py**.
 
 **Note:** Setting up SSL before the installation will save up to thirty minutes of time. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl) for the steps to set up SSL before installation.
 
-10. Run the installer.
+11. Run the installer.
 
 **Note:** This step may take several minutes(approximately 15-20 minutes), as the AWS resources need to be provisioned.
  ```
      sudo python3 manager.py install
  ```
-11. Installation logs are available in the log directory.
+12. Installation logs are available in the log directory.
  ```
     tail -f log/debug.log -> To see the debug log
     tail -f log/error.log -> To see the error log
     tail -f log/terraform_install.log -> To see Terraform Installation log
     tail -f log/terraform_destroy.log -> To see Terraform Destroy log
  ```
-12. Once the installation is complete, go to the Paladin ELB URL to access the web application.
-13. Use the default credentials given at the end of the installer.
-14. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#troubleshooting).
+13. Once the installation is complete, go to the Paladin ELB URL to access the web application.
+14. Use the default credentials given at the end of the installer.
+15. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#troubleshooting).
 ## Uninstall
 Run the following command to uninstall Paladin.
 ```
