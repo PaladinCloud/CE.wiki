@@ -778,3 +778,4 @@ To enforce the principle of least privileges and prevent potential privilege esc
 ## Enable Log_disconnections DB Flag for PostgreSQL
 ## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
 ## Enable cloudsql.enable_pgaudit Database Flag for Postgresql Instance
+## Enable VPC Flow Logs and Intranode Visibility
