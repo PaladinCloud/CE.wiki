@@ -87,6 +87,7 @@
 1. [**Enable VPC-native for clusters**](#Enable-VPC-native-for-clusters)
 1. [**Disable client certificate Authentication for GKE Cluster**](#Disable-client-certificate-Authentication-for-GKE-Cluster)
 1. [**Disable Basic Authentication using static passwords**](#Disable-Basic-Authentication-using-static-passwords)
+1. [**Disable Alpha clusters for Production Workloads**](#Disable-Alpha-clusters-for-Production-Workloads)
 </details>
 
 
