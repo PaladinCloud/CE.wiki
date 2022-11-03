@@ -159,6 +159,8 @@
 1. [**Encrypt S3 buckets at rest**](#encrypt-s3-buckets-at-rest)
 1. [**Deny HTTP requests to S3 bucket**](#deny-http-requests-to-s3-bucket)
 1. [**Enable MFA Delete on S3 Bucket**](#enable-mfa-delete-on-s3-bucket)
+1. [**Enable S3 bucket object level read operation logging**](#enable-s3-bucket-object-level-read-operation-logging)
+1. [**Enable S3 bucket object level write operation logging**](#enable-s3-bucket-object-level-write-operation-logging)
 </details>
 <details>
   <summary>Tagging</summary>
@@ -1074,6 +1076,28 @@ Enabling MFA Delete on S3 buckets can help prevent accidental bucket deletions
 
 **Resolution**<br/>
 [Enable MFA Delete on S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/MultiFactorAuthenticationDelete.html)
+
+## Enable S3 bucket object level read operation logging
+**Risk:** **medium**
+
+**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+
+**Description**<br/>
+Enabling object-level logging will help you meet data compliance requirements within your organization, perform comprehensive security analysis, monitor specific patterns of user behavior in your AWS account
+
+**Resolution**<br/>
+[Configure Object-level logging for S3 bucket read events](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/enable-cloudtrail-events.html)
+
+## Enable S3 bucket object level write operation logging
+**Risk:** **medium**
+
+**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+
+**Description**<br/>
+Enabling object-level logging will help you meet data compliance requirements within your organization, perform comprehensive security analysis, monitor specific patterns of user behavior in your AWS account
+
+**Resolution**<br/>
+[Configure Object-level logging for S3 bucket write events](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/enable-cloudtrail-events.html)
 
 
 ## Assign Resource Standard Region
