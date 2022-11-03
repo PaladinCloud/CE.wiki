@@ -782,3 +782,30 @@ To enforce the principle of least privileges and prevent potential privilege esc
 ## Enable cloudsql.enable_pgaudit Database Flag for Postgresql Instance
 ## Enable VPC Flow Logs and Intranode Visibility
 ## Disable Legacy Authorization
+
+## Ensure clusters are created with Private Nodes
+
+**Risk:** Medium
+
+**Target:** [GCP Kubernetes engine](https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture)<br/>
+
+**Description:**<br/>
+Disable public IP addresses for cluster nodes, so that they only have private IP addresses. Private Nodes are nodes with no public IP addresses.
+
+**Resolution:**<br/>
+1. Go to Kubernetes Engine by visiting https://console.cloud.google.com/kubernetes/list  <br/>
+2. Select the desired cluster, and within the Details pane, make sure 'Private Clusters' is set to 'Enabled'. <br/>
+
+## Ensure clusters are created with Private end points
+
+**Risk:** Critical
+
+**Target:** [GCP Kubernetes engine](https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture)<br/>
+
+**Description:**<br/>
+Disable access to the Kubernetes API from outside the node network if it is not required.
+
+**Resolution:**<br/>
+1. Go to Kubernetes Engine by visiting https://console.cloud.google.com/kubernetes/list <br/>
+2. Select the desired cluster, and within the Details pane, make sure the 'Endpoint' does not have a public IP address. <br/>
+
