@@ -142,6 +142,7 @@
 1. [**Configure log metric filter and alarm for route table changes**](#configure-log-metric-filter-and-alarm-for-route-table-changes)
 1. [**Configure log metric filter and alarm for VPC changes**](#configure-log-metric-filter-and-alarm-for-vpc-changes)
 1. [**Configure log metric filter and alarm for AWS Organizations changes**](#configure-log-metric-filter-and-alarm-for-aws-organizations-changes)
+1. [**Enable AWS Security hub**](#enable-aws-security-hub)
 
 </details>
 <details>
@@ -890,6 +891,17 @@ Monitoring AWS Organizations changes can help you prevent any unwanted, accident
 **Resolution**<br/>
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
+
+## Enable AWS Security hub
+**Risk:** Medium
+
+**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
+
+**Description**<br/>
+Security Hub collects security data from across AWS accounts, services, and supported third-party partner products and helps you analyze your security trends and identify the highest priority security issues.
+
+**Resolution**<br/>
+[Grant the permissions required to enable Security Hub, attach the Security Hub managed policy AWSSecurityHubFullAccess to an IAM user, group, or role.](https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-get-started.html)<br/>
 
 ## Encrypt EMR data
 **Risk:** High
