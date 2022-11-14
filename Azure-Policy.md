@@ -1190,3 +1190,6 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 
 <!--- policy --->
 ## Remove custom owner roles
+
+<!--- policy --->
+## Enable auto provisioning of log analytics agent
