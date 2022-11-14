@@ -1188,7 +1188,5 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 2. For each Kubernetes Services instance, click on Automation Script.
 3. Ensure that each variable "enableRBAC" is set to true.
 
-
-
-
-
+<!--- policy --->
+## Remove custom owner roles
