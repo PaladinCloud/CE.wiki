@@ -808,6 +808,3 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 **Resolution:**<br/>
 1. Go to Kubernetes Engine by visiting https://console.cloud.google.com/kubernetes/list <br/>
 2. Select the desired cluster, and within the Details pane, make sure the 'Endpoint' does not have a public IP address. <br/>
-
-## Enable auto provisioning of log analytics agent
-
