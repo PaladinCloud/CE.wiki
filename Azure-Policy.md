@@ -114,6 +114,8 @@
 1. [**Ensure that Vulnerability Assessment (VA) setting Send scan reports to is configured for a SQL server**](#Ensure-that-Vulnerability-Assessment-setting-Send-scan-reports-to-is-configured-for-a-SQL-server)
 1. [**Enable Vulnerability Assessment Periodic Recurring Scans**](#Enable-Vulnerability-Assessment-Periodic-Recurring-Scans)
 1. [**Enable send email notifications to admins and subscription owners in vulnerability settings for sql server**](#Enable-send-email-notifications-to-admins-and-subscription-owners-in-vulnerability-settings-for-sql-server)
+1. [**Set expiration date for Role base access control of keys in key vaults**](#Set-expiration-date-for-Role-base-access-control-of-keys-in-key-vaults)
+1. [**Set expiration date for Role base access control of secrets in key vaults**](#Set-expiration-date-for-Role-base-access-control-of-secrets-in-key-vaults)
 </details>
 
 <details>
