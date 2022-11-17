@@ -35,6 +35,11 @@
   <summary>Containers</summary>
 
 1. [**Enable Envelope Encryption for EKS Secrets**](#enable-envelope-encryption-for-eks-secrets)
+1. [**Disable public access to EKS Cluster endpoint**](#disable-public-access-to-eks-cluster-endpoint)
+1. [**Enable encryption for EKS Kubernetes Secrets using envelope encryption**](#enable-encryption-for-eks-kubernetes-secrets-using-envelope-encryption)
+1. [**Enable control plane logs for EKS**](#enable-control-plane-logs-for-eks)
+1. [**Update EKS cluster version to the latest**](#update-eks-cluster-version-to-the-latest)
+
 </details>
 <details>
   <summary>Cryptography and PKI</summary>
@@ -1302,6 +1307,50 @@ Encrypting secrets is a best practice
 
 **Resolution:**
 [Encrypt Secrets](https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html)
+
+## Disable public access to EKS Cluster endpoint
+**Risk:** high
+
+**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+
+**Description**<br/>
+Disable public access to EKS cluster endpoint to avoid exposing private data and reducing security risks
+
+**Resolution:**
+[Disable public accessibility of EKS cluster endpoint](https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html)
+
+## Enable encryption for EKS Kubernetes Secrets using envelope encryption
+**Risk:** high
+
+**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+
+**Description**<br/>
+Enable encryption for EKS Kubernetes Secrets using envelope encryption in order to meet security and compliance requirements
+
+**Resolution:**
+[Update the Security groups](https://docs.aws.amazon.com/eks/latest/userguide/sec-group-reqs.html)
+
+## Enable control plane logs for EKS
+**Risk:** high
+
+**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+
+**Description**<br/>
+Enable control plane logs for EKS to send audit and diagnostic logs directly to AWS CloudWatch Logs
+
+**Resolution:**
+[Enable EKS control plane logging for Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/control-plane-logs.html)
+
+## Update EKS cluster version to the latest
+**Risk:** high
+
+**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+
+**Description**<br/>
+EKS cluster version should be updated to the latest version in order to introduce new software features, bug fixes, security patches and performance improvements.
+
+**Resolution:**
+[Update the Kubernetes version](https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html)
 
 ## Idle RDS DB Instance
 **Risk:** medium
