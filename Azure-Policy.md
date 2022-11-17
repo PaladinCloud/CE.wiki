@@ -116,6 +116,7 @@
 1. [**Enable send email notifications to admins and subscription owners in vulnerability settings for sql server**](#Enable-send-email-notifications-to-admins-and-subscription-owners-in-vulnerability-settings-for-sql-server)
 1. [**Set expiration date for Role base access control of keys in key vaults**](#Set-expiration-date-for-Role-base-access-control-of-keys-in-key-vaults)
 1. [**Set expiration date for Role base access control of secrets in key vaults**](#Set-expiration-date-for-Role-base-access-control-of-secrets-in-key-vaults)
+1. [**Set Retention days greater than 90 for SQL Server**](#Set-Retention-days-greater-than-90-for-SQL-Server)
 </details>
 
 <details>
