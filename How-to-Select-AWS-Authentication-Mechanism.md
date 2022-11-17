@@ -1,0 +1,65 @@
+# How to Select AWS Authentication Mechanism
+Authentication information is added in the **local.py** before installation. To provide an authentication method in the local.py, you may choose from the following three forms of AWS authentication mechanisms:
+
+* Key Pair Authentication (Using access Key and secret key)
+* Assume Role Authentication (Assuming IAM role)
+* Role Attached to EC2 (Using IAM role attached to the Instance)
+
+## Using Access Key and Secret Key
+1. Update the **settings/local.py** file with the following values:
+
+	`AWS_ACCESS_KEY = ""`
+
+	`AWS_SECRET_KEY = ""`
+
+## Assuming IAM Role
+
+1. Update the **settings/local.py** file with the following values:
+
+	`AWS_ASSUME_ROLE_ARN = ""`
+
+## Using IAM Role Attached to the Instance
+1. Log in to the AWS console where you have created the EC2 machine for paladin installation.
+2. Select **EC2 instance** -> **Action **-> **Security **-> **Modify IAM Role**. 
+
+Image 1 - Modify IAM Role
+
+3. Select the **IAM Role** and click **Update IAM Role**.
+
+Image 2 - Modify IAM Role
+
+## Selecting Authentication Type
+You can update **local.py** with the respective authentication type. It will also be prompted during the Installation, as shown in the image below. 
+1. Once you run the Installer command, it displays the **Paladin Cloud Infra Setup and Deployment** window.
+
+Image 3 - Paladin Cloud Infra Setup and Deployment
+
+2. Under **Select AWS Authentication Mechanism**, choose the authentication mechanism you want to use and type the corresponding number (1, 2, or 3) to continue to create services in AWS. 
+
+### Using the Access Key and Secret Key
+If you have not updated the **local.py** with the values for the access key and secret key, you can do it on this screen too.
+For selecting Using the access key and secret key, 
+1. Type **1** and press **Enter**. 
+2. Enter the **region** and press **Enter**.
+3. Enter the **AWS access key** and press **Enter**.
+4. Enter the **AWS secret key** and press **Enter**.
+
+Image 4 -  Using Access Key and Secret Key
+
+### Assuming IAM Role
+For selecting **Assuming an IAM role**,
+1. Type **2** and press **Enter**.
+2. Enter the **region** and press **Enter**.
+3. Enter the IAM role to be assumed and press **Enter**.
+
+Image 5 - Assuming IAM Role
+
+### Using IAM Role Attached to this Instance
+For selecting **Using IAM role attached to this instance**,
+1. Type **3 **and press **Enter**.
+
+
+
+
+
+
