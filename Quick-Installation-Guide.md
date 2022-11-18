@@ -13,7 +13,7 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
 | Us-west-1(N. California) | ami-0a27b07625c74cf3c |
 | Us-west-2(Oregon) | ami-03e2babb4296bdd60 |
 
-1. Create EC2 Instance from AMI
+1. Create EC2 Instance from AMI.
 2. Connect to EC2 Instance.
 3. Once you are logged in to your AWS Instance change the directory using the command CD to the **CE** directory.
 4. Navigate to Releases and copy the latest release(tag) number from here [page](https://github.com/PaladinCloud/CE/releases/latest).
