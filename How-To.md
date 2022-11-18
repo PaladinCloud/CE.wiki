@@ -13,7 +13,7 @@
 [**Scale Paladin Cloud Infrastructure**](How-to-Scale-Paladin-Infrastructure)<br/>
 [**Configure mandatory tags**](How-to-Configure-Mandatory-Tags)
 
-[**Select AWS Mechanism**](https://github.com/PaladinCloud/CE/wiki/How-to-Select-AWS-Authentication-Mechanism#how-to-select-aws-authentication-mechanism)
+[**Select AWS Authentication Mechanism**](https://github.com/PaladinCloud/CE/wiki/How-to-Select-AWS-Authentication-Mechanism#how-to-select-aws-authentication-mechanism)
 
 [**Setup SSL**](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl)
 
