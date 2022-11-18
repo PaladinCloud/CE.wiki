@@ -22,8 +22,9 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
 This opens the EC2 dashboard.
 4. From the left pane, go to **Images -> AMIs**
 5. In the search bar on top, enter the AMI ID that you selected from the region-specific AMI ID table.
-6. Select the **AMI ID** from the displayed results and click **Launch Instance from AMI**.
-This opens the **Launch an Instance** page.
+6. Select the **AMI ID** from the displayed results and click **Launch Instance from AMI**. 
+
+   This opens the **Launch an Instance** page.
 7. Name the Instance under the **Name and Tag** text box.
 8. Scroll down to the **Application and OS Images (Amazon Machine Image)** section and select the AMI.
 9. Under **Instance Type**, select **t2.large** or any instance greater than **t2.large**.
