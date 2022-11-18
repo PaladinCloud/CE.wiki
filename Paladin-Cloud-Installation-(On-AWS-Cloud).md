@@ -5,13 +5,15 @@ This document describes the installation process of Paladin. Currently, Paladin 
 * Paladin Inventory Collector
 * Paladin Data Management
 
-**Paladin Rule Engine:**            CloudWatch Rules, Lambda, AWS Batch
+```
+Paladin Rule Engine                  : CloudWatch Rules, Lambda, AWS Batch
 
-**Paladin Web Application (UI & APIs):**	 AWS ECS, Fargate
+Paladin Web Application (UI & APIs)  : AWS ECS, Fargate
 
-**Paladin Inventory Collector:**		 Cloudwatch Rules, AWS Batch
+Paladin Inventory Collector          : Cloudwatch Rules, AWS Batch
 
-**Paladin Data Management:**		 AWS ElasticSearch, RDS, S3
+Paladin Data Management              : AWS ElasticSearch, RDS, S3
+```
 
 ## Prerequisites
 * The Paladin installer is developed using Python and Terraform. You need an EC2 instance to start the installation. We have a public AMI 
@@ -39,7 +41,7 @@ PaladinCloud-Installer with all the required prerequisites installed. Refer to t
 * Make sure that the docker service is running during the installation time.
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB.
 
-**Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket.
+**Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket [here](https://github.com/PaladinCloud/CE/issues/new/choose).
 Our Installation Guide is available in two formats: Quick Installation and Standard Installation.
 
 ## Quick Installation Guide
