@@ -42,6 +42,7 @@ PaladinCloud-Installer with all the required prerequisites installed. Refer to t
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB.
 
 **Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket [here](https://github.com/PaladinCloud/CE/issues/new/choose).
+
 Our Installation Guide is available in two formats: Quick Installation and Standard Installation.
 
 ## Quick Installation Guide
