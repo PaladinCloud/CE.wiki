@@ -25,9 +25,9 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
  ```
    git checkout <tag no>
    ```
-   Example,
+       Example,
    ```
-   git checkout 1.2.0
+       git checkout 1.2.0
    ```
 7. Create a **settings/local.py** file by copying from **settings/default.local.py**
 8. Update **settings/local.py** file with the following values:
