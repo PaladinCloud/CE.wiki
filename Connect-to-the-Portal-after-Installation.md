@@ -34,5 +34,6 @@ This opens the security group page.
 5. On the security group page, click **Inbound Rules**.
 
 This opens the Edit Inbound Rules page.
+
 6. On the Edit Inbound Rules page, under Source, select **Anywhere from IPv4** from the drop-down list and click **Save Rule**.
  
