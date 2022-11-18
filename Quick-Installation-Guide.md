@@ -1,5 +1,5 @@
 # Quick Installation Guide
-This document describes the quick installation process of Paladin on AWS Cloud. If you are looking for detailed instructions, use the Standard Installation Guide.
+This document describes the quick installation process of Paladin on AWS Cloud. If you are looking for detailed instructions, use the [Standard Installation Guide](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#standard-installation-guide).
 
 # Install and Deploy Paladin
 Please note that if the AMI, PaladinCloud-Installer is unavailable in your region, copy the AMI from any region (listed in the table below) before launching the machine. 
@@ -42,9 +42,11 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
      2. Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
 
 9. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)) details in local.py to monitor them using Paladin. 
+
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
           make it publicly accessible (SECURITY RISK) please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 10.
-10. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl)for the steps to set up SSL before installation. (Optional)
+
+10. Click [here] (https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl)for the steps to set up SSL before installation. (Optional)
 11. Run the installer.
 
  ```
@@ -55,4 +57,4 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
 **Note:** This step may take approximately 15-20 minutes as the AWS resources need to be provisioned.
 
 13. Once the installation is complete, use the Paladin Cloud URL and login credentials displayed on the screen to access the web application. Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
-12. In case of any failures, please check the troubleshooting steps here.
+12. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#troubleshooting).
