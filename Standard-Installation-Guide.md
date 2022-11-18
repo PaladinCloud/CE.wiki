@@ -1,0 +1,95 @@
+# Standard Installation Guide
+This document describes the detailed installation process of installing Paladin on AWS Cloud. If you are looking for a Quick Installation, click here.
+
+## Install and Deploy Paladin
+Please note that if the AMI, PaladinCloud-Installer is unavailable in your region, copy the AMI from any region (listed in the table below) before launching the machine. 
+
+### Region-Specific AMI IDs
+
+|Region | AMI ID |
+|:----: | :---:  |
+| Us-east-1(N. Virginia) | ami-08fe6537d003e100d |
+| Us-east-2(Ohio) | ami-0c72761d90a289a72 |
+| Us-west-1(N. California) | ami-0a27b07625c74cf3c |
+| Us-west-2(Oregon) | ami-03e2babb4296bdd60 |
+
+**Note:** Please review the release notes on the release [page](https://github.com/PaladinCloud/CE/releases/latest) before starting the installation.
+
+### Create EC2 Instance from AMI
+1. Go to the AWS Management Console.
+2. Login using your credentials.
+3. In the navigation bar at the top of the screen, Search **EC2** in the search box and select **EC2** from the displayed results.
+This opens the EC2 dashboard.
+4. From the left pane, go to **Images -> AMIs**
+5. In the search bar on top, enter the AMI ID that you selected from the region-specific AMI ID table.
+6. Select the **AMI ID** from the displayed results and click **Launch Instance from AMI**.
+This opens the **Launch an Instance** page.
+7. Name the Instance under the **Name and Tag** text box.
+8. Scroll down to the **Application and OS Images (Amazon Machine Image)** section and select the AMI.
+9. Under **Instance Type**, select **t2.large** or any instance greater than **t2.large**.
+10. Scroll to **Key pair (Log in)** section and click **Create new key pair**.
+11. For name, enter a descriptive name for the key pair.
+12. For **Key pair type**, choose **RSA**.
+13. For **Private Key file format**, choose **.pem** 
+14. Click **Create key pair**.
+15. Ensure that the configured storage is set to **25GB**.
+16. Click **Launch Instance**.
+
+### Connect to EC2 Instance
+1. Once the instance is launched successfully, click **View all instances**.
+   This opens the **Instances** page.
+2. Select the Instance from the displayed list of Instances.
+3. Once the **Instance State** changes to **Running**, click **Connect**.
+   This opens the Connect to Instance page.
+4. Click **SSH client** and copy the **.pem** command.
+5. Open your Terminal and change the directory with the command CD, where you downloaded your .pem file (generally, it is in the Downloads folder). 
+6. Paste the copied command under downloads and press **Enter**.
+7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
+8. You are now logged into your AWS Instance.
+
+## Install Paladin
+1. Change the directory using the command CD to the **CE** directory.
+2. Navigate to Releases and copy the latest release(tag) number from here [page](https://github.com/PaladinCloud/CE/releases/latest).
+3. Fetch the tags
+```
+   git fetch --tags
+   ```
+4. Checkout to the tag number copied from the Releases [page](https://github.com/PaladinCloud/CE/releases/latest).
+ ```
+   git checkout <tag no>
+   ```
+   Example,
+   ```
+   git checkout 1.2.0
+   ```
+5. Create a **settings/local.py** file by copying from **settings/default.local.py**
+6. Update **settings/local.py** file with the following values:
+
+```
+   VPC ID
+   VPC CIDR
+   SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
+   AWS_REGION="Region you are installing from"
+```
+     1.Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Select-AWS-Authentication-Mechanism#how-to-select-aws-authentication-mechanism) for detailed information on Authentication steps.
+     2.Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
+
+7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)) details in local.py to monitor them using Paladin. 
+**Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
+          make it publicly accessible (SECURITY RISK) please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 8.
+8. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl)for the steps to set up SSL before installation. (Optional)
+9. Run the installer.
+
+**Note:** This step may take approximately 15-20 minutes as the AWS resources need to be provisioned.
+ ```
+     sudo python3 manager.py install
+ ```
+10. Installation logs are available in the log directory.
+ ```
+    tail -f log/debug.log -> To see the debug log
+    tail -f log/error.log -> To see the error log
+    tail -f log/terraform_install.log -> To see Terraform Installation log
+    tail -f log/terraform_destroy.log -> To see Terraform Destroy log
+ ```
+11. Once the installation is complete, use the Paladin Cloud URL and login credentials displayed on the screen to access the web application. Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
+12. In case of any failures, please check the troubleshooting steps here.
