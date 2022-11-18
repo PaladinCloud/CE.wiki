@@ -45,10 +45,10 @@ PaladinCloud-Installer with all the required prerequisites installed. Refer to t
 Our Installation Guide is available in two formats: Quick Installation and Standard Installation.
 
 ## Quick Installation Guide
-Click here for the Quick Installation Guide with minimal instructions for those already comfortable with performing such installations.
+Click [here](https://github.com/PaladinCloud/CE/wiki/Quick-Installation-Guide#quick-installation-guide) for the Quick Installation Guide with minimal instructions for those already comfortable with performing such installations.
 
 ## Standard Installation Guide
-Click here for the Standard Installation Guide with detailed step-by-step instructions to install Paladin.
+Click [here](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#standard-installation-guide) for the Standard Installation Guide with detailed step-by-step instructions to install Paladin.
 
 ## Status
 If you need to check the status after deployment, use the following command:
@@ -58,7 +58,7 @@ If you need to check the status after deployment, use the following command:
 This command gives the list of resources deployed in AWS. It also gives DB details, user, password, and ALB URL.
 
 ## Redeploy Paladin
-Please use the redeploy option to make changes and rerun the Install. Click here for steps to Redeploy Paladin.
+Please use the redeploy option to make changes and rerun the Install. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Upgrade-Redeploy-Paladin#upgraderedeploy-paladin) for steps to Redeploy Paladin.
  
 ## Uninstall
 If you need to remove Paladin, run the following command to uninstall Paladin.
