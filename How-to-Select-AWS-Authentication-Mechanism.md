@@ -22,17 +22,18 @@ Authentication information is added in the **local.py** before installation. To 
 1. Log in to the AWS console where you have created the EC2 machine for paladin installation.
 2. Select **EC2 instance** -> **Action **-> **Security **-> **Modify IAM Role**. 
 
-Image 1 - Modify IAM Role
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/AWS_Authentication_ModifyIAMrole.png" Width="800">
+
 
 3. Select the **IAM Role** and click **Update IAM Role**.
 
-Image 2 - Modify IAM Role
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/AWS_Authentication_SelectPaladinIAM.png" Width="600">
 
 ## Selecting Authentication Type
 You can update **local.py** with the respective authentication type. It will also be prompted during the Installation, as shown in the image below. 
 1. Once you run the Installer command, it displays the **Paladin Cloud Infra Setup and Deployment** window.
 
-Image 3 - Paladin Cloud Infra Setup and Deployment
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/AWS_Authentication_PaladinInfraSetup.png" Width="600">
 
 2. Under **Select AWS Authentication Mechanism**, choose the authentication mechanism you want to use and type the corresponding number (1, 2, or 3) to continue to create services in AWS. 
 
@@ -44,7 +45,7 @@ For selecting Using the access key and secret key,
 3. Enter the **AWS access key** and press **Enter**.
 4. Enter the **AWS secret key** and press **Enter**.
 
-Image 4 -  Using Access Key and Secret Key
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/AWS_Authentication_UsingSecretKey.png" Width="600">
 
 ### Assuming IAM Role
 For selecting **Assuming an IAM role**,
@@ -52,7 +53,7 @@ For selecting **Assuming an IAM role**,
 2. Enter the **region** and press **Enter**.
 3. Enter the IAM role to be assumed and press **Enter**.
 
-Image 5 - Assuming IAM Role
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/AWS_Authentication_AssumeIAMRole.png" Width="600">
 
 ### Using IAM Role Attached to this Instance
 For selecting **Using IAM role attached to this instance**,
