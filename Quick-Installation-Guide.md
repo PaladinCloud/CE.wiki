@@ -1,4 +1,3 @@
-# Quick Installation Guide
 This document describes the quick installation process of Paladin on AWS Cloud. If you are looking for detailed instructions, use the [Standard Installation Guide](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#standard-installation-guide).
 
 # Install and Deploy Paladin
