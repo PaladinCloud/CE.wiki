@@ -782,6 +782,8 @@ To enforce the principle of least privileges and prevent potential privilege esc
 ## Enable cloudsql.enable_pgaudit Database Flag for Postgresql Instance
 ## Enable VPC Flow Logs and Intranode Visibility
 ## Disable Legacy Authorization
+## Deny Allowlist of all Public IP Addresses Cloud SQL Database Instances
+
 
 ## Ensure clusters are created with Private Nodes
 
