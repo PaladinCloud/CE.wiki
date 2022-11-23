@@ -118,6 +118,7 @@
 1. [**Set expiration date for Role base access control of secrets in key vaults**](#Set-expiration-date-for-Role-base-access-control-of-secrets-in-key-vaults)
 1. [**Set Retention days greater than 90 for SQL Server**](#Set-Retention-days-greater-than-90-for-SQL-Server)
 1. [**Define authorised IP ranges for AKS API server**](#Define-authorised-IP-ranges-for-AKS-API-server)
+1. [**Enable azure AKS cluster monitoring**](#Enable-azure-AKS-cluster-monitoring)
 </details>
 
 <details>
