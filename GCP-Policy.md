@@ -72,7 +72,7 @@
 1. [**Disable User-Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
 1. [**Deny admin Privileges to service accounts**](#Deny-admin-Privileges-to-service-accounts)
 1. [**Deny usage of service accounts with full cloud API access for VM instances**](#Deny-usage-of-service-accounts-with-full-cloud-API-access-for-VM-instances)
-1. [**Deny usage of default service accounts for instances**](#Deny-usage-of-default-service-accounts-for-instances)
+1. [**Deny Usage of Default Service Accounts for VM Instances**](#Deny-usage-of-default-service-accounts-for-instances)
 1. [**Enable Confidential Computing for Compute Instance**](#Enable-Confidential-Computing-for-Compute-Instance)
 1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
 1. [**Enable log_hostname DB Flag for Postgres Cloud SQL**](#Enable-log-hostname-DB-Flag-for-Postgres-SQL)
@@ -117,7 +117,7 @@ Assets without these mandatory tags will be marked as non-complaint. Below are t
 
 Tag name: Application <br/>
 Tag value: Rebellion
-
+]
 Tag name: Environment <br/>
 Tag value: Production | Staging | Test | Performance | Demo <br/>
 OR <br/>
@@ -699,23 +699,19 @@ Ensure that all your Cloud Key Management Service (KMS) keys are rotated within 
 6.On the pop-up window, Select a new rotation period in days; this should be less than 90 days. Then select a Starting on date; this is when the rotation period begins.<br/>
 
 
-## Disable connecting to Serial Ports for VM Instance
+## Disable Connecting to Serial Ports for VM Instance
 
 **Risk:** Medium
 
-**Target:** [Virtual Machine](https://cloud.google.com/vpc/docs)<br/>
+**Target:** VM Instance<br/>
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**<br/>
-Ensure that "Enable connecting to serial ports" configuration setting is disabled for all your production Google Compute Engine instances.If you enable the interactive serial console on an instance, clients can attempt to connect to that instance from any IP address. Therefore interactive serial console support should be disable.
+Disable the 'Enable connecting to serial ports' configuration setting for all your production Google Compute Engine instances. If the interactive serial console is enabled on an instance, clients can connect from any IP address. For this reason, the interactive serial console support should be disabled.
 
 **Resolution:**<br/>
-1.Login to Google Cloud console<br/>
-2.Go to Computer Engine<br/>
-3.Go to VM instances<br/>
-4.Click on the Specific VM<br/>
-5.Click EDIT<br/>
-6.Unselect Enable connecting to serial ports below Remote access block.<br/>
-7.Click Save<br/>
+https://cloud.google.com/compute/docs/troubleshooting/troubleshooting-using-serial-console<br/>
 
 ## Deny admin Privileges to service accounts
 
@@ -746,36 +742,29 @@ To ensure the principle of least privilege execute one of the two options:<br/>
 
 **Risk:** Medium
 
-**Target:** [GCP Tagging](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing)<br/>
+**Target:** Project<br/>
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0<br/>
 
 **Description:**<br/>
-Ensure that Cloud Asset Inventory is enabled for all your GCP projects in order to efficiently manage the history and the inventory of your cloud resources.
+Enable the Cloud Asset Inventory for all your GCP projects to effectively manage your cloud resources' history and inventory.
 
 **Resolution:**<br/>
-1.Go to GCP portal <br/>
-2.Search for API & Services search box and search for Cloud Asset API.<br/>
-3.Click on Cloud Asset API entry to access the Cloud Asset API overview page.<br/>
-4.On the API overview page, choose ENABLE to enable the Google Cloud Asset API for the selected GCP project.<br/>
+https://cloud.google.com/asset-inventory/docs
 
-## Deny usage of default service accounts for instances
+## Deny Usage of Default Service Accounts for VM Instances
 
 **Risk:** Medium
 
-**Target:** [VM Instance](https://cloud.google.com/compute/docs)<br/>
+**Target:** VM Instance<br/>
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0<br/>
 
 **Description:**<br/>
-To enforce the principle of least privileges and prevent potential privilege escalation, ensure that your Google Compute Engine instances are not configured to use the default service account.
+Make sure Google Compute Engine instances are not configured with the default service account for protection against potential privilege escalation.
 
 **Resolution:**<br/>
-1.Go to  GCP portal.<br/>
-2.Navigate to VM instances.<br/>
-3.Select the impacted VM instance.<br/>
-4.If the instance is not stopped, click Stop. Wait for the instance to stop.<br/>
-5.Click Edit.<br/>
-6.Scroll down to the Service Account section.<br/>
-7.Select a different service account or ensure Allow full access to all Cloud APIs is not selected.<br/>
-8.To save your changes, click Save.<br/>
-9.Click start.<br/>
+https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances
 
 ## Enable Log_disconnections DB Flag for PostgreSQL
 ## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
