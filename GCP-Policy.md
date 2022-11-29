@@ -88,6 +88,7 @@
 1. [**Disable client certificate Authentication for GKE Cluster**](#Disable-client-certificate-Authentication-for-GKE-Cluster)
 1. [**Disable Basic Authentication using static passwords**](#Disable-Basic-Authentication-using-static-passwords)
 1. [**Disable Alpha clusters for Production Workloads**](#Disable-Alpha-clusters-for-Production-Workloads)
+1. [**Enforce Separation of Duties While Assigning KMS Related Roles to Users**](#Enforce-Separation-of-Duties-While-Assigning-KMS-Related-Roles-to-Users)
 </details>
 
 
