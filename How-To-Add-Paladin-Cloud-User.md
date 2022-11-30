@@ -1,20 +1,28 @@
-If you are looking to add a new Paladin Cloud User please follow the below steps.
+There are two ways to add a new Paladin cloud user. DB Mechanism and Azure AD. If you are using Azure AD as the authentication provider, you can manage the users using Azure AD. This document explains the steps to add a new Paladin cloud user using the DB mechanism. 
 
-1. Insert user to oauth_user table
+To add a new Paladin cloud user,
+
+1. Connect to the Paladin RDS instance using 
+
+`db_url, db_username, db_password`
+
+Once you are connected to the RDS instance,
+
+2. Insert user details in the oauth_user table.
   ```
     insert into oauth_user(id,user_id,user_name,first_name,last_name,email,created_date,modified_date) values (<unique-id>,'<userid>','<name>','<first 
   name>','<last name>','<email>',CURDATE(),CURDATE());
   ```
 
-1. Insert user credentials to oauth_user_credentials.
+3. Insert user credentials in the oauth_user_credentials.
 
-You need to bcrypt the password.
+4. bcrypt the password.
 
-You could possibly use some online tool. For e.g https://www.browserling.com/tools/bcrypt
+You may use an online tool for bcryption. For e.g https://www.browserling.com/tools/bcrypt
   ```
      insert into oauth_user_credentials (id, password, type) values('<unique-id in oauth_user>','<bcrypted password','db');
   ```
-1. Insert the role mapping to oauth_user_role_mapping
+5. Insert role mapping in the oauth_user_role_mapping.
 
   ```
      Role ids supported
