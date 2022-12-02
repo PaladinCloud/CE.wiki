@@ -1,4 +1,3 @@
-# List of AWS Resources Created by the Installer
 * IAM Roles
 * IAM Policies
 * S3 Bucket
