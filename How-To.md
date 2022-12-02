@@ -3,6 +3,7 @@
 [**Add a GCP Account**](How-to-Add-a-GCP-Account)<br/>
 
 [**Enable Azure Active Directory**](enable-azure-active-directory)<br/>
+[**Auto-Fix in Paladin Cloud**](https://github.com/PaladinCloud/CE/wiki/AutoFix-In-PaladinCloud)<br/>
 [**Add Paladin Cloud User**](how-to-add-paladin-cloud-user)<br/>
 
 [**Connect to Portal after Installation**](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation)
@@ -14,7 +15,7 @@
 [**Dev and Build UI**](How-to-Dev-and-Build-the-UI)<br/>
 
 [**Scale Paladin Cloud Infrastructure**](How-to-Scale-Paladin-Infrastructure)<br/>
-[**Configure Mandatory tags**](How-to-Configure-Mandatory-Tags)
+[**Configure Mandatory Tags**](How-to-Configure-Mandatory-Tags)
 
 [**Select AWS Authentication Mechanism**](https://github.com/PaladinCloud/CE/wiki/How-to-Select-AWS-Authentication-Mechanism#how-to-select-aws-authentication-mechanism)
 
