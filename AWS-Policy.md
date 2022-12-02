@@ -148,6 +148,8 @@
 1. [**Configure log metric filter and alarm for VPC changes**](#configure-log-metric-filter-and-alarm-for-vpc-changes)
 1. [**Configure log metric filter and alarm for AWS Organizations changes**](#configure-log-metric-filter-and-alarm-for-aws-organizations-changes)
 1. [**Enable AWS Security hub**](#enable-aws-security-hub)
+1. [**Check root user account is being used recently**](#check-root-user-account-is-being-used-recently)
+1. [**Check Keys that were created at the same time as the initial user setup and have a console password**](#check-Keys-that-were-created-at-the-same-time-as-the-initial-user-setup-and-have-a-console-password)
 
 </details>
 <details>
@@ -907,6 +909,29 @@ Security Hub collects security data from across AWS accounts, services, and supp
 
 **Resolution**<br/>
 [Grant the permissions required to enable Security Hub, attach the Security Hub managed policy AWSSecurityHubFullAccess to an IAM user, group, or role.](https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-get-started.html)<br/>
+
+## Check root user account is being used recently
+**Risk:** high
+
+**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
+
+**Description**<br/>
+Use of Root Account is inconsistent with the principles of least privilege and separation of duties, and can lead to unnecessary harm due to error or account compromise.
+
+**Resolution**<br/>
+[Change the 'root' user password](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)<br/>
+[Deactivate or delete any access keys associate with the 'root' user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html)<br/>
+
+## Check Keys that were created at the same time as the initial user setup and have a console password
+**Risk:** high
+
+**Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
+
+**Description**<br/>
+If User needs access keys, make them create for themselves and create them in a separate step from user creation.
+
+**Resolution**<br/>
+[Delete user access keys](https://docs.aws.amazon.com/cli/latest/reference/iam/delete-access-key.html)<br/>
 
 ## Encrypt EMR data
 **Risk:** High
