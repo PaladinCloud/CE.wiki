@@ -1,4 +1,3 @@
-# Upgrade/Redeploy Paladin
 To upgrade to release 1.2.0 or later, click [here](https://github.com/PaladinCloud/CE/releases/latest). For versions lower than 1.2.0, follow the steps below:
 Use this process if you want to update the Paladin Cloud version without changing your endpoints and URL without losing your existing data. Follow the steps below to redeploy Paladin.
 
