@@ -5,7 +5,7 @@
 [**Enable Azure Active Directory**](enable-azure-active-directory)<br/>
 [**Add Paladin Cloud User**](how-to-add-paladin-cloud-user)<br/>
 
-[**Connect to Portal after Installation**] (https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation)
+[**Connect to Portal after Installation**](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation)
 
 [**Connect to Jira**](connect-to-jira)<br/>
 
