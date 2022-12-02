@@ -2,10 +2,10 @@
 
 # Introduction
 Paladin Cloud is an extensible, Security-as-Code platform. It is designed to help developers and security teams reduce cloud security risks significantly. The platform functions as a policy management plane across multi-cloud and enterprise systems to protect your applications and data. 
-It contains best practices, security policies, and monitors your cloud assets continuously. Security violations are prioritized based on severity levels, allowing you to focus on critical events. The platform’s resource discovery function creates an asset inventory, and security policies are evaluated against each asset. An effective visualization system helps developers see violations and fix them on a risk-adjusted basis.  The auto-fix framework automatically allows predefined actions to be taken in response to policy violations.  
+It contains best practices, and security policies, and monitors your cloud assets continuously. Security violations are prioritized based on severity levels, allowing you to focus on critical events. The platform’s resource discovery function creates an asset inventory, and security policies are evaluated against each asset. An effective visualization system helps developers see violations and fix them on a risk-adjusted basis.  The auto-fix framework automatically allows predefined actions to be taken in response to policy violations.  
 
 # Extend your Coverage
-Paladin Cloud's plugin-based connector architecture makes it possible to import data from multiple sources. The plugins allow you to pull data from various cloud-based enterprise systems, such as Kubernetes management, API gateways, and threat intelligence systems to holistically manage cloud security. Examples include Qualys Vulnerability Assessment Platform, Bitbucket, TrendMicro Deep Security, Tripwire, Venafi Certificate Management, and Redhat. You can write rules based on data collected by these plugins to get a complete picture of your cloud security posture.
+Paladin Cloud's plugin-based connector architecture makes it possible to import data from multiple sources. The plugins allow you to pull data from various cloud-based enterprise systems, such as Kubernetes management, API gateways, and threat intelligence systems to manage cloud security holistically. Examples include Qualys Vulnerability Assessment Platform, Bitbucket, TrendMicro Deep Security, Tripwire, Venafi Certificate Management, and Redhat. You can write rules based on data collected by these plugins to get a complete picture of your cloud security posture.
 
 # How Does It Work?
 ![How Paladin Works](https://github.com/PaladinCloud/CE/blob/master/wiki/How_Paladin_Works.png)
@@ -19,7 +19,7 @@ Paladin Cloud constantly assesses and monitors your cloud security posture in ne
 * Auto-Fix for policy violations
 * Ability to search all discovered resources
 * Simplified policy violation tracking and prioritization
-* Easy to use Self-Service portal
+* Easy-to-use Self-Service portal
 * Custom policies and custom auto-fix actions
 * Dynamic asset grouping to view compliance
 * Ability to create multiple compliance domains
