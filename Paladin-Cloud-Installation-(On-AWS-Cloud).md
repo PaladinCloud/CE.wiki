@@ -59,7 +59,7 @@ If you need to check the status after deployment, use the following command:
 This command gives the list of resources deployed in AWS. It also gives DB details, user, password, and ALB URL.
 
 ## Redeploy Paladin
-Please use the redeploy option to make changes and rerun the Install. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Upgrade-Redeploy-Paladin#upgraderedeploy-paladin) for steps to Redeploy Paladin.
+Please use the redeploy option to make changes and rerun the Install. Click [here](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin) for steps to Redeploy Paladin.
  
 ## Uninstall
 If you need to remove Paladin, run the following command to uninstall Paladin.
