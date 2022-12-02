@@ -1,4 +1,3 @@
-# How to Setup SSL
 This document describes the process to configure SSL with AWS Internal URL and for a specific domain. 
 
 To secure Paladin by enabling SSL, follow the steps below and configure the following variables in **local.py**
