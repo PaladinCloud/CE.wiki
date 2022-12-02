@@ -1,5 +1,3 @@
-# Commands Used in Paladin
-
 There are 5 main commands in Paladin:
  
 ## Install
