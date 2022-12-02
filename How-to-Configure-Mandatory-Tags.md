@@ -1,5 +1,3 @@
-## How to configure the mandatory tags in Paladin Cloud.
-
 Tags **enable you to categorize your cloud resources in different ways, for example, by purpose, owner, or environment.** This is useful when you have many resources of the same type - you can quickly identify a specific resource based on the tags that you've assigned to it.
 
 A tag is a label that you assign to a cloud resource. Each tag consists of a key and an optional value, both of which you define.
@@ -15,7 +13,7 @@ Ref: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html
 ***
 
 ## Steps to configure mandatory tags:
-To configure mandatory tags follow below steps.
+To configure mandatory tags follow the below steps.
 
 ### Step 1:
 Connect to Paladin’s MySQL DB. You can get the DB credentials from your cloud console. Let’s see how we can find them in the AWS console.
@@ -27,7 +25,7 @@ Connect to Paladin’s MySQL DB. You can get the DB credentials from your cloud 
 &nbsp; Port as Port
 
 ### Step 2:
-You can find an entry in the pac_config_properties with the key as "tagging.mandatoryTags". This will hold the mandatory tags.<br/>
+You can find an entry in the pac_config_properties with the key "tagging.mandatoryTags". This will hold the mandatory tags.<br/>
 To confirm, query this row from mysql using:
 ```
 SELECT * FROM pacmandata.pac_config_properties where cfKey = 'tagging.mandatoryTags';
