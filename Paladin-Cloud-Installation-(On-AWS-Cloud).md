@@ -37,7 +37,7 @@ PaladinCloud-Installer with all the required prerequisites installed. Refer to t
     VPC: Same as where Paladin Cloud is desired to be installed. 
     **This is required for the installer script to connect to MySQL DB**
 ```
-* AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account. This permission/role is used to [select the authentication type](https://github.com/PaladinCloud/CE/wiki/How-to-Select-AWS-Authentication-Mechanism#how-to-select-aws-authentication-mechanism) within local.py before installation.
+* AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account. This permission/role is used to [select the authentication type](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) within local.py before installation.
 * Make sure that the docker service is running during the installation time.
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB.
 
@@ -76,21 +76,21 @@ If you need to remove Paladin, run the following command to uninstall Paladin.
 * If the issues persist, contact CommunitySupport@PaladinCloud.io or raise an issue [here](https://github.com/PaladinCloud/CE/issues/new/choose).
 
 ## Monitoring other Cloud Providers
-Paladin can monitor multiple AWS accounts. It can also monitor your Azure or GCP clouds. For enabling these, please review the below guides.
+Paladin can monitor multiple AWS accounts. It can also monitor your Azure or GCP clouds. To enable these, please review the below guides.
 
-* [How to Connect to an AWS Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-AWS-Account)
-* [How to Connect to an Azure Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-Azure-Account)
-* [How to Connect to a GCP Account](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)
+* [How to Connect to an AWS Account](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account)
+* [How to Connect to an Azure Account](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account)
+* [How to Connect to a GCP Account](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Account)
 
 ## Limitations
 AWS Fargate is not available in all AWS regions. Please visit [AWS Region Table](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#region-specific-ami-ids) for more information on AWS regions and services.
 
 ## Important Links
-* [How to Setup SSL](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl)
-* [Upgrade Redeploy Paladin](https://github.com/PaladinCloud/CE/wiki/How-to-Upgrade-Redeploy-Paladin#upgraderedeploy-paladin)
-* [Scale Up Paladin Infrastructure](https://github.com/PaladinCloud/CE/wiki/How-to-Scale-Paladin-Infrastructure#how-to-scale-paladin-infrastructure)
-* [List of AWS Resources Created by the Installer](https://github.com/PaladinCloud/CE/wiki/List-of-AWS-Resources-Created-by-the-Installer#list-of-aws-resources-created-by-the-installer)
-* [Changing the Scheduler Interval for Running the Jobs and Rules](https://github.com/PaladinCloud/CE/wiki/Changing-the-Scheduler-Interval-for-Running-the-Jobs-and-Rules#changing-the-scheduler-interval-for-running-the-jobs-and-rules)
-* [How to Add and Select AWS Authentication Mechanism](https://github.com/PaladinCloud/CE/wiki/How-to-Select-AWS-Authentication-Mechanism#how-to-select-aws-authentication-mechanism)
+* [How to Setup SSL](https://github.com/PaladinCloud/CE/wiki/Setup-SSL)
+* [Upgrade Redeploy Paladin](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin)
+* [Scale Up Paladin Infrastructure](https://github.com/PaladinCloud/CE/wiki/Scale-Paladin-Infrastructure)
+* [List of AWS Resources Created by the Installer](https://github.com/PaladinCloud/CE/wiki/List-of-AWS-Resources-Created-by-the-Installer)
+* [Changing the Scheduler Interval for Running the Jobs and Rules](https://github.com/PaladinCloud/CE/wiki/Changing-the-Scheduler-Interval-for-Running-the-Jobs-and-Rules)
+* [How to Add and Select AWS Authentication Mechanism](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism)
 * [Connecting to the Portal after the Installation](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation)
-* [Five Main Commands of Paladin](https://github.com/PaladinCloud/CE/wiki/Five-Main-Commands-of-Paladin#commands-used-in-paladin)
+* [Five Main Commands of Paladin](https://github.com/PaladinCloud/CE/wiki/Five-Main-Commands-of-Paladin)
