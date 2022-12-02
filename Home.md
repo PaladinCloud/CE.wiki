@@ -45,7 +45,7 @@ Paladin Cloud constantly assesses and monitors your cloud security posture in ne
 * AWS Lambda - policy execution
 Paladin Cloud installer launches all the above services automatically and configures them. The installation takes about 20 minutes.
 # Installation
-Detailed installation instructions are available [here](https://github.com/PaladinCloud/CE/wiki/Installation)
+Detailed installation instructions are available [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud))
 # Usage
 For more information about Paladin Cloud usage, please refer to this How to guide.
 # License
