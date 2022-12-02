@@ -71,17 +71,17 @@ This opens the EC2 dashboard.
    SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
    AWS_REGION="Region you are installing from"
 ```
-   - Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Select-AWS-Authentication-Mechanism#how-to-select-aws-authentication-mechanism) for detailed information on Authentication steps.
+   - Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
    
    - Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
 
 
-7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/How-to-Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/How-to-Add-a-GCP-Account)) details in local.py to monitor them using Paladin. 
+7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Account) details in local.py to monitor them using Paladin. 
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
           make it publicly accessible (SECURITY RISK) please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 8.
 
-8. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Setup-SSL#how-to-setup-ssl) for the steps to set up SSL before installation. (Optional)
+8. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
 9. Run the installer.
 
 **Note:** This step may take approximately 15-20 minutes as the AWS resources need to be provisioned.
