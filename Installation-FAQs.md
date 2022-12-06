@@ -7,7 +7,7 @@ If the installation fails during terraform states, you can resume the installati
 Verify the following steps before you proceed further:
 
 1. Does your installer machine have at least 8 GB of RAM?
-  The installer machine should have at least 8GB RAM to install Paladin Cloud. We recommend using an instance type greater than**t2.large**
+  The installer machine should have at least 8GB RAM to install Paladin Cloud. We recommend using an instance type greater than **t2.large**
 
 2. Is the maven build failing?
   The Maven build may fail if the installation is run from the user's home directory. We recommend installing from the /opt/ directory.
@@ -48,7 +48,7 @@ It is not necessary to run the installer machine continuously. You can stop the 
 
 ### My installer machine got terminated accidentally. How can I redeploy when the latest version gets released?
   The required state files are saved in S3. Follow the steps below to redeploy:
- 1. Create a new instance under the same VPC. Check the detailed steps[here](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#create-ec2-instance-from-ami) 
+ 1. Create a new instance under the same VPC. Check the detailed steps [here](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#create-ec2-instance-from-ami) 
  2. Get the latest stable release for the Paladin Cloud repo in /opt directory.
  3. In S3, you can see the Paladin Cloud bucket and a zip file with the name **paladincloud-terraform-installer-backup.zip**. Download the file and extract it in the installer directory to replace the /installer/data directory. 
  4. Edit the local.py file to have all configurations.
