@@ -1,5 +1,3 @@
-# Installation FAQs
-
 ### What should I do if the installation fails?
 
 Installation could fail due to various reasons. The log/error.log stores detailed messages in case of an error. You can check the log file and identify the issue.
