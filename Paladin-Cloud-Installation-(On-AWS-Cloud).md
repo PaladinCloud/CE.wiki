@@ -71,6 +71,8 @@ If you need to remove Paladin, run the following command to uninstall Paladin.
 ## Troubleshooting
 * Verify that the permissions required by the installer are correct.
 * Verify that the Dependencies are installed properly.
+* Verify that EC2 Instance VPC and VPC for Paladin Cloud installation are the same. 
+
 
 * Please look at the common causes of the failures in the FAQs document [here](https://github.com/PaladinCloud/CE/wiki/Installation-FAQs).
 * If the issues persist, contact CommunitySupport@PaladinCloud.io or raise an issue [here](https://github.com/PaladinCloud/CE/issues/new/choose).
