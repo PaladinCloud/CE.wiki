@@ -2,7 +2,7 @@
 
 Installation could fail due to various reasons. The log/error.log stores detailed messages in case of an error. You can check the log file and identify the issue.
 
-If the installation fails during terraform states, you can resume the installation by running "sudo python3 manager.py redeploy". If installation fails before the terraform stages, please re-run the install command.
+If the installation fails during terraform states, you can resume the installation by running **sudo python3 manager.py redeploy**. If installation fails before the terraform stages, please re-run the install command.
  
 Verify the following steps before you proceed further:
 
@@ -39,7 +39,7 @@ https://aws.amazon.com/premiumsupport/knowledge-center/batch-job-stuck-runnable-
 
 ### I got disconnected from the installer machine before the install/destroy command got completed. What should I do now?
   It is recommended to run the install or destroy command behind the Linux screen(https://linuxize.com/post/how-to-use-linux-screen/) always.
-  After running the install/destroy command, if you get disconnected from the installer machine, the process will run in the background. Please wait for at least 30 minutes and then try to rerun the command. You may receive a warning message saying, "ANOTHER process is running." Check if any processes with the name 'Terraforms'are running. If yes, please wait until the process is completed. If not, please delete the lock file from installer/data/terraform/.terraform.lock.info, and rerun the command.
+  After running the install/destroy command, if you get disconnected from the installer machine, the process will run in the background. Please wait for at least 30 minutes and then try to rerun the command. You may receive a warning message saying, **ANOTHER process is running.** Check if any processes with the name 'Terraforms'are running. If yes, please wait until the process is completed. If not, please delete the lock file from installer/data/terraform/.terraform.lock.info, and rerun the command.
 
 
 ### Is it necessary to keep the installer machine running at all times?
@@ -57,7 +57,5 @@ It is not necessary to run the installer machine continuously. You can stop the 
 
 ### The destroy command timed out. What should I do now?
   The AWS account might be destroyed if the destroy command fails and ends with a timeout error. Please wait for 30-60 minutes and run destroy command again.
-
-###Redeploy Error
 
 
