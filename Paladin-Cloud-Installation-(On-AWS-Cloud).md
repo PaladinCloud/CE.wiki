@@ -69,11 +69,41 @@ If you need to remove Paladin, run the following command to uninstall Paladin.
 **Note:** This command will terminate all the AWS resources created during installation.
 
 ## Troubleshooting
+Following is a list of common errors and their resolutions:
+
+**Error message:** Invalid VPC ID
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/TroubleShoot_InvalidVPCiD.png" width="800">
+
+You get this error when the VPC configuration is incorrect.
+**Resolution:** Please check for and update the missing semi-colon in local.py
+
+**Error message:** Unable to locate credentials
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/Troubleshoot_UnableToLocateCredentials.png" width="800">
+
+
+**Resolution:** 
+* Check if the IAM role is attached to the EC2 instance
+* Check the error.log file 
+
+**Error message:** Resource existence check failed.
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/TroubleShoot_ResourceExistenceCheckFailed.png" width="800">
+
+
+**Resolution:** Delete all existing resources or go to common.py and change the value of RESOURCE_NAME_PREFIX (change it to?)
+
+**Error Message:** Target Group Not Found
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/TroubleShoot_Redeployment.png" width="800">
+
+**Resolution:** Please run the sudo redeploy command again.
+
+Along with the above errors, please verify the following:
 * Verify that the permissions required by the installer are correct.
 * Verify that the Dependencies are installed properly.
 * Verify that EC2 Instance VPC and VPC for Paladin Cloud installation are the same. 
-
-
 * Please look at the common causes of the failures in the FAQs document [here](https://github.com/PaladinCloud/CE/wiki/Installation-FAQs).
 * If the issues persist, contact CommunitySupport@PaladinCloud.io or raise an issue [here](https://github.com/PaladinCloud/CE/issues/new/choose).
 
