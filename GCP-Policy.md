@@ -89,6 +89,7 @@
 1. [**Disable Basic Authentication using static passwords**](#Disable-Basic-Authentication-using-static-passwords)
 1. [**Disable Alpha clusters for Production Workloads**](#Disable-Alpha-clusters-for-Production-Workloads)
 1. [**Enforce Separation of Duties While Assigning KMS Related Roles to Users**](#Enforce-Separation-of-Duties-While-Assigning-KMS-Related-Roles-to-Users)
+1. [**Enable HTTPS for Google Cloud Load Balancers**](#Enable-HTTPS-for-Google-Cloud-Load-Balancers)
 </details>
 
 
