@@ -39,6 +39,7 @@
 1. [**Enable encryption for EKS Kubernetes Secrets using envelope encryption**](#enable-encryption-for-eks-kubernetes-secrets-using-envelope-encryption)
 1. [**Enable control plane logs for EKS**](#enable-control-plane-logs-for-eks)
 1. [**Update EKS cluster version to the latest**](#update-eks-cluster-version-to-the-latest)
+1. [**Disable all inbound traffic to EKS Cluster other than TCP port 443**](#disable-all-inbound-traffic-to-eks-Cluster-other-than-tcp-port-443)
 
 </details>
 <details>
@@ -1376,6 +1377,17 @@ EKS cluster version should be updated to the latest version in order to introduc
 
 **Resolution:**
 [Update the Kubernetes version](https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html)
+
+## Disable all inbound traffic to EKS Cluster other than TCP port 443
+**Risk:** high
+
+**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+
+**Description**<br/>
+EKS cluster should be configured to allow traffic only on port 443 to protect your clusters against malicious activities.
+
+**Resolution:**
+[Allow access only on TCP port 443 by updating the Security groups associated with AWS EKS cluster](https://docs.aws.amazon.com/eks/latest/userguide/sec-group-reqs.html)
 
 ## Idle RDS DB Instance
 **Risk:** medium
