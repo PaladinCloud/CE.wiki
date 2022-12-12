@@ -1,6 +1,6 @@
 [**Add an AWS Account**](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account)<br/>
-[**Add an Azure Account**](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription)<br/>
-[**Add a GCP Account**](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project)<br/>
+[**Add an Azure Subscription**](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription)<br/>
+[**Add a GCP Project**](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project)<br/>
 
 [**Enable Azure Active Directory**](enable-azure-active-directory)<br/>
 [**Auto-Fix in Paladin Cloud**](https://github.com/PaladinCloud/CE/wiki/AutoFix-In-PaladinCloud)<br/>
