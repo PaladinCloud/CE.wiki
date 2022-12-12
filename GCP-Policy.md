@@ -90,6 +90,7 @@
 1. [**Disable Alpha clusters for Production Workloads**](#Disable-Alpha-clusters-for-Production-Workloads)
 1. [**Enforce Separation of Duties While Assigning KMS Related Roles to Users**](#Enforce-Separation-of-Duties-While-Assigning-KMS-Related-Roles-to-Users)
 1. [**Enable HTTPS for Google Cloud Load Balancers**](#Enable-HTTPS-for-Google-Cloud-Load-Balancers)
+1. [**Enable HTTPS logging for Load Balancing Backend Services**](#Enable-HTTPS-logging-for-Load-Balancing-Backend-Services)
 </details>
 
 
