@@ -34,3 +34,4 @@ You may use an online tool for bcryption. For e.g https://www.browserling.com/to
   insert into oauth_user_role_mapping(userRoleId,userId,roleId,clientId,allocator,createdDate,modifiedDate) values 
   (UUID(),'<userid>','<role_id>','22e14922-87d7-4ee4-a470-da0bb10d45d3','PacBotAdmin',CURDATE(),CURDATE());
   ```
+Test
