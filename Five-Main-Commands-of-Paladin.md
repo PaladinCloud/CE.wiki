@@ -28,3 +28,4 @@ This command gives the list of resources deployed in AWS. It also gives DB detai
 `Sudo python3 manager.py destroy`
 
 This command is used to uninstall the Paladin application.
+test
