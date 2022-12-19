@@ -57,7 +57,7 @@ For selecting **Assuming an IAM role**,
 
 ### Using IAM Role Attached to this Instance
 For selecting **Using IAM role attached to this instance**,
-1. Type **3 **and press **Enter**.
+1. Type **3** and press **Enter**.
 
 
 
