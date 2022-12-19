@@ -62,6 +62,3 @@ For selecting **Using IAM role attached to this instance**,
 
 
 
-
-
-Testing editing
