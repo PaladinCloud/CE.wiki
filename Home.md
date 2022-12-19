@@ -50,5 +50,3 @@ Detailed installation instructions are available [here](https://github.com/Palad
 For more information about Paladin Cloud usage, please refer to this How to guide.
 # License
 Paladin Cloud is a derivative of T-Mobile's PacBot project. Paladin Cloud is open-sourced under the terms of section 7 of the Apache 2.0 license and is released AS-IS WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
-
-Testing continues
