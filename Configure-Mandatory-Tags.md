@@ -40,5 +40,3 @@ update pacmandata.pac_config_properties set value = '<Your_Tags_Here>'  where cf
 
 ### Step 4:
 Wait for the next run for policies to update the violations.
-
-test
