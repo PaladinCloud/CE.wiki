@@ -57,5 +57,6 @@ It is not necessary to run the installer machine continuously. You can stop the 
 
 ### The destroy command timed out. What should I do now?
   The AWS account might be destroyed if the destroy command fails and ends with a timeout error. Please wait for 30-60 minutes and run destroy command again.
+test
 
 
