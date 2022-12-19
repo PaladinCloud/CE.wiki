@@ -45,4 +45,3 @@ sudo python3 manager.py redeploy
 
 ```
 
-test
