@@ -45,5 +45,3 @@ SSL_CERTIFICATE_ARN = "arn:was:acm:us-east-1:account_id: certificate/54d327ce-5f
 PALADINCLOUD_DOMAIN= "paladincloud.com"
 
 ```
-
-Test
