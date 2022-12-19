@@ -80,5 +80,3 @@ AD_ADMIN_USER_ID = "Admin user login ID(E-mail ID)"    // By default all user is
 
 
 
-test
-
