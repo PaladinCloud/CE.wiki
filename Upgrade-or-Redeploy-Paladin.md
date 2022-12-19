@@ -44,3 +44,5 @@ git pull git fetch --tags git checkout <latest tag#>
 sudo python3 manager.py redeploy
 
 ```
+
+test
