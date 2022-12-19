@@ -46,5 +46,3 @@ Run ```ng e2e``` to execute the end-to-end tests via [Protractor](http://www.pro
 
 ### Code scaffolding
 Run ```ng generate component component-name``` to generate a new component. You can also use ```ng generate directive|pipe|service|class|guard|interface|enum|module```.
-
-Test
