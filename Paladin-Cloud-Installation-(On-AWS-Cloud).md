@@ -126,3 +126,5 @@ AWS Fargate is not available in all AWS regions. Please visit [AWS Region Table]
 * [How to Add and Select AWS Authentication Mechanism](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism)
 * [Connecting to the Portal after the Installation](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation)
 * [Five Main Commands of Paladin](https://github.com/PaladinCloud/CE/wiki/Five-Main-Commands-of-Paladin)
+
+Test documentation check
