@@ -76,10 +76,10 @@ This opens the EC2 dashboard.
    - Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
 
 
-7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Account) details in local.py to monitor them using Paladin. 
+7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project) details in local.py to monitor them using Paladin. 
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
-          make it publicly accessible (SECURITY RISK) please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 8.
+          make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 8.
 
 8. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
 9. Run the installer.
