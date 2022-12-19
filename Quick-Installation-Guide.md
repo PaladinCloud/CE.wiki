@@ -58,4 +58,4 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
 
 13. Once the installation is complete, use the Paladin Cloud URL and login credentials displayed on the screen to access the web application. Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
 12. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#troubleshooting).
-testing
+
