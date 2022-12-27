@@ -2,7 +2,7 @@
   <summary>Analytics</summary>
 
 1. [**Deny public access to Big Query**](#deny-public-access-to-big-query)
-1. [**Use CMEK to encrypt Big Query**](#use-cmek-to-encrypt-big-query)
+1. [**Encrypt Big Query Using Customer Managed Encryption Keys**](#use-cmek-to-encrypt-big-query)
 1. [**Use CMEK to encrypt Pub/Sub**](#use-cmek-to-encrypt-pubsub)
 </details>
 
