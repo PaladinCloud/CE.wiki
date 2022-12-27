@@ -1,7 +1,7 @@
 <details>
   <summary>Analytics</summary>
 
-1. [**Deny public access to Big Query**](#deny-public-access-to-big-query)
+1. [**Deny Public Access to Big Query**](#deny-public-access-to-big-query)
 1. [**Encrypt Big Query Using Customer Managed Encryption Keys**](#use-cmek-to-encrypt-big-query)
 1. [**Use CMEK to encrypt Pub/Sub**](#use-cmek-to-encrypt-pubsub)
 </details>
@@ -10,9 +10,9 @@
   <summary>Compute</summary>
 
 1. [**Deny public access to Virtual Machine**](#deny-public-access-to-virtual-machine)
-1. [**Enable MFA for OS login**](#enable-mfa-for-os-login)
-1. [**Use CMEK to encrypt VM Disk**](#use-cmek-to-encrypt-vm-disk)
-1. [**Use CSEK to encrypt VM Disk**](#use-csek-to-encrypt-vm-disk)
+1. [**Enable MFA for OS Login**](#enable-mfa-for-os-Login)
+1. [**Encrypt VM Disk with Customer Managed Encryption Keys**](#Encrypt VM Disk with Customer Managed Encryption Keys)
+1. [**Encrypt VM Disk with Customer-Supplied Encryption Keys**](#Encrypt VM Disk with Customer-Supplied Encryption Keys)
 1. [**Enable Shielded VM for compute instances**](#enable-shielded-vm-for-compute-instances)
 </details>
 
@@ -56,7 +56,7 @@
 1. [**Assign Cloud Storage mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Firewall mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Pub/Sub mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to VM**](#assign-mandatory-tags-to-vm)
 1. [**Enable OS Login for a project**](#Enable-OS-Login-for-a-project)
 1. [**Enable Cloud Asset Inventory**](#Enable-Cloud-Asset-Inventory)
 </details>
@@ -112,7 +112,7 @@ Restrict firewall rule to maintain the principle of least privilege
 **Requires:** [GCP Tagging](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing)
 
 **Description**
-All cloud assets should be tagged with following mandatory tags: 
+All cloud assets should be tagged with the following mandatory tags: 
 * Application
 * Environment
 
@@ -130,7 +130,7 @@ Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonP
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
 
 
-## Encrypt Big Query Using Customer-Managed Encryption Keys
+## Encrypt VM Disk with Customer Managed Encryption Keys
 
 **Risk:** High
 
@@ -142,14 +142,14 @@ Ensure that the disks attached to your Virtual Machine Instance are encrypted wi
 **Resolution:**<br/>
 [Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-managed-encryption)
 
-## Use CSEK to encrypt VM Disk
+## Encrypt VM Disk with Customer-Supplied Encryption Keys
 
 **Risk:** High
 
 **Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
 
 **Description:** <br/>
-Ensure that the disks attached to your Virtual Machine Instance are encrypted with Customer Supplied Encryption Keys (CSEK) to protect your data-at-rest.
+Ensure that the disks attached to your Virtual Machine Instance are encrypted with Customer Supplied Encryption Keys (CSEK) to protect your data at rest.
 
 **Resolution:**<br/>
 [Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-supplied-encryption)
@@ -209,7 +209,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TC
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny public access to Big Query
+## Deny Public Access to Big Query
 
 **Risk: Critical**
 
