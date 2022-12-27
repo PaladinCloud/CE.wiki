@@ -41,7 +41,7 @@
 1. [**Deny public access to SQL Database**](#deny-public-access-to-sql-database)
 1. [**Enable In-transit encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
 1. [**Enable In-transit encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
-1. [**Enable Azure Defender for SQL**](#enable-azure-defender-for-sql)
+1. [**Enable Azure Defender for SQL Database**](#enable-azure-defender-for-sql-database)
 1. [**Enable Azure Defender Alerts for SQL**](#enable-azure-defender-alerts-for-sql)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
 1. [**Encrypt Unattached Disk Volumes**](#encrypt-unattached-disk-volumes)
@@ -382,7 +382,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 
 <!--- policy --->
 
-## Enable Azure Defender for SQL
+## Enable Azure Defender for SQL Database
 **Risk: Critical**<br/>
 
 **Target:**<br/>
@@ -407,7 +407,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 
 <!--- policy --->
 
-## Enable Azure Defender for Virtual Machines
+## Enable Azure Defender for Virtual Machine
 **Risk:** high<br/>
 
 **Target:**<br/>
@@ -945,7 +945,7 @@ Ensure that function apps have client certificates enabled for incoming request.
 **Target**<br/>[Vaults](https://docs.microsoft.com/en-us/azure/key-vault/)
 
 **Description**<br/>
-Ensure that production Azure Key Vaults are recoverable in order to prevent permanent deletion/purging of encryption keys, secrets and certificates stored within these vaults. To make your Azure Key Vault instances recoverable, you need to enable both "Soft Delete" and "Do Not Purge" 
+Ensure that production Azure Key Vaults are recoverable to prevent permanent deletion/purging of encryption keys, secrets and certificates stored within these vaults. To make your Azure Key Vault instances recoverable, you need to enable both "Soft Delete" and "Do Not Purge" 
 
 **Resolution**<br/>
 1.Go to azure portal<br/>
