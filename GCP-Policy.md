@@ -130,7 +130,7 @@ Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonP
 Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
 
 
-## Use CMEK to encrypt VM Disk
+## Encrypt Big Query Using Customer-Managed Encryption Keys
 
 **Risk:** High
 
