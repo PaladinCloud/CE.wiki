@@ -13,7 +13,7 @@
 1. [**Enable MFA for OS Login**](#enable-mfa-for-os-Login)
 1. [**Encrypt VM Disk with Customer Managed Encryption Keys**](#Encrypt VM Disk with Customer Managed Encryption Keys)
 1. [**Encrypt VM Disk with Customer-Supplied Encryption Keys**](#Encrypt VM Disk with Customer-Supplied Encryption Keys)
-1. [**Enable Shielded VM for compute instances**](#enable-shielded-vm-for-compute-instances)
+1. [**Enable Confidential Computing for Compute Instances**](#enable-confidential-computing-for-compute-instances)
 </details>
 
 <details>
@@ -72,8 +72,8 @@
 1. [**Disable User-Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
 1. [**Deny admin Privileges to service accounts**](#Deny-admin-Privileges-to-service-accounts)
 1. [**Deny usage of service accounts with full cloud API access for VM instances**](#Deny-usage-of-service-accounts-with-full-cloud-API-access-for-VM-instances)
-1. [**Deny Usage of Default Service Accounts for VM Instances**](#Deny-usage-of-default-service-accounts-for-instances)
-1. [**Enable Confidential Computing for Compute Instance**](#Enable-Confidential-Computing-for-Compute-Instance)
+1. [**Deny Usage of Default Service Accounts for Instances**](#Deny-Usage-of-Default-Service-Accounts-for-Instances)
+1. [**Enable Confidential Computing for Compute Instances**](#Enable-Confidential-Computing-for-Compute-Instances)
 1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
 1. [**Enable log_hostname DB Flag for Postgres Cloud SQL**](#Enable-log-hostname-DB-Flag-for-Postgres-SQL)
 1. [**Disable IP forwarding for Compute Engine  Instances**](#Disable-IP-forwarding-for-Compute-Engine-Instances)
@@ -154,7 +154,7 @@ Ensure that the disks attached to your Virtual Machine Instance are encrypted wi
 **Resolution:**<br/>
 [Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-supplied-encryption)
 
-## Enable Shielded VM for compute instances
+## Enable Confidential Computing for Compute Instances
 
 **Risk:** Medium
 
@@ -627,7 +627,7 @@ Ensure Legacy Networks Do Not Exist for Older Projects
 
 **Reference:** https://cloud.google.com/vpc/docs/using-legacy
 
-## Enable Compute Engine using instance-level SSH keys
+## Enable Compute Engine using Instance-level SSH Keys
 
 **Risk: Medium**<br/>
 
@@ -755,7 +755,7 @@ Enable the Cloud Asset Inventory for all your GCP projects to effectively manage
 **Resolution:**<br/>
 https://cloud.google.com/asset-inventory/docs
 
-## Deny Usage of Default Service Accounts for VM Instances
+## Deny Usage of Default Service Accounts for Instances
 
 **Risk:** Medium
 
