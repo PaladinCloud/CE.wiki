@@ -15,7 +15,7 @@
 <details>
   <summary>Compute</summary>
 
-1. [**Assign EC2 Instance standard region**](#assign-resource-standard-region)
+1. [**Assign Standard Region to EC2 Instance**](#assign-resource-standard-region)
 1. [**Assign Lambda Instance standard region**](#assign-resource-standard-region)
 1. [**Deny EC2 public access on ALL ports**](#deny-ec2-public-access-on-all-ports)
 1. [**Deny EC2 public access on HTTP port 80**](#deny-ec2-public-access-on-http-port-80)
@@ -1149,7 +1149,7 @@ Enabling object-level logging will help you meet data compliance requirements wi
 **Target:** All Resources<br/>
 
 **Description**<br/>
-Restrict resource execution to default regions to avoid latency and cross region execution
+Restrict resource execution to default regions to avoid latency and cross-region execution
 
 **Resolution**<br/>
 [Choose Default Region](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/select-region.html)
