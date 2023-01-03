@@ -6,8 +6,8 @@
 1. [**Assign EMR standard region**](#assign-resource-standard-region)
 1. [**Assign OpenSearch standard region**](#assign-resource-standard-region)
 1. [**Deny public access to OpenSearch**](#deny-public-access-to-opensearch)
-1. [**Encrypt OpenSearch data at rest**](#encrypt-opensearch-data-at-rest)
-1. [**Encrypt OpenSearch data in transit**](#encrypt-opensearch-data-in-transit)
+1. [**Encrypt OpenSearch Data at Rest**](#encrypt-opensearch-data-at-rest)
+1. [**Encrypt OpenSearch Data in Transit**](#encrypt-opensearch-data-in-transit)
 1. [**Encrypt EMR data**](#ncrypt-emr-data)
 1. [**Use CMK to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
 
@@ -1036,7 +1036,7 @@ Use HTTPs to access your elastic load balancer, include Classic, Application, Ne
 [Secure Listener](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html)
 
 
-## Encrypt OpenSearch data at rest
+## Encrypt OpenSearch Data at Rest
 **Risk:** **Critical**
 
 **Target:** [Open Search]
@@ -1049,7 +1049,7 @@ Always encrypt Open Search data at rest
 [Encrypt OpenSearch data at rest](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/encryption-at-rest.html)
 
 
-## Encrypt OpenSearch data in transit
+## Encrypt OpenSearch Data in Transit
 **Risk:** **Critical**
 
 **Target:** [Open Search]
