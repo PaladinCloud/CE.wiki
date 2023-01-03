@@ -45,7 +45,7 @@
 <details>
   <summary>Cryptography and PKI</summary>
 
-1. [**Assign KMS standard region**](#assign-resource-standard-region)
+1. [**Assign KMS Standard Region**](#assign-resource-standard-region)
 1. [**Remove Expired ACM Certificates**](#remove-expired-acm-certificates)
 
 </details>
@@ -792,7 +792,7 @@ Monitoring failed console logins may decrease lead time to detect an attempt to 
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for disabling or scheduled deletion of customer created CMKs
+## Configure log metric filter and alarm for disabling or scheduled deletion of customer-created CMKs
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
