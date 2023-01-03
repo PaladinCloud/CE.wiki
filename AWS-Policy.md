@@ -46,7 +46,7 @@
   <summary>Cryptography and PKI</summary>
 
 1. [**Assign KMS Standard Region**](#assign-resource-standard-region)
-1. [**Remove Expired ACM Certificates**](#remove-expired-acm-certificates)
+1. [**Delete Expired ACM Certificates**](#remove-expired-acm-certificates)
 
 </details>
 <details>
@@ -421,7 +421,7 @@ Data encryption helps prevent unauthorized users from reading sensitive data ava
 [Encrypt Data in Transit](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/in-transit-encryption.html)
 
 
-## Remove Expired ACM Certificates 
+## Delete Expired ACM Certificates
 **Risk:** Medium
 
 **Target:** [AWS Certificate Manager](https://aws.amazon.com/certificate-manager/)
