@@ -117,6 +117,16 @@
 1. [**Unused ElasticIP**](#unused-elasticip)
 1. [**Deny unrestricted inbound traffic on remote server administration port 22**](#deny-unrestricted-inbound-traffic-on-remote-server-administration-port-22)
 1. [**Deny unrestricted inbound traffic on remote server administration port 3389**](#deny-unrestricted-inbound-traffic-on-remote-server-administration-port-3389)
+1. [**Renew Expired domain names registered with AWS Route 53**](#renew-expired-domain-names-registered-with-aws-route-53)
+1. [**Enable Privacy protection for domain names registered with AWS Route 53**](#enable-privacy-protection-for-domain-names-registered-with-aws-route-53)
+1. [**Enable Auto renew for domain names registered with AWS Route 53**](#enable-auto-renew-for-domain-names-registered-with-aws-route-53)
+1. [**Enable Transfer lock for domain names registered with AWS Route 53**](#enable-transfer-lock-for-domain-names-registered-with-aws-route-53)
+1. [**Restore Expired domain names registered with AWS Route 53 within Validity period**](#restore-expired-domain-names-registered-with-aws-route-53-within-validity-period)
+1. [**Use Route 53 service as DNS service for the registered domains**](#use-route-53-service-as-dns-service-for-the-registered-domains)
+1. [**Implement sender policy framework for AWS route 53 hosted zones**](#implement-sender-policy-framework-for-aws-route-53-hosted-zones)
+1. [**Delete DNS Entry that points to missing EIP**](#delete-dns-entry-that-points-to-missing-eip)
+1. [**Enable DNSSEC signing for AWS Route 53 hosted zones**](#enable-dnssec-signing-for-aws-route-53-hosted-zones)
+1. [**Enable Query Logging for AWS Route 53 hosted zones**](#enable-query-logging-for-aws-route-53-hosted-zones)
 </details>
 <details>
   <summary>Security, Identity, and Compliance</summary>
@@ -1209,6 +1219,118 @@ Network ACL should not allow public access to administration server ports.
 
 **Resolution:**
 [Update or delete the inbound rules to deny the unrestricted inbound traffic](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html#Rules)
+
+## Renew Expired domain names registered with AWS Route 53
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+Expired domain names will become available for others to register. Restoring on time will allow you to reestablish full control over the domain names.
+
+**Resolution:**
+[Renew registration for a domain](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-renew.html)
+
+## Enable Privacy protection for domain names registered with AWS Route 53
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+When the privacy protection is disabled, their contact information from WHOIS queries, therefore enabling the Privacy Protection feature will hide the contact information.
+
+**Resolution:**
+[Enable or disable privacy protection](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-privacy-protection.html)
+
+## Enable Auto renew for domain names registered with AWS Route 53
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+When the auto renew is disabled the risk of losing the domain ownership increases.
+
+**Resolution:**
+[Renew registration for a domain](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-renew.html)
+
+## Enable Transfer lock for domain names registered with AWS Route 53
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+When the Route 53 Transfer Lock feature is disabled, then the risk of losing the domain ownership increases.
+
+**Resolution:**
+[Enable domain transfer lock](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-lock.html)
+
+## Restore Expired domain names registered with AWS Route 53 within Validity period
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+Expired domain names will become available for others to register. Restoring on time will allow you to reestablish full control over the domain names.
+
+**Resolution:**
+[Renew registration for a domain](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-renew.html)
+
+## Use Route 53 service as DNS service for the registered domains
+**Risk:** Medium 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+Using route53 as DNS service will provide many advantages over other DNS service providers.
+
+**Resolution:**
+[Working with records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/rrsets-working-with.html)
+[Creating a public hosted zone](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/CreatingHostedZone.html)
+
+## Implement sender policy framework for AWS route 53 hosted zones
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+SPF is an open, DNS-based email authentication system that gives domain owners control over which IP addresses are allowed to deliver email on their behalf.
+
+**Resolution:**
+[Working with records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/rrsets-working-with.html)
+
+## Delete DNS Entry that points to missing EIP
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+To protect domains/subdomains delete DNS records that are no longer in use.
+
+**Resolution:**
+[Working with records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/rrsets-working-with.html)
+[Deleting records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resource-record-sets-deleting.html)
+
+## Enable DNSSEC signing for AWS Route 53 hosted zones
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+DNSSEC signing will help protect your domains against spoofing and cache poisoning attacks.
+
+**Resolution:**
+[Enable DNSSEC](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-configuring-dnssec-enable-signing.html)
+
+## Enable Query Logging for AWS Route 53 hosted zones
+**Risk:** High 
+
+**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+
+**Description**<br/>
+Enabling query logging allows Amazon Route 53 to log information about the queries that Route 53 receives.
+
+**Resolution:**
+[Public DNS Query logging](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/query-logs.html)
 
 ## Encrypt Comprehend analysis Results
 **Risk:** medium
