@@ -56,7 +56,7 @@
 1. [**Assign RDS Snapshot standard region**](#assign-resource-standard-region)
 1. [**Assign RDS Database standard region**](#assign-resource-standard-region)
 1. [**Assign RedShift standard region**](#assign-resource-standard-region)
-1. [**Deny public access to RDS database**](#deny-public-access-to-rds-database)
+1. [**Deny Public Access to RDS Database**](#deny-public-access-to-rds-database)
 1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
 1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
 1. [**Encrypt DocumentDB**](#encrypt-documentdb)
@@ -970,7 +970,7 @@ Amazon API gateway resources are by default publicly accessible, API not protect
 [Enable API Key](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-key-source.html)
 
 
-## Deny public access to RDS database
+## Deny Public Access to RDS Database
 **Risk:** Critical
 
 **Target:** [RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.html)<br/>
