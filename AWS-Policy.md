@@ -99,7 +99,7 @@
   <summary>Networking & Content Delivery</summary>
 
 1. [**Enable ELB Access Logs**](#enable-elb-access-logs)
-1. [**Enable CloudFront Access Logs**](#Enable-CloudFront-Logs)
+1. [**Enable CloudFront Access Logs**](#enable-cloudFront-acess-logs)
 1. [**Assign API standard region**](#assign-resource-standard-region)
 1. [**Assign ELB standard region**](#assign-resource-standard-region)
 1. [**Assign ASG standard region**](#assign-resource-standard-region)
