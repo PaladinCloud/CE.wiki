@@ -115,8 +115,8 @@
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
 1. [**Clean up Unused ELB**](#clean-up-unused-elb)
 1. [**Unused ElasticIP**](#unused-elasticip)
-1. [**Deny unrestricted inbound traffic on remote server administration port 22**](#deny-unrestricted-inbound-traffic-on-remote-server-administration-port-22)
-1. [**Deny unrestricted inbound traffic on remote server administration port 3389**](#deny-unrestricted-inbound-traffic-on-remote-server-administration-port-3389)
+1. [**Restrict Inbound Traffic on Remote Server Administration Port 22**](#restrict-inbound-traffic-on-remote-server-administration-port-22)
+1. [**Restrict Inbound Traffic on Remote Server Administration Port 3389**](#restrict-inbound-traffic-on-remote-server-administration-port-3389)
 1. [**Renew Expired domain names registered with AWS Route 53**](#renew-expired-domain-names-registered-with-aws-route-53)
 1. [**Enable Privacy protection for domain names registered with AWS Route 53**](#enable-privacy-protection-for-domain-names-registered-with-aws-route-53)
 1. [**Enable Auto renew for domain names registered with AWS Route 53**](#enable-auto-renew-for-domain-names-registered-with-aws-route-53)
@@ -1198,7 +1198,7 @@ Cleaning up unused ElasticIP saves money and prevents misuse.
 **Resolution:**
 [Disassociate an ElasticIP](https://docs.aws.amazon.com/cli/latest/reference/ec2/disassociate-address.html)
 
-## Deny unrestricted inbound traffic on remote server administration port 22
+## Restrict Inbound Traffic on Remote Server Administration Port 22
 **Risk:** High 
 
 **Target:** [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
@@ -1209,7 +1209,7 @@ Network ACL should not allow public access to administration server ports.
 **Resolution:**
 [Update or delete the inbound rules to deny the unrestricted inbound traffic](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html#Rules)
 
-## Deny unrestricted inbound traffic on remote server administration port 3389
+## Restrict Inbound Traffic on Remote Server Administration Port 3389
 **Risk:** High 
 
 **Target:** [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
