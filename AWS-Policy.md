@@ -77,7 +77,7 @@
 <details>
   <summary>Machine Learning</summary>
 
-1. [**Encrypt Comprehend analysis Results**](#encrypt-comprehend-analysis-results)
+1. [**Encrypt Comprehend Analysis Results**](#encrypt-comprehend-analysis-results)
 
 </details>
 <details>
@@ -1332,7 +1332,7 @@ Enabling query logging allows Amazon Route 53 to log information about the queri
 **Resolution:**
 [Public DNS Query logging](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/query-logs.html)
 
-## Encrypt Comprehend analysis Results
+## Encrypt Comprehend Analysis Results
 **Risk:** medium
 
 **Target:** [Comprehend](https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html)
