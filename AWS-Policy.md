@@ -85,7 +85,7 @@
 
 1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
 1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
-1. [**Enable Validation for CloudTrail log file**](#enable-validation-for-cloudtrail-log-file)
+1. [**Enable Validation for CloudTrail Log File**](#enable-validation-for-cloudtrail-log-file)
 1. [**Encrypt CloudTrail to use KMS CMKs**](#encrypt-cloudtrail-to-use-kms-cmks)
 
 </details>
@@ -255,7 +255,7 @@ AWS CloudTrail is an AWS service that helps you enable governance, compliance, a
 Set ```IsMultiRegionTrail:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
 
 
-## Enable Validation for CloudTrail log file
+## Enable Validation for CloudTrail Log file
 **Risk:** Medium
 
 **Description**<br/>
