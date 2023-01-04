@@ -113,7 +113,7 @@
 1. [**Enable Secure Listener**](#enable-secure-listener)
 1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
 1. [**Protect public API with key source**](#protect-public-api-with-key-source)
-1. [**Clean up Unused ELB**](#cleanup-unused-elb)
+1. [**Clean up Unused ELB**](#clean-up-unused-elb)
 1. [**Unused ElasticIP**](#unused-elasticip)
 1. [**Deny unrestricted inbound traffic on remote server administration port 22**](#deny-unrestricted-inbound-traffic-on-remote-server-administration-port-22)
 1. [**Deny unrestricted inbound traffic on remote server administration port 3389**](#deny-unrestricted-inbound-traffic-on-remote-server-administration-port-3389)
