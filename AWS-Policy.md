@@ -57,12 +57,12 @@
 1. [**Assign RDS Database standard region**](#assign-resource-standard-region)
 1. [**Assign RedShift standard region**](#assign-resource-standard-region)
 1. [**Deny Public Access to RDS Database**](#deny-public-access-to-rds-database)
-1. [**Deny public access to RDS snapshots**](#deny-public-access-to-rds-snapshots)
-1. [**Deny public access to Redshift**](#deny-public-access-to-redshift)
+1. [**Deny Public Access to RDS Snapshots**](#deny-public-access-to-rds-snapshots)
+1. [**Deny Public Access to Redshift**](#deny-public-access-to-redshift)
 1. [**Encrypt DocumentDB**](#encrypt-documentdb)
 1. [**Encrypt DynamoDB Accelerator(DAX) Cluster**](#encrypt-dynamodb-acceleratordax-cluster)
-1. [**Encrypt ElastiCache for Redis data**](#encrypt-elastiCache-for-redis-data)
-1. [**Encrypt RDS snapshot**](#encrypt-rds-snapshot)
+1. [**Encrypt ElastiCache for Redis Data**](#encrypt-elastiCache-for-redis-data)
+1. [**Encrypt RDS Snapshot**](#encrypt-rds-snapshot)
 1. [**Idle RDS DB Instance**](#idle-rds-db-instance)
 1. [**Underutilized Redshift Cluster**](#underutilized-redshift-cluster)
 1. [**Enable RDS Auto Minor Version Upgrade**](#enable-rds-auto-minor-version-upgrade)
@@ -357,7 +357,7 @@ Protect your data in-transit and at-rest when using this service.
 [Make the snapshot private](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Security.html)
 
 
-## Deny public access to RDS snapshots
+## Deny Public Access to RDS Snapshots
 **Risk:** High
 
 **Target:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
@@ -369,7 +369,7 @@ An RDS snapshot may contain sensitive or customer information. Best practice is 
 [Make the snapshot private](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ShareSnapshot.html#USER_ShareSnapshot.Sharing)
 
 
-## Encrypt RDS snapshot
+## Encrypt RDS Snapshot
 **Risk:** High
 
 **Target:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
