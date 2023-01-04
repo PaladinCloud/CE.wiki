@@ -71,7 +71,7 @@
 <details>
   <summary>Front-End Web & Mobile</summary>
 
-1. [**Assign SNS Topic standard region**](#assign-resource-standard-region)
+1. [**Assign Standard Region to SNS Topic**](#assign-standard-region-to-sns-topic)
 
 </details>
 <details>
