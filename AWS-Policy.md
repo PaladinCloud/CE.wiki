@@ -63,7 +63,7 @@
 1. [**Encrypt DynamoDB Accelerator(DAX) Cluster**](#encrypt-dynamodb-acceleratordax-cluster)
 1. [**Encrypt ElastiCache for Redis Data**](#encrypt-elastiCache-for-redis-data)
 1. [**Encrypt RDS Snapshot**](#encrypt-rds-snapshot)
-1. [**Idle RDS DB Instance**](#idle-rds-db-instance)
+1. [**Delete AWS RDS DB Instances Running in Idle Mode**](#delete-aws-rds-db-instances-running-in-idle-mode)
 1. [**Underutilized Redshift Cluster**](#underutilized-redshift-cluster)
 1. [**Enable RDS Auto Minor Version Upgrade**](#enable-rds-auto-minor-version-upgrade)
 
@@ -1511,7 +1511,7 @@ EKS cluster should be configured to allow traffic only on port 443 to protect yo
 **Resolution:**
 [Allow access only on TCP port 443 by updating the Security groups associated with AWS EKS cluster](https://docs.aws.amazon.com/eks/latest/userguide/sec-group-reqs.html)
 
-## Idle RDS DB Instance
+## Delete AWS RDS DB Instances Running in Idle Mode
 **Risk:** medium
 
 **Target:**<br/>
