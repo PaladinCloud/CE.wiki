@@ -92,7 +92,7 @@ You get this error when the VPC configuration is incorrect.
 <img src="https://github.com/PaladinCloud/CE/blob/master/wiki/TroubleShoot_ResourceExistenceCheckFailed.png" width="800">
 
 
-**Resolution:** Delete all existing resources or go to common.py and change the value of RESOURCE_NAME_PREFIX (change it to?)
+**Resolution:** This means there is already an installation of Paladin Cloud. Delete all existing resources to replace the existing instance or go to local.py and change the value of RESOURCE_NAME_PREFIX to create a second instance.
 
 **Error Message:** Target Group Not Found
 
