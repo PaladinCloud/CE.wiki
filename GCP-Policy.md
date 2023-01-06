@@ -11,8 +11,8 @@
 
 1. [**Deny public access to Virtual Machine**](#deny-public-access-to-virtual-machine)
 1. [**Enable MFA for OS Login**](#enable-mfa-for-os-Login)
-1. [**Encrypt VM Disk with Customer Managed Encryption Keys**](#Encrypt VM Disk with Customer Managed Encryption Keys)
-1. [**Encrypt VM Disk with Customer-Supplied Encryption Keys**](#Encrypt VM Disk with Customer-Supplied Encryption Keys)
+1. [**Encrypt VM Disk with Customer Managed Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Managed-Encryption-Keys)
+1. [**Encrypt VM Disk with Customer-Supplied Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Supplied-Encryption-Keys)
 1. [**Enable Confidential Computing for Compute Instances**](#enable-confidential-computing-for-compute-instances)
 </details>
 
