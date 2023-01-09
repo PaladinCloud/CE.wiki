@@ -886,17 +886,9 @@ Monitoring changes to route tables will help ensure that all VPC traffic flows t
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## <html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-Configure Log Metric Filter and Alarm for VPC Changes
---
 
 
-<!--EndFragment-->
-</body>
-</html>
+## Configure Log Metric Filter and Alarm for VPC Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
