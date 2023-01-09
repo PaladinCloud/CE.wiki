@@ -135,8 +135,8 @@
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
 1. [**Set the Rotation Period of IAM Access Keys to 90 Days**](#set-the-rotation-period-of-iam-access-keys-to-90-days)
 1. [**Deny customer managed policy with full administrative privileges**](#deny-customer-managed-policy-with-full-administrative-privileges)
-1. [**Detach customer managed policy with full access from IAM role**](#detach-customer-managed-policy-with-full-access-from-iam-role)
-1. [**Detach customer managed policy with full access from IAM user**](#detach-customer-managed-policy-with-full-access-from-iam-user)
+1. [**Detach any Customer Managed Policies with Full Access from the IAM Role**](#detach-any-customer-managed-policies-with-full-access-from-iam-role)
+1. [**Detach any Customer Managed Policy with Full Access from IAM User**](#detach-any-customer-managed-policies-with-full-access-from-iam-user)
 1. [**Configure dedicated IAM role for AWS support access**](#configure-dedicated-iam-role-for-aws-support-access)
 1. [**Enable hardware MFA for root account**](#enable-hardware-mfa-for-root-account)
 1. [**Use single access key for IAM user**](#use-single-access-key-for-iam-user)
@@ -637,7 +637,7 @@ IAM customer managed that allow full '* : *' administrative privileges should no
 **Resolution**<br/>
 [Update the customer managed policy to revoke the access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-edit.html#edit-managed-policy-console)
 
-## Detach customer managed policy with full access from IAM role
+## Detach any Customer Managed Policy with Full Access from IAM Role
 **Risk:** Medium
 
 **Target:** [IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
@@ -648,7 +648,7 @@ IAM customer managed or inline policies that allow full '* : *' administrative p
 **Resolution**<br/>
 [Detach policy from role](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)
 
-## Detach customer managed policy with full access from IAM user
+## Detach any Customer Managed Policy with Full Access from IAM User
 **Risk:** Medium
 
 **Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
