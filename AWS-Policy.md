@@ -137,27 +137,27 @@
 1. [**Deny customer managed policy with full administrative privileges**](#deny-customer-managed-policy-with-full-administrative-privileges)
 1. [**Detach any Customer Managed Policies with Full Access from the IAM Role**](#detach-any-customer-managed-policies-with-full-access-from-iam-role)
 1. [**Detach any Customer Managed Policy with Full Access from IAM User**](#detach-any-customer-managed-policies-with-full-access-from-iam-user)
-1. [**Configure dedicated IAM role for AWS support access**](#configure-dedicated-iam-role-for-aws-support-access)
-1. [**Enable hardware MFA for root account**](#enable-hardware-mfa-for-root-account)
+1. [**Configure Dedicated IAM Role for AWS Support Access**](#configure-dedicated-iam-role-for-aws-support-access)
+1. [**Enable Hardware MFA for Root Account**](#enable-hardware-mfa-for-root-account)
 1. [**Use single access key for IAM user**](#use-single-access-key-for-iam-user)
 1. [**Remove expired IAM certificates**](#remove-expired-iam-certificates)
 1. [**Only use IAM groups to assign User Permissions**](#only-use-iam-groups-to-assign-user-permissions)
 1. [**Remove Root User Account Access Key**](#remove-root-user-account-access-key)
-1. [**Configure log metric filter and alarm for unauthorized API calls**](#configure-log-metric-filter-and-alarm-for-unauthorized-api-calls)
-1. [**Configure log metric filter and alarm for Management Console sign-in without MFA**](#configure-log-metric-filter-and-alarm-for-management-console-sign-in-without-mfa)
-1. [**Configure log metric filter and alarm for usage of root account**](#configure-log-metric-filter-and-alarm-for-usage-of-root-account)
-1. [**Configure log metric filter and alarm for IAM policy changes**](#configure-log-metric-filter-and-alarm-for-iam-policy-changes)
-1. [**Configure log metric filter and alarm for CloudTrail configuration changes**](#configure-log-metric-filter-and-alarm-for-cloudtrail-configuration-changes)
-1. [**Configure log metric filter and alarm for AWS Management Console authentication failures**](#configure-log-metric-filter-and-alarm-for-aws-management-console-authentication-failures)
+1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#configure-log-metric-filter-and-alarm-for-unauthorized-api-calls)
+1. [**Configure Log Metric Filter and Alarm for Changes to Network Gateways**](#configure-log-metric-filter-and-alarm-for-management-console-sign-in-without-mfa)
+1. [**Configure Log Metric Filter and Alarm for Root Account Usage**](#configure-log-metric-filter-and-alarm-for-root-account-usage)
+1. [**Configure Log Metric Filter and Alarm for IAM Policy Changes**](#configure-log-metric-filter-and-alarm-for-iam-policy-changes)
+1. [**Configure Log Metric Filter and Alarm for CloudTrail Configuration Changes**](#configure-log-metric-filter-and-alarm-for-cloudtrail-configuration-changes)
+1. [**Configure Log Metric Filter and Alarm for AWS Management Console Authentication Failures**](#configure-log-metric-filter-and-alarm-for-aws-management-console-authentication-failures)
 1. [**Configure log metric filter and alarm for disabling or scheduled deletion of customer created CMKs**](#configure-log-metric-filter-and-alarm-for-disabling-or-scheduled-deletion-of-customer-created-cmks)
 1. [**Configure log metric filter and alarm for S3 bucket policy changes**](#configure-log-metric-filter-and-alarm-for-s3-bucket-policy-changes)
-1. [**Configure log metric filter and alarm for AWS Config configuration changes**](#configure-log-metric-filter-and-alarm-for-aws-config-configuration-changes)
-1. [**Configure log metric filter and alarm for security group changes**](#configure-log-metric-filter-and-alarm-for-security-group-changes)
-1. [**Configure log metric filter and alarm for changes to NACL**](#configure-log-metric-filter-and-alarm-for-changes-to-nacl)
-1. [**Configure log metric filter and alarm for changes to network gateways**](#configure-log-metric-filter-and-alarm-for-changes-to-network-gateways)
-1. [**Configure log metric filter and alarm for route table changes**](#configure-log-metric-filter-and-alarm-for-route-table-changes)
-1. [**Configure log metric filter and alarm for VPC changes**](#configure-log-metric-filter-and-alarm-for-vpc-changes)
-1. [**Configure log metric filter and alarm for AWS Organizations changes**](#configure-log-metric-filter-and-alarm-for-aws-organizations-changes)
+1. [**Configure Log Metric Filter and Alarm for AWS Config Configuration Changes**](#configure-log-metric-filter-and-alarm-for-aws-config-configuration-changes)
+1. [**Configure Log Metric Filter and Alarm for Security Group Changes**](#configure-log-metric-filter-and-alarm-for-security-group-changes)
+1. [**Configure Log Metric Filter and Alarm for NACL Changes**](#configure-log-metric-filter-and-alarm-for-nacl-changes)
+1. [**Configure Log Metric Filter and Alarm for Changes to Network Gateways**](#configure-log-metric-filter-and-alarm-for-changes-to-network-gateways)
+1. [*Configure Log Metric Filter and Alarm for Route Table Changes**](#configure-log-metric-filter-and-alarm-for-route-table-changes)
+1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#configure-log-metric-filter-and-alarm-for-vpc-changes)
+1. [**Configure Log Metric Filter and Alarm for AWS Organizations Changes**](#configure-log-metric-filter-and-alarm-for-aws-organizations-changes)
 1. [**Enable AWS Security hub**](#enable-aws-security-hub)
 1. [**Check root user account is being used recently**](#check-root-user-account-is-being-used-recently)
 1. [**Check Keys that were created at the same time as the initial user setup and have a console password**](#check-Keys-that-were-created-at-the-same-time-as-the-initial-user-setup-and-have-a-console-password)
@@ -659,7 +659,7 @@ IAM customer managed or inline policies that allow full '* : *' administrative p
 **Resolution**<br/>
 [Detach policy from user or group](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)
 
-## Configure dedicated IAM role for AWS support access
+## Configure Dedicated IAM Role for AWS Support Access
 **Risk:** Medium
 
 **Target:**<br/>
@@ -674,7 +674,7 @@ Create a dedicated support role to manage incidents with AWS Support.
 [Attach AWSSupportAccess to the role](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)<br/>
 [Use the role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use.html)
 
-## Enable hardware MFA for root account
+## Enable Hardware MFA for Root Account
 **Risk:** High
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/accounts-welcome.html)
@@ -730,7 +730,7 @@ Root user access keys should be removed so that it limits vectors by which the a
 **Resolution**<br/>
 [Delete Account access keys for Root user](https://docs.aws.amazon.com/general/latest/gr/aws-access-keys-best-practices.html)<br/>
 
-## Configure log metric filter and alarm for unauthorized API calls
+## Configure Log Metric Filter and Alarm for Unauthorized API Calls
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -742,7 +742,7 @@ Monitoring unauthorized API calls will help reveal application errors and may re
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for Management Console sign-in without MFA
+## Configure Log Metric Filter and Alarm for Management Console Sign in Without MFA
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -754,7 +754,7 @@ Monitoring for single-factor console logins will increase visibility into accoun
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for usage of root account
+## Configure Log Metric Filter and Alarm for Root Account Usage
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -766,7 +766,7 @@ Monitoring for 'root' account logins will provide visibility into the use of a f
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for IAM policy changes
+## Configure Log Metric Filter and Alarm for IAM Policy Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -778,7 +778,7 @@ Monitoring changes to IAM policies will help ensure authentication and authoriza
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for CloudTrail configuration changes
+## Configure Log Metric Filter and Alarm for CloudTrail Configuration Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -790,7 +790,7 @@ Monitoring changes to CloudTrail's configuration will help ensure sustained visi
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for AWS Management Console authentication failures
+## Configure Log Metric Filter and Alarm for AWS Management Console Authentication Failures
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -826,7 +826,7 @@ Monitoring changes to S3 bucket policies may reduce time to detect and correct p
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for AWS Config configuration changes
+## Configure Log Metric Filter and Alarm for AWS Config Configuration Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -838,7 +838,7 @@ Monitoring changes to AWS Config configuration will help ensure sustained visibi
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for security group changes
+## Configure Log Metric Filter and Alarm for Security Group Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -850,7 +850,7 @@ Monitoring changes to security group will help ensure that resources and service
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for changes to NACL
+## Configure Log Metric Filter and Alarm for NACL Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -862,7 +862,7 @@ Monitoring changes to NACLs will help ensure that AWS resources and services are
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for changes to network gateways
+## Configure Log Metric Filter and Alarm for Changes to Network Gateways
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -874,7 +874,7 @@ Monitoring changes to network gateways will help ensure that all ingress/egress 
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for route table changes
+## Configure Log Metric Filter and Alarm for Route Table Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -886,7 +886,17 @@ Monitoring changes to route tables will help ensure that all VPC traffic flows t
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for VPC changes
+## <html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Configure Log Metric Filter and Alarm for VPC Changes
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -898,7 +908,7 @@ Monitoring changes to VPC will help ensure VPC traffic flow is not getting impac
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for AWS Organizations changes
+## Configure Log Metric Filter and Alarm for AWS Organizations Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
