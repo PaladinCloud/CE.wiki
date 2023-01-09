@@ -133,7 +133,7 @@
 
 1. [**Enable IAM password policy**](#enable-iam-password-policy)
 1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
-1. [**Rotate IAM access keys every 90 days**](#rotate-iam-access-keys-every-90-days)
+1. [**Set the Rotation Period of IAM Access Keys to 90 Days**](#set-the-rotation-period-of-iam-access-keys-to-90-days)
 1. [**Deny customer managed policy with full administrative privileges**](#deny-customer-managed-policy-with-full-administrative-privileges)
 1. [**Detach customer managed policy with full access from IAM role**](#detach-customer-managed-policy-with-full-access-from-iam-role)
 1. [**Detach customer managed policy with full access from IAM user**](#detach-customer-managed-policy-with-full-access-from-iam-user)
@@ -615,7 +615,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update your Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Rotate IAM access keys every 90 days
+## Set the Rotation Period of IAM Access Keys to 90 Days
 **Risk:** High
 
 **Target:** [IAM access keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html)
