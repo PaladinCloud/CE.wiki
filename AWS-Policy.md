@@ -173,7 +173,7 @@
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Encrypt EFS**](#encrypt-efs)
 1. [**Underutilized EBS**](#underutilized-ebs)
-1. [**Unused EBS Volume**](#unused-ebs-volume)
+1. [**Unused EBS Volumes**](#delete-unused-ebs-volumes)
 1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
 1. [**Encrypt S3 buckets at rest**](#encrypt-s3-buckets-at-rest)
 1. [**Deny HTTP requests to S3 bucket**](#deny-http-requests-to-s3-bucket)
