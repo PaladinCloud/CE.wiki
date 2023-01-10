@@ -2,7 +2,7 @@
 
 By default, Paladin Cloud uses the `m5.xlarge` instances to run the jobs using the AWS Batch service. Starting release 1.5.2, users can modify the batch compute instance type via the installer.
 
-Just so you know, AWS Batch won't allow changing the compute instance type once created. Users need to destroy the Batch services before upgrading the compute instance type. Please note that this erases the past history of runs. 
+Just so you know, AWS Batch won't allow modifying the resources once created. Users need to destroy the Batch services before upgrading the compute instance type. Please note that this erases the past history of runs. 
 
 If there is a need to upgrade the instance type, users need to follow the below steps: 
  
@@ -17,7 +17,7 @@ If there is a need to upgrade the instance type, users need to follow the below 
    * aws batch delete-compute-environment --compute-environment paladincloud --region <region>
 
 * step3:- 
-  update local.py file to use desired batch instance type
+  update the local.py file to use desired batch instance type
 
    `BATCH_INSTANCE_TYPE = "m5.2xlarge" `  
 
@@ -26,6 +26,6 @@ If there is a need to upgrade the instance type, users need to follow the below 
    * if you are making any other changes to the current release, 
      `run sudo python3 manager.py redeploy`
 
-   * If your looking for only instance type upgrade 
-     `run sudo python3 manager.py updgrade`
+   * If you are looking for only instance type upgrade 
+     `run sudo python3 manager.py upgrade`
  
