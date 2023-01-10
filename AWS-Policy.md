@@ -166,8 +166,8 @@
 <details>
   <summary>Storage</summary>
 
-1. [**Assign EBS standard region**](#assign-resource-standard-region)
-1. [**Assign EFS standard region**](#assign-resource-standard-region)
+1. [**Assign Standard Region to EBS Volume**](#assign-resource-standard-region)
+1. [**Assign EFS Standard Region**](#assign-resource-standard-region)
 1. [**Assign S3 standard region**](#assign-resource-standard-region)
 1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
