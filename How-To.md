@@ -22,3 +22,6 @@
 [**Setup SSL**](https://github.com/PaladinCloud/CE/wiki/Setup-SSL)
 
 [**Upgrade/Redeploy Paladin**](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin)
+
+## Community Support
+Don't see what you are looking for? Ask the [Paladin Cloud](http://paladincloudcommunity.slack.com/) community. 
