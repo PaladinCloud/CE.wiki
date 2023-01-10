@@ -7,14 +7,14 @@ Just so you know, AWS Batch won't allow modifying the resources once created. Us
 If there is a need to upgrade the instance type, users need to follow the below steps: 
  
 * step1:- deletion job-queue
-   * aws batch update-job-queue --job-queue paladincloud-data --state DISABLED --region <<region where Paladin installed>>
+   * aws batch update-job-queue --job-queue paladincloud-data --state DISABLED --region (region where Paladin installed)
    * aws batch delete-job-queue --job-queue paladincloud-data --region <region>
-   * aws batch update-job-queue --job-queue paladincloud-rule-engine --state DISABLED --region <<region where Paladin installed>>
+   * aws batch update-job-queue --job-queue paladincloud-rule-engine --state DISABLED --region (region where Paladin installed)
    * aws batch delete-job-queue --job-queue paladincloud-rule-engine --region <region>
 
 * step2:- deletion compute-environment
-   * aws batch update-compute-environment --compute-environment paladincloud --state DISABLED --region <<region where Paladin installed>>
-   * aws batch delete-compute-environment --compute-environment paladincloud --region <<region where Paladin installed>>
+   * aws batch update-compute-environment --compute-environment paladincloud --state DISABLED --region (region where Paladin installed)
+   * aws batch delete-compute-environment --compute-environment paladincloud --region (region where Paladin installed)
 
 * step3:- 
   update the local.py file to use desired batch instance type
