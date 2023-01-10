@@ -168,8 +168,8 @@
 
 1. [**Assign Standard Region to EBS Volume**](#assign-resource-standard-region)
 1. [**Assign EFS Standard Region**](#assign-resource-standard-region)
-1. [**Assign S3 standard region**](#assign-resource-standard-region)
-1. [**Deny public access to EBS snapshots**](#deny-public-access-to-ebs-snapshots)
+1. [**Assign S3 Standard Region**](#assign-resource-standard-region)
+1. [**Deny Public Access to EBS Snapshots**](#deny-public-access-to-ebs-snapshots)
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Encrypt EFS**](#encrypt-efs)
 1. [**Underutilized EBS**](#underutilized-ebs)
@@ -333,7 +333,7 @@ Configuring VPC default security group to restrict all traffic will encourage le
 [Update Default Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
 
 
-## Deny public access to EBS snapshots
+## Deny Public Access to EBS Snapshots
 **Risk:** High
 
 **Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) 
