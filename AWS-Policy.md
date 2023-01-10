@@ -139,8 +139,8 @@
 1. [**Detach any Customer Managed Policy with Full Access from IAM User**](#detach-any-customer-managed-policies-with-full-access-from-iam-user)
 1. [**Configure Dedicated IAM Role for AWS Support Access**](#configure-dedicated-iam-role-for-aws-support-access)
 1. [**Enable Hardware MFA for Root Account**](#enable-hardware-mfa-for-root-account)
-1. [**Use single access key for IAM user**](#use-single-access-key-for-iam-user)
-1. [**Remove expired IAM certificates**](#remove-expired-iam-certificates)
+1. [**Use Single Access Key for IAM User**](#use-single-access-key-for-iam-user)
+1. [**Delete Expired IAM Certificates**](#Delete-expired-iam-certificates)
 1. [**Only use IAM groups to assign User Permissions**](#only-use-iam-groups-to-assign-user-permissions)
 1. [**Remove Root User Account Access Key**](#remove-root-user-account-access-key)
 1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#configure-log-metric-filter-and-alarm-for-unauthorized-api-calls)
@@ -155,7 +155,7 @@
 1. [**Configure Log Metric Filter and Alarm for Security Group Changes**](#configure-log-metric-filter-and-alarm-for-security-group-changes)
 1. [**Configure Log Metric Filter and Alarm for NACL Changes**](#configure-log-metric-filter-and-alarm-for-nacl-changes)
 1. [**Configure Log Metric Filter and Alarm for Changes to Network Gateways**](#configure-log-metric-filter-and-alarm-for-changes-to-network-gateways)
-1. [*Configure Log Metric Filter and Alarm for Route Table Changes**](#configure-log-metric-filter-and-alarm-for-route-table-changes)
+1. [**Configure Log Metric Filter and Alarm for Route Table Changes**](#configure-log-metric-filter-and-alarm-for-route-table-changes)
 1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#configure-log-metric-filter-and-alarm-for-vpc-changes)
 1. [**Configure Log Metric Filter and Alarm for AWS Organizations Changes**](#configure-log-metric-filter-and-alarm-for-aws-organizations-changes)
 1. [**Enable AWS Security hub**](#enable-aws-security-hub)
@@ -685,7 +685,7 @@ Enable hardware MFA(Multi-Factor Authentication) for root account to secure acce
 **Resolution**<br/>
 [Install and configure a hardware MFA device for the root account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa_enable_physical.html)
 
-## Use single access key for IAM user
+## Use Single Access Key for IAM User
 **Risk:** Medium
 
 **Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
@@ -696,7 +696,7 @@ Only one active access key should be available for any single IAM user
 **Resolution**<br/>
 [Update to make the key inactive or delete the access keys which are no longer used](https://aws.amazon.com/blogs/security/how-to-find-update-access-keys-password-mfa-aws-management-console/)
 
-## Remove expired IAM certificates
+## Delete Expired IAM Certificates
 **Risk:** Medium
 
 **Target:** [IAM Certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html)
