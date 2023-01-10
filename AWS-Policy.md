@@ -175,8 +175,8 @@
 1. [**Underutilized EBS**](#underutilized-ebs)
 1. [**Unused EBS Volumes**](#delete-unused-ebs-volumes)
 1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
-1. [**Encrypt S3 buckets at rest**](#encrypt-s3-buckets-at-rest)
-1. [**Deny HTTP requests to S3 bucket**](#deny-http-requests-to-s3-bucket)
+1. [**Encrypt S3 Buckets at Rest**](#encrypt-s3-buckets-at-rest)
+1. [**Deny HTTP Requests to S3 Bucket**](#deny-http-requests-to-s3-bucket)
 1. [**Enable MFA Delete on S3 Bucket**](#enable-mfa-delete-on-s3-bucket)
 1. [**Enable S3 bucket object level read operation logging**](#enable-s3-bucket-object-level-read-operation-logging)
 1. [**Enable S3 bucket object level write operation logging**](#enable-s3-bucket-object-level-write-operation-logging)
@@ -1099,7 +1099,7 @@ Always use Customer Managed Keys to secure EFS
 **Resolution**<br/>
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
 
-## Encrypt S3 buckets at rest
+## Encrypt S3 Buckets at Rest
 **Risk:** **High**
 
 **Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
@@ -1110,7 +1110,7 @@ Encrypt all the s3 buckets at rest to protect the sensitive contents
 **Resolution**<br/>
 [Enable encryption for S3 buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-encryption.html)
 
-## Deny HTTP requests to S3 bucket
+## Deny HTTP Requests to S3 Bucket
 **Risk:** **High**
 
 **Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
