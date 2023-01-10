@@ -69,7 +69,7 @@ If you need to remove Paladin, run the following command to uninstall Paladin.
 **Note:** This command will terminate all the AWS resources created during installation.
 
 ## Troubleshooting
-Below is a list of common errors and their resolutions. For community support, post in the #installation channel on Paladin Cloud's Slack instance. [![Slack](https://img.shields.io/badge/chat-chat%20on%20Slack-9cf)](http://paladincloudcommunity.slack.com/)
+Below is a list of common errors and their resolutions. For community support, post in the #installation channel on Paladin Cloud's [Slack instance](http://paladincloudcommunity.slack.com/).
 
 **Error message:** Invalid VPC ID
 
