@@ -24,8 +24,8 @@ If there is a need to upgrade the instance type, users need to follow the below 
  * step4: 
    Run the following command to upgrade: 
    * if you are making any other changes to the current release, 
-     `run sudo python3 manager.py redeploy`
+     Please run `sudo python3 manager.py redeploy`
 
    * If you are looking for only instance type upgrade 
-     `run sudo python3 manager.py upgrade`
+     Please Run `sudo python3 manager.py upgrade`
  
