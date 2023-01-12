@@ -45,7 +45,7 @@
 1. [**Enable Azure Defender Alerts for SQL**](#enable-azure-defender-alerts-for-sql)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
 1. [**Encrypt Unattached Disk Volumes**](#encrypt-unattached-disk-volumes)
-1. [**Provision SQL Server Active Directory Administrator**](#provision-sql-server-active-directory-administrator)
+1. [**Provision Active Directory Administrator for SQL Servers**](#provision-active-directory-administrator-for-sql-servers)
 
 </details>
 
