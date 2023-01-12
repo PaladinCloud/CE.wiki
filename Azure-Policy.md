@@ -141,7 +141,7 @@
 1. [**Assign Load Balancer mandatory tags**](#assign-mandatory-tags)
 1. [**Assign MySQL Server mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Network Interface mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Network Security Group mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to the Network Security Group**](#assign-mandatory-tags)
 1. [**Assign Resource Group mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Security Center mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Resource Group mandatory tags**](#assign-mandatory-tags)
