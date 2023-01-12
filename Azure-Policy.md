@@ -19,7 +19,7 @@
 1. [**Deny Public Access to SQL Server Port 1433**](#deny-public-access-to-sql-server-port-1433)
 1. [**Deny public access to SQL Server port 1434**](#deny-public-access-to-sql-server-port-1434)
 1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
-1. [**Deny public UDP access**](#deny-public-udp-access)
+1. [**Deny Public Access to UDP**](#deny-public-udp-access)
 1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
 1. [**Disable Batch diagnostic logs**](#disable-batch-diagnostic-logs)
 1. [**Disable IP Forwarding**](#disable-ip-forwarding)
@@ -535,7 +535,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 
 <!--- policy --->
 
-## Deny public UDP access
+## Deny Public Access to UDP
 **Risk: Critical**<br/>
 
 **Target:**<br/>
