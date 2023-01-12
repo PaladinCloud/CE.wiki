@@ -12,7 +12,7 @@
 1. [**Deny access to Virtual Machine Management Ports**](#deny-access-to-virtual-machine-management-ports)
 1. [**Deny public access to FTP ports 20 and 21**](#deny-public-access-to-ftp-ports-20-and-21)
 1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
-1. [**Deny public access to Oracle port 1521**](#deny-public-access-to-oracle-port-1521)
+1. [**Deny Public Access to Oracle Port 1521**](#deny-public-access-to-oracle-port-1521)
 1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
 1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
 1. [**Deny public access to RPC port 135**](#deny-public-access-to-rpc-port-135)
@@ -238,7 +238,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1434 t
 
 <!--- policy --->
 
-## Deny public access to Oracle port 1521
+## Deny Public Access to Oracle Port 1521
 **Risk: Critical**<br/>
 
 **Target**<br/>
