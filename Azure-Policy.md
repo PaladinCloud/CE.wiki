@@ -14,9 +14,9 @@
 1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
 1. [**Deny Public Access to Oracle Port 1521**](#deny-public-access-to-oracle-port-1521)
 1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
-1. [**Deny public access to RDP port 3389**](#deny-public-access-to-rdp-port-3389)
-1. [**Deny public access to RPC port 135**](#deny-public-access-to-rpc-port-135)
-1. [**Deny public access to SQL Server port 1433**](#deny-public-access-to-sql-server-port-1433)
+1. [**Deny Public Access to RDP Port 3389**](#deny-public-access-to-rdp-port-3389)
+1. [**Deny Public Access to RPC Port 135**](#deny-public-access-to-rpc-port-135)
+1. [**Deny Public Access to SQL Server Port 1433**](#deny-public-access-to-sql-server-port-1433)
 1. [**Deny public access to SQL Server port 1434**](#deny-public-access-to-sql-server-port-1434)
 1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
 1. [**Deny public UDP access**](#deny-public-udp-access)
@@ -190,7 +190,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to 
 
 <!--- policy --->
 
-## Deny public access to RPC port 135
+## Deny Public Access to RPC Port 135
 **Risk: Critical**<br/>
 
 **Target**<br/>
@@ -206,7 +206,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to
 
 <!--- policy --->
 
-## Deny public access to SQL Server port 1433
+## Deny Public Access to SQL Server Port 1433
 **Risk: Critical**<br/> 
 
 **Target:**<br/>
@@ -272,7 +272,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 
 
 <!--- policy --->
 
-## Deny public access to RDP port 3389
+## Deny Public Access to RDP Port 3389
 **Risk: Critical**<br/>
 
 **Target**<br/>
