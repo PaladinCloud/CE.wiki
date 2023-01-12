@@ -38,7 +38,7 @@
   <summary>Databases</summary>
 
 1. [**Configure SQL Audit Action Groups**](#configure-sql-audit-action-groups)
-1. [**Deny public access to SQL Database**](#deny-public-access-to-sql-database)
+1. [**Deny Public Access to SQL Database**](#deny-public-access-to-sql-database)
 1. [**Enable In-transit encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
 1. [**Enable In-transit encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
 1. [**Enable Azure Defender for SQL Database**](#enable-azure-defender-for-sql-database)
@@ -306,7 +306,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 
 
 <!--- policy --->
 
-## Deny public SQL database access
+## Deny Public Access to SQL database
 **Risk: Critical**<br/>
 
 **Target**<br/>
