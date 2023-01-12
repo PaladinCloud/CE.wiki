@@ -39,8 +39,8 @@
 
 1. [**Configure SQL Audit Action Groups**](#configure-sql-audit-action-groups)
 1. [**Deny Public Access to SQL Database**](#deny-public-access-to-sql-database)
-1. [**Enable In-transit encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
-1. [**Enable In-transit encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
+1. [**Enable In-Transit Encryption for PostgreSQL Server**](#enable-in-transit-encryption-for-postgresql-server)
+1. [**Enable In-Transit Encryption for Redis Cache Server**](#enable-in-transit-encryption-for-redis-cache-server)
 1. [**Enable Azure Defender for SQL Database**](#enable-azure-defender-for-sql-database)
 1. [**Enable Azure Defender Alerts for SQL**](#enable-azure-defender-alerts-for-sql)
 1. [**Enable SQL Server Auditing**](#enable-sql-server-auditing)
@@ -831,7 +831,7 @@ Always encrypt your disk storage.
 
 <!--- policy --->
 
-## Enable In-transit encryption for PostgreSQL Server
+## Enable In-Transit Encryption for PostgreSQL Server
 **Risk: **High
 
 **Target:** [PostgreSQL Server](https://docs.microsoft.com/en-us/azure/postgresql/single-server/concepts-security)
@@ -844,7 +844,7 @@ Encrypt data in-transit with SSL/TLS.
 
 <!--- policy --->
 
-## Enable In-transit encryption for Redis Cache Server
+## Enable In-Transit Encryption for Redis Cache Server
 **Risk: **High
 
 **Target:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-overview)
