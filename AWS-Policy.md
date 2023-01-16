@@ -29,6 +29,8 @@
 1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
 1. [**Underutilized EC2**](#underutilized-ec2)
 1. [**Unused EC2**](#unused-asset)
+1. [**Remove unused Amazon Machine Images**](#remove-unused-amazon-machine-images)
+1. [**Update Amazon EC2 instances generation**](#update-amazon-ec2-instances-generation)
 </details>
 </details>
 <details>
@@ -1446,6 +1448,28 @@ Unused resource incur costs without providing value, they may also create a secu
 
 **Resolution:**
 Delete your unused resources
+
+## Remove unused Amazon Machine Images
+**Risk:** high
+
+**Target:** [AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)
+
+**Description**<br/>
+Remove unused Amazon Machine Images to lower the cost of monthly AWS bill.
+
+**Resolution:**
+Deregister the image and then delete the associated snapshot
+
+## Update Amazon EC2 instances generation
+**Risk:** high
+
+**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+
+**Description**<br/>
+Latest generation has multiple advantages over previous generation such as better hardware, lower costs and better HVM.
+
+**Resolution:**
+Upgrade your previous generation Amazon EC2 instances to their latest generation
 
 ## Enable Envelope Encryption for EKS Secrets
 **Risk:** high
