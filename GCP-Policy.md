@@ -70,7 +70,7 @@
 1. [**Default Network should Not Exist in a Project**](#Default-Network-should-Not-Exist-in-a-Project)
 1. [**Deny Legacy Subnet Mode for VPC**](#Deny-Legacy-Subnet-mode-for-VPC)
 1. [**Disable User-Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
-1. [**Deny admin Privileges to service accounts**](#Deny-admin-Privileges-to-service-accounts)
+1. [**Deny Admin Privileges to Service Accounts**](#Deny-admin-Privileges-to-service-accounts)
 1. [**Deny usage of service accounts with full cloud API access for VM instances**](#Deny-usage-of-service-accounts-with-full-cloud-API-access-for-VM-instances)
 1. [**Deny Usage of Default Service Accounts for Instances**](#Deny-Usage-of-Default-Service-Accounts-for-Instances)
 1. [**Enable Confidential Computing for Compute Instances**](#Enable-Confidential-Computing-for-Compute-Instances)
@@ -716,7 +716,7 @@ Disable the 'Enable connecting to serial ports' configuration setting for all yo
 **Resolution:**<br/>
 https://cloud.google.com/compute/docs/troubleshooting/troubleshooting-using-serial-console<br/>
 
-## Deny admin Privileges to service accounts
+## Deny Admin Privileges to Service Accounts
 
 **Risk:** Medium
 
