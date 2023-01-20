@@ -17,7 +17,7 @@
 
 1. [**Assign Standard Region to EC2 Instance**](#assign-resource-standard-region)
 1. [**Assign Lambda Instance standard region**](#assign-resource-standard-region)
-1. [**Deny EC2 public access on ALL ports**](#deny-ec2-public-access-on-all-ports)
+1. [**Deny Public Access to Ports on EC2 Instances**](#deny-public-access-to-ports-on-EC2-instances)
 1. [**Deny EC2 public access on HTTP port 80**](#deny-ec2-public-access-on-http-port-80)
 1. [**Deny EC2 public access on MySQL port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
 1. [**Deny EC2 public access on NETBIOS port 138**](#deny-ec2-public-access-on-port-138)
@@ -549,7 +549,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 public access on ALL ports
+## Deny Public Access to Ports on EC2 Instances
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
