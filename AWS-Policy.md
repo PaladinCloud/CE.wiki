@@ -161,6 +161,7 @@
 1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#configure-log-metric-filter-and-alarm-for-vpc-changes)
 1. [**Configure Log Metric Filter and Alarm for AWS Organizations Changes**](#configure-log-metric-filter-and-alarm-for-aws-organizations-changes)
 1. [**Enable AWS Security hub**](#enable-aws-security-hub)
+1. [**Enable Automatic Rotation for Customer Master Keys**](#enable-automatic-rotation-for-customer-master-keys)
 1. [**Check root user account is being used recently**](#check-root-user-account-is-being-used-recently)
 1. [**Check Keys that were created at the same time as the initial user setup and have a console password**](#check-Keys-that-were-created-at-the-same-time-as-the-initial-user-setup-and-have-a-console-password)
 
@@ -924,6 +925,17 @@ Security Hub collects security data from across AWS accounts, services, and supp
 
 **Resolution**<br/>
 [Grant the permissions required to enable Security Hub, attach the Security Hub managed policy AWSSecurityHubFullAccess to an IAM user, group, or role.](https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-get-started.html)<br/>
+
+## Enable Automatic Rotation for Customer Master Keys
+**Risk:** Medium
+
+**Target:** [KMS](https://docs.aws.amazon.com/kms/index.html)<br/>
+
+**Description**<br/>
+This feature will reduce the chance of compromised CMKs.
+
+**Resolution**<br/>
+[Enable automatic rotation for your customer-managed Customer Master Keys](https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html)<br/>
 
 ## Check root user account is being used recently
 **Risk:** high
