@@ -106,7 +106,7 @@
 1. [**Assign ELB standard region**](#assign-resource-standard-region)
 1. [**Assign ASG standard region**](#assign-resource-standard-region)
 1. [**Assign ElasticIP standard region**](#assign-resource-standard-region)
-1. [**Assign ENI standard region**](#assign-resource-standard-region)
+1. [**Assign Standard Region to Elastic Network Interfaces (ENI) Resource**](#assign-resource-standard-region)
 1. [**Assign LaunchConfig standard region**](#assign-resource-standard-region)
 1. [**Assign SecurityGroup standard region**](#assign-resource-standard-region)
 1. [**Assign Subnet standard region**](#assign-resource-standard-region)
