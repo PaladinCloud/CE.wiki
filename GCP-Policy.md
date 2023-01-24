@@ -106,8 +106,20 @@ Restrict firewall rule to maintain the principle of least privilege
 [Restrict firewall](https://cloud.google.com/vpc/docs/firewalls#alwaysallowed)
 
 
+## GCP Load balancer HTTPS target proxy is not configured with QUIC protocol"
+**Risk: Low**<br/>
+
+**Target:** [Load Balancer](https://cloud.google.com/load-balancing/docs/l7-internal)<br/>
+
+**Description**<br/>
+This policy identifies Load Balancer HTTPS target proxies which are not configured with QUIC protocol. Enabling QUIC protocol in load balancer target https proxies adds advantage by establishing connections faster, stream-based multiplexing, improved loss recovery, and eliminates head-of-line blocking.
+  
+**Resolution:**<br/>
+ Enabling QUIC protocol in load balancer target https proxies adds advantage by establishing connections faster, stream-based multiplexing, improved loss recovery, and eliminates head-of-line blocking.
+
+
 ## Configure Custom SSL policy for https target proxy
-**Risk: Critical**<br/>
+**Risk: Low**<br/>
 
 **Target:** [Load Balancer](https://cloud.google.com/compute/docs/load-balancing-and-autoscaling)<br/>
 
