@@ -106,6 +106,18 @@ Restrict firewall rule to maintain the principle of least privilege
 [Restrict firewall](https://cloud.google.com/vpc/docs/firewalls#alwaysallowed)
 
 
+## Configure Custom SSL policy for https target proxy
+**Risk: Critical**<br/>
+
+**Target:** [Load Balancer](https://cloud.google.com/compute/docs/load-balancing-and-autoscaling)<br/>
+
+**Description**<br/>
+Configure Custom SSL policy for https target proxy instead of default gcp policy
+  
+**Resolution:**<br/>
+Configure Custom SSL policy for https target proxy instead of default gcp policy
+
+
 ## Assign Mandatory Tags
 **Risk:** High<br/>
 
