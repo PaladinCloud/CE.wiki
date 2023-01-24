@@ -175,7 +175,7 @@
 1. [**Deny Public Access to EBS Snapshots**](#deny-public-access-to-ebs-snapshots)
 1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
 1. [**Encrypt EFS**](#encrypt-efs)
-1. [**Underutilized EBS**](#underutilized-ebs)
+1. [**Check for Underutilized Amazon EBS Volumes**](#check-for-underutilized-amazon-ebs-volumes)
 1. [**Unused EBS Volumes**](#delete-unused-ebs-volumes)
 1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
 1. [**Encrypt S3 Buckets at Rest**](#encrypt-s3-buckets-at-rest)
@@ -1426,7 +1426,7 @@ Enable CloudFront access logs and attach an S3 bucket
 [Enable access logs](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/AccessLogs.html)
 
 
-## Underutilized EBS
+## Check for Underutilized Amazon EBS Volumes
 **Risk:** medium
 
 **Target:**<br/>
