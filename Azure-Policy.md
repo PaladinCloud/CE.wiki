@@ -1110,7 +1110,7 @@ Active directory needs to be enabled for app services so that user's application
 4.On the identity panel, select On for the Status configuration setting to enable system assigned manged identity<br/>
 
 <!--- policy --->
-## Use CMK to Encrypt OS and Data disk
+## Encrypt OS and Data Disk with CMK
 **Risk: Medium**
 
 **Target**<br/>(https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-email-notifications)
