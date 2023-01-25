@@ -135,22 +135,22 @@
 <details>
   <summary>Tagging</summary>
 
-1. [**Assign Blob Container mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Databricks mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Disk Storage mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to Blob Container**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to Databricks**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to Disk**](#assign-mandatory-tags)
 1. [**Assign Load Balancer mandatory tags**](#assign-mandatory-tags)
-1. [**Assign MySQL Server mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Mandatory tags to MySQL Server**](#assign-mandatory-tags)
 1. [**Assign Network Interface mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Mandatory Tags to the Network Security Group**](#assign-mandatory-tags)
-1. [**Assign Resource Group mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to Resource Group**](#assign-mandatory-tags)
 1. [**Assign Security Center mandatory tags**](#assign-mandatory-tags)
 1. [**Assign Resource Group mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Security Center mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to Security Center**](#assign-mandatory-tags)
 1. [**Assign SQL Database mandatory tags**](#assign-mandatory-tags)
 1. [**Assign SQL Server mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Storage Account mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Virtual Machine mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Virtual Network mandatory tags**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to Storage Account**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags to Virtual Machine**](#assign-mandatory-tags)
+1. [**Assign Mandatory Tags Virtual Network**](#assign-mandatory-tags)
 </details>
 
 <!--- policy --->
