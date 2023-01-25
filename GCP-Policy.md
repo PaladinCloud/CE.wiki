@@ -9,7 +9,7 @@
 <details>
   <summary>Compute</summary>
 
-1. [**Deny public access to Virtual Machine**](#deny-public-access-to-virtual-machine)
+1. [**Deny Public Access to Virtual Machine**](#deny-public-access-to-virtual-machine)
 1. [**Enable MFA for OS Login**](#enable-mfa-for-os-Login)
 1. [**Encrypt VM Disk with Customer Managed Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Managed-Encryption-Keys)
 1. [**Encrypt VM Disk with Customer-Supplied Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Supplied-Encryption-Keys)
@@ -94,7 +94,7 @@
 </details>
 
 
-## Deny public access to Virtual Machine
+## Deny Public Access to Virtual Machine
 **Risk: Critical**<br/>
 
 **Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
