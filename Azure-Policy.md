@@ -108,7 +108,7 @@
 1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
 1. [**Enable soft delete for Blob Storage**](#Enable-soft-delete-for-Blob-Storage)
 1. [**Enforce Network Security Group Flow Log retention for more than 90 days**](#Enforce-Network-Security-Group-Flow-Log-retention-for-more-than-90-days)
-1. [**Include mandatory categories in the diagnostics setting**](#Include-mandatory-categories-in-the-diagnostics-setting)
+1. [**Configure Mandatory Categories in Diagnostics Setting**](#configure-mandatory-categories-in-diagnostics-setting)
 1. [**Enable Active Directory on AppServices**](#Enable-Active-Directory-on-AppServices)
 1. [**Ensure Web App Redirects All HTTP traffic to HTTPS**](#Ensure-Web-App-Redirects-All-HTTP-traffic-to-HTTPS)
 1. [**Ensure that Vulnerability Assessment (VA) setting Send scan reports to is configured for a SQL server**](#Ensure-that-Vulnerability-Assessment-setting-Send-scan-reports-to-is-configured-for-a-SQL-server)
@@ -1077,7 +1077,7 @@ Ensure that Transparent Data Encryption (also known as encryption at rest) is en
 5.Click Save.<br/>
 
 <!--- policy --->
-## Include mandatory categories in the diagnostics setting
+## Configure Mandatory Categories in Diagnostics Setting
 **Risk: Medium**
 
 **Description**<br/>
