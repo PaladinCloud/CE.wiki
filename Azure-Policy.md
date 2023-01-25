@@ -125,8 +125,8 @@
   <summary>Storage</summary>
 
 1. [**Enable Azure Defender for Storage Account**](#enable-azure-defender-for-storage-account)
-1. [**Enable Storage Account Secure Transfer**](#enable-storage-account-secure-transfer)
-1. [**Encrypt App-Tier Disk Volumes**](#encrypt-apptier-disk-volume)
+1. [**Enable Secure Transfer to Storage Accounts**](#enable-secure-transfer-to-storage-accounts)
+1. [**Enable Encryption for Application Tier Disk Volumes**](#enable-encryption-for-application-tier-disk-volumes)
 1. [**Encrypt Boot Disk**](#encrypt-boot-disk)
 1. [**Encrypt Unattached Disk**](#encrypt-unattached-disk)
 1. [**Deny public access to Blob Container**](#deny-public-access-to-blob-container)
@@ -799,7 +799,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 
 <!--- policy --->
 
-## Encrypt App-Tier Disk Volumes
+## Enable Encryption for Application Tier Disk Volumes
 **Risk: **High
 
 **Target**<br/>
@@ -857,7 +857,7 @@ Encrypt data in-transit with SSL/TLS.
 
 <!--- policy --->
 
-## Enable Storage Account Secure Transfer
+## Enable Secure Transfer to Storage Accounts
 **Risk:** High
 
 **Target:** [Azure Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview)
