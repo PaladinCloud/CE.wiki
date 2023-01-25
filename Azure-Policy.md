@@ -100,7 +100,7 @@
 
 1. [**Deny administrator full access to Key Vault**](#deny-administrator-full-access-to-key-vault)
 1. [**Disable Key Vault diagnostic logs**](#disable-key-vault-diagnostic-logs)
-1. [**Enable  web app Client Certificates**](#Enable-web-app-Client-Certificates)
+1. [**Enable Client Certificate for Web Applications**](#Enable-client-certificate-for-web-applications)
 1. [**Enable Incoming client certificates for function app**](#enable-incoming-client-certificates-for-function-app)
 1. [**Enable keyvault delete protection**](#Enable-keyvault-delete-protection)
 1. [**Deny Default Network Access Rule for Storage Accounts**](#Deny-Default-Network-Access-Rule-for-Storage-Accounts)
@@ -110,13 +110,13 @@
 1. [**Enforce Network Security Group Flow Log retention for more than 90 days**](#Enforce-Network-Security-Group-Flow-Log-retention-for-more-than-90-days)
 1. [**Configure Mandatory Categories in Diagnostics Setting**](#configure-mandatory-categories-in-diagnostics-setting)
 1. [**Enable Active Directory on AppServices**](#Enable-Active-Directory-on-AppServices)
-1. [**Ensure Web App Redirects All HTTP traffic to HTTPS**](#Ensure-Web-App-Redirects-All-HTTP-traffic-to-HTTPS)
+1. [**Redirect All Traffic from HTTP to HTTPS**](#Redirect-all-traffic-from-HTTP-to-HTTPS)
 1. [**Ensure that Vulnerability Assessment (VA) setting Send scan reports to is configured for a SQL server**](#Ensure-that-Vulnerability-Assessment-setting-Send-scan-reports-to-is-configured-for-a-SQL-server)
-1. [**Enable Vulnerability Assessment Periodic Recurring Scans**](#Enable-Vulnerability-Assessment-Periodic-Recurring-Scans)
-1. [**Enable send email notifications to admins and subscription owners in vulnerability settings for sql server**](#Enable-send-email-notifications-to-admins-and-subscription-owners-in-vulnerability-settings-for-sql-server)
-1. [**Set expiration date for Role base access control of keys in key vaults**](#Set-expiration-date-for-Role-base-access-control-of-keys-in-key-vaults)
-1. [**Set expiration date for Role base access control of secrets in key vaults**](#Set-expiration-date-for-Role-base-access-control-of-secrets-in-key-vaults)
-1. [**Set Retention days greater than 90 for SQL Server**](#Set-Retention-days-greater-than-90-for-SQL-Server)
+1. [**Enable the Vulnerability Assessment 'Periodic Recurring Scans'**](#Enable-the-Vulnerability-Assessment-Periodic-Recurring-Scans)
+1. [**Enable Vulnerability Assessment (VA) Setting 'Also Send Email Notifications to Admins and Subscription Owners'**](#Enable-vulnerability-assessment-setting-also-send-email-notifications-to-admins-and-subscription-owners)
+1. [**Set Expiration Date for Role-based Access Control for Keys in Key Vaults**](#Set-expiration-date-for-Role-based-access-control-for-keys-in-key-vaults)
+1. [**Set Expiration date for Role-based access control for secrets in key vaults**](#Set-expiration-date-for-Role-based-access-control-for-secrets-in-key-vaults)
+1. [**Set Retention Duration to 'Greater than 90 days' for SQL Server**](#Set-Retention-duration-to-greater-than-90-days-for-SQL-Server)
 1. [**Define authorised IP ranges for AKS API server**](#Define-authorised-IP-ranges-for-AKS-API-server)
 1. [**Enable azure AKS cluster monitoring**](#Enable-azure-AKS-cluster-monitoring)
 </details>
@@ -909,7 +909,7 @@ do not allow public access to SQL Database to prevent data exfiltration
 [Deny public access](https://docs.microsoft.com/en-us/azure/azure-sql/database/connectivity-settings?view=azuresql#deny-public-network-access)
 
 <!--- policy --->
-## Enable web app Client Certificates
+## Enable Client Certificate for Web Applications
 **Risk: Medium**
 
 **Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
