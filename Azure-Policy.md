@@ -10,17 +10,17 @@
   <summary>Compute</summary>
 
 1. [**Deny access to Virtual Machine Management Ports**](#deny-access-to-virtual-machine-management-ports)
-1. [**Deny public access to FTP ports 20 and 21**](#deny-public-access-to-ftp-ports-20-and-21)
-1. [**Deny public access to MySQL Server port 3306**](#deny-public-access-to-mysql-server-port-3306)
+1. [**Deny Public Access to FTP Ports 20 and 21**](#deny-public-access-to-ftp-ports-20-and-21)
+1. [**Deny Public Access to MySQL Server Port 3306**](#deny-public-access-to-mysql-server-port-3306)
 1. [**Deny Public Access to Oracle Port 1521**](#deny-public-access-to-oracle-port-1521)
-1. [**Deny public access to PostgreSQL Server port 5432**](#deny-public-access-to-postgresql-server-port-5432)
+1. [**Deny Public Access to PostgreSQL Server Port 5432**](#deny-public-access-to-postgresql-server-port-5432)
 1. [**Deny Public Access to RDP Port 3389**](#deny-public-access-to-rdp-port-3389)
 1. [**Deny Public Access to RPC Port 135**](#deny-public-access-to-rpc-port-135)
 1. [**Deny Public Access to SQL Server Port 1433**](#deny-public-access-to-sql-server-port-1433)
 1. [**Deny public access to SQL Server port 1434**](#deny-public-access-to-sql-server-port-1434)
-1. [**Deny public access to SSH port 22**](#deny-public-access-to-ssh-port-22)
+1. [**Deny Public Access to SSH Port 22**](#deny-public-access-to-ssh-port-22)
 1. [**Deny Public Access to UDP**](#deny-public-udp-access)
-1. [**Disable App Service Remote Debugging**](#disable-app-service-remote-debugging)
+1. [**Disable Remote Debugging on Application Service **](#disable-remote-debugging-on-application-service)
 1. [**Disable Batch diagnostic logs**](#disable-batch-diagnostic-logs)
 1. [**Disable IP Forwarding**](#disable-ip-forwarding)
 1. [**Disable Password Authentication**](#disable-password-authentication)
@@ -155,7 +155,7 @@
 
 <!--- policy --->
 
-## Deny public access to FTP ports 20 and 21
+## Deny Public Access to FTP Ports 20 and 21
 **Risk: Critical**<br/>
 
 **Target**<br/> 
@@ -173,7 +173,7 @@ only.
 
 <!--- policy --->
 
-## Deny public access to SSH port 22
+## Deny Public Access to SSH Port 22
 **Risk: Critical**<br/>
 
 **Target**<br/>
@@ -255,7 +255,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 t
 
 <!--- policy --->
 
-## Deny public access to MySQL Server port 3306
+## Deny Public Access to MySQL Server Port 3306
 **Risk: Critical** <br/>
 
 **Target:**<br/>
@@ -289,7 +289,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3389 
 
 <!--- policy --->
 
-## Deny public access to PostgreSQL Server port 5432
+## Deny Public Access to PostgreSQL Server Port 5432
 **Risk: Critical**<br/>
 
 **Target**<br/>
@@ -563,7 +563,7 @@ Avoid IP forwarding on a Virtual Machine to avoid having the machine act as a ro
 
 <!--- policy --->
 
-## Disable App Service Remote Debugging
+## Disable Remote Debugging on Application Service 
 **Risk:** Medium<br/>
 
 **Target**<br/>
