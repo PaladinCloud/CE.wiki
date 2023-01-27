@@ -106,13 +106,13 @@ Restrict firewall rule to maintain the principle of least privilege
 [Restrict firewall](https://cloud.google.com/vpc/docs/firewalls#alwaysallowed)
 
 
-## GCP Load balancer HTTPS target proxy is not configured with QUIC protocol"
+## Configure HTTPS Target Proxy with Quic Protocol for Google Cloud Load Balancers
 **Risk: Low**<br/>
 
 **Target:** [Load Balancer](https://cloud.google.com/load-balancing/docs/l7-internal)<br/>
 
 **Description**<br/>
-This policy identifies Load Balancer HTTPS target proxies which are not configured with QUIC protocol. Enabling QUIC protocol in load balancer target https proxies adds advantage by establishing connections faster, stream-based multiplexing, improved loss recovery, and eliminates head-of-line blocking.
+This policy identifies Load Balancer HTTPS target proxies that are not configured with QUIC protocol. Enabling QUIC protocol in load balancer target https proxies adds advantage by establishing connections faster, stream-based multiplexing, improved loss recovery, and eliminates head-of-line blocking.
   
 **Resolution:**<br/>
  Enabling QUIC protocol in load balancer target https proxies adds advantage by establishing connections faster, stream-based multiplexing, improved loss recovery, and eliminates head-of-line blocking.
@@ -230,7 +230,7 @@ Google compute engines should be configured to use Shielded VM Security feature
 
 Reference: https://cloud.google.com/compute/shielded-vm/docs/modifying-shielded-vm
 
-## Deny Firewall public access to RDP port 3389
+## Deny Public Access to RDP Port 3389
 
 **Risk: Critical**
 
@@ -242,7 +242,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TC
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to SSH port 22
+## Deny Public Access to SSH Port 22
 
 **Risk: Critical**
 
@@ -254,7 +254,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TC
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to DNS port 53
+## Deny Public Access to DNS Port 53
 
 **Risk: Critical**
 
@@ -278,7 +278,7 @@ Do not allow public access to Big Query.  Granting permissions to "allUsers" and
 **Resolution:**<br/>
 [Control Access to Data Set](https://cloud.google.com/bigquery/docs/dataset-access-controls)
 
-## Use CMEK to encrypt Big Query
+## Encrypt Big Query Using Customer Managed Encryption Keys
 
 **Risk:** High
 
@@ -290,7 +290,7 @@ Ensure that Big Query dataset is encrypted with Customer Managed Encryption Keys
 **Resolution:**<br/>
 [Encrypt Data Set](https://cloud.google.com/bigquery/docs/encryption-at-rest)
 
-## Deny Firewall public access to FTP ports 20 and 21
+## Deny Public Access to FTP Ports 20 and 21
 
 **Risk: Critical**
 
@@ -302,7 +302,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TC
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to uncommon ports
+## Deny Public Access to Uncommon Ports
 
 **Risk: Critical**
 
@@ -314,7 +314,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) to re
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to MySQL port 3306
+## Deny Public Access to MySQL Port 3306
 
 **Risk: Critical**
 
@@ -326,7 +326,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on My
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to Oracle port 1521
+## Deny Public Access to Oracle Port 1521
 
 **Risk: Critical**
 
@@ -350,7 +350,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) to re
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to PostgreSQL port 5432
+## Deny Public Access to PostgreSQL Port 5432
 
 **Risk: Critical**
 
@@ -362,7 +362,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on Po
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to RPC port 135
+## Deny Public Access to RPC Port 25
 
 **Risk: Critical**
 
@@ -374,7 +374,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on RP
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to SMTP port 25
+## Deny Public Access to SMTP Port 25
 
 **Risk: Critical**
 
@@ -386,7 +386,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on SM
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Deny Firewall public access to SQL port 1433
+## Deny Public Access to SQL Port 1433
 
 **Risk: Critical**
 
@@ -398,7 +398,7 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on SQ
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
-## Use CMEK to encrypt Cloud SQL
+## Encrypt Cloud SQL Using CMEK
 
 **Risk:** High
 
@@ -422,7 +422,7 @@ Enable Operating System Multi-Factor Authentication for maximum protection.
 **Resolution:**<br/>
 [Setup MFA](https://cloud.google.com/compute/docs/oslogin/setup-two-factor-authentication)
 
-## Use CMEK to encrypt Pub/Sub
+## Encrypt Pub/Sub Topics Using CMK
 
 **Risk:** High
 
@@ -434,7 +434,7 @@ Ensure that Pub/Sub messages are encrypted with Customer Managed Encryption Keys
 **Resolution:**<br/>
 [Encrypt Data Set](https://cloud.google.com/pubsub/docs/encryption)
 
-## Use CMEK to encrypt Cloud Storage
+## Encrypt Cloud Storage Using Customer-Managed Encryption Keys
 
 **Risk:** High
 
@@ -447,7 +447,7 @@ Ensure that Cloud Storage is encrypted with Customer Managed Encryption Keys (CM
 [Encrypt with CMEK](https://cloud.google.com/storage/docs/encryption/customer-managed-keys)
 
 
-## Deny public access to Cloud Storage
+## Deny Public Access to Cloud Storage
 **Risk: Critical**<br/>
 
 **Target:** [Cloud Storage](https://cloud.google.com/storage/docs/introduction)<br/>
@@ -458,7 +458,7 @@ Do not allow public access to Cloud Storage to protect you data-at-rest
 **Resolution:**<br/>
 [Restrict IAM for Cloud Storage](https://cloud.google.com/storage/docs/access-control/iam-reference)
 
-## Deny Firewall public egress on all ports
+## Deny Public Access to Egress on all Ports
 
 **Risk:** high
 
@@ -492,7 +492,7 @@ Ensure contained database authentication  flag is disabled for your Google Cloud
 
 **Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
 
-## Disable Database Remote Access flag for SQL Server Instances
+## Disable Database Remote Access Flag for SQL Server Database Instances
 **Risk: Medium**<br/>
 
 **Target:** [SQL SERVER](https://cloud.google.com/sql/docs/sqlserver)<br/>
@@ -513,7 +513,7 @@ Ensure that "remote access" database flag is disabled for your Google Cloud SQL 
 
 **Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
 
-## Disable Database 3625(trace flag) flag for SQL Server Instances
+## Disable 3625 (Trace Flag) Database Flag for Cloud SQL Server Instance
 **Risk: Medium**<br/>
 
 **Target:** [SQL SERVER](https://cloud.google.com/sql/docs/sqlserver)<br/>
@@ -554,7 +554,7 @@ Ensure that the "local_infile" database flag is disabled for your Google Cloud M
 
 **Reference:** https://cloud.google.com/sql/docs/mysql/flags
 
-## Enable log_hostname DB Flag for Postgres Cloud SQL
+## Enable the log_hostname DB Flag for Postgres and Cloud SQL
 **Risk: Low**<br/>
 
 **Target:** [Postgres SERVER](https://cloud.google.com/sql/docs/postgres/features)<br/>
@@ -595,7 +595,7 @@ Ensure that "log_connections" database flag is enabled for your Google Cloud Pos
 
 **Reference:** https://cloud.google.com/sql/docs/postgres/flags
 
-## Enforce Cloud SQL incoming Connections To Use SSL
+## Enforce cloud SQL incoming Connections To Use SSL
 **Risk: Medium**<br/>
 
 **Target:** [Cloud SQL](https://cloud.google.com/sql/docs)<br/>
@@ -612,7 +612,7 @@ Enforce all incoming connections to your Cloud SQL database instances to use SSL
 
 **Reference:** https://cloud.google.com/sql/docs/mysql/configure-ssl-instance
 
-## Default Network should Not Exist in a Project
+## Ensure that Default Network does not Exist in a Project
 **Risk: Medium**<br/>
 
 **Target:** [networks](https://cloud.google.com/vpc/docs)<br/>
@@ -647,7 +647,7 @@ Ensure that  GCP projects are not using the default VPC network, in order to fol
 
 **Reference:**[Create and Modify VPC networks](https://[cloud.google.com/vpc/docs](https://cloud.google.com/vpc/docs/create-modify-vpc-networks))<br/> 
 
-## Enable Uniform Bucket-Level Access for cloud storage Buckets
+## Enable Uniform Bucket Level Access
 **Risk: Medium**<br/>
 
 **Target:** [cloudstorage](https://cloud.google.com/storage/?utm_source=google&utm_medium=cpc&utm_campaign=japac-IN-all-en-dr-bkws-all-all-trial-e-dr-1009882&utm_content=text-ad-none-none-DEV_c-CRE_504956337033-ADGP_Hybrid%20%7C%20BKWS%20-%20EXA%20%7C%20Txt%20~%20Storage%20~%20Cloud%20Storage_cloud%20storage-archive-KWID_43700027059360896-kwd-373909473269&userloc_9303633-network_g&utm_term=KW_g%20cloud%20archival%20storage&ds_rl=1264446&gclid=Cj0KCQjwpeaYBhDXARIsAEzItbECSMBcJ-6cDCdGDlKjukw_damMlUl2_xbTsVryTByvNkJQGo5-e7kaArx8EALw_wcB&gclsrc=aw.ds)<br/>
@@ -684,7 +684,7 @@ Ensure Legacy Networks Do Not Exist for Older Projects
 
 **Reference:** https://cloud.google.com/vpc/docs/using-legacy
 
-## Enable Compute Engine using Instance-level SSH Keys
+## Enable Compute Engine Using Instance-level SSH Keys
 
 **Risk: Medium**<br/>
 
@@ -704,7 +704,7 @@ To improve the security of your instances, access them with instance-specific SS
 
 **Reference:** https://cloud.google.com/compute/docs/connect/restrict-ssh-keys<br/>
 
-## Enable OS Login for a project
+## Enable OS Login for a Project
 
 **Risk:** Medium
 
@@ -741,7 +741,7 @@ Ensure that the OS Login feature is enabled at the Google Cloud Platform  projec
 5.Click on the delete icon next to each corresponding user-managed key ID to remove the key resource<br/>
 6.save the changes<br/>
 
-## Enforce 90 days rotation period of KMS encryption keys
+## Rotate Key Management Service Encryption Keys every 90 Days
 
 **Risk:** Medium
 
@@ -785,7 +785,7 @@ Service accounts should not be given admin privilege to avoid to prevent any acc
 **Resolution:**<br/>
 Delete the Admin/ Owner/Editor role for the service accounts
 
-## Deny usage of service accounts with full cloud API access for VM instances
+## Deny Usage of Service Accounts with Full Cloud API Access for VM Instances
 **Risk: medium**<br/>
 
 **Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
@@ -834,7 +834,7 @@ https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-
 ## Deny Allowlist of all Public IP Addresses Cloud SQL Database Instances
 
 
-## Ensure clusters are created with Private Nodes
+## Create Clusters with Private Nodes
 
 **Risk:** Medium
 
@@ -847,7 +847,7 @@ Disable public IP addresses for cluster nodes, so that they only have private IP
 1. Go to Kubernetes Engine by visiting https://console.cloud.google.com/kubernetes/list  <br/>
 2. Select the desired cluster, and within the Details pane, make sure 'Private Clusters' is set to 'Enabled'. <br/>
 
-## Ensure clusters are created with Private end points
+## Create Clusters with Private Endpoints
 
 **Risk:** Critical
 
