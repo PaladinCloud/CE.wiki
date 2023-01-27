@@ -17,7 +17,7 @@
 1. [**Deny Public Access to RDP Port 3389**](#deny-public-access-to-rdp-port-3389)
 1. [**Deny Public Access to RPC Port 135**](#deny-public-access-to-rpc-port-135)
 1. [**Deny Public Access to SQL Server Port 1433**](#deny-public-access-to-sql-server-port-1433)
-1. [**Deny public access to SQL Server port 1434**](#deny-public-access-to-sql-server-port-1434)
+1. [**Deny Public access to SQL Server port 1434**](#deny-public-access-to-sql-server-port-1434)
 1. [**Deny Public Access to SSH Port 22**](#deny-public-access-to-ssh-port-22)
 1. [**Deny Public Access to UDP**](#deny-public-udp-access)
 1. [**Disable Remote Debugging on Application Service **](#disable-remote-debugging-on-application-service)
