@@ -222,7 +222,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 t
 
 <!--- policy --->
 
-## Deny public access to SQL Server port 1434
+## Deny Public Access to SQL Server Port 1434
 **Risk: Critical**<br/> 
 
 **Target:**<br/>
@@ -323,7 +323,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 
 <!--- policy --->
 
-## Deny public MySQL database access
+## Deny Public Access to MySQL Database 
 **Risk: Critical**<br/>
 
 **Target**<br/>
@@ -339,7 +339,8 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 
 <!--- policy --->
 
-## Deny public Oracle database access
+## Deny Public Access to Oracle Database 
+
 **Risk: Critical**<br/>
 
 **Target**<br/>
@@ -437,7 +438,7 @@ Remember to store your keys in a vault
 
 <!--- policy --->
 
-## Enable JIT Network access Control
+## Enable JIT Network Access Control
 **Risk: High**<br/>
 
 **Target**<br/>
@@ -487,7 +488,7 @@ Application control helps you deal with malicious and/or unauthorized software, 
 
 <!--- policy --->
 
-## Resolve App Service Health check issues  
+## Resolve App Service Health Check Issues 
 **Risk: High**
 
 **Target:**<br/>
@@ -623,7 +624,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 
 <!--- policy --->
 
-## Deny access to Virtual Machine Management Ports
+## Deny Access to Virtual Machine Management Ports
 **Risk: Critical**<br/>
 
 **Target**<br/>
@@ -640,7 +641,7 @@ Management ports usually consist of the ports that you have used to connect to y
 
 <!--- policy --->
 
-## Harden Network Security Group rules of publicly accessible Virtual Machines
+## Harden the Network Security Group Rules for Internet-Facing Virtual Machines
 **Risk: Critical**<br/>
 
 **Target**<br/>
@@ -670,7 +671,7 @@ Enable SQL Server auditing to retain, report, and analyze database activity.<br/
 
 <!--- policy --->
 
-## Deny public access to Blob Container
+## Deny Public Access to Blob Container
 **Risk: Critical**<br/>
 
 **Target**<br/>
@@ -698,7 +699,7 @@ Use the resourceID to find the subnet in the Azure console and delete it
 
 <!--- policy --->
 
-## Deny administrator full access to Key Vault
+## Deny Full Administrator Privilege to Azure Key Vault 
 **Risk:** high
 
 **Target**<br/>
@@ -712,7 +713,7 @@ The identified policy principle has very permissive access to Key Permissions, S
 
 <!--- policy --->
 
-## Disable Batch diagnostic logs
+## Disable Batch Diagnostic Logs
 **Risk:** medium<br/>
 
 **Target**<br/>
@@ -782,7 +783,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 
 <!--- policy --->
 
-## Use CMK to encrypt Azure Storage
+## Encrypt Azure Storage Using CMK
 **Risk: **High
 
 **Target**<br/>
@@ -897,7 +898,7 @@ Subnets should be protected by Network Security Groups
 
 <!--- policy --->
 
-## Deny public access to SQL Database
+## Deny Public Access to SQL Database
 **Risk: Critical**
 
 **Target**<br/>[Azure SQL](https://docs.microsoft.com/en-us/azure/azure-sql/)
@@ -924,7 +925,7 @@ Ensure that your Microsoft Azure App Service web applications are configured to 
 4.On the TLS/SSL settings panel, in the Protocol Settings section, select On next to Incoming client certificates to enable the "Incoming client certificates" feature for the selected application. Once the feature becomes active, the Azure Management Console should display the following confirmation message: "Successfully enabled client certificate".<br/>
 
 <!--- policy --->
-## Enable Incoming client certificates for function app
+## Enable Incoming Client Certificates for Function App
 **Risk: Medium**
 
 **Target**<br/>[Function App](https://docs.microsoft.com/en-us/azure/app-service/)
@@ -939,7 +940,7 @@ Ensure that function apps have client certificates enabled for incoming request.
 4. In Client certificate mode, select Require and click Save.<br/>
 
 <!--- policy --->
-## Enable keyvault delete protection
+## Enable Delete Protection for the Key Vault
 **Risk: Medium**
 
 **Target**<br/>[Vaults](https://docs.microsoft.com/en-us/azure/key-vault/)
@@ -957,7 +958,7 @@ Ensure that production Azure Key Vaults are recoverable to prevent permanent del
 **Reference** : [Key vaults soft delete](https://docs.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview) <br/>
 
 <!--- policy --->
-## Deny Default Network Access Rule for Storage Accounts
+## Deny Network Access Rule for Storage Accounts
 **Risk: Medium**
 
 **Target**<br/>[Storage Account](https://docs.microsoft.com/en-us/azure/storage/)
@@ -1008,7 +1009,7 @@ Ensure that latest version of TLS encryption protocol to secure the applications
 5.Select value as TLSV1.2<br/>
 
 <!--- policy --->
-## Enable soft delete for Blob Storage
+## Enable Soft Delete for Blob Storage
 **Risk: Medium**
 
 **Description**<br/>
@@ -1024,7 +1025,7 @@ Ensure that Soft Delete feature is enabled for Microsoft Azure Storage blob obje
 5.check enable soft delete for blob and add 30 days<br/>
 6.save the changes<br/>
 
-## Use CMK to Encrypt Storage Account for Activity logs
+## Encrypt Storage Account for Activity Logs using CMK
 **Risk: Medium**
 
 **Description**<br/>
@@ -1041,7 +1042,7 @@ Ensure that your Microsoft Azure activity log storage container is encrypted wit
 6.Click Save.<br/>
 
 <!--- policy --->
-## Enforce Network Security Group Flow Log retention for more than 90 days
+## Configure Network Security Group Flow Log Retention Period to More Than 90 Days
 **Risk: Medium**
 
 **Description**<br/>
@@ -1061,7 +1062,7 @@ Ensure that your Microsoft Azure Network Security Groups (NSGs) have a sufficien
 
 
 <!--- policy --->
-## Enable transparent data encryption for Sql Database
+## Enable Transparent Data Encryption on SQL Databases
 **Risk: Medium**
 
 **Description**<br/>
@@ -1095,7 +1096,7 @@ Selecting mandatory categories (Administrative, Alert, Policy, and Security) ens
 7.Select Save<br/>
 
 <!--- policy --->
-## Enable Active Directory on AppServices
+## Enable Active Directory on Application Services
 **Risk: Medium**
 
 **Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
@@ -1148,7 +1149,7 @@ In MS defender email notifications for security alerts for a subscription, 'All 
 
 
 <!--- policy --->
-## In MS defender, Ensure 'Additional email addresses' is Configured with a Security Contact Email
+## Configure Additional E-mail Address in MS Defender
 **Risk: Medium**
 
 **Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
@@ -1164,7 +1165,7 @@ Microsoft Defender for Cloud emails the subscription owners whenever a high-seve
 5. In the input field 'Additional email addresses (separated by commas)', provide security contact email id.
 
 <!--- policy --->
-## In MS defender, Ensure That 'Notify about alerts with the following severity' is Set to 'High'
+## Set the Severity of the Notification Alerts in MS Defender to High
 **Risk: Medium**
 
 **Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
@@ -1180,7 +1181,7 @@ Enables emailing security alerts to the subscription owner or other designated s
 5. Select checkbox 'Notify about alerts with the following severity (or higher):' and select 'High' in the dropdown.
 
 <!--- policy --->
-## Enable role-based access control (RBAC) within Azure Kubernetes Services
+## Enable RBAC for Azure Kubernetes Services
 **Risk: Medium**
 
 **Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
@@ -1194,7 +1195,7 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 3. Ensure that each variable "enableRBAC" is set to true.
 
 <!--- policy --->
-## Remove custom owner roles
+## Remove Custom Owner Roles
 
 <!--- policy --->
-## Enable auto provisioning of log analytics agent
+## Enable Auto-Provisioning of Log Analytics
