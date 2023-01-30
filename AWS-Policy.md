@@ -1422,9 +1422,6 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Remove Inactive IAM Users after 90 Days
 **Risk:** High
 
-## Deny Public Access to Non-Allow Listed S3 Buckets
-**Risk:** High
-
 ## Deny Public Access to Non-allow Listed S3 Buckets
 **Risk:** Critical
 
