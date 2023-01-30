@@ -1584,3 +1584,15 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 **Resolution:**
 [Set AutoUpgrade to true](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html#USER_UpgradeDBInstance.Upgrading.AutoMinorVersionUpgrades)
+
+## Encrypt Athena Query Results
+## Assign Standard Region to Resource
+## Delete Unused Security Groups
+## Assign Mandatory Tags to ECS Task Definition
+## Enable VPC Flow logs for all VPCs
+## Assign Standard Regions to Security Groups
+## Assign User Permission Only through IAM Groups 
+## Assign Standard Region to VPC Resource
+## Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port
+## Encrypt EBS Volume with Customer Managed Keys
+
