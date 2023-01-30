@@ -34,7 +34,7 @@ Amazon EFS supports two forms of encryption for file systems, encryption of data
 [Encrypt EFS data in transit](https://docs.aws.amazon.com/efs/latest/ug/encryption-in-transit.html)
 
 
-## Enable CloudTrail Multi Region Support
+## Enable CloudTrail Multi-Region Support
 **Risk:** Medium
 
 **Description**<br/>
@@ -44,7 +44,7 @@ AWS CloudTrail is an AWS service that helps you enable governance, compliance, a
 Set ```IsMultiRegionTrail:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
 
 
-## Enable Validation for CloudTrail Log file
+## Enable Validation for CloudTrail Log File
 **Risk:** Medium
 
 **Description**<br/>
@@ -54,7 +54,7 @@ Enabling validation for CloudTrail log file can be used to determine whether a l
 Set ```logfilevalidationenabled:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-enabling.html) configuration
 
 
-## Encrypt CloudTrail to use KMS CMKs
+## Encrypt CloudTrail to Use KMS CMKs
 **Risk:** Medium
 
 **Description**<br/>
@@ -74,7 +74,7 @@ AWS CloudTrail is an AWS service that helps you enable governance, compliance, a
 Set ```IncludeGlobalServiceEvents:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
 
 
-## Deny Security Group public access to SSH port 22
+## Deny Security Group Public Access to SSH Port 22
 **Risk: Critical**
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -86,7 +86,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny Security Group public access to RDP port 3389
+## Deny Security Group Public Access to RDP Port 3389
 **Risk: Critical**
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -110,7 +110,7 @@ Cleaning up unused Security Groups is best practice to keep the Security Groups 
 [Delete unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
 
 
-## Deny public access in Default Security Group
+## Deny Public Access in Default Security Group
 **Risk:** Critical
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -134,7 +134,7 @@ An EBS snapshot may contain sensitive or customer information. Best practice is 
 [Make the snapshot private](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-modifying-snapshot-permissions.html)
 
 
-## Deny public access to DMS
+## Deny Public Access to DMS
 **Risk: Critical**
 
 **Target:** [Data Migration Service](https://docs.aws.amazon.com/dms/?id=docs_gateway) 
@@ -207,7 +207,7 @@ VPC Flow Logs is a feature that enables you to capture information about the IP 
 [Enable Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)
 
 
-## Encrypt ElastiCache for Redis data
+## Encrypt ElastiCache for Redis Data
 **Risk:** High
 
 **Target:** [ElastiCache for  Redis](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/WhatIs.html) 
@@ -232,7 +232,7 @@ Removing expired SSL/TLS certificates eliminates the risk that an invalid certif
 [Delete Certificate](https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-delete.html)
 
 
-## Deny EC2 public access on SSH Port 22
+## Deny EC2 Public Access on SSH Port 22
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -245,7 +245,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 public access on port 8080
+## Deny EC2 Public Access on Port 8080
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -258,7 +258,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
-## Deny EC2 public access on NETBIOS port 138
+## Deny EC2 Public Access on NETBIOS Port 138
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -271,7 +271,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 public access on SQL port 1434
+## Deny EC2 Public Access on SQL Port 1434
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -284,7 +284,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 public access on PostgreSQL Port 5432
+## Deny EC2 Public Access on PostgreSQL Port 5432
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -297,7 +297,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 public access on RDP port 3389
+## Deny EC2 Public Access on RDP Port 3389
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -310,7 +310,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 public access on HTTP port 80
+## Deny EC2 Public Access on HTTP Port 80
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -323,7 +323,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 public access on MySQL port 3306
+## Deny EC2 Public Access on MySQL Port 3306
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -349,7 +349,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny public access to Redshift 
+## Deny Public Access to Redshift 
 **Risk:** High
 
 **Target:** [Redshift](https://docs.aws.amazon.com/redshift/?id=docs_gateway)<br/>
@@ -364,7 +364,7 @@ When your Amazon Redshift clusters are publicly accessible via public IP address
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny public access to OpenSearch 
+## Deny Public Access to OpenSearch 
 **Risk:** High
 
 **Target:** [OpenSearch](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)<br/>
@@ -378,7 +378,7 @@ When OpenSearch is publicly accessible via public IP address, every machine on t
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny Security Group public access on Memcached port 11211 
+## Deny Security Group Public Access on Memcached Port 11211 
 **Risk:** High
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -391,7 +391,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny Security Group public access on Redis port 6379
+## Deny Security Group Public Access on Redis Port 6379
 **Risk:** High
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -415,7 +415,7 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 **Resolution**<br/>
 [Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
 
-## Deny customer managed policy with full administrative privileges
+## Deny Customer-Managed Policy with Full Administrative Privileges
 **Risk:** Medium
 
 **Target:** [IAM Customer Managed Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html#customer-managed-policies)
@@ -424,9 +424,9 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 IAM customer managed that allow full '* : *' administrative privileges should not be created.
 
 **Resolution**<br/>
-[Update the customer managed policy to revoke the access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-edit.html#edit-managed-policy-console)
+[Update the customer-managed policy to revoke the access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-edit.html#edit-managed-policy-console)
 
-## Detach any Customer Managed Policy with Full Access from IAM Role
+## Detach Any Customer-Managed Policy with Full Access from IAM Role
 **Risk:** Medium
 
 **Target:** [IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
@@ -437,7 +437,7 @@ IAM customer managed or inline policies that allow full '* : *' administrative p
 **Resolution**<br/>
 [Detach policy from role](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)
 
-## Detach any Customer Managed Policy with Full Access from IAM User
+## Detach Any Customer-Managed Policy with Full Access from IAM User
 **Risk:** Medium
 
 **Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
@@ -496,7 +496,7 @@ All the expired SSL/TLS certificates stored in AWS IAM should be removed to conf
 **Resolution**<br/>
 [Remove the expired IAM certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html#delete-server-certificate)
 
-## Only use IAM groups to assign User Permissions
+## Only Use IAM Groups to Assign User Permissions
 **Risk:** Medium
 
 **Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
@@ -591,7 +591,7 @@ Monitoring failed console logins may decrease lead time to detect an attempt to 
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for disabling or scheduled deletion of customer-created CMKs
+## Configure Log Metric Filter and Alarm for Disabling or Scheduled Deletion of Customer-Created CMKs
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -603,7 +603,7 @@ Create Amazon CloudWatch alarms for AWS KMS Customer Master Keys so that it will
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Configure log metric filter and alarm for S3 bucket policy changes
+## Configure Log Metric Filter and Alarm for S3 Bucket Policy Changes
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -701,7 +701,7 @@ Monitoring AWS Organizations changes can help you prevent any unwanted, accident
 [Configure CloudTrail to deliver log files from multiple regions](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/receive-cloudtrail-log-files-from-multiple-regions.html)<br/>
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
-## Enable AWS Security hub
+## Enable AWS Security Hub
 **Risk:** Medium
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -746,7 +746,7 @@ If User needs access keys, make them create for themselves and create them in a 
 **Resolution**<br/>
 [Delete user access keys](https://docs.aws.amazon.com/cli/latest/reference/iam/delete-access-key.html)<br/>
 
-## Encrypt EMR data
+## Encrypt EMR Data
 **Risk:** High
 
 **Target:** [Elastic map Reduce](https://docs.aws.amazon.com/emr/?id=docs_gateway)
@@ -758,7 +758,7 @@ Protect your data by enforcing encryption for data at rest and in transit
 [Encrypt data at rest and in transit](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-data-encryption.html)
 
 
-## Protect public API with key source
+## Protect Public API with Key Source
 **Risk:** Critical
 
 **Target:** [Amazon API Gateway](https://docs.aws.amazon.com/apigateway/?id=docs_gateway)
@@ -785,7 +785,7 @@ A publicly accessible database is vulnerable to credential stuffing.  Unauthoriz
 [Deny public Access](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html#USER_VPC.Hiding)
 
 
-## Enable IAM password policy
+## Enable IAM Password Policy
 **Risk:** Critical
 
 **Target:** [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)<br/>
@@ -797,7 +797,7 @@ Enforce a strong password policy on IAM console authentications.
 [Setup password policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html)
 
 
-## Deny Lambda functions Administrative Privilege
+## Deny Administrative Permissions to Lambda Functions
 **Risk:** High
 
 **Target:** [Lambda](https://docs.aws.amazon.com/lambda/index.html)<br/>
@@ -809,7 +809,7 @@ Least privileges should be granted to lambda functions. Administrative Access an
 [Update Lambda Permissions](https://docs.aws.amazon.com/lambda/latest/dg/lambda-permissions.html)
 
 
-## Deny Default Security Group public access
+## Deny Public Access in Default Security Group
 **Risk:** **Critical**
 
 **Target:** [Security Group](
@@ -822,7 +822,7 @@ Your default Security Group should practice the principle of least privilege.
 [Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
 
 
-## Deny public access to ELB
+## Deny Public Access to ELB
 **Risk:  Critical**
 
 **Target:** [Elastic Load Balancer]
@@ -874,7 +874,7 @@ Secure your clusters by enabling secure node to node communications
 [Encrypt OpenSearch data in transit](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ntn.html)
 
 
-## Use Customer Managed Key to encrypt OpenSearch data at rest
+## Use Customer-Managed Key to Encrypt Opensearch Data at Rest
 **Risk:** **high**
 
 **Target:** [Open Search]
@@ -887,7 +887,7 @@ Always use Customer Managed Keys to secure OpenSearch
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
 
 
-## Use Customer Managed Key to encrypt EFS
+## Encrypt EFS Using Customer-Managed Keys
 **Risk:** **high**
 
 **Target:** [Elastic File System]
@@ -932,7 +932,7 @@ Enabling MFA Delete on S3 buckets can help prevent accidental bucket deletions
 **Resolution**<br/>
 [Enable MFA Delete on S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/MultiFactorAuthenticationDelete.html)
 
-## Enable S3 bucket object level read operation logging
+## Enable S3 Bucket Object-Level Logging for Read Events
 **Risk:** **medium**
 
 **Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
@@ -943,7 +943,7 @@ Enabling object-level logging will help you meet data compliance requirements wi
 **Resolution**<br/>
 [Configure Object-level logging for S3 bucket read events](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/enable-cloudtrail-events.html)
 
-## Enable S3 bucket object level write operation logging
+## Enable S3 Bucket Object-Level Logging for Write Events
 **Risk:** **medium**
 
 **Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
@@ -967,7 +967,7 @@ Restrict resource execution to default regions to avoid latency and cross-region
 [Choose Default Region](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/select-region.html)
 Update identified resource region
 
-## Clean up Unused ELB
+## Clean Up Unused ELB
 **Risk:** Medium
 
 **Target:** [Elastic Load Balancer](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
@@ -1258,7 +1258,7 @@ Remove unused Amazon Machine Images to lower the cost of monthly AWS bill.
 **Resolution:**
 Deregister the image and then delete the associated snapshot
 
-## Update Amazon EC2 instances generation
+## Update Amazon EC2 Instances Generation
 **Risk:** high
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
@@ -1280,7 +1280,7 @@ Encrypting secrets is a best practice
 **Resolution:**
 [Encrypt Secrets](https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html)
 
-## Disable public access to EKS Cluster endpoint
+## Disable Public Access for EKS Cluster Endpoint
 **Risk:** high
 
 **Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
@@ -1291,7 +1291,7 @@ Disable public access to EKS cluster endpoint to avoid exposing private data and
 **Resolution:**
 [Disable public accessibility of EKS cluster endpoint](https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html)
 
-## Enable encryption for EKS Kubernetes Secrets using envelope encryption
+## Enable Envelope Encryption for EKS Kubernetes Secrets
 **Risk:** high
 
 **Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
@@ -1302,7 +1302,7 @@ Enable encryption for EKS Kubernetes Secrets using envelope encryption in order 
 **Resolution:**
 [Update the Security groups](https://docs.aws.amazon.com/eks/latest/userguide/sec-group-reqs.html)
 
-## Enable control plane logs for EKS
+## Enable Control Plane Logs for EKS
 **Risk:** high
 
 **Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
@@ -1313,7 +1313,7 @@ Enable control plane logs for EKS to send audit and diagnostic logs directly to 
 **Resolution:**
 [Enable EKS control plane logging for Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/control-plane-logs.html)
 
-## Update EKS cluster version to the latest
+## Update EKS Cluster Version to Latest Version
 **Risk:** high
 
 **Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
@@ -1324,7 +1324,7 @@ EKS cluster version should be updated to the latest version in order to introduc
 **Resolution:**
 [Update the Kubernetes version](https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html)
 
-## Disable all inbound traffic to EKS Cluster other than TCP port 443
+## Disable All Inbound Traffic for EKS Cluster Other than TCP POrt 443
 **Risk:** high
 
 **Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
@@ -1347,7 +1347,7 @@ If a DB instance has not had a connection for a prolonged period of time, you ca
 **Resolution:**
 Consider taking a snapshot and deleting
 
-## Underutilized Redshift Cluster
+## Check for Underutilized Amazon Redshift Clusters
 **Risk:** medium
 
 **Target:**<br/>
@@ -1416,7 +1416,7 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool
 **Risk:** High
 
-## Fix Invalid AMI Reference in Launch Configuration
+## Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images
 **Risk:** High
 
 ## Remove Inactive IAM Users after 90 Days
