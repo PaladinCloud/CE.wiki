@@ -1403,3 +1403,41 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 ## Create AWS KMS Customer Master Key for Database-Tier
 **Risk:** Critical
+
+## Restrict EC2 RunInstance Privilege to Non-allow Listed IAM Role
+**Risk:** Critical
+
+## Deny Networking Privileges to Non-allow Listed IAM Roles
+**Risk:** Critical
+
+Deny Lambda Privilege to Non-allow Listed IAM Roles
+**Risk:** Critical
+
+## Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool
+**Risk:** High
+
+## Fix Invalid AMI Reference in Launch Configuration
+**Risk:** High
+
+## Remove Inactive IAM Users after 90 Days
+**Risk:** High
+
+## Deny Public Access to Non-Allow Listed S3 Buckets
+**Risk:** High
+
+## Deny Public Access to Non-allow Listed S3 Buckets
+**Risk:** Critical
+
+## Assign Mandatory Tags to ECS Cluster 
+**Risk:** Low
+
+## Deny Full Administrative Privileges to Customer Managed Policy
+**Risk:** Medium
+
+## Enable S3 Bucket Object-Level Logging for Read Events
+**Risk:** High
+
+## Enable S3 Bucket Object-Level Logging for Write Events
+**Risk:** High
+
+
