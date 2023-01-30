@@ -1,217 +1,3 @@
-<!-- a normal html comment -->
-
-<details>
-  <summary>Analytics</summary>
-
-1. [**Assign EMR standard region**](#assign-resource-standard-region)
-1. [**Assign OpenSearch standard region**](#assign-resource-standard-region)
-1. [**Deny public access to OpenSearch**](#deny-public-access-to-opensearch)
-1. [**Encrypt OpenSearch Data at Rest**](#encrypt-opensearch-data-at-rest)
-1. [**Encrypt OpenSearch Data in Transit**](#encrypt-opensearch-data-in-transit)
-1. [**Encrypt EMR data**](#ncrypt-emr-data)
-1. [**Use CMK to encrypt OpenSearch data at rest**](#Use-customer-managed-key-to-encrypt-opensearch-data-at-rest)
-
-</details>
-<details>
-  <summary>Compute</summary>
-
-1. [**Assign Standard Region to EC2 Instance**](#assign-resource-standard-region)
-1. [**Assign Lambda Instance standard region**](#assign-resource-standard-region)
-1. [**Deny Public Access to Ports on EC2 Instances**](#deny-public-access-to-ports-on-EC2-instances)
-1. [**Deny EC2 public access on HTTP port 80**](#deny-ec2-public-access-on-http-port-80)
-1. [**Deny EC2 public access on MySQL port 3306**](#deny-ec2-public-access-on-mysql-port-3306)
-1. [**Deny EC2 public access on NETBIOS port 138**](#deny-ec2-public-access-on-port-138)
-1. [**Deny EC2 public access on port 8080**](#deny-ec2-public-access-on-port-8080)
-1. [**Deny EC2 public access on PostgreSQL port 5432**](#deny-ec2-public-access-on-postgresql-port-5432)
-1. [**Deny EC2 public access on RDP port 3389**](#deny-ec2-public-access-on-rdp-port-3389)
-1. [**Deny EC2 public access on SQL port 1434**](#deny-ec2-public-access-on-sql-port-1434)
-1. [**Deny EC2 public access on SSH port 22**](#deny-ec2-public-access-on-ssh-port-22)
-1. [**Deny Lambda functions Administrative Privilege**](#deny-lambda-functions-administrative-privilege)
-1. [**Underutilized EC2**](#underutilized-ec2)
-1. [**Unused EC2**](#unused-asset)
-1. [**Remove unused Amazon Machine Images**](#remove-unused-amazon-machine-images)
-1. [**Update Amazon EC2 instances generation**](#update-amazon-ec2-instances-generation)
-</details>
-</details>
-<details>
-  <summary>Containers</summary>
-
-1. [**Enable Envelope Encryption for EKS Secrets**](#enable-envelope-encryption-for-eks-secrets)
-1. [**Disable public access to EKS Cluster endpoint**](#disable-public-access-to-eks-cluster-endpoint)
-1. [**Enable encryption for EKS Kubernetes Secrets using envelope encryption**](#enable-encryption-for-eks-kubernetes-secrets-using-envelope-encryption)
-1. [**Enable control plane logs for EKS**](#enable-control-plane-logs-for-eks)
-1. [**Update EKS cluster version to the latest**](#update-eks-cluster-version-to-the-latest)
-1. [**Disable all inbound traffic to EKS Cluster other than TCP port 443**](#disable-all-inbound-traffic-to-eks-Cluster-other-than-tcp-port-443)
-
-</details>
-<details>
-  <summary>Cryptography and PKI</summary>
-
-1. [**Assign KMS Standard Region**](#assign-resource-standard-region)
-1. [**Delete Expired ACM Certificates**](#delete-expired-acm-certificates)
-
-</details>
-<details>
-  <summary>Database</summary>
-
-1. [**Assign DynamoDB standard region**](#assign-resource-standard-region)
-1. [**Assign RDS Snapshot standard region**](#assign-resource-standard-region)
-1. [**Assign RDS Database standard region**](#assign-resource-standard-region)
-1. [**Assign RedShift standard region**](#assign-resource-standard-region)
-1. [**Deny Public Access to RDS Database**](#deny-public-access-to-rds-database)
-1. [**Deny Public Access to RDS Snapshots**](#deny-public-access-to-rds-snapshots)
-1. [**Deny Public Access to Redshift**](#deny-public-access-to-redshift)
-1. [**Encrypt DocumentDB**](#encrypt-documentdb)
-1. [**Encrypt DynamoDB Accelerator(DAX) Cluster**](#encrypt-dynamodb-acceleratordax-cluster)
-1. [**Encrypt ElastiCache for Redis Data**](#encrypt-elastiCache-for-redis-data)
-1. [**Encrypt RDS Snapshot**](#encrypt-rds-snapshot)
-1. [**Delete AWS RDS DB Instances Running in Idle Mode**](#delete-aws-rds-db-instances-running-in-idle-mode)
-1. [**Underutilized Redshift Cluster**](#underutilized-redshift-cluster)
-1. [**Enable RDS Auto Minor Version Upgrade**](#enable-rds-auto-minor-version-upgrade)
-
-</details>
-<details>
-  <summary>Front-End Web & Mobile</summary>
-
-1. [**Assign Standard Region to SNS Topic**](#assign-standard-region-to-sns-topic)
-
-</details>
-<details>
-  <summary>Machine Learning</summary>
-
-1. [**Encrypt Comprehend Analysis Results**](#encrypt-comprehend-analysis-results)
-
-</details>
-<details>
-  <summary>Management and Governance</summary>
-
-1. [**Enable CloudTrail Global Services**](#enable-cloudtrail-global-services)
-1. [**Enable CloudTrail Multi Region**](#enable-cloudtrail-multi-region-support)
-1. [**Enable Validation for CloudTrail Log File**](#enable-validation-for-cloudtrail-log-file)
-1. [**Encrypt CloudTrail to use KMS CMKs**](#encrypt-cloudtrail-to-use-kms-cmks)
-
-</details>
-<details>
-  <summary>Migration & Transfer</summary>
-
-1. [**Deny public access to DMS**](#deny-public-access-to-dms)
-
-</details>
-<details>
-  <summary>Networking & Content Delivery</summary>
-
-1. [**Enable ELB Access Logs**](#enable-elb-access-logs)
-1. [**Enable CloudFront Access Logs**](#enable-cloudFront-access-logs)
-1. [**Assign API standard region**](#assign-resource-standard-region)
-1. [**Assign ELB standard region**](#assign-resource-standard-region)
-1. [**Assign ASG standard region**](#assign-resource-standard-region)
-1. [**Assign ElasticIP standard region**](#assign-resource-standard-region)
-1. [**Assign Standard Region to Elastic Network Interfaces (ENI) Resource**](#assign-resource-standard-region)
-1. [**Assign LaunchConfig standard region**](#assign-resource-standard-region)
-1. [**Assign SecurityGroup standard region**](#assign-resource-standard-region)
-1. [**Assign Subnet standard region**](#assign-resource-standard-region)
-1. [**Assign VPC to standard region**](#assign-resource-standard-region)
-1. [**Deny public access to ELB**](#deny-public-access-to-elb)
-1. [**Enable Secure Listener**](#enable-secure-listener)
-1. [**Enable VPC flow Logs**](#enable-vpc-flow-logs)
-1. [**Protect public API with key source**](#protect-public-api-with-key-source)
-1. [**Clean up Unused ELB**](#clean-up-unused-elb)
-1. [**Unused ElasticIP**](#unused-elasticip)
-1. [**Restrict Inbound Traffic on Remote Server Administration Port 22**](#restrict-inbound-traffic-on-remote-server-administration-port-22)
-1. [**Restrict Inbound Traffic on Remote Server Administration Port 3389**](#restrict-inbound-traffic-on-remote-server-administration-port-3389)
-1. [**Renew Expired domain names registered with AWS Route 53**](#renew-expired-domain-names-registered-with-aws-route-53)
-1. [**Enable Privacy protection for domain names registered with AWS Route 53**](#enable-privacy-protection-for-domain-names-registered-with-aws-route-53)
-1. [**Enable Auto renew for domain names registered with AWS Route 53**](#enable-auto-renew-for-domain-names-registered-with-aws-route-53)
-1. [**Enable Transfer lock for domain names registered with AWS Route 53**](#enable-transfer-lock-for-domain-names-registered-with-aws-route-53)
-1. [**Restore Expired domain names registered with AWS Route 53 within Validity period**](#restore-expired-domain-names-registered-with-aws-route-53-within-validity-period)
-1. [**Use Route 53 service as DNS service for the registered domains**](#use-route-53-service-as-dns-service-for-the-registered-domains)
-1. [**Implement sender policy framework for AWS route 53 hosted zones**](#implement-sender-policy-framework-for-aws-route-53-hosted-zones)
-1. [**Delete DNS Entry that points to missing EIP**](#delete-dns-entry-that-points-to-missing-eip)
-1. [**Enable DNSSEC signing for AWS Route 53 hosted zones**](#enable-dnssec-signing-for-aws-route-53-hosted-zones)
-1. [**Enable Query Logging for AWS Route 53 hosted zones**](#enable-query-logging-for-aws-route-53-hosted-zones)
-</details>
-<details>
-  <summary>Security, Identity, and Compliance</summary>
-
-1. [**Enable IAM password policy**](#enable-iam-password-policy)
-1. [**Enable MFA for Root User**](#enable-mfa-for-root-user)
-1. [**Set the Rotation Period of IAM Access Keys to 90 Days**](#set-the-rotation-period-of-iam-access-keys-to-90-days)
-1. [**Deny customer managed policy with full administrative privileges**](#deny-customer-managed-policy-with-full-administrative-privileges)
-1. [**Detach any Customer Managed Policies with Full Access from the IAM Role**](#detach-any-customer-managed-policies-with-full-access-from-iam-role)
-1. [**Detach any Customer Managed Policy with Full Access from IAM User**](#detach-any-customer-managed-policies-with-full-access-from-iam-user)
-1. [**Configure Dedicated IAM Role for AWS Support Access**](#configure-dedicated-iam-role-for-aws-support-access)
-1. [**Enable Hardware MFA for Root Account**](#enable-hardware-mfa-for-root-account)
-1. [**Use Single Access Key for IAM User**](#use-single-access-key-for-iam-user)
-1. [**Delete Expired IAM Certificates**](#Delete-expired-iam-certificates)
-1. [**Only use IAM groups to assign User Permissions**](#only-use-iam-groups-to-assign-user-permissions)
-1. [**Remove Root User Account Access Key**](#remove-root-user-account-access-key)
-1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#configure-log-metric-filter-and-alarm-for-unauthorized-api-calls)
-1. [**Configure Log Metric Filter and Alarm for Changes to Network Gateways**](#configure-log-metric-filter-and-alarm-for-management-console-sign-in-without-mfa)
-1. [**Configure Log Metric Filter and Alarm for Root Account Usage**](#configure-log-metric-filter-and-alarm-for-root-account-usage)
-1. [**Configure Log Metric Filter and Alarm for IAM Policy Changes**](#configure-log-metric-filter-and-alarm-for-iam-policy-changes)
-1. [**Configure Log Metric Filter and Alarm for CloudTrail Configuration Changes**](#configure-log-metric-filter-and-alarm-for-cloudtrail-configuration-changes)
-1. [**Configure Log Metric Filter and Alarm for AWS Management Console Authentication Failures**](#configure-log-metric-filter-and-alarm-for-aws-management-console-authentication-failures)
-1. [**Configure log metric filter and alarm for disabling or scheduled deletion of customer created CMKs**](#configure-log-metric-filter-and-alarm-for-disabling-or-scheduled-deletion-of-customer-created-cmks)
-1. [**Configure log metric filter and alarm for S3 bucket policy changes**](#configure-log-metric-filter-and-alarm-for-s3-bucket-policy-changes)
-1. [**Configure Log Metric Filter and Alarm for AWS Config Configuration Changes**](#configure-log-metric-filter-and-alarm-for-aws-config-configuration-changes)
-1. [**Configure Log Metric Filter and Alarm for Security Group Changes**](#configure-log-metric-filter-and-alarm-for-security-group-changes)
-1. [**Configure Log Metric Filter and Alarm for NACL Changes**](#configure-log-metric-filter-and-alarm-for-nacl-changes)
-1. [**Configure Log Metric Filter and Alarm for Changes to Network Gateways**](#configure-log-metric-filter-and-alarm-for-changes-to-network-gateways)
-1. [**Configure Log Metric Filter and Alarm for Route Table Changes**](#configure-log-metric-filter-and-alarm-for-route-table-changes)
-1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#configure-log-metric-filter-and-alarm-for-vpc-changes)
-1. [**Configure Log Metric Filter and Alarm for AWS Organizations Changes**](#configure-log-metric-filter-and-alarm-for-aws-organizations-changes)
-1. [**Enable AWS Security hub**](#enable-aws-security-hub)
-1. [**Enable Automatic Rotation for Customer Master Keys**](#enable-automatic-rotation-for-customer-master-keys)
-1. [**Check root user account is being used recently**](#check-root-user-account-is-being-used-recently)
-1. [**Check Keys that were created at the same time as the initial user setup and have a console password**](#check-Keys-that-were-created-at-the-same-time-as-the-initial-user-setup-and-have-a-console-password)
-
-</details>
-<details>
-  <summary>Storage</summary>
-
-1. [**Assign Standard Region to EBS Volume**](#assign-resource-standard-region)
-1. [**Assign EFS Standard Region**](#assign-resource-standard-region)
-1. [**Assign S3 Standard Region**](#assign-resource-standard-region)
-1. [**Deny Public Access to EBS Snapshots**](#deny-public-access-to-ebs-snapshots)
-1. [**Encrypt EBS Volume**](#encrypt-ebs-volume)
-1. [**Encrypt EFS**](#encrypt-efs)
-1. [**Check for Underutilized Amazon EBS Volumes**](#check-for-underutilized-amazon-ebs-volumes)
-1. [**Unused EBS Volumes**](#delete-unused-ebs-volumes)
-1. [**Use CMK to encrypt EFS**](#Use-customer-managed-key-to-encrypt-efs)
-1. [**Encrypt S3 Buckets at Rest**](#encrypt-s3-buckets-at-rest)
-1. [**Deny HTTP Requests to S3 Bucket**](#deny-http-requests-to-s3-bucket)
-1. [**Enable MFA Delete on S3 Bucket**](#enable-mfa-delete-on-s3-bucket)
-1. [**Enable S3 bucket object level read operation logging**](#enable-s3-bucket-object-level-read-operation-logging)
-1. [**Enable S3 bucket object level write operation logging**](#enable-s3-bucket-object-level-write-operation-logging)
-</details>
-<details>
-  <summary>Tagging</summary>
-
-1. [**Assign Mandatory Tags to Auto-Scaling Groups**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to Cloud Formation Stacks**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to CloudFront**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to DynamoDB**](#assign-mandatory-tags) 
-1. [**Assign Mandatory Tags to Tag EBS snapshots**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to EBS Volumes**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to EC2 Instance**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to AWS Elastic File System**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to Elasticache**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to Application ELB**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to AWS Elastic MapReduce**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to AWS Key Management Services**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to Lambda Functions**](#assign-mandatory-tags)
-1. [**Assign OpenSearch mandatory tags**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to RDS Database**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to Redshift**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to S3**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to the Network Security Group**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to SQL Database**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to SQL Server**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to Subnets**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to VPC**](#assign-mandatory-tags)
-1. [**Assign Mandatory Tags to VPNGateway**](#assign-mandatory-tags)
-</details>
-
 ## Enable MFA for Root User
 **Risk: Critical**
 
@@ -1586,13 +1372,34 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 [Set AutoUpgrade to true](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html#USER_UpgradeDBInstance.Upgrading.AutoMinorVersionUpgrades)
 
 ## Encrypt Athena Query Results
-## Assign Standard Region to Resource
-## Delete Unused Security Groups
-## Assign Mandatory Tags to ECS Task Definition
-## Enable VPC Flow logs for all VPCs
-## Assign Standard Regions to Security Groups
-## Assign User Permission Only through IAM Groups 
-## Assign Standard Region to VPC Resource
-## Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port
-## Encrypt EBS Volume with Customer Managed Keys
+**Risk:** High
 
+## Assign Standard Region to Resource
+**Risk:** Low
+
+## Delete Unused Security Groups
+**Risk:** Low
+
+## Assign Mandatory Tags to ECS Task Definition
+**Risk:** Low
+
+## Enable VPC Flow logs for all VPCs
+**Risk:** Low
+
+## Assign Standard Regions to Security Groups
+**Risk:** Low
+
+## Assign User Permission Only through IAM Groups
+**Risk:** Medium
+ 
+## Assign Standard Region to VPC Resource
+**Risk:** Low
+
+## Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port
+**Risk:** Critical
+
+## Encrypt EBS Volume with Customer Managed Keys
+**Risk:** Critical
+
+## Create AWS KMS Customer Master Key for Database-Tier
+**Risk:** Critical
