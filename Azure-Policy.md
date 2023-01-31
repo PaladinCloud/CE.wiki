@@ -368,7 +368,7 @@ Use disk encryption for Virtual Machine boot volume
 
 <!--- policy --->
 
-## Deny NSG public access to RDP port 3389
+## Deny NSG Public Access to RDP port 3389
 **Risk:** **Critical**
 
 **Target:**<br/>
@@ -573,7 +573,7 @@ Diagnostic logs provide valuable operational information but are overly descript
 
 <!--- policy --->
 
-## Disable Key Vault diagnostic logs
+## Disable Key Vault Diagnostic Logs
 **Risk:** medium<br/>
 
 **Target**<br/>
@@ -587,7 +587,7 @@ Diagnostic logs provide valuable operational information but are overly descript
 
 <!--- policy --->
 
-## Disable Logic App diagnostic logs
+## Disable Logic App Diagnostic Logs
 **Risk:** medium<br/>
 
 **Target**<br/>
@@ -601,7 +601,7 @@ Diagnostic logs provide valuable operational information but are overly descript
 
 <!--- policy --->
 
-## Disable Service Bus diagnostic logs
+## Disable Service Bus Diagnostic Logs
 **Risk:** medium<br/>
 
 **Target**<br/>
@@ -822,7 +822,7 @@ Ensure that  Storage account is configured to deny access to traffic from all ne
 **Reference** : [FireWall and Virtual Networks](https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security?tabs=azure-portal) <br/>
 
 <!--- policy --->
-## Enable latest TLS version
+## Enable Latest TLS Version
 **Risk: Medium**
 
 **Description**<br/>
@@ -871,7 +871,7 @@ Ensure that Soft Delete feature is enabled for Microsoft Azure Storage blob obje
 5.check enable soft delete for blob and add 30 days<br/>
 6.save the changes<br/>
 
-## Encrypt Storage Account for Activity Logs using CMK
+## Encrypt Storage Account for Activity Logs Using CMK
 **Risk: Medium**
 
 **Description**<br/>
@@ -1045,3 +1045,56 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 
 <!--- policy --->
 ## Enable Auto-Provisioning of Log Analytics
+
+## Enable Azure Key Vault Customer Managed Key
+**Risk: High**
+
+## Set Expiration Date for Keys in Key Vault
+**Risk: Medium**
+
+## Set Expiration Date for Secrets in Key Vault
+**Risk: Medium**
+
+## Enable Diagnostic Logs in Key Vault
+**Risk: Medium**
+
+##Configure Network Security Group Flow Log Retention Period to more than 90 Days
+**Risk: Medium**
+
+## Enable Delete Protection for the Key Vault
+**Risk: Medium**
+
+## Deny Public Access to Storage Account
+**Risk: Critical**
+
+## Assign Mandatory Tags to Network Interface
+**Risk: High**
+
+## Assign Mandatory Tags to Load Balancer
+**Risk: High**
+
+## Enable Auditing for Advanced Data Security SQL Server 
+**Risk: Medium**
+
+## Enable Log Alert for Delete MySQL Database
+**Risk: High**
+
+## Enable Log Alert for Create/Update Network Security Group
+**Risk: High**
+
+## Enable Alert for Azure SQL Advanced Threat Detection
+**Risk: High**
+
+## Enable log Alert for Create/Update PostgreSQL DB
+**Risk: High**
+
+Enable log Alert for Create/Update Load Balancer
+**Risk: High**
+
+
+
+
+
+
+
+
