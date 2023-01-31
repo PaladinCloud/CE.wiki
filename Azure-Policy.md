@@ -1091,6 +1091,120 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 Enable log Alert for Create/Update Load Balancer
 **Risk: High**
 
+## Enable log Alert for Create/Update Virtual Machine
+**Risk: High**
+
+## Enable log Alert for Load Balancer
+**Risk: High**
+
+## Enable log Alert for Account Delete VM
+**Risk: High**
+
+## Enable log Alert for Create/Update SQL DB
+**Risk: High**
+
+## Deny Public Access to SQL Server Port 1434
+**Risk: Critical**
+
+## Enable the HTTP/2 protocol Azure App Service Web Applications
+**Risk: Low**
+
+## Configure 'Send Scan Report to' within Vulnerability Assessment under SQL Server
+**Risk: Medium**
+
+## Set all Users Option to Owner in Email Notifications for MS Defender
+**Risk: Medium**
+
+## Enable Adaptive Application Controls on Virtual Machines
+**Risk: Medium**
+
+## Check Unrestricted Network Access to Storage Accounts
+**Risk: High**
+
+## Check Storage VNet Integration
+**Risk: High**
+
+## Configure Metric Alert Rules on Batch Accounts
+**Risk: High**
+
+## Enable Diagnostic Logs in Batch Accounts 
+**Risk: High**
+
+## Enable Diagnostic Logs in Service Bus
+**Risk: High**
+
+## Enable Azure Storage Account Customer Managed Keys
+**Risk: High**
+
+## Enable Web Tier Customer Managed Keys
+**Risk: High**
+
+## Install Vulnerability Assessment Solution on Virtual Machines
+**Risk: High**
+
+## Install Monitoring Agent on Machines
+**Risk: High**
+
+## Use a Vulnerability Assessment Solution to Remediate vulnerabilities
+**Risk: High**
+
+## Configure Email In Data Security Settings
+**Risk: High**
+
+## Enable Azure Threat Detection on SQL Server
+**Risk: High**
+
+## Install Endpoint Protection for VM
+**Risk: High**
+
+## Configure Container Security
+**Risk: High**
+
+## Disable Plain FTP Deployment
+**Risk: Medium**
+
+## Enable Immutable Blob Storage
+**Risk: High**
+
+## Configure Latest Minimum TLS Version for Storage Account
+**Risk: Medium**
+
+## Enable Transparent Data Encryption for SQL Database
+**Risk: High**
+
+## Configure the Latest TLS Version for WebApp
+**Risk: High**
+
+## Monitor missing Endpoint Protection in Security Center
+**Risk: High**
+
+## Enable Diagnostics Logs in Namespaces
+**Risk: Medium**
+
+## Check Encryption for SQL TDE Protector
+**Risk: High**
+
+## Enable Vulnerability Assessment on SQL Servers
+**Risk: High**
+
+## Classify Sensitive Data in SQL Database
+**Risk: High**
+
+## Set the Severity of the Notification Alerts in MS Defender to High
+**Risk: Medium**
+
+## Assign Subnet to Network Security Group
+**Risk: High**
+
+## Install System Updates on Virtual Machines
+**Risk: High**
+
+
+
+
+
+
+
 
 
 
