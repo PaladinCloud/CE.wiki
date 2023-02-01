@@ -1190,9 +1190,6 @@ Enable log Alert for Create/Update Load Balancer
 ## Classify Sensitive Data in SQL Database
 **Risk: High**
 
-## Set the Severity of the Notification Alerts in MS Defender to High
-**Risk: Medium**
-
 ## Assign Subnet to Network Security Group
 **Risk: High**
 
@@ -1219,9 +1216,6 @@ Enable log Alert for Create/Update Load Balancer
 
 ## Enable Private Cluster for AKS
 **Risk: Low**
-
-## Enable Auto-Provisioning of Log Analytics Agent
-**Risk: Medium**
 
 ## Remove Custom Owner Roles
 **Risk: Medium**
