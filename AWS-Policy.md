@@ -746,7 +746,7 @@ If User needs access keys, make them create for themselves and create them in a 
 **Resolution**<br/>
 [Delete user access keys](https://docs.aws.amazon.com/cli/latest/reference/iam/delete-access-key.html)<br/>
 
-## Encrypt EMR Data
+## Enable EMR Data Encryption
 **Risk:** High
 
 **Target:** [Elastic map Reduce](https://docs.aws.amazon.com/emr/?id=docs_gateway)
