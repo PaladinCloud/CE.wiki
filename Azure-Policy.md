@@ -1199,6 +1199,34 @@ Enable log Alert for Create/Update Load Balancer
 ## Install System Updates on Virtual Machines
 **Risk: High**
 
+## Enable Diagnostic logs in Logic Apps
+**Risk: High**
+
+## Enable Trusted Microsoft Services to Access Storage Account
+**Risk: Medium**
+
+## Define Authorized IP Ranges for AKS API Server
+**Risk: Low**
+
+## Enable Add-on Policies for AKS
+**Risk: Low**
+
+## Enable Auto-Provisioning of Log Analytics Agent
+**Risk: Medium**
+
+## Disable Kubernetes Dashboard
+**Risk: Low**
+
+## Enable Private Cluster for AKS
+**Risk: Low**
+
+## Enable Auto-Provisioning of Log Analytics Agent
+**Risk: Medium**
+
+## Remove Custom Owner Roles
+**Risk: Medium**
+
+
 
 
 
