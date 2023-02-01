@@ -117,6 +117,29 @@ This policy identifies Load Balancer HTTPS target proxies that are not configure
 **Resolution:**<br/>
  Enabling QUIC protocol in load balancer target https proxies adds advantage by establishing connections faster, stream-based multiplexing, improved loss recovery, and eliminates head-of-line blocking.
 
+## Enable Automatic Restart for VM Instances
+**Risk: Medium**<br/>
+
+**Target:** [VM Instances](https://cloud.google.com/compute/docs/instances)<br/>
+
+**Description**<br/>
+To improve reliability, ensure that Google Cloud Compute Engine service restarts automatically your virtual machine instances when they are terminated due to non-user initiated reasons such as maintenance events, hardware, and software failures.
+  
+**Resolution:**<br/>
+ Navigate to Google Compute Engine dashboard at https://console.cloud.google.com/compute. In the navigation panel, select VM instances to access the list with all the Compute Engine instances provisioned for the selected project. Click on the name of the virtual machine (VM) instance that you want to reconfigure (see Audit section part I to identify the right instance). On the selected resource configuration page, click EDIT to enter the instance edit mode. In the Availability policies section, select On (recommended) from the Automatic restart dropdown list to enable automatic restart for the selected Google Cloud virtual machine instance. Click Save to apply the configuration changes. Repeat steps no. 5 – 8 to enable automatic restart for other production virtual machine (VM) instances available in the selected project.
+ 
+ 
+ ## Disable Auto-Delete for VM Instance Persistent Disks
+**Risk: Medium**<br/>
+
+**Target:** [VM Instances](https://cloud.google.com/compute/docs/instances)<br/>
+
+**Description**<br/>
+Ensure that the Auto-Delete behavior rule is disabled for the persistent disks attached to your Google Cloud virtual machine (VM) instances in order to protect the VM data from being deleted and meet security and compliance requirements.
+  
+**Resolution:**<br/>
+Navigate to Google Compute Engine dashboard at https://console.cloud.google.com/compute. In the navigation panel, select VM instances to access the list with all the Compute Engine instances provisioned for the selected project. Click on the name of the virtual machine (VM) instance that you want to reconfigure. On the selected resource configuration page, click EDIT to enter the instance edit mode. In the Boot disk section, select Keep disk from When deleting instance dropdown list, to disable the Auto-Delete behavior rule and keep the boot disk when the VM instance is terminated. In the Additional disks section, if the selected instance has additional disks attached, click on the disk box header, select Keep disk under Deletion rule, and click Done to close the configuration box. Repeat this step to disable the Auto-Delete behavior for all the required data disks attached. Click Save to apply the configuration changes.
+
 ## GCP cloud function configured with overly permissive ingress setting
 **Risk: Medium**<br/>
 
