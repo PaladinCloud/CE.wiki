@@ -1103,9 +1103,6 @@ Enable log Alert for Create/Update Load Balancer
 ## Enable log Alert for Create/Update SQL DB
 **Risk: High**
 
-## Deny Public Access to SQL Server Port 1434
-**Risk: Critical**
-
 ## Enable the HTTP/2 protocol Azure App Service Web Applications
 **Risk: Low**
 
