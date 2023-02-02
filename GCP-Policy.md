@@ -851,3 +851,35 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 
 ## Avoid Assigning Service Roles to IAM Users on a Project Level
 **Risk:** Medium
+
+## Disable Alpha Clusters for Production Workloads
+**Risk:** Critical 
+
+## Disable Basic Authentication using Static Passwords
+**Risk:** Critical
+
+## Disable Client Certificate Authentication for GKE Cluster
+**Risk:** Critical
+
+## Disable Kubernetes Web UI
+**Risk:** Critical
+
+## Disable Legacy Authorization
+**Risk:** Medium
+
+## Enable Cloud Logging and Monitoring
+**Risk:** Medium
+
+## Enable VPC Flow Logs and Intranode Visibility.
+**Risk:** Medium
+
+## Configure VPC-Native for Clusters in GKE
+**Risk:** Medium
+
+## Enforce Separate Service Account Duties for Users
+**Risk:** High
+
+## Enforce Separation of Duties while Assigning KMS Related Roles to Users
+**Risk:** Medium
+
+
