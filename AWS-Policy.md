@@ -1452,3 +1452,5 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Restrict Internet Access to Elastic Search Endpoint
 **Risk:** Critical
 
+## Restrict Internet Access to Classic ELB
+**Risk:** Critical
