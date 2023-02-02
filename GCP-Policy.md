@@ -836,3 +836,17 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 
 ## Configure Production Cloud SQL Database Instances for High Availability
 **Risk:** High 
+
+## Deny Legacy Subnet Mode for VPC
+**Risk:** Medium
+
+## Assign Mandatory Tags to BigQueryDataset
+**Risk:** High
+
+## Assign Mandatory Tags with BigQueryTable
+**Risk:** High
+
+## Assign Mandatory Tags to CloudStorage
+**Risk:** High
+
+
