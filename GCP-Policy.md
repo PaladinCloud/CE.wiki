@@ -800,3 +800,10 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 
 ## Assign Mandatory Tags to VPC Firewall
 **Risk:** High
+
+## Deny Public Access to ICMP
+**Risk:** Critical
+
+## Enable Secure Boot for Shielded GKE Nodes
+**Risk:** Medium
+
