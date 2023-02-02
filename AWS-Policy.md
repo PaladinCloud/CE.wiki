@@ -989,7 +989,7 @@ Cleaning up unused EBS saves money and prevents misuse.
 **Resolution:**
 [Delete EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-deleting-volume.html)
 
-## Unused ElasticIP
+##  Delete Unused Elastic IPs
 **Risk:** High 
 
 **Target:** [ElasticIP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
