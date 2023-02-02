@@ -818,3 +818,16 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 
 ## Assign Mandatory Tags to CloudSQL
 **Risk:** High
+
+## Enable Auto-Upgrade for GKE Nodes
+**Risk:** Medium
+
+## Enable Automated Backups for Cloud SQL Database
+**Risk:** Medium
+
+## Enable cloudsql.enable_pgaudit Database Flag for PostgreSQL Instance
+**Risk:** Medium
+
+## Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys
+**Risk:** High
+
