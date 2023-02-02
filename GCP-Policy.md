@@ -831,3 +831,8 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys
 **Risk:** High
 
+## Migrate VM Instance during Maintenance
+**Risk:** High
+
+## Configure Production Cloud SQL Database Instances for High Availability
+**Risk:** High 
