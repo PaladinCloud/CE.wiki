@@ -835,7 +835,7 @@ Do not open you ELB up to the internet.
 [Config internal only ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html)
 
 
-## Enable Secure Listener
+## Enable CLB Secure Listener
 **Risk:** **Critical**
 
 **Target:** [Elastic Load Balancer]
