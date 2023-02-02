@@ -807,3 +807,14 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Enable Secure Boot for Shielded GKE Nodes
 **Risk:** Medium
 
+## Assign Mandatory Tags to PubSub Topics
+**Risk:** High
+
+## Deny Usage of Public IP Addresses for SQL Database Instances
+**Risk:** Medium
+
+## Disable IP Forwarding for Compute Instances
+**Risk:** Medium
+
+## Assign Mandatory Tags to CloudSQL
+**Risk:** High
