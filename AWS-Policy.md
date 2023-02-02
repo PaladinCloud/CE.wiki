@@ -822,7 +822,7 @@ Your default Security Group should practice the principle of least privilege.
 [Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
 
 
-## Deny Public Access to ELB
+## Restrict Internet Access to Application ELB 
 **Risk:  Critical**
 
 **Target:** [Elastic Load Balancer]
