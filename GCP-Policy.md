@@ -755,12 +755,19 @@ Make sure Google Compute Engine instances are not configured with the default se
 https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances
 
 ## Enable Log_disconnections DB Flag for PostgreSQL
-## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
-## Enable cloudsql.enable_pgaudit Database Flag for Postgresql Instance
-## Enable VPC Flow Logs and Intranode Visibility
-## Disable Legacy Authorization
-## Deny Allowlist of all Public IP Addresses Cloud SQL Database Instances
+**Risk:** Medium
 
+## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
+**Risk:** Medium
+
+## Enable cloudsql.enable_pgaudit Database Flag for Postgresql Instance
+**Risk:** Medium
+
+## Enable VPC Flow Logs and Intranode Visibility
+**Risk:** Medium
+
+## Disable Legacy Authorization
+**Risk:** Medium
 
 ## Create Clusters with Private Nodes
 
@@ -787,3 +794,9 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 **Resolution:**<br/>
 1. Go to Kubernetes Engine by visiting https://console.cloud.google.com/kubernetes/list <br/>
 2. Select the desired cluster, and within the Details pane, make sure the 'Endpoint' does not have a public IP address. <br/>
+
+## Deny Public Access to VM Instance
+**Risk:** Critical
+
+## Assign Mandatory Tags to VPC Firewall
+**Risk:** High
