@@ -1437,4 +1437,18 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Enable S3 Bucket Object-Level Logging for Write Events
 **Risk:** High
 
+## Ensure that Ports Associated with Security Group and ALB are Same
+**Risk:** High
+
+## Ensure that Ports Associated with Security Group and ELB are Same
+**Risk:** High
+
+## Encrypt DocumentDB using Customer Managed Keys
+**Risk:** High
+
+## Encrypt DynamoDB Tables using Customer Managed Keys
+**Risk:** High
+
+## Restrict Internet Access to Elastic Search Endpoint
+**Risk:** Critical
 
