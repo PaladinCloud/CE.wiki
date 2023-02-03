@@ -1470,5 +1470,11 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Prevent Unauthorized Cloudfront Content distribution
 **Risk:** Medium
 
+## Check the Expiry status of the ACM Certificate
+**Risk:** High
 
+## Enable EMR Data Encryption
+**Risk:** Critical
 
+## Configure Log Metric Filter and Alarm for Disabling or Scheduled Deletion of Customer-Created CMKs
+**Risk:** Medium
