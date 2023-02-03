@@ -1631,3 +1631,19 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 
 ## Do Not Use Deprecated EC2 Instances Types to Launch Instances
 **Risk:** Medium
+
+## Encrypt AWS AMI
+**Risk:** High
+
+## Enable AWS Guard Duty Service Across all Regions and Accounts
+**Risk:** High
+
+## Deny Public Access in Default Security Group
+**Risk:** Critical
+
+## Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts
+**Risk:** High
+
+## Resolve IAM Access Analyzer Findings
+**Risk:** High
+
