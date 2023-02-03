@@ -1521,3 +1521,8 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Configure Log Metric Filter and Alarm for S3 Bucket Policy Changes
 **Risk:** Medium
 
+## Enable Control Plane Logs for EKS
+**Risk:** High
+
+
+
