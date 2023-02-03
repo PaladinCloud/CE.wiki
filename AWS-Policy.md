@@ -1524,5 +1524,7 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Enable Control Plane Logs for EKS
 **Risk:** High
 
+## Remove Access Keys Associated with the Root User
+**Risk:** Medium
 
 
