@@ -1527,4 +1527,16 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Remove Access Keys Associated with the Root User
 **Risk:** Medium
 
+## Deny Public Access to EC2 Instances on Port 3389
+**Risk:** Critical
+
+## Deny S3 Vulnerability on EC2 Instance
+**Risk:** Medium
+
+## Deny S4 Vulnerability on EC2 Instance
+**Risk:** High
+
+## Deny S5 Vulnerability on EC2 Instance
+**Risk:** Critical
+
 
