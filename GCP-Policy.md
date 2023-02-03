@@ -921,3 +921,18 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Set 'User Connections' Database Flag for SQL Server Instance to a Non-Limiting Value
 **Risk:** Medium
 
+## Remove User Options Database Flag for Cloud SQL SERVER Instance
+**Risk:** Low
+
+## Delete Unused Application ELB
+**Risk:** High
+
+## Disable Public Access to EKS Cluster Endpoint
+**Risk:** High
+
+## Enable AWS Security Hub
+**Risk:** Medium
+
+## Enable Envelope Encryption for EKS Kubernetes Secrets
+**Risk:** High
+
