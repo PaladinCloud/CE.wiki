@@ -1478,3 +1478,19 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 
 ## Configure Log Metric Filter and Alarm for Disabling or Scheduled Deletion of Customer-Created CMKs
 **Risk:** Medium
+
+## Ensure the Validity of Security Group Reference in the Launch Config 
+**Risk:** Critical
+
+## Enable ELB HTTPS Listener
+**Risk:** High
+
+## Enable Envelope Encryption for EKS Kubernetes Secrets
+**Risk:** Critical
+
+## Encrypt AppFlow Using CMK
+**Risk:** High
+
+## Encrypt DMS Replication Using CMK
+**Risk:** High
+
