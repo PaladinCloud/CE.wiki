@@ -891,3 +891,21 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Rotate Key Management Service Encryption Keys every 90 Days
 **Risk:** Medium
 
+## Enable skip_show_database Flag for Cloud SQL
+**Risk:** Medium
+
+## Encrypt Application Layer Secrets for GKE Cluster
+**Risk:** Critical
+
+## Encrypt GKE Cluster Node using CMK
+**Risk:** High
+
+## Set log_min_error_statement database flag for Postgres Instance to Error or Stricter
+**Risk:** Medium
+
+## Enable DNSSEC security feature for Google Cloud DNS-managed zones
+**Risk:** Medium
+
+## Disable Cross DB Ownership Flag for SQL DB Server
+**Risk:** High
+
