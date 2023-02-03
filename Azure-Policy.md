@@ -1220,6 +1220,11 @@ Enable log Alert for Create/Update Load Balancer
 ## Restrict Network Ports on Network Security Groups Associated to VM
 **Risk: High**
 
+## Enable Disk Encryption Monitoring and Recommendations for Microsoft Azure Virtual Machines (VMs)
+**Risk: Medium**
+
+
+
 
 
 
