@@ -1539,4 +1539,35 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Deny S5 Vulnerability on EC2 Instance
 **Risk:** Critical
 
+## Delete Expired IAM Certificates
+**Risk:** Medium
 
+## Ensure that no Guard Duty Findings are Found for an EC2 Instance
+**Risk:** High
+
+## Check the Expiry status of the IAM Certificate
+**Risk:** High
+
+## Downsize EC2 Instances with Low Utilization  
+**Risk:** High
+
+## Restrict full IAM Access to Non-Admin IAM Roles
+**Risk:** High
+
+## Assign Standard Region to API Resource
+**Risk:** Low
+
+## Assign Standard Region to Appelb Resource
+**Risk:** Low
+
+## Assign Standard Region to Dynamodb
+**Risk:** Low
+
+## Assign Standard Region to EFS Resource
+**Risk:** Low
+
+## Assign Standard Region to Elasticache Resource
+**Risk:** Low
+
+## Assign Standard Region to Elastic IP Resource
+**Risk:** Low
