@@ -1500,3 +1500,24 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Resolve IAM Access Analyzer Findings
 **Risk:** High
 
+## Enable Cloudtrail for Multi-Region
+**Risk:** Medium
+
+## Enable Access Log to Cloudfront and attach to the Mentioned Bucket
+**Risk:** High
+
+## Enable the Access log to App ELB and attach it to the mentioned bucket
+**Risk:** High
+
+## Enable Access Log for Classic ELB and attach it to the mentioned bucket
+**Risk:** High
+
+## Restrict Internet Access to EC2 Instance with Remotely Exploitable Vulnerability (S5)
+**Risk:** Critical
+
+## Ensure that EC2 Instances are not Left in a Stopped State for more than 60 Days
+**Risk:** Low
+
+## Configure Log Metric Filter and Alarm for S3 Bucket Policy Changes
+**Risk:** Medium
+
