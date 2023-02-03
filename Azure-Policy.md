@@ -1223,6 +1223,11 @@ Enable log Alert for Create/Update Load Balancer
 ## Enable Disk Encryption Monitoring and Recommendations for Microsoft Azure Virtual Machines (VMs)
 **Risk: Medium**
 
+## Enable App Service Web App Authentication
+**Risk: Medium**
+
+
+
 
 
 
