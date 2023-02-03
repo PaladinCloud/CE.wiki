@@ -1619,3 +1619,15 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 
 ## Deny Listed Privileges to Service Account
 **Risk:** Critical
+
+## Delete Unused EBS Volumes
+**Risk:** High
+
+## Restrict Unauthorized HTML Content on Cloudfront
+**Risk:** Critical
+
+## Restrict Core Networking Privileges to Non-Allow listed IAM Users 
+**Risk:** Critical
+
+## Do Not Use Deprecated EC2 instances types to Launch Instances
+**Risk:** Medium
