@@ -1629,5 +1629,5 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Restrict Core Networking Privileges to Non-Allow listed IAM Users 
 **Risk:** Critical
 
-## Do Not Use Deprecated EC2 instances types to Launch Instances
+## Do Not Use Deprecated EC2 Instances Types to Launch Instances
 **Risk:** Medium
