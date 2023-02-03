@@ -1617,3 +1617,5 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Deny Security Group Public Access on Redis port 6379
 **Risk:** Critical
 
+## Deny Listed Privileges to Service Account
+**Risk:** Critical
