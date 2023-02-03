@@ -955,8 +955,8 @@ Enabling object-level logging will help you meet data compliance requirements wi
 [Configure Object-level logging for S3 bucket write events](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/enable-cloudtrail-events.html)
 
 
-## Assign Resource Standard Region
-**Risk: medium**
+## Assign Standard Region to Resource 
+**Risk: Low**
 
 **Target:** All Resources<br/>
 
@@ -1324,7 +1324,7 @@ EKS cluster version should be updated to the latest version in order to introduc
 **Resolution:**
 [Update the Kubernetes version](https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html)
 
-## Disable All Inbound Traffic for EKS Cluster Other than TCP POrt 443
+## Disable All Inbound Traffic for EKS Cluster Other than TCP Port 443
 **Risk:** high
 
 **Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
@@ -1373,9 +1373,6 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 ## Encrypt Athena Query Results
 **Risk:** High
-
-## Assign Standard Region to Resource
-**Risk:** Low
 
 ## Delete Unused Security Groups
 **Risk:** Low
@@ -1557,7 +1554,7 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Assign Standard Region to API Resource
 **Risk:** Low
 
-## Assign Standard Region to Appelb Resource
+## Assign Standard Region to App ELB Resource
 **Risk:** Low
 
 ## Assign Standard Region to Dynamodb
@@ -1603,6 +1600,9 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 **Risk:** Low
 
 ## Assign Standard Region to Stack
+**Risk:** Low
+
+## Assign Standard Region to SNS Topic
 **Risk:** Low
 
 ## Deny Public Access to Redshift Attached Security Group
