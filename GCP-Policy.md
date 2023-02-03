@@ -912,3 +912,12 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Check for Publicly Accessible Cloud KMS Keys
 **Risk:** Critical
 
+## Disable Log_min_duration_statement Database Flag for PostgreSQL Instance
+**Risk:** Medium
+
+## Enable Integrity Monitoring for Shielded GKE Nodes
+**Risk:** Medium
+
+## Set 'User Connections' Database Flag for SQL Server Instance to a Non-Limiting Value
+**Risk:** Medium
+
