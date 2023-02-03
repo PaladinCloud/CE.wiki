@@ -1454,3 +1454,21 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 
 ## Restrict Internet Access to Classic ELB
 **Risk:** Critical
+
+## Terminate/Delete Idle Load Balancers
+**Risk:** High
+
+## Assign Standard Region to KMS Resource
+**Risk:** Low
+
+## Assign Mandatory Tags to Classic ELB
+**Risk:** High
+
+## Assign Mandatory Tags to Elastic Search Resources
+**Risk:** High
+
+## Prevent Unauthorized Cloudfront Content distribution
+**Risk:** Medium
+
+
+
