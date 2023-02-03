@@ -1571,3 +1571,49 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 
 ## Assign Standard Region to Elastic IP Resource
 **Risk:** Low
+
+## Assign Standard Region to Elasticsearch Resource
+**Risk:** Low
+
+## Assign Standard Region to EMR Resource
+**Risk:** Low
+
+## Assign Standard Region to RDS DB Resource
+**Risk:** Low
+
+## Assign Standard Region to Redshift Resource
+**Risk:** Low
+
+## Assign Standard Region to ASG Resource
+**Risk:** Low
+
+## Assign Standard Region to Classic ELB Resource
+**Risk:** Low
+
+## Assign Standard Region to Lambda
+**Risk:** Low
+
+## Assign Standard Region to Launchconfig
+**Risk:** Low
+
+## Assign Standard Region to RDS Snapshot
+**Risk:** Low
+
+## Assign Standard Region to Snapshot
+**Risk:** Low
+
+## Assign Standard Region to Stack
+**Risk:** Low
+
+## Deny Public Access to Redshift Attached Security Group
+**Risk:** Critical
+
+## Deny Hosting Website or Redirecting Requests for S3 Bucket
+**Risk:** High
+
+## Deny Security Group Public Access on Memcached Port 11211
+**Risk:** Critical
+
+## Deny Security Group Public Access on Redis port 6379
+**Risk:** Critical
+
