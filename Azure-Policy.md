@@ -1217,8 +1217,8 @@ Enable log Alert for Create/Update Load Balancer
 ## Remove Custom Owner Roles
 **Risk: Medium**
 
-
-
+## Restrict Network Ports on Network Security Groups Associated to VM
+**Risk: High**
 
 
 
