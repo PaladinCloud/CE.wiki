@@ -1647,3 +1647,12 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Resolve IAM Access Analyzer Findings
 **Risk:** High
 
+## Enable IAM Policy Password
+**Risk:** Critical
+
+## Deny Administrative Permissions to Lambda Functions
+**Risk:** High
+
+## Increase AWS Service Limits to Meet Growing Needs
+**Risk:** Medium
+
