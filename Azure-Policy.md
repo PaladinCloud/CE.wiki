@@ -1235,7 +1235,8 @@ Enable log Alert for Create/Update Load Balancer
 ## Enable Control Plane Logs for EKS
 **Risk: High**
 
-
+## Ensure that MySQL Flexible Database Server has the Latest TLS Version
+**Risk: Medium**
 
 
 
