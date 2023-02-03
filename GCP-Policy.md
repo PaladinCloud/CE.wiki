@@ -882,4 +882,9 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Enforce Separation of Duties while Assigning KMS Related Roles to Users
 **Risk:** Medium
 
+## Deny Access to GKE Cluster
+**Risk:** Critical
+
+## Disable External Scripts Enabled Flag for SQL Server Database Instances
+**Risk:** Medium
 
