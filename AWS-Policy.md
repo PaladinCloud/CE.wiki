@@ -1494,3 +1494,9 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Encrypt DMS Replication Using CMK
 **Risk:** High
 
+## Configure Task Log Driver
+**Risk:** High
+
+## Resolve IAM Access Analyzer Findings
+**Risk:** High
+
