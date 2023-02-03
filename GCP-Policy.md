@@ -139,7 +139,7 @@ Ensure that the disks attached to your Virtual Machine Instance are encrypted wi
 **Resolution:**<br/>
 [Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-supplied-encryption)
 
-## Enable Confidential Computing for Compute Instances
+## Enable Shielded VM for Compute Instance
 
 **Risk:** Medium
 
@@ -908,4 +908,7 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 
 ## Disable Cross DB Ownership Flag for SQL DB Server
 **Risk:** High
+
+## Check for Publicly Accessible Cloud KMS Keys
+**Risk:** Critical
 
