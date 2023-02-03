@@ -1229,7 +1229,11 @@ Enable log Alert for Create/Update Load Balancer
 ## Set SQL Audit Retention Duration
 **Risk: High**
 
+## Enable AKS Cluster Monitoring
+**Risk: Medium**
 
+## Enable Control Plane Logs for EKS
+**Risk: High**
 
 
 
