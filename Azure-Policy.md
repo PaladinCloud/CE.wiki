@@ -1226,7 +1226,8 @@ Enable log Alert for Create/Update Load Balancer
 ## Enable App Service Web App Authentication
 **Risk: Medium**
 
-
+## Set SQL Audit Retention Duration
+**Risk: High**
 
 
 
