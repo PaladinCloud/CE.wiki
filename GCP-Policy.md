@@ -888,3 +888,6 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Disable External Scripts Enabled Flag for SQL Server Database Instances
 **Risk:** Medium
 
+## Rotate Key Management Service Encryption Keys every 90 Days
+**Risk:** Medium
+
