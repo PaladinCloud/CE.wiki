@@ -1,3 +1,12 @@
+<details>
+  <summary>Cost</summary>
+
+1. [**Delete AWS RDS DB Instances Running in Idle Mode**](#delete-aws-rds-db-instances-running-in-idle-mode)
+1. [**Terminate/Delete Idle Load Balancers**](#terminate-delete-idle-load-balancers)
+
+
+</details>
+
 ## Enable MFA for Root User
 **Risk: Critical**
 
