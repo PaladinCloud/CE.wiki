@@ -3,6 +3,16 @@
 
 1. [**Delete AWS RDS DB Instances Running in Idle Mode**](#delete-aws-rds-db-instances-running-in-idle-mode)
 1. [**Terminate/Delete Idle Load Balancers**](#terminatedelete-idle-load-balancers)
+1. [**Downsize EC2 Instances with Low Utilization**](#downsize-EC2-Instances-with-Low-Utilization)
+1. [**Check for Underutilized Amazon EBS Volumes**](#check-for-underutilized-amazon-ebs-volumes)
+1. [**Check for Underutilized Amazon Redshift Clusters**](#Check-for-Underutilized-Amazon-Redshift-Clusters)
+1. [**Delete Unused Application ELB**](#delete-unused-application-elb)
+1. [**Clean Up Unused ELB**](#cleanup-unused-elb)
+1. [**Delete Unused EBS Volumes**](#Delete-Unused-EBS-Volumes)
+1. [**Delete Unused Elastic IPs**](#Delete-Unused-Elastic-IPs)
+
+
+
 
 
 </details>
@@ -1662,4 +1672,7 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 
 ## Increase AWS Service Limits to Meet Growing Needs
 **Risk:** Medium
+
+## Delete Unused Application ELB
+**Risk:** High
 
