@@ -1656,5 +1656,3 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Increase AWS Service Limits to Meet Growing Needs
 **Risk:** Medium
 
-## Restrict Internet access to Security Group with SSH Port 22
-**Risk:** High
