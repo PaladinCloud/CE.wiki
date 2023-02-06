@@ -34,6 +34,13 @@
 1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#Configure-Log-Metric-Filter-and-Alarm-for-Unauthorized-API-Calls)
 1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-VPC-Changes)
 1. [**Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images**](#Ensure-AWS-Launch-Configurations-Are-Utilizing-Active-Amazon-Machine-Images)
+1. [**Configure Task Log Driver**](#Configure Task Log Driver)
+1. [**Resolve IAM Access Analyzer Findings**](#Resolve-IAM-Access-Analyzer-Findings)
+
+
+
+
+
 
 
 
