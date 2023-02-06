@@ -90,31 +90,6 @@ Configure Custom SSL policy for https target proxy instead of default gcp policy
 **Resolution:**<br/>
 Configure Custom SSL policy for https target proxy instead of default gcp policy
 
-
-## Assign Mandatory Tags
-**Risk:** High<br/>
-
-**Requires:** [GCP Tagging](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing)
-
-**Description**
-All cloud assets should be tagged with the following mandatory tags: 
-* Application
-* Environment
-
-Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
-
-Tag name: Application <br/>
-Tag value: Rebellion
-]
-Tag name: Environment <br/>
-Tag value: Production | Staging | Test | Performance | Demo <br/>
-OR <br/>
-Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonProd::Demo
-
-**Resolution**<br/>
-Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
-
-
 ## Encrypt VM Disk with Customer Managed Encryption Keys
 
 **Risk:** High
@@ -262,18 +237,6 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on My
 
 **Description:**
 Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on Oracle port 1521 in order to reduce the attack surface. 
-
-**Resolution:**<br/>
-[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
-
-## Deny Firewall public access to all ports
-
-**Risk: Critical**
-
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
-
-**Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) to restrict to any  ports to reduce the attack surface. 
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
@@ -818,9 +781,6 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 
 ## Assign Mandatory Tags to CloudSQL
 **Risk:** High
-
-## Enable Auto-Upgrade for GKE Nodes
-**Risk:** Medium
 
 ## Enable Automated Backups for Cloud SQL Database
 **Risk:** Medium
