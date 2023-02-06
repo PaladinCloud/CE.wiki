@@ -767,7 +767,7 @@ This feature will reduce the chance of compromised CMKs.
 **Resolution**<br/>
 [Enable automatic rotation for your customer-managed Customer Master Keys](https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html)<br/>
 
-## Check root user account is being used recently
+## Limit the Usage of the Root User Account
 **Risk:** high
 
 **Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
@@ -1268,7 +1268,7 @@ Deregister the image and then delete the associated snapshot
 ## Update Amazon EC2 Instances Generation
 **Risk:** high
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** Cost
 
 **Description**<br/>
 Latest generation has multiple advantages over previous generation such as better hardware, lower costs and better HVM.
