@@ -10,6 +10,33 @@
 1. [**Clean Up Unused ELB**](#cleanup-unused-elb)
 1. [**Delete Unused EBS Volumes**](#Delete-Unused-EBS-Volumes)
 1. [**Delete Unused Elastic IPs**](#Delete-Unused-Elastic-IPs)
+</details>
+<details>
+  <summary>Operations</summary>
+1. [**Check the Expiry status of the ACM Certificate**](#Check-the-Expiry-status-of-the-ACM-Certificate)
+1. [**Configure Log Metric Filter and Alarm for AWS Config Configuration Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-AWS-Config-Configuration-Changes)
+1. [**Configure Log Metric Filter and Alarm for AWS Organizations Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-AWS-Organizations-Changes)
+1. [**Configure Log Metric Filter and Alarm for CloudTrail Configuration Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-CloudTrail-Configuration-Changes)
+1. [**Configure Log Metric Filter and Alarm for Disabling or Scheduled Deletion of Customer-Created CMKs**](#Configure-Log-Metric-Filter-and-Alarm-for-Disabling-or-Scheduled-Deletion-of-Customer-Created-CMKs)
+1. [**Configure Log Metric Filter and Alarm for IAM Policy Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-IAM-Policy-Changes)
+1. [**Configure Log Metric Filter and Alarm for AWS Management Console Authentication Failures**](#Configure-Log-Metric-Filter-and-Alarm-for-AWS-Management-Console-Authentication-Failures)
+1. [**Configure Log Metric Filter and Alarm for Management Console Sign in Without MFA**](#Configure-Log-Metric-Filter-and-Alarm-for-Management-Console Sign-in-Without-MFA)
+1. [**Configure Log Metric Filter and Alarm for NACL Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-NACL-Changes)
+1. [**Configure Log Metric Filter and Alarm for Changes to Network Gateways**](#Configure-Log-Metric-Filter-and-Alarm-for-Changes-to-Network-Gateways)
+1. [**Configure Log Metric Filter and Alarm for Root Account Usage**](#Configure-Log-Metric-Filter-and-Alarm-for-Root-Account-Usage)
+1. [**Configure Log Metric Filter and Alarm for Route Table Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-Route-Table-Changes)
+1. [**Configure Log Metric Filter and Alarm for S3 Bucket Policy Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-S3-Bucket-Policy-Changes)
+1. [**Configure Log Metric Filter and Alarm for Security Group Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-Security-Group-Changes)
+1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#Configure-Log-Metric-Filter-and-Alarm-for-Unauthorized-API-Calls)
+1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-VPC-Changes)
+1. [**Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images**](#Ensure-AWS-Launch-Configurations-Are-Utilizing-Active-Amazon-Machine-Images)
+
+
+
+
+
+
+
 
 
 
