@@ -195,7 +195,7 @@ DAX may contain sensitive or customer information. Best practice is encrypt to p
 [Encrypt data in-transit](https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/DAXEncryptionInTransit.html)
 
 
-## Enable VPC Flow Logs
+## Enable VPC Flow Logs for All VPCs
 **Risk:** High
 
 **Target:** [VPC](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/vpc-tkv.html) 
@@ -349,8 +349,8 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny Public Access to Redshift 
-**Risk:** High
+## Deny Public Access to Redshift Attached Security Group
+**Risk:** Critical
 
 **Target:** [Redshift](https://docs.aws.amazon.com/redshift/?id=docs_gateway)<br/>
 **Requires:** <br/>
@@ -1380,8 +1380,6 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 ## Assign Mandatory Tags to ECS Task Definition
 **Risk:** Low
 
-## Enable VPC Flow logs for all VPCs
-**Risk:** Low
 
 ## Assign Standard Regions to Security Groups
 **Risk:** Low
