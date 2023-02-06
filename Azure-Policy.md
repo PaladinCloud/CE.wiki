@@ -515,36 +515,6 @@ Enable SQL Server auditing to retain, report, and analyze database activity.<br/
 **Resolution**<br/>
 [Enable Auditing](https://docs.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql#setup-auditing)
 
-<!--- policy --->
-
-## Deny Public Access to Blob Container
-**Risk: Critical**<br/>
-
-**Target**<br/>
-[Blob Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)<br/>
-
-**Description**<br/>
-Protect your data by making Blob Container private
-
-**Resolution**<br/>
-[Make your Container private](https://docs.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent)
-
-<!--- policy --->
-
-## Unused Subnet
-**Risk:** medium<br/>
-
-**Target**<br/>
-[Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/network-overview)<br/>
-
-**Description**<br/>
-Unused subnets should be deleted to prevent reuse, misuse and potential security risks.
-
-**Resolution**<br/>
-Use the resourceID to find the subnet in the Azure console and delete it
-
-<!--- policy --->
-
 ## Deny Full Administrator Privilege to Azure Key Vault 
 **Risk:** high
 
@@ -571,21 +541,6 @@ Diagnostic logs provide valuable operational information but are overly descript
 **Resolution**<br/>
 [Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/batch/batch-diagnostics)
 
-<!--- policy --->
-
-## Disable Key Vault Diagnostic Logs
-**Risk:** medium<br/>
-
-**Target**<br/>
-[Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/overview)<br/>
-
-**Description**<br/>
-Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
-
-**Resolution**<br/>
-[Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging)
-
-<!--- policy --->
 
 ## Disable Logic App Diagnostic Logs
 **Risk:** medium<br/>
@@ -602,32 +557,15 @@ Diagnostic logs provide valuable operational information but are overly descript
 <!--- policy --->
 
 ## Disable Service Bus Diagnostic Logs
-**Risk:** medium<br/>
+**Risk:** high<br/>
 
-**Target**<br/>
-[Service Bus](https://docs.microsoft.com/en-us/azure/service-bus-messaging/)
+**Target:** Security<br/>
 
 **Description**<br/>
 Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
 
 **Resolution**<br/>
 [Disable diagnostic logging](https://docs.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings?tabs=portal)
-
-<!--- policy --->
-
-## Enable Log Alert
-**Risk: **High
-
-**Target**<br/>
-[Azure Monitor](https://docs.microsoft.com/en-us/azure/azure-monitor/overview)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Enable Log Alerts](https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log)
-
-<!--- policy --->
 
 ## Encrypt Azure Storage Using CMK
 **Risk: **High
@@ -822,8 +760,8 @@ Ensure that  Storage account is configured to deny access to traffic from all ne
 **Reference** : [FireWall and Virtual Networks](https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security?tabs=azure-portal) <br/>
 
 <!--- policy --->
-## Enable Latest TLS Version
-**Risk: Medium**
+## Configure the Latest TLS Version for WebApp
+**Risk: High**
 
 **Description**<br/>
 Ensure that latest version of TLS encryption protocol to secure the applications traffic over the Internet and comply with the industry standards.<br/><br/>
@@ -976,25 +914,6 @@ Ensure that your Microsoft Azure Virtual Hard Disk (VHD) volumes are using Custo
 8.Click Save<br/>
 9Go back to the VM and re-attach the disk<br/>
 
-
-<!--- policy --->
-## In MS defender, ensure That 'All users with the following roles' is set to 'Owner'
-**Risk: Medium**
-
-**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
-
-**Description**<br/>
-In MS defender email notifications for security alerts for a subscription, 'All users with the following roles' should be set to 'Owner'.
-
-**Resolution**<br/>
-1.Login to Azure console and navigate to Microsoft defender for cloud.
-2.Click on Environment settings option.
-3.Click on the subscription.
-4.Click on Email Notifications.
-5. In the dropdown 'All users with following roles', select owner.
-
-
-<!--- policy --->
 ## Configure Additional E-mail Address in MS Defender
 **Risk: Medium**
 
