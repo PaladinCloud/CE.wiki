@@ -11,8 +11,10 @@
 1. [**Delete Unused EBS Volumes**](#Delete-Unused-EBS-Volumes)
 1. [**Delete Unused Elastic IPs**](#Delete-Unused-Elastic-IPs)
 </details>
+
 <details>
   <summary>Operations</summary>
+
 1. [**Check the Expiry status of the ACM Certificate**](#Check-the-Expiry-status-of-the-ACM-Certificate)
 1. [**Configure Log Metric Filter and Alarm for AWS Config Configuration Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-AWS-Config-Configuration-Changes)
 1. [**Configure Log Metric Filter and Alarm for AWS Organizations Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-AWS-Organizations-Changes)
