@@ -422,20 +422,6 @@ When your Amazon Redshift clusters are publicly accessible via public IP address
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny Public Access to OpenSearch 
-**Risk:** High
-
-**Target:** [OpenSearch](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)<br/>
-**Requires:** <br/>
-    [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
-
-**Description**<br/>
-When OpenSearch is publicly accessible via public IP address, every machine on the Internet can establish a connection increasing the opportunity for malicious activity such as Distributed Denial of Service (DDoS) attacks.
-
-**Resolution**<br/>
-[Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
-
-
 ## Deny Security Group Public Access on Memcached Port 11211 
 **Risk:** High
 
@@ -793,17 +779,6 @@ Use of Root Account is inconsistent with the principles of least privilege and s
 [Change the 'root' user password](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)<br/>
 [Deactivate or delete any access keys associate with the 'root' user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html)<br/>
 
-## Check Keys that were created at the same time as the initial user setup and have a console password
-**Risk:** high
-
-**Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
-
-**Description**<br/>
-If User needs access keys, make them create for themselves and create them in a separate step from user creation.
-
-**Resolution**<br/>
-[Delete user access keys](https://docs.aws.amazon.com/cli/latest/reference/iam/delete-access-key.html)<br/>
-
 ## Enable EMR Data Encryption
 **Risk:** High
 
@@ -814,20 +789,6 @@ Protect your data by enforcing encryption for data at rest and in transit
 
 **Resolution**<br/>
 [Encrypt data at rest and in transit](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-data-encryption.html)
-
-
-## Protect Public API with Key Source
-**Risk:** Critical
-
-**Target:** [Amazon API Gateway](https://docs.aws.amazon.com/apigateway/?id=docs_gateway)
-
-**Description**<br/>
-Amazon API gateway resources are by default publicly accessible, API not protected by a Lambda Authorizer or  API key can lead to data leaks and security breaches.
-
-**Resolution**<br/>
-[Choose an API key source](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-key-source.html)<br/>
-[Lambda Authorizer](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html)<br/>
-[Enable API Key](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-key-source.html)
 
 
 ## Deny Public Access to RDS Database
@@ -1294,22 +1255,10 @@ EC2 instances running at < 10% CPU and network I/O of 5MB or less for the past 4
 **Resolution:**
 Consider a smaller machine or moving the workload to a shared server.
 
-## Unused Asset
-**Risk:** high
-
-**Target:** All Services
-
-**Description**<br/>
-Unused resource incur costs without providing value, they may also create a security risk
-
-**Resolution:**
-Delete your unused resources
-
 ## Remove unused Amazon Machine Images
 **Risk:** high
 
-**Target:** [AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)
-
+**Target:** Cost
 **Description**<br/>
 Remove unused Amazon Machine Images to lower the cost of monthly AWS bill.
 
