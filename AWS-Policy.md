@@ -54,6 +54,15 @@
 1. [**Assign Standard Region to KMS Resource**](#Assign-Standard-Region-to-KMS-Resource)
 1. [**Assign Standard Region to Redshift Resource**](#Assign-Standard-Region-to-Redshift-Resource)
 1. [**Assign Standard Region to RDS DB Resource**](#Assign-Standard-Region-to-RDS-DB-Resource)
+1. [**Assign Standard Region to VPC Resource**](#Assign-Standard-Region-to-VPC-Resource)
+1. [**Assign Standard Region to ASG Resource**](#Assign-Standard-Region-to-ASG-Resource)
+1. [**Assign Standard Region to Classic ELB Resource**](#Assign-Standard-Region-to-Classic-ELB-Resource)
+1. [**Assign Standard Region to Lambda**](#Assign-Standard-Region-to-Lambda)
+1. [**Assign Standard Region to Launchconfig**](#Assign-Standard-Region-to-Launchconfig)
+1. [**Assign Standard Region to RDS Snapshot**](#Assign-Standard-Region-to-RDS Snapshot)
+
+
+
 
 
 
