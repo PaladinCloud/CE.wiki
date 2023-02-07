@@ -34,7 +34,7 @@
 1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#Configure-Log-Metric-Filter-and-Alarm-for-Unauthorized-API-Calls)
 1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-VPC-Changes)
 1. [**Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images**](#Ensure-AWS-Launch-Configurations-Are-Utilizing-Active-Amazon-Machine-Images)
-1. [**Configure Task Log Driver**](#Configure Task Log Driver)
+1. [**Configure Task Log Driver**](#Configure-Task-Log-Driver)
 1. [**Resolve IAM Access Analyzer Findings**](#Resolve-IAM-Access-Analyzer-Findings)
 1. [**Enable AWS Guard Duty Service across All Regions and Accounts**](#Resolve-IAM-Access-Analyzer-Findings)
 1. [**Enable Access Log to CloudFront and Attach to the Mentioned Bucket**](#Enable-Access-Log-to-CloudFront-and-Attach-to-the-Mentioned-Bucket)
@@ -47,7 +47,7 @@
 1. [**Assign Standard Region to Dynamodb**](#Assign-Standard-Region-to-Dynamodb)
 1. [**Assign Standard Region to EFS Resource**](#Assign-Standard-Region-to-EFS-Resource)
 1. [**Assign Standard Region to Elasticache Resource**](#Assign-Standard-Region-to-Elasticache-Resource)
-1. [**Assign Standard Region to Elastic IP Resource**](#Assign-Standard-Region-to-Elastic IP-Resource)
+1. [**Assign Standard Region to Elastic IP Resource**](#Assign-Standard-Region-to-Elastic-IP-Resource)
 1. [**Assign Standard Region to Elasticsearch Resource**](#Assign-Standard-Region-to-Elasticsearch-Resource)
 1. [**Assign Standard Region to EMR Resource**](#Assign-Standard-Region-to-EMR-Resource)
 1. [**Assign Standard Region to Elastic Network Interfaces**](#Assign-Standard-Region-to-Elastic-Network-Interfaces)
@@ -59,7 +59,32 @@
 1. [**Assign Standard Region to Classic ELB Resource**](#Assign-Standard-Region-to-Classic-ELB-Resource)
 1. [**Assign Standard Region to Lambda**](#Assign-Standard-Region-to-Lambda)
 1. [**Assign Standard Region to Launchconfig**](#Assign-Standard-Region-to-Launchconfig)
-1. [**Assign Standard Region to RDS Snapshot**](#Assign-Standard-Region-to-RDS Snapshot)
+1. [**Assign Standard Region to RDS Snapshot**](#Assign-Standard-Region-to-RDS-Snapshot)
+1. [**Assign Standard Region to EC2 Instance**](#Assign-Standard-Region-to-EC2-Instance)
+1. [**Assign Standard Region to S3 Buckets**](#Assign-Standard-Region-to-S3-Buckets)
+1. [**Assign Standard Region to Security Groups**](#Assign-Standard-Region-to-Security-Groups)
+1. [**Assign Standard Region to Snapshot**](#Assign-Standard-Region-to-snapshot)
+1. [**Assign Standard Region to SNS Topic**](#Assign-Standard-Region-to-sns-topic)
+1. [**Assign Standard Region to Stack**](#Assign-Standard-Region-to-stack)
+1. [**Assign Standard Region to Resource**](#Assign-Standard-Region-to-resource)
+1. [**Assign Standard Region to EBS Volume**](#Assign-Standard-Region-to-ebs-volume)
+1. [**Enable RDS Auto Minor Version Upgrade**](#Enable-RDS-Auto-Minor-Version-Upgrade)
+1. [**Enable Private S3 Buckets with Access Logs**](#Enable-Private-S3-Buckets-with-Access-Logs)
+1. [**Enable S3 Bucket Object-Level Logging for Read Events**](#Enable-S3-Bucket-Object-Level-Logging-for-Read-Events)
+1. [**Enable S3 Bucket Object-Level Logging for Write Events**](#Enable-S3-Bucket-Object-Level-Logging-for-Write-Events)
+1. [**Increase AWS Service Limits to Meet Growing Needs**](#Increase-AWS-Service-Limits-to-Meet-Growing-Needs)
+1. [**Do Not Use Deprecated EC2 Instances Types to Launch Instances**](#Do-Not-Use-Deprecated-EC2-Instances-Types-to-Launch-Instances)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -197,8 +222,8 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Unused Security Groups 
-**Risk:** Medium
+## Delete Unused Security Groups 
+**Risk:** High
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
@@ -1422,8 +1447,6 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 ## Encrypt Athena Query Results
 **Risk:** High
 
-## Delete Unused Security Groups
-**Risk:** Low
 
 ## Assign Mandatory Tags to ECS Task Definition
 **Risk:** Low
@@ -1467,6 +1490,9 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 
 ## Deny Public Access to Non-allow Listed S3 Buckets
 **Risk:** Critical
+
+## Assign Standard Region to EBS Volume
+**Risk:** Low
 
 ## Assign Mandatory Tags to ECS Cluster 
 **Risk:** Low
@@ -1654,6 +1680,12 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Assign Standard Region to SNS Topic
 **Risk:** Low
 
+## Assign Standard Region to EC2 Instance
+**Risk:** Low
+
+## Assign Standard Region to S3 Buckets
+**Risk:** Low
+
 ## Deny Public Access to Redshift Attached Security Group
 **Risk:** Critical
 
@@ -1706,5 +1738,8 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 **Risk:** Medium
 
 ## Delete Unused Application ELB
+**Risk:** High
+
+## Enable Private S3 Buckets with Access Logs
 **Risk:** High
 
