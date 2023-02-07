@@ -118,6 +118,22 @@
 1. [**Enable CloudTrail Multi-Region Support**](#Enable-CloudTrail-Multi-Region-Support)
 1. [**Remove Inactive IAM Users after 90 Days**](#Remove-Inactive-IAM-Users-after-90-Days)
 1. [**Enable MFA for Root User**](#Enable-MFA-for-Root-User)
+1. [**Enable Validation for CloudTrail Log File**](#Enable-Validation-for-CloudTrail-Log-File)
+1. [**Encrypt CloudTrail to Use KMS CMKs**](#Encrypt-CloudTrail-to-Use-KMS-CMKs)
+1. [**Restrict EC2 RunInstance Privilege to Non-allow Listed IAM Role**](#Restrict-EC2-RunInstance-Privilege-to-Non-allow-Listed-IAM-Role)
+1. [**Deny Public Access to EC2 Instances on SSH Port 22**](#Deny-Public-Access-to-EC2-Instances-on-SSH-Port-22)
+1. [**Deny Public Access to Ports on EC2 Instances**](#Deny-Public-Access-to-Ports-on-EC2-Instances)
+1. [**Deny Public Access to EBS Snapshots**](#Deny-Public-Access-to-EBS-Snapshots)
+1. [**Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool**](#Scan-EC2-Instances-Monthly-Using-the-Qualys-Vulnerability-Assessment-Tool)
+
+
+
+
+
+
+
+
+
 
 
 
@@ -452,7 +468,7 @@ Removing expired SSL/TLS certificates eliminates the risk that an invalid certif
 [Delete Certificate](https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-delete.html)
 
 
-## Deny EC2 Public Access on SSH Port 22
+## Deny Public Access to EC2 Instances on SSH Port 22
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
