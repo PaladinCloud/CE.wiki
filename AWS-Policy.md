@@ -35,8 +35,20 @@
 1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-VPC-Changes)
 1. [**Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images**](#Ensure-AWS-Launch-Configurations-Are-Utilizing-Active-Amazon-Machine-Images)
 1. [**Configure Task Log Driver**](#Configure Task Log Driver)
-
 1. [**Resolve IAM Access Analyzer Findings**](#Resolve-IAM-Access-Analyzer-Findings)
+1. [**Enable AWS Guard Duty Service across All Regions and Accounts**](#Resolve-IAM-Access-Analyzer-Findings)
+1. [**Enable Access Log to CloudFront and Attach to the Mentioned Bucket**](#Enable-Access-Log-to-CloudFront-and-Attach-to-the-Mentioned-Bucket)
+1. [**Enable the Access Log to App ELB and Attach It to the Mentioned Bucket**](#Enable-the-Access-Log-to-App-ELB-and-Attach-It-to-the-Mentioned-Bucket)
+1. [**Enable the Access Log to Classic ELB and Attach It to the Mentioned Bucket**](#Enable-the-Access-Log-to-classic-ELB-and-Attach-It-to-the-Mentioned-Bucket)
+1. [**Ensure That EC2 Instances Are Not Left in a Stopped State for More than 60 Days**](#Ensure-That-EC2-Instances-Are-Not-Left-in-a-Stopped-State-for-More-than-60-Days)
+1. [**Check the Expiry Status of the IAM Certificate**](#Check-the-Expiry-Status-of-the-IAM-Certificate)
+
+
+
+
+
+
+
 
 
 
@@ -1505,19 +1517,19 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Enable Cloudtrail for Multi-Region
 **Risk:** Medium
 
-## Enable Access Log to Cloudfront and attach to the Mentioned Bucket
+## Enable Access Log to CloudFront and Attach to the Mentioned Bucket
 **Risk:** High
 
-## Enable the Access log to App ELB and attach it to the mentioned bucket
+## Enable the Access Log to App ELB and Attach It to the Mentioned Bucket
 **Risk:** High
 
-## Enable Access Log for Classic ELB and attach it to the mentioned bucket
+## Enable the Access Log to Classic ELB and Attach It to the Mentioned Bucket
 **Risk:** High
 
 ## Restrict Internet Access to EC2 Instance with Remotely Exploitable Vulnerability (S5)
 **Risk:** Critical
 
-## Ensure that EC2 Instances are not Left in a Stopped State for more than 60 Days
+## Ensure That EC2 Instances Are Not Left in a Stopped State for More than 60 Days
 **Risk:** Low
 
 ## Configure Log Metric Filter and Alarm for S3 Bucket Policy Changes
@@ -1547,7 +1559,7 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Ensure that no Guard Duty Findings are Found for an EC2 Instance
 **Risk:** High
 
-## Check the Expiry status of the IAM Certificate
+## Check the Expiry Status of the IAM Certificate
 **Risk:** High
 
 ## Downsize EC2 Instances with Low Utilization  
@@ -1640,7 +1652,7 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Encrypt AWS AMI
 **Risk:** High
 
-## Enable AWS Guard Duty Service Across all Regions and Accounts
+## Enable AWS Guard Duty Service across All Regions and Accounts
 **Risk:** High
 
 ## Deny Public Access in Default Security Group
