@@ -107,6 +107,34 @@
 1. [**Encrypt DocumentDB**](#Encrypt-DocumentDB)
 1. [**Encrypt DocumentDB Using Customer Managed Keys**](#Encrypt-DocumentDB-using-Customer-Managed-Keys)
 1. [**Encrypt DynamoDB Tables Using Customer Managed Keys**](#Encrypt-DynamoDB-tables-using-Customer-Managed-Keys)
+1. [**Encrypt EFS**](#Encrypt-EFS)
+1. [**Encrypt AppFlow Using CMK**](#Encrypt-AppFlow-Using-CMK)
+1. [**Encrypt Athena Query Results**](#Encrypt-Athena-Query-Results)
+1. [**Encrypt Comprehend Analysis Results**](#Encrypt-Comprehend-Analysis-Results)
+1. [**Encrypt DynamoDB Accelerator(DAX) Cluster**](#Encrypt-DynamoDB-Accelerator(DAX)-Cluster)
+1. [**Encrypt DMS Replication Using CMK**](#Encrypt-DMS-Replication-Using-CMK)
+1. [**Deny Public Access to DMS**](#Deny-Public-Access-to-DMS)
+1. [**Encrypt EFS Using Customer-Managed Keys**](#Encrypt-EFS-Using-Customer-Managed-Keys)
+1. [**Enable CloudTrail Multi-Region Support**](#Enable-CloudTrail-Multi-Region-Support)
+1. [**Remove Inactive IAM Users after 90 Days**](#Remove-Inactive-IAM-Users-after-90-Days)
+1. [**Enable MFA for Root User**](#Enable-MFA-for-Root-User)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
