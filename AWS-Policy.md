@@ -22,9 +22,7 @@
 1. [**Configure Log Metric Filter and Alarm for Disabling or Scheduled Deletion of Customer-Created CMKs**](#Configure-Log-Metric-Filter-and-Alarm-for-Disabling-or-Scheduled-Deletion-of-Customer-Created-CMKs)
 1. [**Configure Log Metric Filter and Alarm for IAM Policy Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-IAM-Policy-Changes)
 1. [**Configure Log Metric Filter and Alarm for AWS Management Console Authentication Failures**](#Configure-Log-Metric-Filter-and-Alarm-for-AWS-Management-Console-Authentication-Failures)
-
 1. [**Configure Log Metric Filter and Alarm for Management Console Sign in Without MFA**](#Configure-Log-Metric-Filter-and-Alarm-for-Management-Console-Sign-in-Without-MFA)
-
 1. [**Configure Log Metric Filter and Alarm for NACL Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-NACL-Changes)
 1. [**Configure Log Metric Filter and Alarm for Changes to Network Gateways**](#Configure-Log-Metric-Filter-and-Alarm-for-Changes-to-Network-Gateways)
 1. [**Configure Log Metric Filter and Alarm for Root Account Usage**](#Configure-Log-Metric-Filter-and-Alarm-for-Root-Account-Usage)
@@ -92,16 +90,26 @@
 1. [**Configure Dedicated IAM Role for AWS Support Access**](#Configure-Dedicated-IAM-Role-for-AWS-Support-Access)
 1. [**Enable AWS Security Hub**](#Enable-AWS-Security-Hub)
 1. [**Enable Control Plane Logs for EKS**](#Enable-Control-Plane-Logs-for-EKS)
-1. [**Disable Public Access to EKS Cluster Endpoint**](#Disable Public Access to EKS Cluster Endpoint)
+1. [**Disable Public Access to EKS Cluster Endpoint**](#Disable-Public-Access-to-EKS-Cluster-Endpoint)
 1. [**Update EKS Cluster Version to Latest**](#Update-EKS-Cluster-Version-to-Latest)
 1. [**Enable Hardware MFA for Root Account**](#Enable-Hardware-MFA-for-Root-Account)
-1. [**Assign User Permission Only through IAM Groups**](#Assign-User-Permission-Only-through-IAM Groups)
-1. [**Encrypt EBS Volume**](#Encrypt EBS Volume)
+1. [**Assign User Permission Only through IAM Groups**](#Assign-User-Permission-Only-through-IAM-Groups)
+1. [**Encrypt EBS Volume**](#Encrypt-EBS-Volume)
 1. [**Ensure the Validity of Security Group Reference in the Launch Config**](#Ensure-the-Validity-of-Security-Group-Reference-in-the-Launch-Config)
 1. [**Enable CLB Secure Listener**](#Enable-CLB-Secure-Listener)
-1. [**Enable ELB HTTPS Listener**](#Enable ELB HTTPS Listener)
+1. [**Enable ELB HTTPS Listener**](#Enable-ELB-HTTPS-Listener)
 1. [**Ensure that Ports Associated with Security Group and ALB are Same**](#Ensure-that-Ports-Associated-with-Security-Group-and-ALB-are-Same)
 1. [**Ensure that Ports Associated with Security Group and ELB are Same**](#Ensure-that-Ports-Associated-with-Security-Group-and-ELB-are-Same)
+1. [**Deny Public Access in Default Security Group**](#Deny-Public-Access-in-Default-Security-Group)
+1. [**Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts**](#Remove-any-VPC-Peering-Connections-to-Non-Allowlisted-AWS-Accounts)
+1. [**Encrypt AWS AMI**](#Encrypt-AWS-AMI)
+1. [**Encrypt EBS Volume Using Customer Managed Keys**](#Encrypt-EBS-Volume-Using-Customer-Managed-Keys)
+
+
+
+
+
+
 
 
 
@@ -1515,7 +1523,7 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 ## Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port
 **Risk:** Critical
 
-## Encrypt EBS Volume with Customer Managed Keys
+## Encrypt EBS Volume Using Customer Managed Keys
 **Risk:** Critical
 
 ## Create AWS KMS Customer Master Key for Database-Tier
