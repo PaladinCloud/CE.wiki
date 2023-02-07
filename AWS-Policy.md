@@ -42,6 +42,20 @@
 1. [**Enable the Access Log to Classic ELB and Attach It to the Mentioned Bucket**](#Enable-the-Access-Log-to-classic-ELB-and-Attach-It-to-the-Mentioned-Bucket)
 1. [**Ensure That EC2 Instances Are Not Left in a Stopped State for More than 60 Days**](#Ensure-That-EC2-Instances-Are-Not-Left-in-a-Stopped-State-for-More-than-60-Days)
 1. [**Check the Expiry Status of the IAM Certificate**](#Check-the-Expiry-Status-of-the-IAM-Certificate)
+1. [**Assign Standard Region to API Resource**](#Assign-Standard-Region-to-API-Resource)
+1. [**Assign Standard Region to APP ELB Resource**](#Assign-Standard-Region-to-APP-ELB-Resource)
+1. [**Assign Standard Region to Dynamodb**](#Assign-Standard-Region-to-Dynamodb)
+1. [**Assign Standard Region to EFS Resource**](#Assign-Standard-Region-to-EFS-Resource)
+1. [**Assign Standard Region to Elasticache Resource**](#Assign-Standard-Region-to-Elasticache-Resource)
+1. [**Assign Standard Region to Elastic IP Resource**](#Assign-Standard-Region-to-Elastic IP-Resource)
+1. [**Assign Standard Region to Elasticsearch Resource**](#Assign-Standard-Region-to-Elasticsearch-Resource)
+1. [**Assign Standard Region to EMR Resource**](#Assign-Standard-Region-to-EMR-Resource)
+1. [**Assign Standard Region to Elastic Network Interfaces**](#Assign-Standard-Region-to-Elastic-Network-Interfaces)
+
+
+
+
+
 
 
 
@@ -1590,6 +1604,9 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 **Risk:** Low
 
 ## Assign Standard Region to EMR Resource
+**Risk:** Low
+
+## Assign Standard Region to Elastic Network Interfaces (ENI) Resource
 **Risk:** Low
 
 ## Assign Standard Region to RDS DB Resource
