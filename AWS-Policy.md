@@ -51,6 +51,12 @@
 1. [**Assign Standard Region to Elasticsearch Resource**](#Assign-Standard-Region-to-Elasticsearch-Resource)
 1. [**Assign Standard Region to EMR Resource**](#Assign-Standard-Region-to-EMR-Resource)
 1. [**Assign Standard Region to Elastic Network Interfaces**](#Assign-Standard-Region-to-Elastic-Network-Interfaces)
+1. [**Assign Standard Region to KMS Resource**](#Assign-Standard-Region-to-KMS-Resource)
+1. [**Assign Standard Region to Redshift Resource**](#Assign-Standard-Region-to-Redshift-Resource)
+1. [**Assign Standard Region to RDS DB Resource**](#Assign-Standard-Region-to-RDS-DB-Resource)
+
+
+
 
 
 
