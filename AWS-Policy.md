@@ -104,6 +104,15 @@
 1. [**Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts**](#Remove-any-VPC-Peering-Connections-to-Non-Allowlisted-AWS-Accounts)
 1. [**Encrypt AWS AMI**](#Encrypt-AWS-AMI)
 1. [**Encrypt EBS Volume Using Customer Managed Keys**](#Encrypt-EBS-Volume-Using-Customer-Managed-Keys)
+1. [**Encrypt DocumentDB**](#Encrypt-DocumentDB)
+1. [**Encrypt DocumentDB Using Customer Managed Keys**](#Encrypt-DocumentDB-using-Customer-Managed-Keys)
+1. [**Encrypt DynamoDB Tables Using Customer Managed Keys**](#Encrypt-DynamoDB-tables-using-Customer-Managed-Keys)
+
+
+
+
+
+
 
 
 
@@ -1574,7 +1583,7 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Encrypt DocumentDB using Customer Managed Keys
 **Risk:** High
 
-## Encrypt DynamoDB Tables using Customer Managed Keys
+## Encrypt DynamoDB Tables Using Customer Managed Keys
 **Risk:** High
 
 ## Restrict Internet Access to Elastic Search Endpoint
