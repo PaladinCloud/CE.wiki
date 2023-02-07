@@ -74,10 +74,38 @@
 1. [**Enable S3 Bucket Object-Level Logging for Write Events**](#Enable-S3-Bucket-Object-Level-Logging-for-Write-Events)
 1. [**Increase AWS Service Limits to Meet Growing Needs**](#Increase-AWS-Service-Limits-to-Meet-Growing-Needs)
 1. [**Do Not Use Deprecated EC2 Instances Types to Launch Instances**](#Do-Not-Use-Deprecated-EC2-Instances-Types-to-Launch-Instances)
+</details>
+
+<details>
+  <summary>Security</summary>
+
+1. [**Deny Public Access to RDS Database**](#Deny-Public-Access-to-RDS-Database)
+1. [**Delete Expired ACM Certificates**](#Delete-Expired-ACM-Certificates)
+1. [**Enable CloudTrail Global Services**](#Enable-CloudTrail-Global-Services)
+1. [**Enable EMR Data Encryption**](#Enable-EMR-Data-Encryption)
+1. [**Encrypt ElastiCache for Redis Data**](#Encrypt-ElastiCache-for-Redis-Data)
+1. [**Encrypt OpenSearch Data at Rest**](#Encrypt-OpenSearch-Data-at-Rest)
+1. [**Encrypt OpenSearch Data in Transit**](#Encrypt-OpenSearch-Data-in-Transit)
+1. [**Deny Customer-Managed Policy with Full Administrative Privileges**](#Deny-Customer-Managed-Policy-with-Full-Administrative-Privileges)
+1. [**Detach Any Customer-Managed Policy with Full Access from IAM Role**](#Detach-Any-Customer-Managed-Policy-with-Full-Access-from-IAM-Role)
+1. [**Detach Any Customer-Managed Policy with Full Access from IAM User**](#Detach-Any-Customer-Managed-Policy-with-Full-Access-from-IAM-User)
+1. [**Configure Dedicated IAM Role for AWS Support Access**](#Configure-Dedicated-IAM-Role-for-AWS-Support-Access)
+1. [**Enable AWS Security Hub**](#Enable-AWS-Security-Hub)
+1. [**Enable Control Plane Logs for EKS**](#Enable-Control-Plane-Logs-for-EKS)
+1. [**Disable Public Access to EKS Cluster Endpoint**](#Disable Public Access to EKS Cluster Endpoint)
 
 
 
 
+
+
+
+
+
+
+
+
+</details>
 
 
 
@@ -332,7 +360,7 @@ VPC Flow Logs is a feature that enables you to capture information about the IP 
 
 
 ## Encrypt ElastiCache for Redis Data
-**Risk:** High
+**Risk:** Critical
 
 **Target:** [ElastiCache for  Redis](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/WhatIs.html) 
 
@@ -526,7 +554,7 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 [Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
 
 ## Deny Customer-Managed Policy with Full Administrative Privileges
-**Risk:** Medium
+**Risk:** High
 
 **Target:** [IAM Customer Managed Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html#customer-managed-policies)
 
@@ -846,7 +874,7 @@ Use of Root Account is inconsistent with the principles of least privilege and s
 [Deactivate or delete any access keys associate with the 'root' user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html)<br/>
 
 ## Enable EMR Data Encryption
-**Risk:** High
+**Risk:** Critical
 
 **Target:** [Elastic map Reduce](https://docs.aws.amazon.com/emr/?id=docs_gateway)
 
@@ -947,7 +975,7 @@ Always encrypt Open Search data at rest
 
 
 ## Encrypt OpenSearch Data in Transit
-**Risk:** **Critical**
+**Risk:** **high**
 
 **Target:** [Open Search]
 (https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
@@ -1353,7 +1381,7 @@ Encrypting secrets is a best practice
 **Resolution:**
 [Encrypt Secrets](https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html)
 
-## Disable Public Access for EKS Cluster Endpoint
+## Disable Public Access to EKS Cluster Endpoint
 **Risk:** high
 
 **Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
