@@ -93,6 +93,29 @@
 1. [**Enable AWS Security Hub**](#Enable-AWS-Security-Hub)
 1. [**Enable Control Plane Logs for EKS**](#Enable-Control-Plane-Logs-for-EKS)
 1. [**Disable Public Access to EKS Cluster Endpoint**](#Disable Public Access to EKS Cluster Endpoint)
+1. [**Update EKS Cluster Version to Latest**](#Update-EKS-Cluster-Version-to-Latest)
+1. [**Enable Hardware MFA for Root Account**](#Enable-Hardware-MFA-for-Root-Account)
+1. [**Assign User Permission Only through IAM Groups**](#Assign-User-Permission-Only-through-IAM Groups)
+1. [**Encrypt EBS Volume**](#Encrypt EBS Volume)
+1. [**Ensure the Validity of Security Group Reference in the Launch Config**](#Ensure-the-Validity-of-Security-Group-Reference-in-the-Launch-Config)
+1. [**Enable CLB Secure Listener**](#Enable-CLB-Secure-Listener)
+1. [**Enable ELB HTTPS Listener**](#Enable ELB HTTPS Listener)
+1. [**Ensure that Ports Associated with Security Group and ALB are Same**](#Ensure-that-Ports-Associated-with-Security-Group-and-ALB-are-Same)
+1. [**Ensure that Ports Associated with Security Group and ELB are Same**](#Ensure-that-Ports-Associated-with-Security-Group-and-ELB-are-Same)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -634,7 +657,7 @@ All the expired SSL/TLS certificates stored in AWS IAM should be removed to conf
 **Resolution**<br/>
 [Remove the expired IAM certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html#delete-server-certificate)
 
-## Only Use IAM Groups to Assign User Permissions
+## Assign User Permission Only through IAM Groups 
 **Risk:** Medium
 
 **Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
@@ -1414,7 +1437,7 @@ Enable control plane logs for EKS to send audit and diagnostic logs directly to 
 **Resolution:**
 [Enable EKS control plane logging for Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/control-plane-logs.html)
 
-## Update EKS Cluster Version to Latest Version
+## Update EKS Cluster Version to Latest
 **Risk:** high
 
 **Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
