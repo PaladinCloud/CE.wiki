@@ -529,19 +529,6 @@ The identified policy principle has very permissive access to Key Permissions, S
 
 <!--- policy --->
 
-## Disable Batch Diagnostic Logs
-**Risk:** medium<br/>
-
-**Target**<br/>
-[Batch](https://docs.microsoft.com/en-us/azure/batch/batch-technical-overview)<br/>
-
-**Description**<br/>
-Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
-
-**Resolution**<br/>
-[Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/batch/batch-diagnostics)
-
-
 ## Disable Logic App Diagnostic Logs
 **Risk:** medium<br/>
 
