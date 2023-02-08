@@ -125,6 +125,46 @@
 1. [**Deny Public Access to Ports on EC2 Instances**](#Deny-Public-Access-to-Ports-on-EC2-Instances)
 1. [**Deny Public Access to EBS Snapshots**](#Deny-Public-Access-to-EBS-Snapshots)
 1. [**Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool**](#Scan-EC2-Instances-Monthly-Using-the-Qualys-Vulnerability-Assessment-Tool)
+1. [**Restrict Internet Access to EC2 Instance with Remotely Exploitable Vulnerability (S5)**](#Restrict-Internet-Access-to-EC2-Instance-with-Remotely-Exploitable-Vulnerability-S5)
+1. [**Deny EC2 Public Access on SQL Port 1434**](#Deny-EC2-Public-Access-on-SQL-Port-1434)
+1. [**Deny EC2 Public Access on MySQL Port 3306**](#Deny-EC2-Public-Access-on-MySQL-Port-3306)
+1. [**Deny EC2 Public Access on NETBIOS Port 138**](#Deny-EC2-Public-Access-on-NETBIOS-Port-138)
+1. [**Deny EC2 Public Access on HTTP Port 80**](#Deny-EC2-Public-Access-on-HTTP-Port-80)
+1. [**Deny EC2 Public Access on Port 8080**](#Deny-EC2-Public-Access-on-Port-8080)
+1. [**Deny EC2 Public Access on PostgreSQL Port 5432**](#Deny-EC2-Public-Access-on-PostgreSQL-Port-5432)
+1. [**Deny EC2 Public Access on RDP Port 3389**](#Deny-EC2-Public-Access-on-RDP-Port-3389)
+1. [**Deny S3 Vulnerability on EC2 Instance**](#Deny-S3-Vulnerability-on-EC2-Instance)
+1. [**Deny S4 Vulnerability on EC2 Instance**](#Deny-S4-Vulnerability-on-EC2-Instance)
+1. [**Deny S5 Vulnerability on EC2 Instance**](#Deny-S5-Vulnerability-on-EC2-Instance)
+1. [**Disable All Inbound Traffic for EKS Cluster Other than TCP Port 443**](#Disable-All-Inbound-Traffic-for-EKS-Cluster-Other-than-TCP-Port-443)
+1. [**Restrict Internet Access to Elastic Search Endpoint**](#Restrict-Internet-Access-to-Elastic-Search-Endpoint)
+1. [**Restrict Internet Access to Application ELB**](#Restrict-Internet-Access-to-Application-ELB)
+1. [**Restrict Internet Access to Classic ELB**](#Restrict-Internet-Access-to-Classic-ELB)
+1. [**Delete Expired IAM Certificates**](#Delete-Expired-IAM-Certificates)
+1. [**Ensure that no Guard Duty Findings are Found for an EC2 Instance**](#Ensure-that-no-Guard-Duty-Findings-are-Found-for-an-EC2-Instance)
+1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
+1. [**Set the Rotation Period of IAM Access Keys to 90 Days**](#Set-the-Rotation-Period-of-IAM-Access-Keys-to-90-Days)
+1. [**Enable IAM Password Policy**](#Enable-IAM-Password-Policy)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
