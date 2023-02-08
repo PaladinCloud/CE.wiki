@@ -145,6 +145,22 @@
 1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
 1. [**Set the Rotation Period of IAM Access Keys to 90 Days**](#Set-the-Rotation-Period-of-IAM-Access-Keys-to-90-Days)
 1. [**Enable IAM Password Policy**](#Enable-IAM-Password-Policy)
+1. [**Use Single Access Key for IAM User**](#Use-Single-Access-Key-for-IAM-User)
+1. [**Deny Administrative Permissions to Lambda Functions**](#Deny-Administrative-Permissions-to-Lambda-Functions)
+1. [**Restrict Inbound Traffic on Remote Server Administration Port 22**](#Restrict-Inbound-Traffic-on-Remote-Server-Administration-Port-22)
+1. [**Restrict Inbound Traffic on Remote Server Administration Port 3389**](#Restrict-Inbound-Traffic-on-Remote-Server-Administration-Port-3389)
+1. [**Restrict full IAM Access to Non-Admin IAM Roles**](#Restrict-full-IAM-Access-to-Non-Admin-IAM-Roles)
+1. [**Deny Public Access to RDS Snapshots**](#Deny-Public-Access-to-RDS-Snapshots)
+1. [**Deny Public Access to Redshift Attached Security Group**](#Deny-Public-Access-to-Redshift-Attached-Security-Group)
+1. [**Remove Root User Account Access Key**](#Remove-Root-User-Account-Access-Key)
+1. [**Deny HTTP Requests to S3 Bucket**](#Deny-HTTP-Requests-to-S3-Bucket)
+
+
+
+
+
+
+
 
 
 
