@@ -154,6 +154,19 @@
 1. [**Deny Public Access to Redshift Attached Security Group**](#Deny-Public-Access-to-Redshift-Attached-Security-Group)
 1. [**Remove Root User Account Access Key**](#Remove-Root-User-Account-Access-Key)
 1. [**Deny HTTP Requests to S3 Bucket**](#Deny-HTTP-Requests-to-S3-Bucket)
+1. [**Encrypt S3 Buckets at Rest**](#Encrypt-S3-Buckets-at-Rest)
+1. [**Deny Public Access to Non-allow Listed S3 Buckets**](#Deny-Public-Access-to-Non-allow-Listed-S3-Buckets)
+1. [**Deny Hosting Website or Redirecting Requests for S3 Bucket**](#Deny-Hosting-Website-or-Redirecting-Requests-for-S3-Bucket)
+1. [**Enable MFA Delete on S3 Bucket**](#Enable-Delete-on-S3-Bucket)
+1. [**Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port**](#Restrict-Inbound-Rules-Allowing-0.0.0.0/0-for-Any-Port)
+1. [**Deny Security Group Public Access to SSH Port 22**](#Deny-Security-Group-Public-Access-to-SSH-Port-22)
+1. [**Deny Security Group Public Access on Memcached Port 11211**](#Deny-Security-Group-Public-Access-on-Memcached-Port-11211)
+
+
+
+
+
+
 
 
 
