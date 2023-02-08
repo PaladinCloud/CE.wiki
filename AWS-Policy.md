@@ -161,6 +161,24 @@
 1. [**Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port**](#Restrict-Inbound-Rules-Allowing-0.0.0.0/0-for-Any-Port)
 1. [**Deny Security Group Public Access to SSH Port 22**](#Deny-Security-Group-Public-Access-to-SSH-Port-22)
 1. [**Deny Security Group Public Access on Memcached Port 11211**](#Deny-Security-Group-Public-Access-on-Memcached-Port-11211)
+1. [**Deny Security Group Public Access on Redis Port 6379**](#Deny-Security-Group-Public-Access-on-Redis-Port-6379)
+1. [**Deny Public Access to Non-Allow listed SQS Resources**](#Deny-Public-Access-to-Non-Allow-listed-SQS-Resources)
+1. [**Deny Listed Privileges to Service Account**](#Deny-Listed-Privileges-to-Service-Account)
+1. [**Deny Lambda Privilege to Non-allow Listed IAM Roles**](#Deny-Lambda-Privilege-to-Non-allow-Listed-IAM-Roles)
+1. [**Prevent Unauthorized Cloudfront Content Distribution**](#Prevent-Unauthorized-Cloudfront-Content-Distribution)
+1. [**Enable VPC Flow Logs for All VPCs**](#Enable-VPC-Flow-Logs-for-All-VPCs)
+1. [**Restrict Unauthorized HTML Content on Cloudfront**](#Restrict-Unauthorized-HTML-Content-on-Cloudfront)
+1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
+1. [**Deny Public Access to RDS Database**](#Deny-Public-Access-to-RDS-Database)
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1657,7 +1675,7 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 ## Deny Networking Privileges to Non-allow Listed IAM Roles
 **Risk:** Critical
 
-Deny Lambda Privilege to Non-allow Listed IAM Roles
+## Deny Lambda Privilege to Non-allow Listed IAM Roles
 **Risk:** Critical
 
 ## Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool
@@ -1717,7 +1735,7 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Assign Mandatory Tags to Elastic Search Resources
 **Risk:** High
 
-## Prevent Unauthorized Cloudfront Content distribution
+## Prevent Unauthorized Cloudfront Content Distribution
 **Risk:** Medium
 
 ## Check the Expiry status of the ACM Certificate
@@ -1924,3 +1942,5 @@ Deny Lambda Privilege to Non-allow Listed IAM Roles
 ## Enable Private S3 Buckets with Access Logs
 **Risk:** High
 
+## Deny Public Access to Non-Allow listed SQS Resources 
+**Risk:** Critical
