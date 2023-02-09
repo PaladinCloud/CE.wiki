@@ -180,6 +180,16 @@
 1. [**Assign Mandatory Tags to Auto-Scaling Groups**](#Assign-Mandatory-Tags-to-Auto-Scaling-Groups)
 1. [**Assign Mandatory Tags to Classic ELB**](#Assign-Mandatory-Tags-to-Classic-ELB)
 1. [**Assign Mandatory Tags to CloudFront**](#Assign-Mandatory-Tags-to-CloudFront)
+1. [**Assign Mandatory Tags to DynamoDB**](#Assign-Mandatory-Tags-to-DynamoDB)
+1. [**Assign Mandatory Tags to ECS Cluster**](#Assign-Mandatory-Tags-to-ECS-Cluster)
+1. [**Assign Mandatory Tags to ECS Task Definition**](#Assign-Mandatory-Tags-to-ECS-Task-Definition)
+1. [**Assign Mandatory Tags to EC2 Instance**](#Assign Mandatory Tags to EC2 Instance)
+1. [**Assign Mandatory Tags to AWS Elastic File System**](#Assign-Mandatory-Tags-to-AWS-Elastic-File-System)
+
+
+
+
+
 
 </details>
 
@@ -1553,7 +1563,7 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 
 ## Assign Mandatory Tags to ECS Task Definition
-**Risk:** Low
+**Risk:** High
 
 
 ## Assign Standard Regions to Security Groups
@@ -1599,7 +1609,7 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 **Risk:** Low
 
 ## Assign Mandatory Tags to ECS Cluster 
-**Risk:** Low
+**Risk:** High
 
 ## Deny Full Administrative Privileges to Customer Managed Policy
 **Risk:** Medium
@@ -1851,13 +1861,19 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 **Risk:** Critical
 
 Assign Mandatory Tags to CloudFront
-**Risk:** Low
+**Risk:** High
 
 ## Assign Mandatory Tags to Application ELB
-**Risk:** Low
+**Risk:** High
 
 ## Assign Mandatory Tags to Auto-Scaling Groups
-**Risk:** Low
+**Risk:** High
 
 ## Assign Mandatory Tags to CloudFront
-**Risk:** Low
+**Risk:** High
+
+## Assign Mandatory Tags to DynamoDB
+**Risk:** High
+
+## Assign Mandatory Tags to AWS Elastic File System
+**Risk:** High
