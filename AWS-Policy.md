@@ -191,6 +191,21 @@
 1. [**Assign Mandatory Tags to Lambda Functions**](#Assign-Mandatory-Tags-to-Lambda-Functions)
 1. [**Assign Mandatory Tags to RDS Database**](#Assign-Mandatory-Tags-to-RDS-Database)
 1. [**Assign Mandatory Tags to Redshift**](#Assign-Mandatory-Tags-to-Redshift)
+1. [**Assign Mandatory Tags to S3**](#Assign-Mandatory-Tags-to-S3)
+1. [**Assign Mandatory Tags to Network Security Group**](#Assign-Mandatory-Tags-to-Network-Security-Group)
+1. [**Assign Mandatory Tags to EBS snapshots**](#Assign-Mandatory-Tags-to-EBS-snapshots)
+1. [**Assign Mandatory Tags to Cloud Formation Stacks**](#Assign-Mandatory-Tags-to-Cloud-Formation-Stacks)
+1. [**Assign Mandatory Tags to Subnets**](#Assign-Mandatory-Tags-to-Subnets)
+1. [**Assign Mandatory Tags to VPNGateway**](#Assign-Mandatory-Tags-to-VPNGateway)
+1. [**Assign Mandatory Tags to EBS Volumes**](#Assign-Mandatory-Tags-to-EBS Volumes)
+1. [**Assign Mandatory Tags to VPC**](#Assign-Mandatory-Tags-to-vpc)
+1. [**Assign Mandatory Tags to Elastic Search Resources**](#Assign-Mandatory-Tags-to-Elastic-Search-Resources)
+
+
+
+
+
+
 
 
 
@@ -1898,4 +1913,31 @@ Assign Mandatory Tags to CloudFront
 **Risk:** High
 
 ## Assign Mandatory Tags to RDS Database
+**Risk:** High
+
+## Assign Mandatory Tags to Redshift
+**Risk:** High
+
+## Assign Mandatory Tags to S3
+**Risk:** High
+
+## Assign Mandatory Tags to Network Security Group
+**Risk:** High
+
+## Assign Mandatory Tags to EBS snapshots
+**Risk:** High
+
+## Assign Mandatory Tags to Cloud Formation Stacks
+**Risk:** High
+
+## Assign Mandatory Tags to Subnets
+**Risk:** High
+
+## Assign Mandatory Tags to VPNGateway
+**Risk:** High
+
+## Assign Mandatory Tags to EBS Volumes
+**Risk:** High
+
+## Assign Mandatory Tags to VPC
 **Risk:** High
