@@ -169,7 +169,7 @@
 1. [**Enable VPC Flow Logs for All VPCs**](#Enable-VPC-Flow-Logs-for-All-VPCs)
 1. [**Restrict Unauthorized HTML Content on Cloudfront**](#Restrict-Unauthorized-HTML-Content-on-Cloudfront)
 1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
-1. [**Deny Public Access to RDS Database**](#Deny-Public-Access-to-RDS-Database)
+
 
 </details>
 
@@ -1001,12 +1001,9 @@ Protect your data by enforcing encryption for data at rest and in transit
 
 ## Deny Public Access to RDS Database
 **Risk:** Critical
-
-**Target:** [RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.html)<br/>
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
-
+**Target:** RDS DB
 **Description**<br/>
-A publicly accessible database is vulnerable to credential stuffing.  Unauthorized access attempts should be restricted to minimize security risks.
+To protect your RDS database instances from unauthorized access and mitigate security risks, disable the Publicly Accessible flag and update the associated VPC security group to disallow unrestricted access (0.0.0.0/0). This will prevent malicious activities such as brute force attacks, PostgreSQL injections, or DoS/DDoS attacks.
 
 **Resolution**<br/>
 [Deny public Access](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html#USER_VPC.Hiding)
