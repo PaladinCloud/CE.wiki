@@ -992,7 +992,7 @@ Use of Root Account is inconsistent with the principles of least privilege and s
 ## Enable EMR Data Encryption
 **Risk:** Critical
 
-**Target:** Elastic map Reduce
+**Target:** Elastic Map Reduce
 
 **Description**<br/>
 Encryption of production data is essential to prevent unauthorized access and comply with data security regulations. AWS EMR clusters must be encrypted to secure data at rest and in transit. Data encryption prevents unauthorized users from accessing sensitive data stored on EMR clusters and related data storage systems.
