@@ -331,10 +331,12 @@ Configuring CloudTrail to use SSE-KMS provides additional confidentiality contro
 
 
 ## Enable CloudTrail Global Services
-**Risk:** High
+**Risk:** Critical
 
 **Description**<br/>
-AWS CloudTrail is an AWS service that helps you enable governance, compliance, and operational and risk auditing of your AWS account. Actions taken by a user, role, or an AWS service are recorded as events in CloudTrail. Events include actions taken in the AWS Management Console, AWS Command Line Interface, and AWS SDKs and APIs.
+To enhance the security and management of API activity in your AWS cloud account, ensure that your Amazon CloudTrail trails record regional and global events.
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Resolution**<br/>
 Set ```IncludeGlobalServiceEvents:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
