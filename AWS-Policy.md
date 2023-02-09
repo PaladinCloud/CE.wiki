@@ -1005,7 +1005,7 @@ Protect your data by enforcing encryption for data at rest and in transit
 
 **Target:** RDS DB
 
-**Compliance:* CIS Amazon Web Services Foundations Benchmark v1.5.0
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
 To protect your RDS database instances from unauthorized access and mitigate security risks, disable the Publicly Accessible flag and update the associated VPC security group to disallow unrestricted access (0.0.0.0/0). This will prevent malicious activities such as brute force attacks, PostgreSQL injections, or DoS/DDoS attacks.
