@@ -339,7 +339,7 @@ To enhance the security and management of API activity in your AWS cloud account
 **Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Resolution**<br/>
-Set ```IncludeGlobalServiceEvents:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
+[Enable CloudTrail Global Services](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
 
 
 ## Deny Security Group Public Access to SSH Port 22
