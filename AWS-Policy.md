@@ -171,8 +171,11 @@
 1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
 1. [**Deny Public Access to RDS Database**](#Deny-Public-Access-to-RDS-Database)
 
-
-
+<details>
+  <summary>Tagging</summary>
+1. [**Assign Mandatory Tags to Application ELB**](#Assign-Mandatory-Tags-to-Application-ELB)
+1. [**Assign Mandatory Tags to Auto-Scaling Groups**](#Assign-Mandatory-Tags-to-Auto-Scaling-Groups)
+1. [**Assign Mandatory Tags to Classic ELB**](#Assign-Mandatory-Tags-to-Classic-ELB)
 
 
 
