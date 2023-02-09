@@ -173,9 +173,12 @@
 
 <details>
   <summary>Tagging</summary>
+
 1. [**Assign Mandatory Tags to Application ELB**](#Assign-Mandatory-Tags-to-Application-ELB)
 1. [**Assign Mandatory Tags to Auto-Scaling Groups**](#Assign-Mandatory-Tags-to-Auto-Scaling-Groups)
 1. [**Assign Mandatory Tags to Classic ELB**](#Assign-Mandatory-Tags-to-Classic-ELB)
+1. [**Assign Mandatory Tags to CloudFront**](#Assign-Mandatory-Tags-to-CloudFront)
+
 
 
 
@@ -1946,3 +1949,15 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 ## Deny Public Access to Non-Allow listed SQS Resources 
 **Risk:** Critical
+
+Assign Mandatory Tags to CloudFront
+**Risk:** Low
+
+## Assign Mandatory Tags to Application ELB
+**Risk:** Low
+
+## Assign Mandatory Tags to Auto-Scaling Groups
+**Risk:** Low
+
+## Assign Mandatory Tags to CloudFront
+**Risk:** Low
