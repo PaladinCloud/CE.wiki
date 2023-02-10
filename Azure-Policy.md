@@ -7,6 +7,9 @@
 1. [**Configure SQL Audit Action Groups**](#Configure-SQL-Audit-Action-Groups)
 1. [**Enable log Alert for Create/Update SQL DB**](#Enable-log-Alert-for-Create/Update-SQL-DB)
 1. [**Enable Log Alert for Delete Key Vault Events**](#Enable-Log-Alert-for-Delete-Key-Vault-Events)
+1. [**Enable log Alert for Delete SQL DB**](#Enable-log-Alert-for-Delete-SQL-DB)
+
+
 
 
 
@@ -1163,6 +1166,9 @@ Enable log Alert for Create/Update Load Balancer
 **Risk: Medium**
 
 ## Enable Log Alert for Delete Key Vault Events
+**Risk: High**
+
+## Enable log Alert for Delete SQL DB
 **Risk: High**
 
 
