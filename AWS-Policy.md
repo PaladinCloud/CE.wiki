@@ -1084,11 +1084,10 @@ Use HTTPs to access your elastic load balancer, include Classic, Application, Ne
 ## Encrypt OpenSearch Data at Rest
 **Risk:** **Critical**
 
-**Target:** [Open Search]
-(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
+**Target:** Elasticsearch
 
 **Description**<br/>
-Always encrypt Open Search data at rest
+It is crucial to enable encryption at rest to ensure the security and privacy of your sensitive data stored on Amazon Elasticsearch (ES) domains and their storage systems. This way, unauthorized access to the data is prevented. Utilizing this feature does not require any application changes, as Amazon Elasticsearch automatically handles encryption and decryption processes.
 
 **Resolution**<br/>
 [Encrypt OpenSearch data at rest](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/encryption-at-rest.html)
