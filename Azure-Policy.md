@@ -16,9 +16,11 @@
 1. [**Configure Additional E-mail Address in MS Defender**](#Configure-Additional-E-mail-Address-in-MS-Defender)
 1. [**Enable App Service Web App Authentication**](#Enable-App-Service-Web-App-Authentication)
 1. [**Enable Log Alert for Create/Update MySQL DB**](#Enable-Log-Alert-for-Create/Update-MySQL-DB)
-1. [**Enable log Alert for Create/Update PostgreSQL DB**](#Enable-log-Alert-for-Create/Update-PostgreSQL-DB)
-1. [**Enable log Alert for Create/Update Load Balancer**](#Enable-log-Alert-for-Create/Update-Load-Balancer)
-
+1. [**Enable Log Alert for Create/Update PostgreSQL DB**](#Enable-log-Alert-for-Create/Update-PostgreSQL-DB)
+1. [**Enable Log Alert for Create/Update Load Balancer**](#Enable-log-Alert-for-Create/Update-Load-Balancer)
+1. [**Enable Log Alert for Create/Update Network Security Group**](#Enable-Log-Alert-for-Create/Update-Network-Security-Group)
+1. [**Enable Log Alert for Create/Update Virtual Machine**](#Enable-log-Alert-for-Create/Update-Virtual-Machine)
+1. [**Enable Log Alert for Deallocate VM Event**](#Enable-log-Alert-for-Deallocate-VM-Event)
 
 
 
@@ -1195,8 +1197,8 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 ## Enable Log Alert for Create/Update MySQL DB
 **Risk: High**
 
-
-
+## Enable Log Alert for Deallocate VM Event
+**Risk: High**
 
 
 
