@@ -84,6 +84,7 @@
 1. [**Encrypt ElastiCache for Redis Data**](#Encrypt-ElastiCache-for-Redis-Data)
 1. [**Encrypt OpenSearch Data at Rest**](#Encrypt-OpenSearch-Data-at-Rest)
 1. [**Encrypt OpenSearch Data in Transit**](#Encrypt-OpenSearch-Data-in-Transit)
+1. [**Encrypt OpenSearch Using KMS CMK**](#Encrypt-OpenSearch-using-KMS-CMK)
 1. [**Deny Customer-Managed Policy with Full Administrative Privileges**](#Deny-Customer-Managed-Policy-with-Full-Administrative-Privileges)
 1. [**Detach Any Customer-Managed Policy with Full Access from IAM Role**](#Detach-Any-Customer-Managed-Policy-with-Full-Access-from-IAM-Role)
 1. [**Detach Any Customer-Managed Policy with Full Access from IAM User**](#Detach-Any-Customer-Managed-Policy-with-Full-Access-from-IAM-User)
@@ -1086,6 +1087,8 @@ Use HTTPs to access your elastic load balancer, include Classic, Application, Ne
 
 **Target:** Elasticsearch
 
+**Compliance:**
+
 **Description**<br/>
 It is crucial to enable encryption at rest to ensure the security and privacy of your sensitive data stored on Amazon Elasticsearch (ES) domains and their storage systems. This way, unauthorized access to the data is prevented. Utilizing this feature does not require any application changes, as Amazon Elasticsearch automatically handles encryption and decryption processes.
 
@@ -1106,14 +1109,16 @@ Secure your clusters by enabling secure node to node communications
 [Encrypt OpenSearch data in transit](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ntn.html)
 
 
-## Use Customer-Managed Key to Encrypt Opensearch Data at Rest
-**Risk:** **high**
+## Encrypt OpenSearch Using KMS CMK
 
-**Target:** [Open Search]
-(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
+**Risk:** **Critical**
+
+**Target:** ElasticSearch
+
+**Compliance:**
 
 **Description**<br/>
-Always use Customer Managed Keys to secure OpenSearch
+The AWS KMS service provides a convenient way to create, rotate, disable, and monitor the encryption keys for your ElasticSearch domains using CMKs. Using KMS Customer Master Keys instead of the default AWS-managed keys for your Amazon ElasticSearch domains provides a more secure and controlled encryption and decryption process for data-at-rest and helps you meet compliance requirements. When protecting your ElasticSearch domains and their storage systems using your own KMS Customer Master Keys, you have complete control over who can access the cluster's data using these keys.
 
 **Resolution**<br/>
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
