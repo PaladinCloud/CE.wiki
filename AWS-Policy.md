@@ -478,10 +478,12 @@ VPC Flow Logs is a feature that enables you to capture information about the IP 
 ## Encrypt ElastiCache for Redis Data
 **Risk:** Critical
 
-**Target:** [ElastiCache for  Redis](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/WhatIs.html) 
+**Target:** ElastiCache
 
 **Description**<br/>
-Data encryption helps prevent unauthorized users from reading sensitive data available on your Redis clusters. This includes data at-rest and data data in-transit.
+Securing sensitive data stored on Redis clusters and cache storage systems is essential to meet security and compliance requirements and keep Personally Identifiable Information safe. Data encryption helps ensure that unauthorized users cannot access the data, whether it is stored as data at rest or transmitted as data in transit.
+
+ElastiCache for Redis has encryption at rest built-in and also allows for the implementation of customer-managed master keys through AWS Key Management Service (KMS). It is critical to encrypt your AWS ElastiCache Redis clusters to safeguard your information.
 
 **Resolution**<br/>
 [Encrypt Data at Rest](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/at-rest-encryption.html)
