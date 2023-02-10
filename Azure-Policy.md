@@ -1,3 +1,21 @@
+<details>
+  <summary>Operations</summary>
+
+1. [**Configure Metric Alert Rules on Batch Accounts**](#Configure-Metric-Alert-Rules-on-Batch-Accounts)
+1. [**Enable Diagnostic Logs in Batch Accounts**](#Enable-Diagnostic-Logs-in-Batch-Accounts)
+1. [**Enable Diagnostic Logs in Service Bus**](#Enable-Diagnostic-Logs-in-Service-Bus)
+1. [**Configure SQL Audit Action Groups**](#Configure-SQL-Audit-Action-Groups)
+1. [**Enable log Alert for Create/Update SQL DB**](#Enable-log-Alert-for-Create/Update-SQL-DB)
+1. [**Enable Log Alert for Delete Key Vault Events**](#Enable-Log-Alert-for-Delete-Key-Vault-Events)
+
+
+
+
+
+
+
+
+</details>
 
 <!--- policy --->
 
@@ -1144,6 +1162,8 @@ Enable log Alert for Create/Update Load Balancer
 ## Ensure that MySQL Flexible Database Server has the Latest TLS Version
 **Risk: Medium**
 
+## Enable Log Alert for Delete Key Vault Events
+**Risk: High**
 
 
 
