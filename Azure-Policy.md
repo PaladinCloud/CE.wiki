@@ -5,9 +5,9 @@
 1. [**Enable Diagnostic Logs in Batch Accounts**](#Enable-Diagnostic-Logs-in-Batch-Accounts)
 1. [**Enable Diagnostic Logs in Service Bus**](#Enable-Diagnostic-Logs-in-Service-Bus)
 1. [**Configure SQL Audit Action Groups**](#Configure-SQL-Audit-Action-Groups)
-1. [**Enable log Alert for Create/Update SQL DB**](#Enable-log-Alert-for-Create/Update-SQL-DB)
+1. [**Enable Log Alert for Create/Update SQL DB**](#Enable-log-Alert-for-Create/Update-SQL-DB)
 1. [**Enable Log Alert for Delete Key Vault Events**](#Enable-Log-Alert-for-Delete-Key-Vault-Events)
-1. [**Enable log Alert for Delete SQL DB**](#Enable-log-Alert-for-Delete-SQL-DB)
+1. [**Enable Log Alert for Delete SQL DB**](#Enable-log-Alert-for-Delete-SQL-DB)
 1. [**Enable Log Alert for Create/Update Network Security Group**](#Enable-Log-Alert-for-Create/Update-Network-Security-Group)
 1. [**Install Vulnerability Assessment Solution on Virtual Machines**](#Install-Vulnerability-Assessment-Solution-on-Virtual-Machines)
 1. [**Install Monitoring Agent on Machines**](#Install-Monitoring-Agent-on-Machines)
@@ -21,6 +21,10 @@
 1. [**Enable Log Alert for Create/Update Network Security Group**](#Enable-Log-Alert-for-Create/Update-Network-Security-Group)
 1. [**Enable Log Alert for Create/Update Virtual Machine**](#Enable-log-Alert-for-Create/Update-Virtual-Machine)
 1. [**Enable Log Alert for Deallocate VM Event**](#Enable-log-Alert-for-Deallocate-VM-Event)
+1. [**Enable Log Alert for Load Balancer**](#Enable-log-Alert-for-Load-Balancer)
+1. [**Enable Log Alert for Delete MySQL Database**](#Enable-Log-Alert-for-Delete-MySQL-Database)
+
+
 
 
 
@@ -1035,22 +1039,22 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 ## Enable Alert for Azure SQL Advanced Threat Detection
 **Risk: High**
 
-## Enable log Alert for Create/Update PostgreSQL DB
+## Enable Log Alert for Create/Update PostgreSQL DB
 **Risk: High**
 
-## Enable log Alert for Create/Update Load Balancer
+## Enable Log Alert for Create/Update Load Balancer
 **Risk: High**
 
-## Enable log Alert for Create/Update Virtual Machine
+## Enable Log Alert for Create/Update Virtual Machine
 **Risk: High**
 
-## Enable log Alert for Load Balancer
+## Enable Log Alert for Load Balancer
 **Risk: High**
 
-## Enable log Alert for Account Delete VM
+## Enable Log Alert for Account Delete VM
 **Risk: High**
 
-## Enable log Alert for Create/Update SQL DB
+## Enable Log Alert for Create/Update SQL DB
 **Risk: High**
 
 ## Enable the HTTP/2 protocol Azure App Service Web Applications
