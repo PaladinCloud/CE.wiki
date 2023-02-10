@@ -8,7 +8,6 @@
 1. [**Enable Log Alert for Create/Update SQL DB**](#Enable-log-Alert-for-Create/Update-SQL-DB)
 1. [**Enable Log Alert for Delete Key Vault Events**](#Enable-Log-Alert-for-Delete-Key-Vault-Events)
 1. [**Enable Log Alert for Delete SQL DB**](#Enable-log-Alert-for-Delete-SQL-DB)
-1. [**Enable Log Alert for Create/Update Network Security Group**](#Enable-Log-Alert-for-Create/Update-Network-Security-Group)
 1. [**Install Vulnerability Assessment Solution on Virtual Machines**](#Install-Vulnerability-Assessment-Solution-on-Virtual-Machines)
 1. [**Install Monitoring Agent on Machines**](#Install-Monitoring-Agent-on-Machines)
 1. [**Use a Vulnerability Assessment Solution to Remediate Vulnerabilities**](#Use-a-Vulnerability-Assessment-Solution-to-Remediate-Vulnerabilities)
@@ -23,6 +22,17 @@
 1. [**Enable Log Alert for Deallocate VM Event**](#Enable-log-Alert-for-Deallocate-VM-Event)
 1. [**Enable Log Alert for Load Balancer**](#Enable-log-Alert-for-Load-Balancer)
 1. [**Enable Log Alert for Delete MySQL Database**](#Enable-Log-Alert-for-Delete-MySQL-Database)
+1. [**Enable Log Alert for Network Security Group**](#Enable-log-Alert-for-Network-Security-Group)
+1. [**Enable Log Alert for Account Delete Network Security Group Rule**](#Enable-log-Alert-for-Account-Delete-Network-Security-Group-Rule)
+1. [**Enable Log Alert for Delete Policy Assignment**](#Enable-log-Alert-for-Delete-Policy-Assignment)
+1. [**Enable Log Alert Delete PostgreSQL Database**](#Enable-log-alert-Delete-PostgreSQL-Database)
+1. [**Enable Log Alert for PostgreSQL DB**](#Enable-log-Alert-for-PostgreSQL-DB)
+
+
+
+
+
+
 
 
 
@@ -1204,6 +1214,18 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 ## Enable Log Alert for Deallocate VM Event
 **Risk: High**
 
+## Enable Log Alert for Network Security Group
+**Risk: High**
 
+## Enable Log Alert for Account Delete Network Security Group Rule
+**Risk: High**
 
+## Enable Log Alert for Delete Policy Assignment
+**Risk: High**
+
+## Enable Log Alert Delete PostgreSQL Database
+**Risk: High**
+
+## Enable Log Alert for PostgreSQL DB
+**Risk: High**
 
