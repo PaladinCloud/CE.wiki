@@ -28,6 +28,7 @@
 1. [**Enable Log Alert Delete PostgreSQL Database**](#Enable-log-alert-Delete-PostgreSQL-Database)
 1. [**Enable Log Alert for PostgreSQL DB**](#Enable-log-Alert-for-PostgreSQL-DB)
 1. [**Enable Log Alert for Delete Security Solution Event**](#Enable-Log-Alert-for-Delete-Security-Solution-Event)
+1. [**Enable Log Alert for Delete VM**](#Enable-Log-Alert-for-Delete-VM)
 
 
 
