@@ -1074,14 +1074,15 @@ Do not open you ELB up to the internet.
 ## Enable CLB Secure Listener
 **Risk:** **Critical**
 
-**Target:** [Elastic Load Balancer]
-(https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
+**Target:** Classic ELB
+
+**Compliance:**
 
 **Description**<br/>
-Use HTTPs to access your elastic load balancer, include Classic, Application, Network and all versions
+Configuring your Amazon Classic Load Balancer listeners to use HTTPS or SSL encryption provides security for sensitive information transmitted between clients and the load balancer, authentication, meets regulatory requirements, and improves the user experience by avoiding browser warnings.
 
 **Resolution**<br/>
-[Secure Listener](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html)
+[Secure Listener] (https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-add-or-delete-listeners.html)
 
 
 ## Encrypt OpenSearch Data at Rest
