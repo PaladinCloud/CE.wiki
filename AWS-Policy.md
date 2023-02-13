@@ -384,10 +384,13 @@ Cleaning up unused Security Groups is best practice to keep the Security Groups 
 ## Deny Public Access in Default Security Group
 **Risk:** Critical
 
-**Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** Security Group
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Configuring VPC default security group to restrict all traffic will encourage least privilege security group development.  Do not set Inbound Source to 0.0.0.0/0 (IPv4) or ::/0 (IPv6).
+The default security groups on Amazon EC2 should restrict all inbound public traffic so that users (administrators, resource managers, etc.) are forced to create their security groups using the Principle of Least Privilege (POLP).
+
 
 **Resolution**<br/>
 [Update Default Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
@@ -1709,7 +1712,7 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 **Target:** Auto scaling Group
 
-**Compliance:**
+**Compliance:** 
 
 **Description:** It is essential to keep your AWS Auto Scaling Groups (ASGs) launch configuration up to date to prevent your application performance from being negatively impacted and to avoid downtime. If the ASGs fail to launch new EC2 instances due to inactive (deleted) Security Groups, the scaling mechanism cannot add compute resources to handle the traffic load.
 
