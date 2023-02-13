@@ -280,10 +280,10 @@ The 'root' user account is the most privileged user in an AWS account. Multi-fac
 ## Encrypt EBS Volume
 **Risk: Critical**
 
-**Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)<br/>
+**Target:** Volume
 
 **Description**<br/>
-Elastic Compute Cloud (EC2) supports encryption at rest when using the Elastic Block Store (EBS) service. While disabled by default, forcing encryption at EBS volume creation is supported.  
+To meet security and compliance standards, it is important to ensure that all your Amazon Elastic Block Store (EBS) volumes are encrypted. You can confidently store sensitive, confidential, and critical data on your EBS volumes by enabling encryption. 
 
 **Resolution**<br/>
 [Enable EBS Encryption](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
