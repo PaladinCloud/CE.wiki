@@ -1626,11 +1626,11 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 **Risk:** Critical
 
-Target: Volume
+**Target:** Volume
 
-Compliance:
+**Compliance:**
 
-Description: Use customer-managed Customer Master Keys (CMKs) instead of AWS-managed keys for Amazon EBS volumes for complete control of encryption and decryption. Once CMK-based encryption is enabled, it secures Amazon EBS volumes, volume snapshots, and disk I/O.
+**Description:** Use customer-managed Customer Master Keys (CMKs) instead of AWS-managed keys for Amazon EBS volumes for complete control of encryption and decryption. Once CMK-based encryption is enabled, it secures Amazon EBS volumes, volume snapshots, and disk I/O.
 
 Resolution: [EBS Encryption] (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSEncryption.html)
 
