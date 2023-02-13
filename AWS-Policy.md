@@ -282,6 +282,8 @@ The 'root' user account is the most privileged user in an AWS account. Multi-fac
 
 **Target:** Volume
 
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
+
 **Description**<br/>
 To meet security and compliance standards, it is important to ensure that all your Amazon Elastic Block Store (EBS) volumes are encrypted. You can confidently store sensitive, confidential, and critical data on your EBS volumes by enabling encryption. 
 
