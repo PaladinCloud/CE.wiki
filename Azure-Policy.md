@@ -27,6 +27,8 @@
 1. [**Enable Log Alert for Delete Policy Assignment**](#Enable-log-Alert-for-Delete-Policy-Assignment)
 1. [**Enable Log Alert Delete PostgreSQL Database**](#Enable-log-alert-Delete-PostgreSQL-Database)
 1. [**Enable Log Alert for PostgreSQL DB**](#Enable-log-Alert-for-PostgreSQL-DB)
+1. [**Enable Log Alert for Delete Security Solution Event**](#Enable-Log-Alert-for-Delete-Security-Solution-Event)
+
 
 
 
@@ -1227,5 +1229,11 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 **Risk: High**
 
 ## Enable Log Alert for PostgreSQL DB
+**Risk: High**
+
+## Enable Log Alert for Delete Security Solution Event
+**Risk: High**
+
+## Enable Log Alert for Delete VM
 **Risk: High**
 
