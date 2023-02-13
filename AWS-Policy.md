@@ -1703,7 +1703,19 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 **Risk:** Medium
 
 ## Ensure the Validity of Security Group Reference in the Launch Config 
+
 **Risk:** Critical
+
+**Target:** Auto scaling Group
+
+**Compliance:**
+
+**Description:** It is essential to keep your AWS Auto Scaling Groups (ASGs) launch configuration up to date to prevent your application performance from being negatively impacted and to avoid downtime. If the ASGs fail to launch new EC2 instances due to inactive (deleted) Security Groups, the scaling mechanism cannot add compute resources to handle the traffic load.
+
+To fix this, replace the unhealthy ASGs with a valid launch configuration that references one or more active Security Groups (SGs).
+
+**Resolution:** [ Change the Launch Configuration for an Auto Scaling Group] https://docs.aws.amazon.com/autoscaling/ec2/userguide/change-launch-config.html
+
 
 ## Enable ELB HTTPS Listener
 **Risk:** High
