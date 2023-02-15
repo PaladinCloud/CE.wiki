@@ -1017,7 +1017,16 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 **Risk: Medium**
 
 ## Deny Public Access to Storage Account
+
 **Risk: Critical**
+
+**Target:** Storage Account
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.4.0
+
+**Description**<br/>
+To improve the security of your Microsoft Azure Storage account, it's advisable to modify the default setting from "Allow" to "Deny" and restrict access to selected networks or IP addresses. To achieve this, you may allow access to particular Azure Virtual Networks, which provide a secure network boundary, or public IP address ranges, which facilitate connections from specific services or clients. With network restrictions in place, only authorized applications from approved networks or IP addresses will be permitted to access the storage account. These applications must also possess the appropriate authorization to gain entry.
+
+**Resolution:** [Configure Azure Storage firewalls and virtual networks](https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security)
 
 ## Assign Mandatory Tags to Network Interface
 **Risk: High**
