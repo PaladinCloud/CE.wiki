@@ -65,7 +65,7 @@
 ## Deny Public Access to FTP Ports 20 and 21
 **Risk: Critical**<br/>
 
-**Target**<br/> 
+**Target:** 
 Network Security Group
 
 **Compliance:**
@@ -99,7 +99,7 @@ Secure remote login is achieved through TCP port 22, which connects an SSH clien
 
 **Target:** Network Security Group
 
-**Compliance**
+**Compliance:**
 
 **Description**<br/>
 The Microsoft Message Queuing (MSMQ) and other Microsoft Windows/Windows Server software use the Remote Procedure Call (RPC) TCP port 135 for client-server communications. Allowing unrestricted access to this port can lead to hacking, ransomware, and denial-of-service (DoS) attacks. To reduce the attack surface, it is essential to follow the principle of least privilege and ensure that Microsoft Azure network security groups (NSGs) do not allow unrestricted access on TCP port 135.  
