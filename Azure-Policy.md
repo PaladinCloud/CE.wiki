@@ -345,21 +345,6 @@ Remember to store your keys in a vault
 
 <!--- policy --->
 
-## Enable JIT Network Access Control
-**Risk: High**<br/>
-
-**Target**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
-
-**Requires**<br/>
-[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
-
-**Description**<br/>
-Just-in-time (JIT) virtual machine (VM) access is used to lock down inbound traffic to your Azure VMs, reducing exposure to attacks while providing easy access to connect to VMs when needed.
-
-**Resolution**<br/>
-[Enable JIT](https://docs.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-usage?tabs=jit-config-asc%2Cjit-request-asc)
-
 <!--- policy --->
 
 ## Enable Network Security Groups on Virtual Machines
