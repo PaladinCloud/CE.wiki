@@ -326,14 +326,14 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 ## Disable Password Authentication
 **Risk: Critical**<br/>
 
-**Target**<br/>[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:** Network Security Group
 
-**Requires:** [Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+**Compliance:** 
 
 **Description**<br/>
-SSH keys are the best way to secure your Linux virtual machines<br/>
+To ensure a higher level of security and mitigate the risks associated with passwords, it is advisable to authenticate access to virtual machines using SSH keys. Removing the option of password authentication enforces more secure methods and eliminates the vulnerabilities that come with passwords.
 
-**Remediation**<br/>
+**Resolution**<br/>
 [Create and use SSH keys for Linux VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/mac-create-ssh-keys)<br/>
 [Create and use SSH keys for Windows VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/ssh-from-windows)<br/>
 Remember to store your keys in a vault 
