@@ -326,7 +326,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 ## Disable Password Authentication
 **Risk: Critical**<br/>
 
-**Target:** Network Security Group
+**Target:** Virtual Machine
 
 **Compliance:** 
 
