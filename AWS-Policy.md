@@ -2,7 +2,7 @@
   <summary>Cost</summary>
 
 1. [**Delete AWS RDS DB Instances Running in Idle Mode**](#delete-aws-rds-db-instances-running-in-idle-mode)
-1. [**Terminate/Delete Idle Load Balancers**](#terminatedelete-idle-load-balancers)
+1. [**Delete Idle Load Balancers**](#delete-idle-load-balancers)
 1. [**Downsize EC2 Instances with Low Utilization**](#downsize-EC2-Instances-with-Low-Utilization)
 1. [**Check for Underutilized Amazon EBS Volumes**](#check-for-underutilized-amazon-ebs-volumes)
 1. [**Check for Underutilized Amazon Redshift Clusters**](#Check-for-Underutilized-Amazon-Redshift-Clusters)
@@ -1691,7 +1691,7 @@ Resolution: [EBS Encryption] (https://docs.aws.amazon.com/AWSEC2/latest/UserGuid
 ## Restrict Internet Access to Classic ELB
 **Risk:** Critical
 
-## Terminate/Delete Idle Load Balancers
+## Delete Idle Load Balancers
 **Risk:** High
 
 ## Assign Standard Region to KMS Resource
