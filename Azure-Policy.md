@@ -98,15 +98,14 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 22 to 
 ## Deny Public Access to RPC Port 135
 **Risk: Critical**<br/>
 
-**Target**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:** Network Security Group
 
-**Requires**<br/>[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+**Compliance**
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 135 to trusted IP addresses only.  
+The Microsoft Message Queuing (MSMQ) and other Microsoft Windows/Windows Server software use the Remote Procedure Call (RPC) TCP port 135 for client-server communications. Allowing unrestricted access to this port can lead to hacking, ransomware, and denial-of-service (DoS) attacks. To reduce the attack surface, it is essential to follow the principle of least privilege and ensure that Microsoft Azure network security groups (NSGs) do not allow unrestricted access on TCP port 135.  
 
-**Remediation**<br/>
+**Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 <!--- policy --->
