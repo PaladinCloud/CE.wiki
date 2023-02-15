@@ -66,16 +66,14 @@
 **Risk: Critical**<br/>
 
 **Target**<br/> 
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+Network Security Group
 
-**Requires**<br/>
-[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
+**Compliance:**
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 20 and 21 to trusted IP addresses
-only.  
+It is crucial to secure your Azure virtual machines associated with these NSGs by ensuring that Microsoft Azure network security groups (NSGs) do not permit unrestricted access on TCP ports 20 and 21, which are used for data transfer and communication by the File Transfer Protocol (FTP) client-server applications. Attackers might use brute-force methods to gain access to your Azure virtual machines through these ports, underscoring the importance of securing them.
 
-**Remediation**<br/>
+**Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 <!--- policy --->
