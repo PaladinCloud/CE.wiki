@@ -431,11 +431,12 @@ Block public access to ports to prevent network attacks and abuse associated wit
 ## Deny Public Access to UDP
 **Risk: Critical**<br/>
 
-**Target:**<br/>
-[Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+**Target:** Network Security Group
+
+Compliance: CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Do not allow inbound UDP access from the public internet
+To reduce the attack surface and implement the principle of least privilege, ensure that Microsoft Azure network security groups (NSGs) do not allow unrestricted access(i.e., 0.0.0.0/0) to UDP ports. The User Datagram Protocol (UDP) is a communication protocol used on the internet for transmitting time-sensitive data, such as video streaming or Domain Name System (DNS) lookups. One of the main benefits of using UDP is that it allows for fast data transfer. However, it is also possible for packets to be lost during transmission, which can create vulnerabilities and potentially allow for malicious activities like Distributed Denial of Service (DDoS) attacks.
 
 **Resolution**<br/>
 [Update Security Rules](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview#security-rules)
