@@ -114,7 +114,7 @@
 1. [**Encrypt Comprehend Analysis Results**](#Encrypt-Comprehend-Analysis-Results)
 1. [**Encrypt DynamoDB Accelerator(DAX) Cluster**](#Encrypt-DynamoDB-Accelerator(DAX)-Cluster)
 1. [**Encrypt DMS Replication Using CMK**](#Encrypt-DMS-Replication-Using-CMK)
-1. [**Deny Public Access to DMS**](#Deny-Public-Access-to-DMS)
+1. [**Deny Public Access to Data Migration Service**](#Deny-Public-Access-to-Data-Migration-Service)
 1. [**Encrypt EFS Using Customer-Managed Keys**](#Encrypt-EFS-Using-Customer-Managed-Keys)
 1. [**Enable CloudTrail Multi-Region Support**](#Enable-CloudTrail-Multi-Region-Support)
 1. [**Remove Inactive IAM Users after 90 Days**](#Remove-Inactive-IAM-Users-after-90-Days)
@@ -408,13 +408,15 @@ An EBS snapshot may contain sensitive or customer information. Best practice is 
 [Make the snapshot private](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-modifying-snapshot-permissions.html)
 
 
-## Deny Public Access to DMS
+## Deny Public Access to Data Migration Service
 **Risk: Critical**
 
-**Target:** [Data Migration Service](https://docs.aws.amazon.com/dms/?id=docs_gateway) 
+**Target:** Data Migration Service
+
+**Compliance:**
 
 **Description**<br/>
-Protect your data in-transit and at-rest when using this service.
+To protect your private data and minimize security risks, it is important to ensure that your Amazon Database Migration Service (DMS) is not publicly accessible from the Internet. As long as both source and target databases are in the same network connected to the instance's VPC through a VPN, VPC peering connection, or AWS Direct Connect dedicated connection, a DMS replication instance should have a private IP address and the Publicly Accessible feature disabled. This helps to ensure that your DMS is not exposed to external threats and keeps your data secure.
 
 **Resolution**<br/>
 [Make the snapshot private](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Security.html)
