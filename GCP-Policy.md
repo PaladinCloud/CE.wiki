@@ -893,6 +893,5 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Enable AWS Security Hub
 **Risk:** Medium
 
-## Enable Envelope Encryption for EKS Kubernetes Secrets
-**Risk:** High
+
 
