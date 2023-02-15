@@ -113,13 +113,12 @@ The Microsoft Message Queuing (MSMQ) and other Microsoft Windows/Windows Server 
 ## Deny Public Access to SQL Server Port 1433
 **Risk: Critical**<br/> 
 
-**Target:**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** Network Security Group
 
-**Requires:**<br/>[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+**Compliance:**
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1433 to trusted IP addresses only.  
+Allowing unrestricted access to TCP port 1433 can lead to malicious activities such as hacking, denial-of-service (DoS) attacks, and SQL injection attacks. To minimize the attack surface and adhere to the principle of least privilege, it is essential to ensure that all Microsoft Azure network security groups (NSGs) limit inbound access to TCP port 1433 to only trusted IP addresses.  
 
 **Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
