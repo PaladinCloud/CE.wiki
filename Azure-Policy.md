@@ -175,17 +175,17 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 
 <!--- policy --->
 
 ## Deny Public Access to RDP Port 3389
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
-**Target:**Network Security Group
+**Target:** Network Security Group
 
-**Compliance:**CIS Microsoft Azure Foundations Benchmark v1.5.0
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
 Unrestricted access (e.g., 0.0.0.0/0) on RDP port 3389 should not be allowed as it can open your system to malicious actors and increase the attack surface.
 To increase security, it is recommended to update your Azure Network Security Group (NSG) configuration to restrict Remote Desktop Protocol (RDP) access to specific IP addresses or IP ranges.  
 
-**Remediation**<br/>
+**Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 <!--- policy --->
