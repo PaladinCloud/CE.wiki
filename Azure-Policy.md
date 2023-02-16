@@ -552,13 +552,14 @@ Enable SQL Server auditing to retain, report, and analyze database activity.<br/
 [Enable Auditing](https://docs.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql#setup-auditing)
 
 ## Deny Full Administrator Privilege to Azure Key Vault 
-**Risk:** high
+**Risk:** Critical
 
-**Target**<br/>
-[Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/overview)<br/>
+**Target:** Vaults
+
+**COmpliance:**
 
 **Description**<br/>
-The identified policy principle has very permissive access to Key Permissions, Secret Permissions and Certificate Permissions.  Follow the principle of least privilege and restrict access to only the resources and activities needed.
+Ensuring maximum safety for confidential and crucial data stored in Azure Key Vaults requires granting access to specific operations only to relevant principals. It is also crucial to follow security best practices, including implementing the principle of least privilege. No Microsoft Azure user, group, or application should have full administrator privileges for accessing and managing Azure Key Vaults.
 
 **Resolution**<br/>
 [Restrict Vault Privilege](https://docs.microsoft.com/en-us/azure/key-vault/general/rbac-guide?tabs=azure-cli)
