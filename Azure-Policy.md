@@ -191,18 +191,17 @@ To increase security, it is recommended to update your Azure Network Security Gr
 <!--- policy --->
 
 ## Deny Public Access to PostgreSQL Server Port 5432
+
 **Risk: Critical**<br/>
 
-**Target**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:**<br/> Network Security Group
 
-**Requires:**<br/>
-[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+**Compliance:** 
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  
+To protect against malicious actors and reduce the attack surface, it is important to restrict firewall rules that permit unrestricted access (e.g., 0.0.0.0/0) on PostgreSQL port 5432. Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 5432 to trusted IP addresses only.  
 
-**Remediation**<br/>
+**Resolution**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 <!--- policy --->
