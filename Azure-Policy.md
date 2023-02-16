@@ -521,7 +521,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 [Virtual Machine inventory](https://docs.microsoft.com/en-us/azure/automation/change-tracking/manage-inventory-vms)
 
 **Description**<br/>
-Management ports usually consist of the ports that you have used to connect to your Azure virtual machines i.e. Remote Desktop Protocol (RDP) and the Secure Shell (SSH) protocol. These protocols enable admins to manage VMs from remote locations and are common management ports
+Management ports, such as Remote Desktop Protocol (RDP) and Secure Shell (SSH), are commonly used to connect to Azure virtual machines to administer them remotely. However, these ports open your virtual machine to potential attacks from the Internet and can expose you to credential-guessing attempts. It is important to ensure that these management ports are securely configured and monitored to minimize the risk of attack.
 
 **Remediation**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
