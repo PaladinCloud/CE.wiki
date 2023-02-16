@@ -514,16 +514,12 @@ Your organization should implement standard tagging practices.  Each asset shoul
 ## Deny Access to Virtual Machine Management Ports
 **Risk: Critical**<br/>
 
-**Target**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
-
-**Requires:**<br/>
-[Virtual Machine inventory](https://docs.microsoft.com/en-us/azure/automation/change-tracking/manage-inventory-vms)
+**Target:** Azure Virtual Machine
 
 **Description**<br/>
 Management ports, such as Remote Desktop Protocol (RDP) and Secure Shell (SSH), are commonly used to connect to Azure virtual machines to administer them remotely. However, these ports open your virtual machine to potential attacks from the Internet and can expose you to credential-guessing attempts. It is important to ensure that these management ports are securely configured and monitored to minimize the risk of attack.
 
-**Remediation**<br/>
+**Resolution:**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 <!--- policy --->
