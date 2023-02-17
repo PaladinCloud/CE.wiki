@@ -10,6 +10,8 @@
 1. [**Clean Up Unused ELB**](#cleanup-unused-elb)
 1. [**Delete Unused EBS Volumes**](#Delete-Unused-EBS-Volumes)
 1. [**Delete Unused Elastic IPs**](#Delete-Unused-Elastic-IPs)
+1. [**Check for Underutilized EC2 Instances**](#Check-for-Underutilized-EC2-Instances)
+
 </details>
 
 <details>
@@ -1477,8 +1479,8 @@ EBS volume with < 1 IOPS per day for the past 7 days
 **Resolution:**
 Consider creating a snapshot and deleting the volume to reduce costs.
 
-## Underutilized EC2
-**Risk:** medium
+## Check for Underutilized EC2 Instances
+**Risk:** High
 
 **Target:**<br/>
 [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
