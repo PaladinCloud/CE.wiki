@@ -122,7 +122,7 @@
 1. [**Remove Inactive IAM Users after 90 Days**](#Remove-Inactive-IAM-Users-after-90-Days)
 1. [**Enable MFA for Root User**](#Enable-MFA-for-Root-User)
 1. [**Enable Validation for CloudTrail Log File**](#Enable-Validation-for-CloudTrail-Log-File)
-1. [**Encrypt CloudTrail to Use KMS CMKs**](#Encrypt-CloudTrail-to-Use-KMS-CMKs)
+1. [**Encrypt CloudTrail to use Key Management Service Customer Managed Keys**](#Encrypt-CloudTrail-to-use-Key-Management-Service-Customer-Managed-Keys)
 1. [**Restrict EC2 RunInstance Privilege to Non-allow Listed IAM Role**](#Restrict-EC2-RunInstance-Privilege-to-Non-allow-Listed-IAM-Role)
 1. [**Deny Public Access to EC2 Instances on SSH Port 22**](#Deny-Public-Access-to-EC2-Instances-on-SSH-Port-22)
 1. [**Deny Public Access to Ports on EC2 Instances**](#Deny-Public-Access-to-Ports-on-EC2-Instances)
@@ -330,7 +330,7 @@ Enabling validation for CloudTrail log file can be used to determine whether a l
 Set ```logfilevalidationenabled:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-enabling.html) configuration
 
 
-## Encrypt CloudTrail to Use KMS CMKs
+## Encrypt CloudTrail to use Key Management Service Customer Managed Keys
 **Risk:** Medium
 
 **Description**<br/>
