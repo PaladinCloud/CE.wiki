@@ -1221,3 +1221,5 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 ## Enable Log Alert for Delete VM
 **Risk: High**
 
+## Provision Active Directory Administrator for SQL Servers
+**Risk: High**
