@@ -129,8 +129,8 @@
 1. [**Deny Public Access to EBS Snapshots**](#Deny-Public-Access-to-EBS-Snapshots)
 1. [**Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool**](#Scan-EC2-Instances-Monthly-Using-the-Qualys-Vulnerability-Assessment-Tool)
 1. [**Restrict Internet Access to EC2 Instance with Remotely Exploitable Vulnerability (S5)**](#Restrict-Internet-Access-to-EC2-Instance-with-Remotely-Exploitable-Vulnerability-S5)
-1. [**Deny EC2 Public Access on SQL Port 1434**](#Deny-EC2-Public-Access-on-SQL-Port-1434)
-1. [**Deny EC2 Public Access on MySQL Port 3306**](#Deny-EC2-Public-Access-on-MySQL-Port-3306)
+1. [**Deny Public Access to EC2 Instances on Default SQL Browser Port 1434 **](#Deny-Public-Access-to-EC2-Instances-on-Default-SQL-Browser-Port-1434 )
+1. [**Deny Public Access to EC2 Instances on Default MySQL Port 3306 **](#Deny-Public-Access-to-EC2-Instances-on-Default-MySQL-Port-3306 )
 1. [**Deny EC2 Public Access on NETBIOS Port 138**](#Deny-EC2-Public-Access-on-NETBIOS-Port-138)
 1. [**Deny EC2 Public Access on HTTP Port 80**](#Deny-EC2-Public-Access-on-HTTP-Port-80)
 1. [**Deny EC2 Public Access on Port 8080**](#Deny-EC2-Public-Access-on-Port-8080)
@@ -556,7 +556,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 Public Access on SQL Port 1434
+## Deny Public Access to EC2 Instances on Default SQL Browser Port 1434 
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -608,7 +608,8 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 Public Access on MySQL Port 3306
+## Deny Public Access to EC2 Instances on Default MySQL Port 3306 
+
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
