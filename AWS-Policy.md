@@ -1658,7 +1658,7 @@ To enhance the security of your AWS infrastructure, it is recommended to restric
 
 To implement this security measure, you can create an IAM policy that allows only specific IAM roles to run EC2 instances and denies this privilege to any other role not explicitly listed. You can then attach this policy to your EC2 instances to restrict the ability to launch new instances to only authorized roles.
 
-**Resolution:** [Using an IAM role to grant permissions to applications running on Amazon EC2 instances] (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2.html)
+**Resolution:** [Using an IAM role to grant permissions to applications running on Amazon EC2 instances (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2.html)
 
 
 ## Deny Networking Privileges to Non-allow Listed IAM Roles
