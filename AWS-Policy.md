@@ -1870,9 +1870,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Assign Standard Region to S3 Buckets
 **Risk:** Low
 
-## Deny Public Access to Redshift Attached Security Group
-**Risk:** Critical
-
 ## Deny Hosting Website or Redirecting Requests for S3 Bucket
 **Risk:** High
 
