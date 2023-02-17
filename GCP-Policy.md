@@ -932,5 +932,11 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 ## Enable AWS Security Hub
 **Risk:** Medium
 
+## Configure API Restriction for API Keys
+**Risk:** Medium
 
+## Rotate Google Cloud API Keys
+**Risk:** Medium
 
+## Configure Application Restrictions for Google Cloud API Key
+**Risk:** Medium
