@@ -817,7 +817,19 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 **Risk:** Medium
 
 ## Disable Alpha Clusters for Production Workloads
+
 **Risk:** Critical 
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+Description
+Alpha clusters are temporary clusters that run stable Kubernetes releases with all Kubernetes APIs and features enabled. However, they are not recommended for production workloads as they are not covered by a Service level agreement (SLA), do not receive security updates, automatic upgrades, or repairs, expire in 30 days, and GKE does not automatically save data stored on alpha clusters.
+
+Resolution
+[Alpha Clusters](https://cloud.google.com/kubernetes-engine/docs/concepts/alpha-clusters)
+
 
 ## Disable Basic Authentication using Static Passwords
 **Risk:** Critical
