@@ -1729,7 +1729,7 @@ To implement this security measure, you can create an IAM policy that allows onl
 ## Prevent Unauthorized Cloudfront Content Distribution
 **Risk:** Medium
 
-## Check the Expiry status of the ACM Certificate
+## Check the Expiry Status of the ACM Certificate
 **Risk:** High
 
 ## Enable EMR Data Encryption
