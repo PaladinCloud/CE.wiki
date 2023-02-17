@@ -1683,12 +1683,6 @@ To implement this security measure, you can create an IAM policy that allows onl
 ## Assign Mandatory Tags to ECS Cluster 
 **Risk:** High
 
-## Enable S3 Bucket Object-Level Logging for Read Events
-**Risk:** High
-
-## Enable S3 Bucket Object-Level Logging for Write Events
-**Risk:** High
-
 ## Ensure that Ports Associated with Security Group and ALB are Same
 **Risk:** High
 
