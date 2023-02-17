@@ -118,7 +118,7 @@
 1. [**Encrypt DMS Replication Using CMK**](#Encrypt-DMS-Replication-Using-CMK)
 1. [**Deny Public Access to Data Migration Service**](#Deny-Public-Access-to-Data-Migration-Service)
 1. [**Encrypt EFS Using Customer-Managed Keys**](#Encrypt-EFS-Using-Customer-Managed-Keys)
-1. [**Enable CloudTrail Multi-Region Support**](#Enable-CloudTrail-Multi-Region-Support)
+1. [**Enable CloudTrail For Multi-Region**](#Enable-CloudTrail-for-Multi-Region)
 1. [**Remove Inactive IAM Users after 90 Days**](#Remove-Inactive-IAM-Users-after-90-Days)
 1. [**Enable MFA for Root User**](#Enable-MFA-for-Root-User)
 1. [**Enable Validation for CloudTrail Log File**](#Enable-Validation-for-CloudTrail-Log-File)
@@ -310,7 +310,7 @@ Amazon EFS supports two forms of encryption for file systems, encryption of data
 [Encrypt EFS data in transit](https://docs.aws.amazon.com/efs/latest/ug/encryption-in-transit.html)
 
 
-## Enable CloudTrail Multi-Region Support
+## Enable CloudTrail for Multi-Region
 **Risk:** Medium
 
 **Description**<br/>
@@ -1755,9 +1755,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 ## Resolve IAM Access Analyzer Findings
 **Risk:** High
-
-## Enable Cloudtrail for Multi-Region
-**Risk:** Medium
 
 ## Enable Access Log to CloudFront and Attach to the Mentioned Bucket
 **Risk:** High
