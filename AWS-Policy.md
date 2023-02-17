@@ -1966,3 +1966,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 ## Assign Standard Region to Security Groups
 **Risk:** Low
+
+## Assign Mandatory Tags to EC2 Instance
+**Risk:** High
