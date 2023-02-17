@@ -1972,3 +1972,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 ## Assign Mandatory Tags to Elasticache
 **Risk:** High
+
+##Assign Mandatory Tags to AWS Key Management Services
+**Risk:** High
