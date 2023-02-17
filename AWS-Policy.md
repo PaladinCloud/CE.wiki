@@ -666,7 +666,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 
 
 ## Deny Security Group Public Access on Redis Port 6379
-**Risk:** High
+**Risk:** Critical
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -1867,8 +1867,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Deny Hosting Website or Redirecting Requests for S3 Bucket
 **Risk:** High
 
-## Deny Security Group Public Access on Redis port 6379
-**Risk:** Critical
 
 ## Deny Listed Privileges to Service Account
 **Risk:** Critical
