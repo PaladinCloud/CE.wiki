@@ -1999,3 +1999,6 @@ Assign Mandatory Tags to CloudFront
 
 ## Assign Mandatory Tags to VPC
 **Risk:** High
+
+## Configure AWS Backup Vault Access Policy
+**Risk:** High
