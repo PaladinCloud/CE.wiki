@@ -1180,46 +1180,49 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 **Risk: High**
 
 ## Enable AKS Cluster Monitoring
-**Risk: Medium**
+**Risk:** Medium
 
 ## Enable Control Plane Logs for EKS
-**Risk: High**
+**Risk:** High
 
 ## Ensure that MySQL Flexible Database Server has the Latest TLS Version
-**Risk: Medium**
+**Risk:** Medium
 
 ## Enable Log Alert for Delete Key Vault Events
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Delete SQL DB
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Create/Update MySQL DB
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Deallocate VM Event
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Network Security Group
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Account Delete Network Security Group Rule
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Delete Policy Assignment
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert Delete PostgreSQL Database
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for PostgreSQL DB
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Delete Security Solution Event
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Delete VM
-**Risk: High**
+**Risk:** High
 
 ## Provision Active Directory Administrator for SQL Servers
-**Risk: High**
+**Risk:** High
+
+## Enable the Vulnerability Assessment 'Periodic Recurring Scans'
+**Risk:** Medium
