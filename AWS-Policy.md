@@ -193,7 +193,7 @@
 1. [**Assign Mandatory Tags to ECS Task Definition**](#Assign-Mandatory-Tags-to-ECS-Task-Definition)
 1. [**Assign Mandatory Tags to EC2 Instance**](#Assign-Mandatory-Tags-to-EC2-Instance)
 1. [**Assign Mandatory Tags to AWS Elastic File System**](#Assign-Mandatory-Tags-to-AWS-Elastic-File-System)
-1. [**Assign Mandatory Tags to Assign Mandatory Tags to Elasticache**](#Assign-Mandatory-Tags-to-Elasticache)
+1. [**Assign Mandatory Tags to Elasticache**](#Assign-Mandatory-Tags-to-Elasticache)
 1. [**Assign Mandatory Tags to AWS Elastic MapReduce**](#Assign-Mandatory-Tags-to-AWS-Elastic-MapReduce)
 1. [**Assign Mandatory Tags to AWS Key Management Services**](#Assign-Mandatory-Tags-to-AWS-Key-Management-Services)
 1. [**Assign Mandatory Tags to Lambda Functions**](#Assign-Mandatory-Tags-to-Lambda-Functions)
@@ -1968,4 +1968,7 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 **Risk:** Low
 
 ## Assign Mandatory Tags to EC2 Instance
+**Risk:** High
+
+## Assign Mandatory Tags to Elasticache
 **Risk:** High
