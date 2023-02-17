@@ -3,7 +3,6 @@
 
 1. [**Delete AWS RDS DB Instances Running in Idle Mode**](#delete-aws-rds-db-instances-running-in-idle-mode)
 1. [**Delete Idle Load Balancers**](#delete-idle-load-balancers)
-1. [**Downsize EC2 Instances with Low Utilization**](#downsize-EC2-Instances-with-Low-Utilization)
 1. [**Check for Underutilized Amazon EBS Volumes**](#check-for-underutilized-amazon-ebs-volumes)
 1. [**Check for Underutilized Amazon Redshift Clusters**](#Check-for-Underutilized-Amazon-Redshift-Clusters)
 1. [**Delete Unused Application ELB**](#delete-unused-application-elb)
@@ -1794,9 +1793,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 **Risk:** High
 
 ## Check the Expiry Status of the IAM Certificate
-**Risk:** High
-
-## Downsize EC2 Instances with Low Utilization  
 **Risk:** High
 
 ## Restrict full IAM Access to Non-Admin IAM Roles
