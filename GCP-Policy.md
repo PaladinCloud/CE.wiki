@@ -831,8 +831,20 @@ Resolution
 [Alpha Clusters](https://cloud.google.com/kubernetes-engine/docs/concepts/alpha-clusters)
 
 
-## Disable Basic Authentication using Static Passwords
+## Disable Basic Authentication Using Static Passwords
+
 **Risk:** Critical
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+It is recommended to disable Basic Authentication as it uses static passwords without any encryption. This security threat can lead to attacks like brute force and credential stuffing. OpenID Connect and other authentication methods can still be used to authenticate on the cluster.
+
+**Resolution**
+[Harden your Cluster Security](https://cloud.google.com/kubernetes-engine/docs/how-to/hardening-your-cluster#restrict_authn_methods)
+
 
 ## Disable Client Certificate Authentication for GKE Cluster
 **Risk:** Critical
