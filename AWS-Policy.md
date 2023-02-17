@@ -1057,7 +1057,7 @@ Least privileges should be granted to lambda functions. Administrative Access an
 ## Deny Public Access in Default Security Group
 **Risk:** **Critical**
 
-**Target:** [Security Group](
+**Target:** [Security Group]
 (https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
 **Description**<br/>
@@ -1109,7 +1109,7 @@ It is crucial to enable encryption at rest to ensure the security and privacy of
 
 
 ## Encrypt OpenSearch Data in Transit
-**Risk:** **high**
+**Risk:** **High**
 
 **Target:** [Open Search]
 (https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
