@@ -172,6 +172,9 @@
 1. [**Enable VPC Flow Logs for All VPCs**](#Enable-VPC-Flow-Logs-for-All-VPCs)
 1. [**Restrict Unauthorized HTML Content on Cloudfront**](#Restrict-Unauthorized-HTML-Content-on-Cloudfront)
 1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
+1. [**Enable Envelope Encryption for EKS Kubernetes Secrets**](#Enable-Envelope-Encryption-for-EKS-Kubernetes-Secrets)
+
+
 
 
 </details>
@@ -1506,8 +1509,8 @@ Latest generation has multiple advantages over previous generation such as bette
 **Resolution:**
 Upgrade your previous generation Amazon EC2 instances to their latest generation
 
-## Enable Envelope Encryption for EKS Secrets
-**Risk:** high
+## Enable Envelope Encryption for EKS Kubernetes Secrets
+**Risk:** Critical
 
 **Target:** Elastic Kubernetes Service
 
@@ -1740,8 +1743,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Enable ELB HTTPS Listener
 **Risk:** High
 
-## Enable Envelope Encryption for EKS Kubernetes Secrets
-**Risk:** Critical
 
 ## Encrypt AppFlow Using CMK
 **Risk:** High
