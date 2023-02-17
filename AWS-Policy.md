@@ -37,9 +37,9 @@
 1. [**Configure Task Log Driver**](#Configure-Task-Log-Driver)
 1. [**Resolve IAM Access Analyzer Findings**](#Resolve-IAM-Access-Analyzer-Findings)
 1. [**Enable AWS Guard Duty Service across All Regions and Accounts**](#Resolve-IAM-Access-Analyzer-Findings)
-1. [**Enable Access Log to CloudFront and Attach to the Mentioned Bucket**](#Enable-Access-Log-to-CloudFront-and-Attach-to-the-Mentioned-Bucket)
-1. [**Enable Access Log to App ELB and Attach to the Mentioned Bucket**](#Enable-Access-Log-to-App-ELB-and-Attach-to-the-Mentioned-Bucket)
-1. [**Enable Access Log to Classic ELB and Attach to the Mentioned Bucket**](#Enable-Access-Log-to-classic-ELB-and-Attach-to-the-Mentioned-Bucket)
+1. [**Enable Access Log for CloudFront and Attach to the Mentioned Bucket**](#Enable-Access-Log-for-CloudFront-and-Attach-to-the-Mentioned-Bucket)
+1. [**Enable Access Log for App ELB and Attach to the Mentioned Bucket**](#Enable-Access-Log-for-App-ELB-and-Attach-to-the-Mentioned-Bucket)
+1. [**Enable Access Log for Classic ELB and Attach to the Mentioned Bucket**](#Enable-Access-Log-for-classic-ELB-and-Attach-to-the-Mentioned-Bucket)
 1. [**Ensure That EC2 Instances Are Not Left in a Stopped State for More than 60 Days**](#Ensure-That-EC2-Instances-Are-Not-Left-in-a-Stopped-State-for-More-than-60-Days)
 1. [**Check the Expiry Status of the IAM Certificate**](#Check-the-Expiry-Status-of-the-IAM-Certificate)
 1. [**Assign Standard Region to API Resource**](#Assign-Standard-Region-to-API-Resource)
@@ -1755,13 +1755,13 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Resolve IAM Access Analyzer Findings
 **Risk:** High
 
-## Enable Access Log to CloudFront and Attach to the Mentioned Bucket
+## Enable Access Log for CloudFront and Attach to the Mentioned Bucket
 **Risk:** High
 
-## Enable Access Log to App ELB and Attach to the Mentioned Bucket
+## Enable Access Log for App ELB and Attach to the Mentioned Bucket
 **Risk:** High
 
-## Enable Access Log to Classic ELB and Attach to the Mentioned Bucket
+## Enable Access Log for Classic ELB and Attach to the Mentioned Bucket
 **Risk:** High
 
 ## Restrict Internet Access to EC2 Instance with Remotely Exploitable Vulnerability (S5)
