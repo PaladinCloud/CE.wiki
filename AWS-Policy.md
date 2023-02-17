@@ -1981,5 +1981,5 @@ Assign Mandatory Tags to CloudFront
 ## Ensure that All CloudWatch Events from all Accounts are sent to the 'Dedicated ACCOUNTID' Default Event Bus
 **Risk:** High
 
-## Assign Standard Regions to Security Groups
+## Assign Standard Region to Security Groups
 **Risk:** Low
