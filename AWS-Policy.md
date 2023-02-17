@@ -1912,9 +1912,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts
 **Risk:** High
 
-## Resolve IAM Access Analyzer Findings
-**Risk:** High
-
 ## Enable IAM Policy Password
 **Risk:** Critical
 
