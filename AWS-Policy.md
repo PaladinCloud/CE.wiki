@@ -683,7 +683,7 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 **Resolution**<br/>
 [Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
 
-## Deny Customer-Managed Policy with Full Administrative Privileges
+## Deny Full Administrative Privileges to Customer Managed Policy
 **Risk:** High
 
 **Target:** [IAM Customer Managed Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html#customer-managed-policies)
@@ -1686,9 +1686,6 @@ To implement this security measure, you can create an IAM policy that allows onl
 
 ## Assign Mandatory Tags to ECS Cluster 
 **Risk:** High
-
-## Deny Full Administrative Privileges to Customer Managed Policy
-**Risk:** Medium
 
 ## Enable S3 Bucket Object-Level Logging for Read Events
 **Risk:** High
