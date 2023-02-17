@@ -404,7 +404,7 @@ The default security groups on Amazon EC2 should restrict all inbound public tra
 
 
 ## Deny Public Access to EBS Snapshots
-**Risk:** High
+**Risk:** Critical
 
 **Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) 
 
