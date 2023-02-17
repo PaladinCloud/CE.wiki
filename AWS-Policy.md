@@ -8,7 +8,6 @@
 1. [**Check for Underutilized Amazon Redshift Clusters**](#Check-for-Underutilized-Amazon-Redshift-Clusters)
 1. [**Delete Unused Application ELB**](#delete-unused-application-elb)
 1. [**Clean Up Unused ELB**](#cleanup-unused-elb)
-1. [**Delete Unused EBS Volumes**](#Delete-Unused-EBS-Volumes)
 1. [**Delete Unused Elastic IPs**](#Delete-Unused-Elastic-IPs)
 1. [**Check for Underutilized EC2 Instances**](#Check-for-Underutilized-EC2-Instances)
 
@@ -1871,9 +1870,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Deny Listed Privileges to Service Account
 **Risk:** Critical
 
-## Delete Unused EBS Volumes
-**Risk:** High
-
 ## Restrict Unauthorized HTML Content on Cloudfront
 **Risk:** Critical
 
@@ -1973,5 +1969,5 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Assign Mandatory Tags to Elasticache
 **Risk:** High
 
-##Assign Mandatory Tags to AWS Key Management Services
+## Assign Mandatory Tags to AWS Key Management Services
 **Risk:** High
