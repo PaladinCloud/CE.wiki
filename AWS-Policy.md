@@ -1722,9 +1722,6 @@ To implement this security measure, you can create an IAM policy that allows onl
 ## Enable EMR Data Encryption
 **Risk:** Critical
 
-## Configure Log Metric Filter and Alarm for Disabling or Scheduled Deletion of Customer-Created CMKs
-**Risk:** Medium
-
 ## Ensure the Validity of Security Group Reference in the Launch Config 
 
 **Risk:** Critical
