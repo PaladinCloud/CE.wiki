@@ -164,7 +164,7 @@
 1. [**Deny Hosting Website or Redirecting Requests for S3 Bucket**](#Deny-Hosting-Website-or-Redirecting-Requests-for-S3-Bucket)
 1. [**Enable MFA Delete on S3 Bucket**](#Enable-Delete-on-S3-Bucket)
 1. [**Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port**](#Restrict-Inbound-Rules-Allowing-0.0.0.0/0-for-Any-Port)
-1. [**Restrict Internet access to Security Group with SSH Port 22**](#Restrict-Internet-access-to-Security-Group-with-SSH-Port-22)
+1. [**Restrict Internet Access to Security Group with SSH Port 22**](#Restrict-Internet-Access-to-Security-Group-with-SSH-Port-22)
 1. [**Deny Security Group Public Access on Memcached Port 11211**](#Deny-Security-Group-Public-Access-on-Memcached-Port-11211)
 1. [**Deny Security Group Public Access on Redis Port 6379**](#Deny-Security-Group-Public-Access-on-Redis-Port-6379)
 1. [**Deny Public Access to Non-Allow listed SQS Resources**](#Deny-Public-Access-to-Non-Allow-listed-SQS-Resources)
@@ -354,7 +354,7 @@ To enhance the security and management of API activity in your AWS cloud account
 [Enable CloudTrail Global Services](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html)
 
 
-## Restrict Internet access to Security Group with SSH Port 22
+## Restrict Internet Access to Security Group with SSH Port 22
 **Risk: High**
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
