@@ -134,8 +134,8 @@
 1. [**Deny Public Access to EC2 Instances on Port 138**](#Deny-Public-Access-to-EC2-Instances-on-Port-138)
 1. [**Deny Public Access to EC2 Instances on Port 80**](#Deny-Public-Access-to-EC2-Instances-on-Port-80)
 1. [**Deny Public Access to EC2 Instances on Port 8080**](#Deny-Public-Access-to-EC2-Instances-on-Port-8080)
-1. [**Deny EC2 Public Access on PostgreSQL Port 5432**](#Deny-EC2-Public-Access-on-PostgreSQL-Port-5432)
-1. [**Deny EC2 Public Access on RDP Port 3389**](#Deny-EC2-Public-Access-on-RDP-Port-3389)
+1. [**Deny Public Access to EC2 Instances on Default PostgreSQL Port 5432**](#Deny-Public-Access-to-EC2-Instances-on-Default-PostgreSQL-Port-5432)
+1. [**Deny Public Access to EC2 Instances on Port 3389**](#Deny-Public-Access-to-EC2-Instances-on-Port-3389)
 1. [**Deny S3 Vulnerability on EC2 Instance**](#Deny-S3-Vulnerability-on-EC2-Instance)
 1. [**Deny S4 Vulnerability on EC2 Instance**](#Deny-S4-Vulnerability-on-EC2-Instance)
 1. [**Deny S5 Vulnerability on EC2 Instance**](#Deny-S5-Vulnerability-on-EC2-Instance)
@@ -582,7 +582,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 Public Access on RDP Port 3389
+## Deny Public Access to EC2 Instances on Port 3389
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
@@ -1780,9 +1780,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 ## Remove Access Keys Associated with the Root User
 **Risk:** Medium
-
-## Deny Public Access to EC2 Instances on Port 3389
-**Risk:** Critical
 
 ## Deny S3 Vulnerability on EC2 Instance
 **Risk:** Medium
