@@ -849,6 +849,18 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Deny Access to GKE Cluster
 **Risk:** Critical
 
+**Target:** GKE Cluster
+
+**Compliance:** 
+**Description** 
+To enhance the security of your Google Kubernetes Engine (GKE) clusters and minimize their exposure to the internet, it's essential to configure them with master authorized networks. This feature allows you to add specific IP addresses and/or IP address ranges to an allowlist, which authorizes them to access your cluster master endpoint using HTTPS.
+
+By adding master authorized networks to your GKE cluster, you can enjoy improved network-level protection and security. Authorized networks provide access only to a limited set of trusted IP addresses, such as those originating from a secure network. This ensures that your GKE cluster is accessible only to authorized users, which can be crucial in case of a vulnerability in the cluster's authentication or authorization mechanism. Overall, it's highly recommended to use master authorized networks to help secure your GKE clusters and prevent unauthorized access.
+
+**Resolution:** 
+[Harden GKE Cluster's Security] (https://cloud.google.com/kubernetes-engine/docs/how-to/hardening-your-cluster)
+
+
 ## Disable External Scripts Enabled Flag for SQL Server Database Instances
 **Risk:** Medium
 
