@@ -1907,10 +1907,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts
 **Risk:** High
 
-
-## Deny Administrative Permissions to Lambda Functions
-**Risk:** High
-
 ## Increase AWS Service Limits to Meet Growing Needs
 **Risk:** Medium
 
