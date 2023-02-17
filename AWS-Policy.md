@@ -1532,16 +1532,6 @@ Disable public access to EKS cluster endpoint to avoid exposing private data and
 **Resolution:**
 [Disable public accessibility of EKS cluster endpoint](https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html)
 
-## Enable Envelope Encryption for EKS Kubernetes Secrets
-**Risk:** high
-
-**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
-
-**Description**<br/>
-Enable encryption for EKS Kubernetes Secrets using envelope encryption in order to meet security and compliance requirements
-
-**Resolution:**
-[Update the Security groups](https://docs.aws.amazon.com/eks/latest/userguide/sec-group-reqs.html)
 
 ## Enable Control Plane Logs for EKS
 **Risk:** high
