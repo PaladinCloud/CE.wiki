@@ -341,10 +341,14 @@ Ensure that Cloud Storage is encrypted with Customer Managed Encryption Keys (CM
 ## Deny Public Access to Cloud Storage
 **Risk: Critical**<br/>
 
-**Target:** [Cloud Storage](https://cloud.google.com/storage/docs/introduction)<br/>
+**Target:** Cloud Storage
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description**<br/>
-Do not allow public access to Cloud Storage to protect you data-at-rest
+Denying public access to your cloud storage buckets on GCP is an important security measure that can help protect your data from unauthorized access, ensure compliance with regulations, and avoid unexpected costs.
+
+While public access is disabled by default, an IAM principal with appropriate permissions can enable public access at the bucket or object level. Therefore, it is recommended to regularly review and update access control settings to ensure that only authorized users and applications can access your cloud storage and objects.
   
 **Resolution:**<br/>
 [Restrict IAM for Cloud Storage](https://cloud.google.com/storage/docs/access-control/iam-reference)
