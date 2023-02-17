@@ -824,10 +824,10 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 
 **Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
-Description
+**Description**
 Alpha clusters are temporary clusters that run stable Kubernetes releases with all Kubernetes APIs and features enabled. However, they are not recommended for production workloads as they are not covered by a Service level agreement (SLA), do not receive security updates, automatic upgrades, or repairs, expire in 30 days, and GKE does not automatically save data stored on alpha clusters.
 
-Resolution
+**Resolution**
 [Alpha Clusters](https://cloud.google.com/kubernetes-engine/docs/concepts/alpha-clusters)
 
 
@@ -840,6 +840,7 @@ Resolution
 **Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
 
 **Description**
+
 It is recommended to disable Basic Authentication as it uses static passwords without any encryption. This security threat can lead to attacks like brute force and credential stuffing. OpenID Connect and other authentication methods can still be used to authenticate on the cluster.
 
 **Resolution**
