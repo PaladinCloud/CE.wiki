@@ -503,7 +503,7 @@ ElastiCache for Redis has encryption at rest built-in and also allows for the im
 
 
 ## Delete Expired ACM Certificates
-**Risk:** Medium
+**Risk:** High
 
 **Target:** [AWS Certificate Manager](https://aws.amazon.com/certificate-manager/)
 
