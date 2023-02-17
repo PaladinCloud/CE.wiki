@@ -10,6 +10,8 @@
 1. [**Clean Up Unused ELB**](#cleanup-unused-elb)
 1. [**Delete Unused Elastic IPs**](#Delete-Unused-Elastic-IPs)
 1. [**Check for Underutilized EC2 Instances**](#Check-for-Underutilized-EC2-Instances)
+1. [**Delete Unused EBS Volumes**](#Delete-Unused-EBS-Volumes)
+
 
 </details>
 
@@ -1232,8 +1234,8 @@ Cleaning up unused ELB resources saves money and prevents misuse.
 **Resolution:**
 [Delete ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
 
-## Unused EBS Volume
-**Risk:** medium
+## Delete Unused EBS Volumes
+**Risk:** High
 
 **Target:** [EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)
 
