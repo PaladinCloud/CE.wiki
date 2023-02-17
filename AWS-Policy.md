@@ -44,7 +44,7 @@
 1. [**Check the Expiry Status of the IAM Certificate**](#Check-the-Expiry-Status-of-the-IAM-Certificate)
 1. [**Assign Standard Region to API Resource**](#Assign-Standard-Region-to-API-Resource)
 1. [**Assign Standard Region to APP ELB Resource**](#Assign-Standard-Region-to-APP-ELB-Resource)
-1. [**Assign Standard Region to Dynamodb**](#Assign-Standard-Region-to-Dynamodb)
+1. [**Assign Standard Region to DynamoDB**](#Assign-Standard-Region-to-DynamoDB)
 1. [**Assign Standard Region to EFS Resource**](#Assign-Standard-Region-to-EFS-Resource)
 1. [**Assign Standard Region to Elasticache Resource**](#Assign-Standard-Region-to-Elasticache-Resource)
 1. [**Assign Standard Region to Elastic IP Resource**](#Assign-Standard-Region-to-Elastic-IP-Resource)
@@ -1813,7 +1813,7 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Assign Standard Region to App ELB Resource
 **Risk:** Low
 
-## Assign Standard Region to Dynamodb
+## Assign Standard Region to DynamoDB
 **Risk:** Low
 
 ## Assign Standard Region to EFS Resource
