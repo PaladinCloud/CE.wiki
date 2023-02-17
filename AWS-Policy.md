@@ -1646,7 +1646,20 @@ Resolution: [EBS Encryption] (https://docs.aws.amazon.com/AWSEC2/latest/UserGuid
 **Risk:** Critical
 
 ## Restrict EC2 RunInstance Privilege to Non-allow Listed IAM Role
+
 **Risk:** Critical
+
+**Target:** IAM Role
+
+**Compliance:**
+
+**Description**
+To enhance the security of your AWS infrastructure, it is recommended to restrict the "RunInstances" privilege for Amazon Elastic Compute Cloud (EC2) instances to non-allow listed IAM roles only. This way, you can ensure that only authorized IAM roles can create new EC2 instances within your AWS account, thereby reducing the risk of unauthorized access and misuse of your resources.
+
+To implement this security measure, you can create an IAM policy that allows only specific IAM roles to run EC2 instances and denies this privilege to any other role not explicitly listed. You can then attach this policy to your EC2 instances to restrict the ability to launch new instances to only authorized roles.
+
+**Resolution:** [Using an IAM role to grant permissions to applications running on Amazon EC2 instances] (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2.html)
+
 
 ## Deny Networking Privileges to Non-allow Listed IAM Roles
 **Risk:** Critical
