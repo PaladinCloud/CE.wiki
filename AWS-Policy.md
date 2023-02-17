@@ -155,7 +155,7 @@
 1. [**Restrict Inbound Traffic on Remote Server Administration Port 22**](#Restrict-Inbound-Traffic-on-Remote-Server-Administration-Port-22)
 1. [**Restrict Inbound Traffic on Remote Server Administration Port 3389**](#Restrict-Inbound-Traffic-on-Remote-Server-Administration-Port-3389)
 1. [**Restrict full IAM Access to Non-Admin IAM Roles**](#Restrict-full-IAM-Access-to-Non-Admin-IAM-Roles)
-1. [**Deny Public Access to RDS Snapshots**](#Deny-Public-Access-to-RDS-Snapshots)
+1. [**Deny Public Access to RDS Snapshot**](#Deny-Public-Access-to-RDS-Snapshot)
 1. [**Deny Public Access to Redshift Attached Security Group**](#Deny-Public-Access-to-Redshift-Attached-Security-Group)
 1. [**Remove Root User Account Access Key**](#Remove-Root-User-Account-Access-Key)
 1. [**Deny HTTP Requests to S3 Bucket**](#Deny-HTTP-Requests-to-S3-Bucket)
@@ -431,8 +431,8 @@ To protect your private data and minimize security risks, it is important to ens
 [Make the snapshot private](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Security.html)
 
 
-## Deny Public Access to RDS Snapshots
-**Risk:** High
+## Deny Public Access to RDS Snapshot
+**Risk:** Critical
 
 **Target:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
 
