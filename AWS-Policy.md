@@ -1567,7 +1567,7 @@ EKS cluster should be configured to allow traffic only on port 443 to protect yo
 [Allow access only on TCP port 443 by updating the Security groups associated with AWS EKS cluster](https://docs.aws.amazon.com/eks/latest/userguide/sec-group-reqs.html)
 
 ## Delete AWS RDS DB Instances Running in Idle Mode
-**Risk:** medium
+**Risk:** High
 
 **Target:**<br/>
 [RDS](https://docs.aws.amazon.com/rds/index.html)
