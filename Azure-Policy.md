@@ -451,19 +451,17 @@ Avoid IP forwarding on a Virtual Machine to avoid having the machine act as a ro
 <!--- policy --->
 
 ## Disable Remote Debugging on Application Service 
-**Risk:** Medium<br/>
+**Risk:** Critical<br/>
 
-**Target**<br/>
-[App Service](https://docs.microsoft.com/en-us/azure/app-service/)
+**Target:**<br/> Web App
 
-**Requires:**<br/>
-[Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/debugger/remote-debugging?view=vs-2019)
+**Compliance:**<br/>
 
 **Description**<br/>
-Prevent unauthorized access by disabling Remote Debugging when not needed.  Azure will automatically disable after 48 hours.
+The remote debugging feature, available for web applications such as ASP.NET, ASP.NET Core, Node.js, and Python, can create potential security vulnerabilities. It requires opening certain inbound ports for the Visual Studio remote debugger within the configuration of your Microsoft Azure App Services web applications. However, this increases the attack surface and may pose a security risk. To improve the security of your Azure App Services web applications and prevent unauthorized access, it is recommended to disable remote debugging. By following the principle of least privilege and disabling access to these inbound ports, you can significantly reduce the possibility of a security breach.
 
 **Resolution**<br/>
-[disable Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/azure/vs-azure-tools-debug-cloud-services-virtual-machines?view=vs-2022)
+[Disable Remote Debugging](https://docs.microsoft.com/en-us/visualstudio/azure/vs-azure-tools-debug-cloud-services-virtual-machines?view=vs-2022)
 
 <!--- policy --->
 
