@@ -179,6 +179,8 @@
 1. [**Restrict Unauthorized HTML Content on Cloudfront**](#Restrict-Unauthorized-HTML-Content-on-Cloudfront)
 1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
 1. [**Enable Envelope Encryption for EKS Kubernetes Secrets**](#Enable-Envelope-Encryption-for-EKS-Kubernetes-Secrets)
+1. [**Deny Networking Privileges to Non-allow Listed IAM Roles**](#Deny-Networking-Privileges-to-Non-allow-Listed-IAM-Roles)
+
 
 
 
