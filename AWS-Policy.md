@@ -93,7 +93,7 @@
 1. [**Encrypt OpenSearch Data at Rest**](#Encrypt-OpenSearch-Data-at-Rest)
 1. [**Encrypt OpenSearch Data in Transit**](#Encrypt-OpenSearch-Data-in-Transit)
 1. [**Encrypt OpenSearch Using KMS CMK**](#Encrypt-OpenSearch-using-KMS-CMK)
-1. [**Deny Customer-Managed Policy with Full Administrative Privileges**](#Deny-Customer-Managed-Policy-with-Full-Administrative-Privileges)
+1. [**Deny Full Administrative Privileges to Customer Managed Policy**](#Deny-Full-Administrative-Privileges-to-Customer-Managed-Policy)
 1. [**Detach Any Customer-Managed Policy with Full Access from IAM Role**](#Detach-Any-Customer-Managed-Policy-with-Full-Access-from-IAM-Role)
 1. [**Detach Any Customer-Managed Policy with Full Access from IAM User**](#Detach-Any-Customer-Managed-Policy-with-Full-Access-from-IAM-User)
 1. [**Configure Dedicated IAM Role for AWS Support Access**](#Configure-Dedicated-IAM-Role-for-AWS-Support-Access)
