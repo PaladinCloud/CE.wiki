@@ -890,9 +890,6 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 ## Disable External Scripts Enabled Flag for SQL Server Database Instances
 **Risk:** Medium
 
-## Rotate Key Management Service Encryption Keys every 90 Days
-**Risk:** Medium
-
 ## Enable skip_show_database Flag for Cloud SQL
 **Risk:** Medium
 
