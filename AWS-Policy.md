@@ -147,7 +147,7 @@
 1. [**Ensure that no Guard Duty Findings are Found for an EC2 Instance**](#Ensure-that-no-Guard-Duty-Findings-are-Found-for-an-EC2-Instance)
 1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
 1. [**Set the Rotation Period of IAM Access Keys to 90 Days**](#Set-the-Rotation-Period-of-IAM-Access-Keys-to-90-Days)
-1. [**Enable IAM Password Policy**](#Enable-IAM-Password-Policy)
+1. [**Enable IAM Policy Password **](#Enable-IAM-Policy-Password)
 1. [**Use Single Access Key for IAM User**](#Use-Single-Access-Key-for-IAM-User)
 1. [**Deny Administrative Permissions to Lambda Functions**](#Deny-Administrative-Permissions-to-Lambda-Functions)
 1. [**Restrict Inbound Traffic on Remote Server Administration Port 22**](#Restrict-Inbound-Traffic-on-Remote-Server-Administration-Port-22)
@@ -1034,7 +1034,7 @@ To protect your RDS database instances from unauthorized access and mitigate sec
 [Deny public Access](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html#USER_VPC.Hiding)
 
 
-## Enable IAM Password Policy
+## Enable IAM Policy Password 
 **Risk:** Critical
 
 **Target:** [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)<br/>
@@ -1907,8 +1907,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts
 **Risk:** High
 
-## Enable IAM Policy Password
-**Risk:** Critical
 
 ## Deny Administrative Permissions to Lambda Functions
 **Risk:** High
