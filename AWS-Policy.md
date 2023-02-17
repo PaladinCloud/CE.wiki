@@ -1907,9 +1907,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 ## Deny Public Access to Non-Allow listed SQS Resources 
 **Risk:** Critical
 
-Assign Mandatory Tags to CloudFront
-**Risk:** High
-
 ## Assign Mandatory Tags to Application ELB
 **Risk:** High
 
