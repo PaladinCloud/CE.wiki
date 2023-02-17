@@ -653,7 +653,7 @@ When your Amazon Redshift clusters are publicly accessible via public IP address
 
 
 ## Deny Security Group Public Access on Memcached Port 11211 
-**Risk:** High
+**Risk:** Critical
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -1866,9 +1866,6 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 ## Deny Hosting Website or Redirecting Requests for S3 Bucket
 **Risk:** High
-
-## Deny Security Group Public Access on Memcached Port 11211
-**Risk:** Critical
 
 ## Deny Security Group Public Access on Redis port 6379
 **Risk:** Critical
