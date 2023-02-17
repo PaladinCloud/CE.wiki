@@ -132,7 +132,7 @@
 1. [**Deny Public Access to EC2 Instances on Default SQL Browser Port 1434 **](#Deny-Public-Access-to-EC2-Instances-on-Default-SQL-Browser-Port-1434 )
 1. [**Deny Public Access to EC2 Instances on Default MySQL Port 3306 **](#Deny-Public-Access-to-EC2-Instances-on-Default-MySQL-Port-3306 )
 1. [**Deny Public Access to EC2 Instances on Port 138**](#Deny-Public-Access-to-EC2-Instances-on-Port-138)
-1. [**Deny EC2 Public Access on HTTP Port 80**](#Deny-EC2-Public-Access-on-HTTP-Port-80)
+1. [**Deny Public Access to EC2 Instances on Port 80**](#Deny-Public-Access-to-EC2-Instances-on-Port-80)
 1. [**Deny EC2 Public Access on Port 8080**](#Deny-EC2-Public-Access-on-Port-8080)
 1. [**Deny EC2 Public Access on PostgreSQL Port 5432**](#Deny-EC2-Public-Access-on-PostgreSQL-Port-5432)
 1. [**Deny EC2 Public Access on RDP Port 3389**](#Deny-EC2-Public-Access-on-RDP-Port-3389)
@@ -595,7 +595,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 Public Access on HTTP Port 80
+## Deny Public Access to EC2 Instances on Port 80
 **Risk: Critical**
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
