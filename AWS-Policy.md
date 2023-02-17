@@ -75,6 +75,8 @@
 1. [**Increase AWS Service Limits to Meet Growing Needs**](#Increase-AWS-Service-Limits-to-Meet-Growing-Needs)
 1. [**Do Not Use Deprecated EC2 Instances Types to Launch Instances**](#Do-Not-Use-Deprecated-EC2-Instances-Types-to-Launch-Instances)
 1. [**Ensure that All CloudWatch Events from all Accounts are sent to the 'Dedicated ACCOUNTID' Default Event Bus**](#Ensure-that-All-CloudWatch-Events-from-all-Accounts-are-sent-to-the-'Dedicated-ACCOUNTID'-Default-Event-Bus)
+1. [**Configure AWS Backup Vault Access Policy**](#Configure-AWS-Backup-Vault-Access-Policy)
+
 
 </details>
 
