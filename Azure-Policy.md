@@ -98,6 +98,21 @@
 1. [**Harden the Network Security Group Rules for Internet-Facing Virtual Machines**](#Harden-the-Network-Security-Group-Rules-for-Internet-Facing-Virtual-Machines)
 1. [**Configure Container Security**](#Configure-Container-Security)
 
+1. [**Enable Disk Encryption Monitoring and Recommendations for Microsoft Azure Virtual Machines (VMs)**](#Enable-Disk-Encryption-Monitoring-and-Recommendations-for-Microsoft-Azure-Virtual-Machines-(VMs))
+1. [**Enable Transparent Data Encryption on SQL Databases**](#Enable-Transparent-Data-Encryption-on-SQL-Databases)
+1. [**Define Authorized IP Ranges for AKS API Server**](#Define-Authorized-IP-Ranges-for-AKS-API-Server)
+1. [**Deny Full Administrator Privilege to Azure Key Vault**](#Deny-Full-Administrator-Privilege-to-Azure-Key-Vault)
+1. [**Deny Network Access Rule for Storage Accounts**](#Deny-Network-Access-Rule-for-Storage-Accounts)
+1. [**Disable Remote Debugging on Application Service**](#Disable-Remote-Debugging-on-Application-Service)
+1. [**Disable Plain FTP Deployment**](#Disable-Plain-FTP-Deployment)
+1. [**Disable Kubernetes Dashboard**](#Disable-Kubernetes-Dashboard)
+1. [**Enable Add-on Policies for AKS**](#Enable-Add-on-Policies-for-AKS)
+1. [**Create Policy Assignment Log Alert**](#Create-Policy-Assignment-Log-Alert)
+
+
+
+
+
 
 
 
@@ -1354,4 +1369,7 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 **Risk:** Medium
 
 ## Enable-Just-in-Time Network Access Control
+**Risk:** High
+
+## Create Policy Assignment Log Alert
 **Risk:** High
