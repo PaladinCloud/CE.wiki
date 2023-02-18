@@ -26,9 +26,11 @@
 1. [**Enable Log Alert for Account Delete Network Security Group Rule**](#Enable-log-Alert-for-Account-Delete-Network-Security-Group-Rule)
 1. [**Enable Log Alert for Delete Policy Assignment**](#Enable-log-Alert-for-Delete-Policy-Assignment)
 1. [**Enable Log Alert Delete PostgreSQL Database**](#Enable-log-alert-Delete-PostgreSQL-Database)
-1. [**Enable Log Alert for PostgreSQL DB**](#Enable-log-Alert-for-PostgreSQL-DB)
 1. [**Enable Log Alert for Delete Security Solution Event**](#Enable-Log-Alert-for-Delete-Security-Solution-Event)
+1. [**Enable Log Alert for Delete Storage Account**](#Enable-Log-Alert-for-Delete-Storage-Account)
+1. [**Enable Log Alert for Account Delete VM**](#Enable-Log-Alert-for-Account-Delete-VM)
 1. [**Enable Log Alert for Delete VM**](#Enable-Log-Alert-for-Delete-VM)
+1. [**Enable log Alert for Rename SQL DB**](#Enable log Alert for Rename SQL DB)
 
 
 
@@ -1212,8 +1214,6 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 ## Enable Log Alert Delete PostgreSQL Database
 **Risk:** High
 
-## Enable Log Alert for PostgreSQL DB
-**Risk:** High
 
 ## Enable Log Alert for Delete Security Solution Event
 **Risk:** High
@@ -1226,3 +1226,9 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Enable the Vulnerability Assessment 'Periodic Recurring Scans'
 **Risk:** Medium
+
+## Enable Log Alert for Delete Storage Account
+**Risk:** High
+
+## Enable log Alert for Rename SQL DB
+**Risk:** High
