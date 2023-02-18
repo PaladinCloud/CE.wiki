@@ -30,8 +30,26 @@
 1. [**Enable Log Alert for Delete Storage Account**](#Enable-Log-Alert-for-Delete-Storage-Account)
 1. [**Enable Log Alert for Account Delete VM**](#Enable-Log-Alert-for-Account-Delete-VM)
 1. [**Enable Log Alert for Delete VM**](#Enable-Log-Alert-for-Delete-VM)
-1. [**Enable log Alert for Rename SQL DB**](#Enable log Alert for Rename SQL DB)
+1. [**Enable log Alert for Rename SQL DB**](#Enable-log-Alert-for-Rename-SQL-DB)
 1. [**Enable log Alert for Create/Update Security Solution**](#Enable-log-Alert-for-Create/Update-Security-Solution)
+1. [**Enable Log Alert for Update Key Vault Activity**](#Enable-Log-Alert-for-Update-Key-Vault-Activity)
+1. [**Enable Log Alert for Update Security Policy**](#Enable-Log-Alert-for-Update-Security-Policy)
+1. [**Enable Immutable Blob Storage**](#Enable-Immutable-Blob-Storage)
+1. [**Enable log Alert for Create/Update Storage Account**](#enable-log-Alert-for-Create/Update-Storage-Account)
+1. [**Configure Mandatory Categories in Diagnostics Setting**](#Configure-Mandatory-Categories-in-Diagnostics-Setting)
+1. [**Enable Incoming Client Certificates for Function App**](#Enable-Incoming-Client-Certificates-for-Function-App)
+1. [**Enable Client Certificate for Web Applications**](#Enable-Client-Certificate-for-Web-Applications)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1237,3 +1255,13 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Enable log Alert for Create/Update Security Solution
 **Risk:** High
+
+## Enable Log Alert for Update Key Vault Activity
+**Risk:** High
+
+## Enable Log Alert for Update Security Policy
+**Risk:** High
+
+## Enable log Alert for Create/Update Storage Account
+**Risk:** High
+
