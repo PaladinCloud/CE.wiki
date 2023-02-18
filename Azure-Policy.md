@@ -58,8 +58,12 @@
 1. [**Enable Diagnostic Logs in Logic Apps**](#Enable-Diagnostic-logs-in-Logic-Apps)
 1. [**Enable Trusted Microsoft Services to Access Storage Account**](#Enable-Trusted-Microsoft-Services-to-Access-Storage-Account)
 
+</details>
 
-
+<details>
+  <summary>Security</summary>
+1. [**Restrict Network Ports on Network Security Groups Associated to VM**](#Restrict-Network-Ports-on-Network-Security-Groups-Associated-to-VM)
+1. [**Enable Adaptive Application Controls on Virtual Machines**](#Enable-Adaptive-Application-Controls-on-Virtual-Machines)
 
 
 
