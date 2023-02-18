@@ -67,6 +67,22 @@
 
 1. [**Enable Adaptive Application Controls on Virtual Machines**](#Enable-Adaptive-Application-Controls-on-Virtual-Machines)
 
+1. [**Enable Auditing for Advanced Data Security SQL Server**](#Enable-Auditing-for-Advanced-Data-Security-SQL-Server)
+1. [**Check Unrestricted Network Access to Storage Accounts**](#Check-Unrestricted-Network-Access-to-Storage-Accounts)
+1. [**Check Storage VNet Integration**](#Check-Storage-VNet-Integration)
+1. [**Enable Secure Transfer to Storage Accounts**](#Enable-Secure-Transfer-to-Storage-Accounts)
+1. [**Provision Active Directory Administrator for SQL Servers**](#Provision-Active-Directory-Administrator-for-SQL-Servers)
+1. [**Deny Public Access to Storage Account**](#Deny-Public-Access-to-Storage-Account)
+1. [**Deny Access to Virtual Machine Management Ports**](#Deny-Access-to-Virtual-Machine-Management-Ports)
+1. [**Enable Adaptive Application Controls**](#Enable-Adaptive-Application-Controls)
+
+
+
+
+
+
+
+
 
 
 
