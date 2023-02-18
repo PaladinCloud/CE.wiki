@@ -120,9 +120,27 @@
 1. [**Enable the HTTP/2 Protocol Azure App Service Web Applications**](#Enable-the-HTTP/2-Protocol-Azure-App-Service-Web-Applications)
 1. [**Disable IP Forwarding**](#Disable-IP-Forwarding)
 
+1. [**Monitor Missing Endpoint Protection in Security Center**](#Monitor-missing-Endpoint-Protection-in-Security-Center)
+1. [**Enable Diagnostics Logs in Namespaces**](#Enable-Diagnostics-Logs-in-Namespaces)
+1. [**Remove Custom Owner Roles**](#Remove-Custom-Owner-Roles)
+1. [**Set SQL Audit Retention Duration**](#Set-SQL-Audit-Retention-Duration)
+1. [**Check Encryption for SQL TDE Protector**](#Check-Encryption-for-SQL-TDE-Protector)
+1. [**Enable Vulnerability Assessment on SQL Servers**](#Enable-Vulnerability-Assessment-on-SQL-Servers)
+1. [**Configure 'Send Scan Report to' within Vulnerability Assessment Under SQL Server**](#Configure-'Send-Scan-Report-to'-within-Vulnerability-Assessment-under-SQL-Server)
+1. [**Classify Sensitive Data in SQL Database**](#Classify-Sensitive-Data-in-SQL-Database)
+1. [**Set Retention Duration to 'Greater than 90 days' for SQL Server**](#Set-Retention-Duration-to-'Greater-than-90-days'-for-SQL-Server)
+1. [**Assign Subnet to Network Security Group**](#Assign-Subnet-to-Network-Security-Group)
 
+1. [**Install System Updates on Virtual Machines**](#Install-System-Updates-on-Virtual-Machines)
+1. [**Ensure that MySQL Flexible Database Server has the Latest TLS Version**](#Ensure-that-MySQL-Flexible-Database-Server-has-the-Latest-TLS-Version)
+1. [**Encrypt OS and Data Disk with CMK**](#Encrypt-OS-and-Data-Disk-with-CMK)
+1. [**Encrypt Storage Account for Activity Logs using CMK**](#Encrypt-Storage-Account-for-Activity-Logs-using-CMK)
+1. [**Enable Diagnostic Logs in Key Vault**](#Enable-Diagnostic-Logs-in-Key-Vault)
 
+</details>
 
+<details>
+  <summary>Tagging</summary>
 
 
  
@@ -1105,10 +1123,7 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 2. For each Kubernetes Services instance, click on Automation Script.
 3. Ensure that each variable "enableRBAC" is set to true.
 
-<!--- policy --->
-## Remove Custom Owner Roles
 
-<!--- policy --->
 ## Enable Auto-Provisioning of Log Analytics
 
 ## Enable Azure Key Vault Customer Managed Key
@@ -1246,7 +1261,7 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 ## Configure the Latest TLS Version for WebApp
 **Risk: High**
 
-## Monitor missing Endpoint Protection in Security Center
+## Monitor Missing Endpoint Protection in Security Center
 **Risk: High**
 
 ## Enable Diagnostics Logs in Namespaces
@@ -1381,3 +1396,6 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Create Policy Assignment Log Alert
 **Risk:** High
+
+## Set Retention Duration to 'Greater than 90 days' for SQL Server
+**Risk:** Medium
