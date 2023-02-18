@@ -76,6 +76,18 @@
 1. [**Deny Access to Virtual Machine Management Ports**](#Deny-Access-to-Virtual-Machine-Management-Ports)
 1. [**Enable Adaptive Application Controls**](#Enable-Adaptive-Application-Controls)
 
+1. [**Enable Azure Storage Account Customer Managed Keys**](#Enable-Azure-Storage-Account-Customer-Managed-Keys)
+1. [**Create AWS KMS Customer Master Key for Database-Tier**](#Create-AWS-KMS-Customer-Master-Key-for-Database-Tier)
+1. [**Enable Alert for Azure SQL Advanced Threat Detection**](#Enable-Alert-for-Azure-SQL-Advanced-Threat-Detection)
+1. [**Encrypt Boot Disk**](#Encrypt-Boot-Disk)
+1. [**Deny Public Access to SQL Server Port 1433**](#Deny-Public-Access-to-SQL-Server-Port-1433)
+1. [**Enable Network Security Groups on Virtual Machines**](#Enable-Network-Security-Groups-on-Virtual-Machines)
+1. [**Enable Web Tier Customer Managed Keys**](#Enable-Web-Tier-Customer-Managed-Keys)
+1. [**Enable Azure Key Vault Customer Managed Key**](#Enable-Azure-Key-Vault-Customer-Managed-Key)
+1. [**Enable In-Transit Encryption for Redis Cache Server**](#Enable-In-Transit-Encryption-for-Redis-Cache-Server)
+1. [**Enable Just-in-Time Network Access Control**](#Enable-Just-in-Time-Network-Access-Control)
+
+
 
 
 
@@ -1324,3 +1336,6 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Redirect All Traffic from HTTP to HTTPS
 **Risk:** Medium
+
+## Enable-Just-in-Time Network Access Control
+**Risk:** High
