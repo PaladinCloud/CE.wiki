@@ -109,8 +109,16 @@
 1. [**Enable Add-on Policies for AKS**](#Enable-Add-on-Policies-for-AKS)
 1. [**Create Policy Assignment Log Alert**](#Create-Policy-Assignment-Log-Alert)
 
-
-
+1. [**Enable Azure Defender for App Service**](#Enable-Azure-Defender-for-App-Service)
+1. [**Enable Azure Defender for SQL Database**](#Enable-Azure-Defender-for-SQL-Database)
+1. [**Enable Encryption for Application Tier Disk Volumes**](#Enable-Encryption-for-Application-Tier-Disk-Volumes)
+1. [**Encrypt Unattached Disk Volumes**](#Encrypt-Unattached-Disk-Volumes)
+1. [**Deny Public Access to SQL Server Port 1434**](#Deny-Public-Access-to-SQL-Server-Port-1434)
+1. [**Enable In-Transit Encryption for PostgreSQL Server**](#Enable-In-Transit-Encryption-for-PostgreSQL-Server)
+1. [**Encrypt Database Using CMK**](#Encrypt-Database-Using-CMK)
+1. [**Enable Private Cluster for AKS**](#Enable-Private-Cluster-for-AKS)
+1. [**Enable the HTTP/2 Protocol Azure App Service Web Applications**](#Enable-the-HTTP/2-Protocol-Azure-App-Service-Web-Applications)
+1. [**Disable IP Forwarding**](#Disable-IP-Forwarding)
 
 
 
@@ -374,7 +382,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Enable Azure Defender for App Service
-**Risk: Critical**<br/>
+**Risk: High**<br/>
 
 **Target:**<br/>
 [Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-app-service-introduction)
@@ -400,7 +408,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Enable Azure Defender for SQL Database
-**Risk: Critical**<br/>
+**Risk: High**<br/>
 
 **Target:**<br/>
 [Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
@@ -581,7 +589,7 @@ The remote debugging feature, available for web applications such as ASP.NET, AS
 
 <!--- policy --->
 
-## Use CMK to Encrypt Database
+## Encrypt Database Using CMK
 **Risk: High**<br/>
 
 **Target**<br/>
