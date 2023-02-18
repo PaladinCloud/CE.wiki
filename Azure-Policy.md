@@ -149,7 +149,7 @@
 1. [**Assign Mandatory Tags to MySQL Server**](#Assign-Mandatory-tags-to-MySQL-Server)
 1. [**Assign Mandatory Tags to Network Interface**](#Assign-Mandatory-Tags-to-Network-Interface)
 1. [**Assign Mandatory Tags to Network Security Group**](#Assign-Mandatory-Tags-to-Network-Security-Group)
-1. [**Assign Mandatory Tags to Resource Group**](#Assign Mandatory Tags to Resource Group)
+1. [**Assign Mandatory Tags to Resource Group**](#Assign-Mandatory-Tags-to-Resource-Group)
 1. [**Assign Mandatory Tags to Security Center**](#Assign-Mandatory-Tags-to-Security-Center)
 1. [**Assign Mandatory Tags to SQL Database**](#Assign-Mandatory-Tags-to-SQL-Database)
 1. [**Assign Mandatory Tags to SQL Server**](#Assign-Mandatory-Tags-to-SQL-Server)
@@ -158,63 +158,9 @@
 1. [**Assign Mandatory Tags Virtual Network**](#Assign-Mandatory-Tags-Virtual-Network)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 </details>
 
-<!--- policy --->
-
-## Deny Public Access to FTP Ports 20 and 21
+## Public Access to FTP Ports 20 and 21
 **Risk: Critical**<br/>
 
 **Target:** 
