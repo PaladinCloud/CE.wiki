@@ -62,7 +62,9 @@
 
 <details>
   <summary>Security</summary>
+
 1. [**Restrict Network Ports on Network Security Groups Associated to VM**](#Restrict-Network-Ports-on-Network-Security-Groups-Associated-to-VM)
+
 1. [**Enable Adaptive Application Controls on Virtual Machines**](#Enable-Adaptive-Application-Controls-on-Virtual-Machines)
 
 
