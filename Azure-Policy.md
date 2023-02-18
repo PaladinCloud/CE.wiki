@@ -39,6 +39,35 @@
 1. [**Configure Mandatory Categories in Diagnostics Setting**](#Configure-Mandatory-Categories-in-Diagnostics-Setting)
 1. [**Enable Incoming Client Certificates for Function App**](#Enable-Incoming-Client-Certificates-for-Function-App)
 1. [**Enable Client Certificate for Web Applications**](#Enable-Client-Certificate-for-Web-Applications)
+1. [**Enable AKS Cluster Monitoring**](#Enable-AKS-Cluster-Monitoring)
+1. [**Enable Log Alert for Create/Update Delete SQL Server Firewall Rule**](#Enable-Log-Alert-for-Create/Update-Delete-SQL-Server-Firewall-Rule)
+1. [**Enable Vulnerability Assessment (VA) Setting 'Also Send email Notifications to Admins and Subscription Owners'**](#Enable-Vulnerability-Assessment-(VA)-Setting-'Also-Send-email-Notifications-to-Admins-and-Subscription-Owners')
+1. [**Enable the Vulnerability Assessment 'Periodic Recurring Scans'**](#Enable-the-Vulnerability-Assessment-'Periodic-Recurring-Scans')
+1. [**Enable Auto-Provisioning of Log Analytics Agent**](#Enable-Auto-Provisioning-of-Log-Analytics-Agent)
+1. [**Enable Delete Protection for the Key Vault**](#Enable-Delete-Protection-for-the-Key-Vault)
+1. [**Configure Latest Minimum TLS Version for Storage Account**](#Configure-Latest-Minimum-TLS-Version-for-Storage-Account)
+1. [**Enable RBAC for Azure Kubernetes Services**](#Enable-RBAC-for-Azure-Kubernetes-Services)
+1. [**Enable Soft Delete for Blob Storage**](#Enable-Soft-Delete-for-Blob-Storage)
+1. [**Enable Transparent Data Encryption for SQL Database**](#Enable-Transparent-Data-Encryption-for-SQL-Database)
+1. [**Enable Active Directory on Application Services**](#Enable-Active-Directory-on-Application-Services)
+1. [**Redirect All Traffic from HTTP to HTTPS**](#Redirect-All-Traffic-from-HTTP-to-HTTPS)
+1. [**Configure the Latest TLS Version for WebApp**](#Configure-the-Latest-TLS-Version-for-WebApp)
+1. [**Configure Network Security Group Flow Log Retention Period to More Than 90 Days**](#Configure-Network-Security-Group-Flow-Log-Retention-Period-to-More-Than-90-Days)
+1. [**Set all Users Option to Owner in Email Notifications for MS Defender**](#Set-all-Users-Option-to-Owner-in-Email-Notifications-for-MS-Defender)
+1. [**Set the Severity of the Notification Alerts in MS Defender to High**](#Set-the-Severity-of-the-Notification-Alerts-in-MS-Defender-to-High)
+1. [**Enable Diagnostic Logs in Logic Apps**](#Enable-Diagnostic-logs-in-Logic-Apps)
+1. [**Enable Trusted Microsoft Services to Access Storage Account**](#Enable-Trusted-Microsoft-Services-to-Access-Storage-Account)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -805,7 +834,7 @@ Ensure that  Storage account is configured to deny access to traffic from all ne
 
 <!--- policy --->
 ## Configure the Latest TLS Version for WebApp
-**Risk: High**
+**Risk: Medium**
 
 **Description**<br/>
 Ensure that latest version of TLS encryption protocol to secure the applications traffic over the Internet and comply with the industry standards.<br/><br/>
@@ -1265,3 +1294,11 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 ## Enable log Alert for Create/Update Storage Account
 **Risk:** High
 
+## Enable Log Alert for Create/Update Delete SQL Server Firewall Rule
+**Risk:** High
+
+## Enable Vulnerability Assessment (VA) Setting 'Also Send email Notifications to Admins and Subscription Owners'
+**Risk:** Medium
+
+## Redirect All Traffic from HTTP to HTTPS
+**Risk:** Medium
