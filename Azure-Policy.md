@@ -31,6 +31,8 @@
 1. [**Enable Log Alert for Account Delete VM**](#Enable-Log-Alert-for-Account-Delete-VM)
 1. [**Enable Log Alert for Delete VM**](#Enable-Log-Alert-for-Delete-VM)
 1. [**Enable log Alert for Rename SQL DB**](#Enable log Alert for Rename SQL DB)
+1. [**Enable log Alert for Create/Update Security Solution**](#Enable-log-Alert-for-Create/Update-Security-Solution)
+
 
 
 
@@ -1231,4 +1233,7 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 **Risk:** High
 
 ## Enable log Alert for Rename SQL DB
+**Risk:** High
+
+## Enable log Alert for Create/Update Security Solution
 **Risk:** High
