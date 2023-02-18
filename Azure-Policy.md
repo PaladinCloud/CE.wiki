@@ -142,10 +142,20 @@
 <details>
   <summary>Tagging</summary>
 
-
- 
-
-
+1. [**Assign Mandatory Tags to Blob Container**](#Assign-Mandatory-Tags-to-Blob-Container)
+1. [**Assign Mandatory Tags to Databricks**](#Assign-Mandatory-Tags-to-Databricks) 
+1. [**Assign Mandatory Tags to Disk**](#Assign-Mandatory-Tags-to-Disk) 
+1. [**Assign Mandatory Tags to Load Balancer**](#Assign-Mandatory-Tags-to-Load-Balancer)
+1. [**Assign Mandatory Tags to MySQL Server**](#Assign-Mandatory-tags-to-MySQL-Server)
+1. [**Assign Mandatory Tags to Network Interface**](#Assign-Mandatory-Tags-to-Network-Interface)
+1. [**Assign Mandatory Tags to Network Security Group**](#Assign-Mandatory-Tags-to-Network-Security-Group)
+1. [**Assign Mandatory Tags to Resource Group**](#Assign Mandatory Tags to Resource Group)
+1. [**Assign Mandatory Tags to Security Center**](#Assign-Mandatory-Tags-to-Security-Center)
+1. [**Assign Mandatory Tags to SQL Database**](#Assign-Mandatory-Tags-to-SQL-Database)
+1. [**Assign Mandatory Tags to SQL Server**](#Assign-Mandatory-Tags-to-SQL-Server)
+1. [**Assign Mandatory Tags to Storage Account**](#Assign-Mandatory-Tags-to-Storage-Account)
+1. [**Assign Mandatory Tags to Virtual Machine**](#Assign-Mandatory-Tags-to-Virtual-Machine)
+1. [**Assign Mandatory Tags Virtual Network**](#Assign-Mandatory-Tags-Virtual-Network)
 
 
 
@@ -1399,3 +1409,36 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Set Retention Duration to 'Greater than 90 days' for SQL Server
 **Risk:** Medium
+
+## Assign Mandatory Tags to Blob Container
+**Risk:** High
+
+## Assign Mandatory Tags to Databricks
+**Risk:** High
+
+## Assign Mandatory Tags to Disk
+**Risk:** High
+
+## Assign Mandatory Tags to MySQL Server
+**Risk:** High
+
+## Assign Mandatory Tags to Network Security Group
+**Risk:** High
+
+## Assign Mandatory Tags to Resource Group
+**Risk:** High
+
+## Assign Mandatory Tags to Security Center
+**Risk:** High
+
+## Assign Mandatory Tags to SQL Database
+**Risk:** High
+
+##Assign Mandatory Tags to SQL Server
+**Risk:** High
+
+## Assign Mandatory Tags to Virtual Machine
+**Risk:** High
+
+## Assign Mandatory Tags Virtual Network 
+**Risk:** High
