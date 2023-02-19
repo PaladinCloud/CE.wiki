@@ -1377,3 +1377,6 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Assign Mandatory Tags Virtual Network 
 **Risk:** High
+
+## Create AWS KMS Customer Master Key for Database-Tier
+**Risk:** High
