@@ -46,7 +46,7 @@
 1. [**Disable Public IP for Cloud SQL Database Instance**](#Disable-Public-IP-for-Cloud-SQL-Database-Instance)
 1. [**Deny Usage of Public IP Addresses for SQL Database Instances**](#Deny-Usage-of-Public-IP-Addresses-for-SQL-Database-Instances)
 1. [**Deny Usage of Default Service Accounts for Instances**](#Deny-Usage-of-Default-Service-Accounts-for-Instances)
-1. [**Disable 3625 (trace flag) Database Flag for Cloud SQL Server Instance**](#Disable-3625-(trace flag)-Database-Flag-for-Cloud-SQL-Server-Instance)
+1. [**Disable 3625 (trace flag) Database Flag for Cloud SQL Server Instance**](#Disable-3625-(trace-flag)-Database-Flag-for-Cloud-SQL-Server-Instance)
 1. [**Disable Contained Database Authentication Flag for SQL Server Database Instances**](#Disable-Contained-Database-Authentication-Flag-for-SQL-Server-Database-Instances)
 1. [**Disable External Scripts Enabled Flag for SQL Server Database Instances**](#Disable-External-Scripts-Enabled-Flag-for-SQL-Server-Database-Instances)
 1. [**Disable Kubernetes Web UI**](#Disable-Kubernetes-Web-UI)
