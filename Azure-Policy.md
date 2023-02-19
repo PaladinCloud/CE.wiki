@@ -1092,7 +1092,7 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 **Risk: Medium**
 
 ## Enable Diagnostic Logs in Key Vault
-**Risk: Medium**
+**Risk: High**
 
 
 ## Deny Public Access to Storage Account
