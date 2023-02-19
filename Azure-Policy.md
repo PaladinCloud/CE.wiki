@@ -1094,9 +1094,6 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 ##Configure Network Security Group Flow Log Retention Period to more than 90 Days
 **Risk: Medium**
 
-## Enable Delete Protection for the Key Vault
-**Risk: Medium**
-
 ## Deny Public Access to Storage Account
 
 **Risk: Critical**
