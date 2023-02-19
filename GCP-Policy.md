@@ -1065,3 +1065,6 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 
 ## Assign Mandatory Tags to VM
 **Risk:** High
+
+## Enable Log_disconnections DB Flag for PostgreSQL
+**Risk:** Medium
