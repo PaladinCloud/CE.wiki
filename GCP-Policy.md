@@ -34,9 +34,13 @@
 </details>
 
   <summary>Security</summary>
+
 1. [**Disable Cross DB Ownership Flag for SQL DB Server**](#Disable-Cross-DB-Ownership-Flag-for-SQL-DB-Server)
+
 1. [**Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys**](#Encrypt-Dataproc-Clusters-Using-Customer-Managed-Encryption-Keys)
+
 1. [**Encrypt Pub/Sub Topics Using CMK**](#Encrypt-Pub/Sub-Topics-Using-CMK)
+
 1. [**Deny Usage of Service Accounts with Full Cloud API Access for VM Instances**](#Deny-Usage-of-Service-Accounts-with-Full-Cloud-API-Access-for-VM-Instances)
 1. [**Enable MFA for OS Login**](#Enable-MFA-for-OS-Login)
 1. [**Encrypt VM Disk with Customer-Managed Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Managed-Encryption-Keys)
