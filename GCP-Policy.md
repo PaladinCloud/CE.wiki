@@ -831,7 +831,7 @@ https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-
 ## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
 **Risk:** Medium
 
-## Enable cloudsql.enable_pgaudit Database Flag for Postgresql Instance
+## Enable cloudsql.enable_pgaudit Database Flag for PostgreSQL Instance
 **Risk:** Medium
 
 ## Enable VPC Flow Logs and Intranode Visibility
