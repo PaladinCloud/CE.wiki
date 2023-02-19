@@ -1079,9 +1079,6 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 2. For each Kubernetes Services instance, click on Automation Script.
 3. Ensure that each variable "enableRBAC" is set to true.
 
-
-## Enable Auto-Provisioning of Log Analytics
-
 ## Enable Azure Key Vault Customer Managed Key
 **Risk: High**
 
