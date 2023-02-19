@@ -1208,9 +1208,6 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 ## Enable Transparent Data Encryption for SQL Database
 **Risk: High**
 
-## Configure the Latest TLS Version for WebApp
-**Risk: High**
-
 ## Monitor Missing Endpoint Protection in Security Center
 **Risk: High**
 
