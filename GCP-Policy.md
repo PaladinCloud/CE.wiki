@@ -19,7 +19,7 @@
 1. [**Enable VPC Flow Logs and Intranode Visibility**](#Enable-VPC-Flow-Logs-and-Intranode-Visibility)
 1. [**Configure VPC-Native for Clusters in GKE**](#Configure-VPC-Native-for-Clusters-in-GKE)
 1. [**Enable OS Login for a Project**](#Enable-OS-Login-for-a-Project)
-1. [**Enable cloudsql.enable_pgaudit Database Flag for PostgreSQL Instance**](#Enable-cloudsql-.enable_-pgaudit-Database-Flag-for-PostgreSQL-Instance)
+1. [**Enable cloudsql.enable_pgaudit Database Flag for PostgreSQL Instance**](#Enable-cloudsql.enable_-pgaudit-Database-Flag-for-PostgreSQL-Instance)
 1. [**Enable skip_show_database Flag for Cloud SQL**](#Enable-skip_show_database-Flag-for-Cloud-SQL)
 1. [**Enforce Separation of Duties while Assigning KMS Related Roles to Users**](#Enforce-Separation-of-Duties-While-Assigning-KMS-Related-Roles-to-Users)
 1. [**Enforce User Connections Database Flag for SQL Server Instance is Set to Non-limiting Value**](#Enforce-user-Connections-Database-Flag-for-Sql-Server-Instance-is-Set-to-Non-limiting-Value)
