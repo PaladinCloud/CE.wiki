@@ -1380,3 +1380,9 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Create AWS KMS Customer Master Key for Database-Tier
 **Risk:** High
+
+## Set Expiration Date for RBAC for Keys in Key Vaults
+**Risk:** High
+
+## Set Expiration Date for RBAC for Secrets in Key Vaults
+**Risk:** High
