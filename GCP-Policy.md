@@ -54,7 +54,7 @@
 1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
 1. [**Disable Log_min_duration_statement Database Flag for PostgreSQL Instance**](#Disable-Log_min_duration_statement-Database-Flag-for-PostgreSQL-Instance)
 1. [**Disable Database Remote Access Flag for SQL Server Database Instances**](#Disable-Database-Remote-Access-Flag-for-SQL-Server-Database-Instances)
-1. [**Disable User Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
+1. [**Disable User-Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
 1. [**Disable Client Certificate Authentication for GKE Cluster**](#Disable-Client-Certificate-Authentication-for-GKE-Cluster)
 1. [**Disable Connecting to Serial Ports for VM Instance**](#Disable-Connecting-to-Serial-Ports-for-VM-Instance)
 1. [**Enable the log_hostname DB Flag for Postgres and Cloud SQL**](#Enable-the-log_hostname-DB-Flag-for-Postgres-and-Cloud-SQL)
