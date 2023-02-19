@@ -1,3 +1,40 @@
+<details>
+  <summary>Operations</summary>
+
+1. [**Configure Application Restrictions for Google Cloud API Key**](#Configure-Application-Restrictions-for-Google-Cloud-API-Key)
+1. [**Configure API Restriction for API Keys**](#Configure-API-Restriction-for-API-Keys)
+1. [**Create Clusters with Private Nodes**](#Create-Clusters-with-Private-Nodes)
+1. [**Enable Auto-Upgrade for GKE Nodes**](#Enable-Auto-Upgrade-for-GKE-Nodes)
+1. [**Enable Automated Backups for Cloud SQL Database**](#Enable-Automated-Backups-for-Cloud-SQL-Database)
+1. [**Enable Cloud Asset Inventory**](#Enable-Cloud-Asset-Inventory)
+1. [**Enable Cloud Logging and Monitoring**](#Enable-Cloud-Logging-and-Monitoring)
+1. [**Enable Compute Engine Using Instance-level SSH Keys**](#Enable-Compute-Engine-Using-Instance-level-SSH-Keys)
+1. [**Enable Confidential Computing for Compute Instances**](#Enable-Confidential-Computing-for-Compute-Instances)
+1. [**Enable Integrity Monitoring for Shielded GKE Nodes**](#Enable-Integrity-Monitoring-for-Shielded-GKE-Nodes)
+
+1. [**Enable Log_disconnections DB Flag for PostgreSQL**](#Enable-Log_disconnections-DB-Flag-for-PostgreSQL)
+1. [**Enable HTTPS Logging for Load Balancing Backend Services**](#Enable-HTTPS-Logging-for-Load-Balancing-Backend-Services)
+1. [**Enable Secure Boot for Shielded GKE Nodes**](#Enable-Secure-Boot-for-Shielded-GKE-Nodes)
+1. [**Enable Uniform Bucket Level Access**](#Enable-Uniform-Bucket-Level-Access)
+1. [**Enable VPC Flow Logs and Intranode Visibility**](#Enable-VPC-Flow-Logs-and-Intranode-Visibility)
+1. [**Configure VPC-Native for Clusters in GKE**](#Configure-VPC-Native-for-Clusters-in-GKE)
+1. [**Enable OS Login for a Project**](#Enable-OS-Login-for-a-Project)
+1. [**Enable cloudsql.enable_pgaudit Database Flag for PostgreSQL Instance**](#Enable-cloudsql.enable_pgaudit-Database-Flag-for-PostgreSQL-Instance)
+1. [**Enable skip_show_database Flag for Cloud SQL**](#Enable-skip_show_database-Flag-for-Cloud-SQL)
+1. [**Enforce Separation of Duties while Assigning KMS Related Roles to Users**](#Enforce-Separation-of-Duties-While-Assigning-KMS-Related-Roles-to-Users)
+1. [**Enforce User Connections Database Flag for SQL Server Instance is Set to Non-limiting Value**](#Enforce-user-Connections-Database-Flag-for-Sql-Server-Instance-is-Set-to-Non-limiting-Value)
+1. [**Enforce Cloud SQL Incoming Connections To Use SSL**](#Enforce-cloud-SQL-Incoming-Connections-To-Use-SSL)
+1. [**Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter**](#Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter)
+1. [**Enable DNSSEC Security Feature for Google Cloud DNS-Managed Zones**](#Enable-DNSSEC-Security-Feature-for-Google-Cloud-DNS-Managed-Zones)
+1. [**Enable Auto-Repair for GKE Nodes**](#Enable-Auto-Repair-for-GKE-Nodes)
+1. [**Migrate VM Instance During Maintenance**](#Migrate-VM-Instance-During-Maintenance)
+1. [**Enable Shielded VM for Compute Instance**](#Enable-Shielded-VM-for-Compute-Instance)
+1. [**Configure Production Cloud SQL Database Instances for High Availability**](#Configure-Production-Cloud-SQL-Database-Instances-for-High-Availability)
+
+</details>
+
+  <summary>Security</summary>
+
 
 ## Deny Public Access to Virtual Machine
 **Risk: Critical**<br/>
@@ -795,7 +832,7 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 ## Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys
 **Risk:** High
 
-## Migrate VM Instance during Maintenance
+## Migrate VM Instance During Maintenance
 **Risk:** High
 
 ## Configure Production Cloud SQL Database Instances for High Availability
@@ -899,10 +936,10 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 ## Encrypt GKE Cluster Node using CMK
 **Risk:** High
 
-## Set log_min_error_statement database flag for Postgres Instance to Error or Stricter
+## Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter
 **Risk:** Medium
 
-## Enable DNSSEC security feature for Google Cloud DNS-managed zones
+## Enable DNSSEC Security Feature for Google Cloud DNS-Managed Zones
 **Risk:** Medium
 
 ## Disable Cross DB Ownership Flag for SQL DB Server
@@ -939,4 +976,16 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 **Risk:** Medium
 
 ## Configure Application Restrictions for Google Cloud API Key
+**Risk:** Medium
+
+## Enable Auto-Upgrade for GKE Nodes
+**Risk:** Medium
+
+## Enable Confidential Computing for Compute Instances
+**Risk:** Medium
+
+## Enable HTTPS Logging for Load Balancing Backend Services
+**Risk:** Medium
+
+## Enable Auto-Repair for GKE Nodes
 **Risk:** Medium
