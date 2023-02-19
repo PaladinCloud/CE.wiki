@@ -967,7 +967,7 @@ Ensure that your Microsoft Azure Network Security Groups (NSGs) have a sufficien
 
 <!--- policy --->
 ## Enable Transparent Data Encryption on SQL Databases
-**Risk: Medium**
+**Risk: High**
 
 **Description**<br/>
 Ensure that Transparent Data Encryption (also known as encryption at rest) is enabled for all SQL databases available within your Microsoft Azure cloud account for protecting your data at rest.
@@ -1204,7 +1204,7 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 **Risk: Medium**
 
 ## Enable Transparent Data Encryption for SQL Database
-**Risk: High**
+**Risk: Medium**
 
 ## Monitor Missing Endpoint Protection in Security Center
 **Risk: High**
