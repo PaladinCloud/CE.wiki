@@ -24,7 +24,7 @@
 1. [**Enforce Separation of Duties while Assigning KMS Related Roles to Users**](#Enforce-Separation-of-Duties-While-Assigning-KMS-Related-Roles-to-Users)
 1. [**Enforce User Connections Database Flag for SQL Server Instance is Set to Non-limiting Value**](#Enforce-user-Connections-Database-Flag-for-Sql-Server-Instance-is-Set-to-Non-limiting-Value)
 1. [**Enforce Cloud SQL Incoming Connections To Use SSL**](#Enforce-cloud-SQL-Incoming-Connections-To-Use-SSL)
-1. [**Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter**](#Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter)
+1. [**Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter**](#Set-log_min_error_statement-Database-Flag-for-Postgres-Instance-to-Error-or-Stricter)
 1. [**Enable DNSSEC Security Feature for Google Cloud DNS-Managed Zones**](#Enable-DNSSEC-Security-Feature-for-Google-Cloud-DNS-Managed-Zones)
 1. [**Enable Auto-Repair for GKE Nodes**](#Enable-Auto-Repair-for-GKE-Nodes)
 1. [**Migrate VM Instance During Maintenance**](#Migrate-VM-Instance-During-Maintenance)
@@ -34,7 +34,38 @@
 </details>
 
   <summary>Security</summary>
+1. [**Disable Cross DB Ownership Flag for SQL DB Server**](#Disable-Cross-DB-Ownership-Flag-for-SQL-DB-Server)
+1. [**Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys**](#Encrypt-Dataproc-Clusters-Using-Customer-Managed-Encryption-Keys)
+1. [**Encrypt Pub/Sub Topics Using CMK**](#Encrypt-Pub/Sub-Topics-Using-CMK)
+1. [**Deny Usage of Service Accounts with Full Cloud API Access for VM Instances**](#Deny-Usage-of-Service-Accounts-with-Full-Cloud-API-Access-for-VM-Instances)
+1. [**Enable MFA for OS Login**](#Enable-MFA-for-OS-Login)
+1. [**Encrypt VM Disk with Customer-Managed Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Managed-Encryption-Keys)
+1. [**Encrypt VM Disk with Customer-Supplied Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Supplied-Encryption-Keys)
+1. [**Deny Public Access to VM Instance**](#Deny-Public-Access-to-VM-Instance)
+1. [**Deny Public Access to Big Query**](#Deny-Public-Access-to-Big-Query)
+1. [**Encrypt Big Query Using Customer-Managed Encryption Keys**](#Encrypt-Big-Query-Using-Customer-Managed-Encryption-Keys)
+1. [**Encrypt Cloud SQL Using CMEK**](#Encrypt-Cloud-SQL-Using-CMEK)
+1. [**Check for Publicly Accessible Cloud KMS Keys**](#Check-for-Publicly-Accessible-Cloud-KMS-Keys)
+1. [**Disable IP Forwarding for Compute Instances**](#Disable-IP-Forwarding-for-Compute-Instances)
+1. [**Deny Legacy Subnet Mode for VPC**](#Deny-Legacy-Subnet-Mode-for-VPC)
+1. [**Remove User Options Database Flag for Cloud SQL SERVER Instance**](#Remove User Options Database Flag for Cloud SQL SERVER Instance)
+1. [**Rotate Google Cloud API Keys**](#Rotate-Google-Cloud-API-Keys)
+1. [**Secure SSL Cipher Suites**](#Secure-SSL-Cipher-Suites)
+1. [**Deny Public Access to DNS Port 53**](#Deny-Public-Access-to-DNS-Port-53)
+1. [**Deny Public Access to FTP Ports 20 and 21**](#Deny-Public-Access-to-FTP-Ports-20-and-21)
+1. [**Deny Public Access to ICMP**](#Deny-Public-Access-to-ICMP)
 
+1. [**Deny Public Access to MySQL Port 3306**](#Deny-Public-Access-to-MySQL-Port-3306)
+1. [**Deny Public Access to Oracle Port 1521**](#Deny-Public-Access-to-Oracle-Port-1521)
+1. [**Deny Public Access to Egress on all Ports**](#Deny-Public-Access-to-Egress-on-all-Ports)
+1. [**Deny Public Access to RPC Port 25**](#Deny-Public-Access-to-RPC-Port-25)
+1. [**Deny Public Access to SMTP Port 25**](#Deny-Public-Access-to-SMTP-Port-25)
+1. [**Deny Public Access to SQL Port 1433**](#Deny-Public-Access-to-SQL-Port-1433)
+1. [**Rotate Key Management Service Encryption Keys Every 90 Days**](#Rotate-Key-Management-Service-Encryption-Keys-Every-90-Days)
+
+</details>
+
+  <summary>Security</summary>
 
 ## Deny Public Access to Virtual Machine
 **Risk: Critical**<br/>
@@ -127,7 +158,7 @@ Configure Custom SSL policy for https target proxy instead of default gcp policy
 **Resolution:**<br/>
 Configure Custom SSL policy for https target proxy instead of default gcp policy
 
-## Encrypt VM Disk with Customer Managed Encryption Keys
+## Encrypt VM Disk with Customer-Managed Encryption Keys
 
 **Risk:** High
 
@@ -218,7 +249,7 @@ Do not allow public access to Big Query.  Granting permissions to "allUsers" and
 **Resolution:**<br/>
 [Control Access to Data Set](https://cloud.google.com/bigquery/docs/dataset-access-controls)
 
-## Encrypt Big Query Using Customer Managed Encryption Keys
+## Encrypt Big Query Using Customer-Managed Encryption Keys
 
 **Risk:** High
 
@@ -340,7 +371,7 @@ Ensure Cloud SQL is encrypted with Customer Managed Encryption Keys (CMEK) to pr
 
 ## Enable MFA for OS Login
 
-**Risk:** High
+**Risk:** Critical
 
 **Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
 
@@ -392,7 +423,7 @@ While public access is disabled by default, an IAM principal with appropriate pe
 
 ## Deny Public Access to Egress on all Ports
 
-**Risk:** high
+**Risk:** Critical
 
 **Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
 
@@ -673,7 +704,7 @@ Ensure that the OS Login feature is enabled at the Google Cloud Platform  projec
 5.Click on the delete icon next to each corresponding user-managed key ID to remove the key resource<br/>
 6.save the changes<br/>
 
-## Rotate Key Management Service Encryption Keys every 90 Days
+## Rotate Key Management Service Encryption Keys Every 90 Days
 
 **Risk:** Medium
 
@@ -988,4 +1019,7 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 **Risk:** Medium
 
 ## Enable Auto-Repair for GKE Nodes
+**Risk:** Medium
+
+## Secure SSL Cipher Suites
 **Risk:** Medium
