@@ -36,12 +36,34 @@
 <details>
   <summary>Security</summary>
 
+
+1. [**Avoid Assigning Service Roles to IAM Users on a Project Level**](#Avoid-Assigning-Service-Roles-to-IAM-Users-on-a-Project-Level)
+1. [**Encrypt Cloud Storage Using Customer-Managed Encryption Keys**](#Encrypt-Cloud-Storage-Using-Customer-Managed-Encryption-Keys)
+1. [**Deny Public Access to Cloud Storage**](#Deny-Public-Access-to-Cloud-Storage)
+1. [**Ensure that Default Network does not Exist in a Project**](#Ensure-that-Default-Network-does-not-Exist-in-a-Project)
+1. [**Deny Admin Privileges to Service Accounts**](#Deny-Admin-Privileges-to-Service-Accounts)
+1. [**Deny Access to GKE Cluster**](#Deny-Access-to-GKE-Cluster)
+1. [**Disable Public IP for Cloud SQL Database Instance**](#Disable-Public-IP-for-Cloud-SQL-Database-Instance)
+1. [**Deny Usage of Public IP Addresses for SQL Database Instances**](#Deny-Usage-of-Public-IP-Addresses-for-SQL-Database-Instances)
+1. [**Deny Usage of Default Service Accounts for Instances**](#Deny-Usage-of-Default-Service-Accounts-for-Instances)
+1. [**Disable 3625 (trace flag) Database Flag for Cloud SQL Server Instance**](#Disable-3625-(trace flag)-Database-Flag-for-Cloud-SQL-Server-Instance)
+1. [**Disable Contained Database Authentication Flag for SQL Server Database Instances**](#Disable-Contained-Database-Authentication-Flag-for-SQL-Server-Database-Instances)
+1. [**Disable External Scripts Enabled Flag for SQL Server Database Instances**](#Disable-External-Scripts-Enabled-Flag-for-SQL-Server-Database-Instances)
+1. [**Disable Kubernetes Web UI**](#Disable-Kubernetes-Web-UI)
+1. [**Disable Legacy Authorization**](#Disable-Legacy-Authorization)
+1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
+1. [**Disable Log_min_duration_statement Database Flag for PostgreSQL Instance**](#Disable-Log_min_duration_statement-Database-Flag-for-PostgreSQL-Instance)
+1. [**Disable Database Remote Access Flag for SQL Server Database Instances**](#Disable-Database-Remote-Access-Flag-for-SQL-Server-Database-Instances)
+1. [**Disable User Managed Service Account Key Creation**](#Disable-User-Managed-Service-Account-Key-Creation)
+1. [**Disable Client Certificate Authentication for GKE Cluster**](#Disable-Client-Certificate-Authentication-for-GKE-Cluster)
+1. [**Disable Connecting to Serial Ports for VM Instance**](#Disable-Connecting-to-Serial-Ports-for-VM-Instance)
+1. [**Enable the log_hostname DB Flag for Postgres and Cloud SQL**](#Enable-the-log_hostname-DB-Flag-for-Postgres-and-Cloud-SQL)
+1. [**Encrypt Application Layer Secrets for GKE Cluster**](#Encrypt-Application-Layer-Secrets-for-GKE-Cluster)
+1. [**Encrypt GKE Cluster Node Using CMK**](#Encrypt-GKE-Cluster-Node-using-CMK)
+1. [**Enforce Separate Service Account Duties for Users**](#Enforce-Separate-Service-Account-Duties-for-Users)
 1. [**Disable Cross DB Ownership Flag for SQL DB Server**](#Disable-Cross-DB-Ownership-Flag-for-SQL-DB-Server)
-
 1. [**Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys**](#Encrypt-Dataproc-Clusters-Using-Customer-Managed-Encryption-Keys)
-
 1. [**Encrypt Pub/Sub Topics Using CMK**](#Encrypt-Pub/Sub-Topics-Using-CMK)
-
 1. [**Deny Usage of Service Accounts with Full Cloud API Access for VM Instances**](#Deny-Usage-of-Service-Accounts-with-Full-Cloud-API-Access-for-VM-Instances)
 1. [**Enable MFA for OS Login**](#Enable-MFA-for-OS-Login)
 1. [**Encrypt VM Disk with Customer-Managed Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Managed-Encryption-Keys)
@@ -795,8 +817,6 @@ Make sure Google Compute Engine instances are not configured with the default se
 **Resolution:**<br/>
 https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances
 
-## Enable Log_disconnections DB Flag for PostgreSQL
-**Risk:** Medium
 
 ## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
 **Risk:** Medium
@@ -922,13 +942,10 @@ It is recommended to disable Basic Authentication as it uses static passwords wi
 
 
 ## Disable Client Certificate Authentication for GKE Cluster
-**Risk:** Critical
+**Risk:** Medium
 
 ## Disable Kubernetes Web UI
-**Risk:** Critical
-
-## Disable Legacy Authorization
-**Risk:** Medium
+**Risk:** Low
 
 ## Enable Cloud Logging and Monitoring
 **Risk:** Medium
@@ -970,7 +987,7 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 ## Encrypt Application Layer Secrets for GKE Cluster
 **Risk:** Critical
 
-## Encrypt GKE Cluster Node using CMK
+## Encrypt GKE Cluster Node Using CMK
 **Risk:** High
 
 ## Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter
@@ -1028,4 +1045,10 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 **Risk:** Medium
 
 ## Secure SSL Cipher Suites
+**Risk:** Medium
+
+## Disable Public IP for Cloud SQL Database Instance
+**Risk:** Medium
+
+Enable HTTPS for Google Cloud Load Balancers
 **Risk:** Medium
