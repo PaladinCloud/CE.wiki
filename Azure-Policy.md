@@ -11,7 +11,7 @@
 1. [**Install Vulnerability Assessment Solution on Virtual Machines**](#Install-Vulnerability-Assessment-Solution-on-Virtual-Machines)
 1. [**Install Monitoring Agent on Machines**](#Install-Monitoring-Agent-on-Machines)
 1. [**Use a Vulnerability Assessment Solution to Remediate Vulnerabilities**](#Use-a-Vulnerability-Assessment-Solution-to-Remediate-Vulnerabilities)
-1. [**Configure Email In Data Security Settings**](#Configure-Email-In-Data-Security-Settings)
+1. [**Configure Email in Data Security Settings**](#Configure-Email-in-Data-Security-Settings)
 1. [**Configure Additional E-mail Address in MS Defender**](#Configure-Additional-E-mail-Address-in-MS-Defender)
 1. [**Enable App Service Web App Authentication**](#Enable-App-Service-Web-App-Authentication)
 1. [**Enable Log Alert for Create/Update MySQL DB**](#Enable-Log-Alert-for-Create/Update-MySQL-DB)
@@ -1190,7 +1190,7 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 ## Use a Vulnerability Assessment Solution to Remediate Vulnerabilities
 **Risk: High**
 
-## Configure Email In Data Security Settings
+## Configure Email in Data Security Settings
 **Risk: High**
 
 ## Enable Azure Threat Detection on SQL Server
