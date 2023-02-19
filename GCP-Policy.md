@@ -33,6 +33,7 @@
 
 </details>
 
+<details>
   <summary>Security</summary>
 
 1. [**Disable Cross DB Ownership Flag for SQL DB Server**](#Disable-Cross-DB-Ownership-Flag-for-SQL-DB-Server)
@@ -52,7 +53,7 @@
 1. [**Check for Publicly Accessible Cloud KMS Keys**](#Check-for-Publicly-Accessible-Cloud-KMS-Keys)
 1. [**Disable IP Forwarding for Compute Instances**](#Disable-IP-Forwarding-for-Compute-Instances)
 1. [**Deny Legacy Subnet Mode for VPC**](#Deny-Legacy-Subnet-Mode-for-VPC)
-1. [**Remove User Options Database Flag for Cloud SQL SERVER Instance**](#Remove User Options Database Flag for Cloud SQL SERVER Instance)
+1. [**Remove User Options Database Flag for Cloud SQL SERVER Instance**](#Remove-User-Options-Database-Flag-for-Cloud-SQL-SERVER-Instance)
 1. [**Rotate Google Cloud API Keys**](#Rotate-Google-Cloud-API-Keys)
 1. [**Secure SSL Cipher Suites**](#Secure-SSL-Cipher-Suites)
 1. [**Deny Public Access to DNS Port 53**](#Deny-Public-Access-to-DNS-Port-53)
@@ -69,7 +70,8 @@
 
 </details>
 
-  <summary>Security</summary>
+<details>
+  <summary>Tagging</summary>
 
 ## Deny Public Access to Virtual Machine
 **Risk: Critical**<br/>
