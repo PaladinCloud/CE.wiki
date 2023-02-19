@@ -90,6 +90,8 @@
 1. [**Deny Public Access to SQL Port 1433**](#Deny-Public-Access-to-SQL-Port-1433)
 1. [**Rotate Key Management Service Encryption Keys Every 90 Days**](#Rotate-Key-Management-Service-Encryption-Keys-Every-90-Days)
 1. [**Enable HTTPS for Google Cloud Load Balancers**](#Enable-HTTPS-for-Google-Cloud-Load-Balancers)
+1. [**Enable Log_connections DB Flag for PostgreSQL**](#Enable-Log_connections-DB-Flag-for-PostgreSQL)
+
 
 
 </details>
