@@ -110,7 +110,10 @@
 1. [**Create Policy Assignment Log Alert**](#Create-Policy-Assignment-Log-Alert)
 
 1. [**Enable Azure Defender for App Service**](#Enable-Azure-Defender-for-App-Service)
+1. [**Enable Azure Defender for Storage Account**](#Enable-Azure-Defender-for-Storage-Account)
 1. [**Enable Azure Defender for SQL Database**](#Enable-Azure-Defender-for-SQL-Database)
+
+
 1. [**Enable Encryption for Application Tier Disk Volumes**](#Enable-Encryption-for-Application-Tier-Disk-Volumes)
 1. [**Encrypt Unattached Disk Volumes**](#Encrypt-Unattached-Disk-Volumes)
 1. [**Deny Public Access to SQL Server Port 1434**](#Deny-Public-Access-to-SQL-Server-Port-1434)
