@@ -1015,9 +1015,6 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 ## Enable Integrity Monitoring for Shielded GKE Nodes
 **Risk:** Medium
 
-## Set 'User Connections' Database Flag for SQL Server Instance to a Non-Limiting Value
-**Risk:** Medium
-
 ## Remove User Options Database Flag for Cloud SQL SERVER Instance
 **Risk:** Low
 
@@ -1064,4 +1061,7 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 **Risk:** High
 
 ## Enable Log_disconnections DB Flag for PostgreSQL
+**Risk:** Medium
+
+## Enforce User Connections Database Flag for SQL Server Instance is Set to Non-limiting Value
 **Risk:** Medium
