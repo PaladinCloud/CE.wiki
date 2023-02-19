@@ -95,6 +95,16 @@
 <details>
   <summary>Tagging</summary>
 
+1. [**Assign Mandatory Tags to BigQueryDataset**](#Assign-Mandatory-Tags-to-BigQueryDataset)
+1. [**Assign Mandatory Tags with BigQueryTable**](#Assign-Mandatory-Tags-with-BigQueryTable)
+1. [**Assign Mandatory Tags to CloudSQL**](#Assign-Mandatory-Tags-to-CloudSQL)
+1. [**Assign Mandatory Tags to CloudStorage**](#Assign-Mandatory-Tags-to-CloudStorage)
+1. [**Assign Mandatory Tags to PubSub Topics**](#Assign-Mandatory-Tags-to-PubSub-Topics)
+1. [**Assign Mandatory Tags to VM**](#Assign-Mandatory-Tags-to-VM)
+1. [**Assign Mandatory Tags to VPC Firewall**](#Assign-Mandatory-Tags-to-VPC-Firewall)
+
+</details>
+
 ## Deny Public Access to Virtual Machine
 **Risk: Critical**<br/>
 
@@ -1050,5 +1060,8 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 ## Disable Public IP for Cloud SQL Database Instance
 **Risk:** Medium
 
-Enable HTTPS for Google Cloud Load Balancers
+## Enable HTTPS for Google Cloud Load Balancers
 **Risk:** Medium
+
+## Assign Mandatory Tags to VM
+**Risk:** High
