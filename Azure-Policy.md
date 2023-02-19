@@ -1336,7 +1336,7 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 ## Redirect All Traffic from HTTP to HTTPS
 **Risk:** Medium
 
-## Enable-Just-in-Time Network Access Control
+## Enable Just-in-Time Network Access Control
 **Risk:** High
 
 ## Create Policy Assignment Log Alert
