@@ -88,7 +88,7 @@
 1. [**Enable Just-in-Time Network Access Control**](#Enable-Just-in-Time-Network-Access-Control)
 
 1. [**Set Expiration Date for Keys in Key Vault**](#Set-Expiration-Date-for-Keys-in-Key-Vault)
-1. [**Set Expiration Date for RBAC for Keys in Key vaults**](#Set-Expiration-Date-for-RBAC-for-Keys-in-Key-vaults)
+1. [**Set Expiration Date for RBAC for Keys in Key Vaults**](#Set-Expiration-Date-for-RBAC-for-Keys-in-Key-vaults)
 1. [**Set Expiration Date for Secrets in Key Vault**](#Set-Expiration-Date-for-Secrets-in-Key-Vault)
 1. [**Set Expiration Date for RBAC for Secrets in Key Vaults**](#Set-Expiration-Date-for-RBAC-for-Secrets-in-Key-Vaults)
 1. [**Resolve App Service Health Check Issues**](#Resolve-App-Service-Health-Check-Issues)
