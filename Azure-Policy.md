@@ -242,7 +242,7 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1434 t
 <!--- policy --->
 
 ## Deny Public Access to Oracle Port 1521
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target**<br/>
 [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
