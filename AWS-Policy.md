@@ -1658,6 +1658,7 @@ To implement this security measure, you can create an IAM policy that allows onl
 
 ## Deny Networking Privileges to Non-allow Listed IAM Roles
 **Risk:** Critical
+**Resolution:** [Policies and Permissions in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)
 
 ## Deny Lambda Privilege to Non-allow Listed IAM Roles
 **Risk:** Critical
