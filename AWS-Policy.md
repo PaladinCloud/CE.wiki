@@ -1697,6 +1697,7 @@ To implement this security measure, you can create an IAM policy that allows onl
 
 ## Restrict Internet Access to Classic ELB
 **Risk:** Critical
+**Resolution:** [Configure security groups for your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-security-groups.html)
 
 ## Delete Idle Load Balancers
 **Risk:** High
