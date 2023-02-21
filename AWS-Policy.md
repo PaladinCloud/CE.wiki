@@ -1497,15 +1497,6 @@ EC2 instances running at < 10% CPU and network I/O of 5MB or less for the past 4
 **Resolution:**
 Consider a smaller machine or moving the workload to a shared server.
 
-## Remove unused Amazon Machine Images
-**Risk:** high
-
-**Target:** Cost
-**Description**<br/>
-Remove unused Amazon Machine Images to lower the cost of monthly AWS bill.
-
-**Resolution:**
-Deregister the image and then delete the associated snapshot
 
 ## Update Amazon EC2 Instances Generation
 **Risk:** high
