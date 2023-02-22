@@ -660,7 +660,6 @@ When your Amazon Redshift clusters are publicly accessible via public IP address
 
 ## Deny Security Group Public Access on Memcached Port 11211 
 **Risk:** Critical
-
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
 **Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
