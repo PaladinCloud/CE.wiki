@@ -414,17 +414,19 @@ The default security groups on Amazon EC2 should restrict all inbound public tra
 ## Deny Public Access to EBS Snapshots
 **Risk:** Critical
 
-**Target:** [Elastic Block Storage](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html) 
+**Target:** Snapshot
+
+**Compliance:** 
 
 **Description**<br/>
-An EBS snapshot may contain sensitive or customer information. Best practice is to keep your snapshots private.
+AWS EBS volume snapshots should be kept private for optimal data security to avoid the risk of unauthorized data access. Sharing snapshots with external accounts can pose a potential risk, as they can create volumes from it and gain access to sensitive information. It is therefore recommended to restrict public visibility or share them only with specific accounts.
 
 **Resolution**<br/>
 [Make the snapshot private](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-modifying-snapshot-permissions.html)
 
 
 ## Deny Public Access to Data Migration Service
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** Data Migration Service
 
@@ -433,8 +435,8 @@ An EBS snapshot may contain sensitive or customer information. Best practice is 
 **Description**<br/>
 To protect your private data and minimize security risks, it is important to ensure that your Amazon Database Migration Service (DMS) is not publicly accessible from the Internet. As long as both source and target databases are in the same network connected to the instance's VPC through a VPN, VPC peering connection, or AWS Direct Connect dedicated connection, a DMS replication instance should have a private IP address and the Publicly Accessible feature disabled. This helps to ensure that your DMS is not exposed to external threats and keeps your data secure.
 
-**Resolution**<br/>
-[Make the snapshot private](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Security.html)
+**Resolution:**<br/>
+[Security in AWS Database Migration Service](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Security.html)
 
 
 ## Deny Public Access to RDS Snapshot
@@ -631,15 +633,16 @@ Block public access to ports to prevent network attacks and abuse associated wit
 
 
 ## Deny Public Access to Ports on EC2 Instances
-**Risk: Critical**
+**Risk:** Critical
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** EC2
+
+**Compliance:** 
 
 **Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, locking down all ports prevents all malicious activity.
+EC2 instances can be vulnerable to network attacks due to their open ports. One way to address this vulnerability is by configuring security groups on EC2 instances to restrict inbound traffic based on specific rules, such as allowing traffic from specific IP addresses.
 
-**Resolution**<br/>
+**Resolution:**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
