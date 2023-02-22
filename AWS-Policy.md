@@ -1662,6 +1662,7 @@ To implement this security measure, you can create an IAM policy that allows onl
 
 ## Deny Lambda Privilege to Non-allow Listed IAM Roles
 **Risk:** Critical
+**Resolution:** [Update AWS Lambda Function Permissions](https://docs.aws.amazon.com/lambda/latest/dg/access-control-resource-based.html)
 
 ## Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool
 **Risk:** High
