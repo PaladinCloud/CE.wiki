@@ -1866,6 +1866,7 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 ## Deny Listed Privileges to Service Account
 **Risk:** Critical
+**Resolution:** [IAM Roles for Service Accounts](https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html)
 
 ## Restrict Unauthorized HTML Content on Cloudfront
 **Risk:** Critical
