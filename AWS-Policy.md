@@ -526,7 +526,7 @@ Removing expired SSL/TLS certificates eliminates the risk that an invalid certif
 
 
 ## Deny Public Access to EC2 Instances on SSH Port 22
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** EC2
 
