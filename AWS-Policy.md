@@ -529,13 +529,13 @@ Removing expired SSL/TLS certificates eliminates the risk that an invalid certif
 **Risk: Critical**
 
 **Target:** EC2
+
 **Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
 SSH (Secure Shell) port 22 should be restricted for inbound traffic from external IP addresses since unrestricted access could result in banner grabbing or brute force attacks. These risks can be minimized by configuring specific IP addresses for incoming connections.
 
-**Resolution**<br/>
-[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+**Resolution:** [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
 ## Deny Public Access to EC2 Instances on Port 8080
