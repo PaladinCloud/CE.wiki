@@ -608,13 +608,14 @@ Block public access to ports to prevent network attacks and abuse associated wit
 
 
 ## Deny Public Access to EC2 Instances on Port 80
-**Risk: Critical**
+**Risk:** Critical
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** EC2
+
+**Compliance:** 
 
 **Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as HTTP port 80.  Always use HTTPS on port 443
+To implement the principle of least privilege and minimize the risk of a security breach, it's crucial to review the inbound rules in your EC2 security groups for TCP port 80 and ensure that only the necessary IP addresses are granted access. Allowing unrestricted HTTP access can lead to various malicious activities, including hacking, denial-of-service (DoS) attacks, and data loss. Therefore, it's advisable to update your security groups' inbound configuration to restrict HTTP access to specific entities, such as IP addresses or IP ranges.
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
