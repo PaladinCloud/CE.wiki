@@ -1899,6 +1899,7 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 ## Deny Public Access to Non-Allow listed SQS Resources 
 **Risk:** Critical
+**Resolution:** [[Authentication and Access Control for Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-authentication-and-access-control.html)
 
 ## Assign Mandatory Tags to Application ELB
 **Risk:** High
