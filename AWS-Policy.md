@@ -621,7 +621,7 @@ Block public access to ports to prevent network attacks and abuse associated wit
 
 ## Deny Public Access to EC2 Instances on Default MySQL Port 3306 
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** EC2
 
