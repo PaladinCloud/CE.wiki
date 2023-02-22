@@ -569,11 +569,12 @@ Block public access to ports to prevent network attacks and abuse associated wit
 ## Deny Public Access to EC2 Instances on Default SQL Browser Port 1434 
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** EC2
+
+**Compliance:**
 
 **Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as SQL port 1434.
+Allowing all external IP addresses to SQL Browser port 1434 is a security vulnerability and should be avoided. To protect against Denial of Service, Buffer Overflow, and SQL Injection attacks, public access to the SQL server should be blocked, and only inbound traffic from specific IP addresses should be allowed for port 1434.
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
@@ -622,11 +623,12 @@ Block public access to ports to prevent network attacks and abuse associated wit
 
 **Risk: Critical**
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** EC2
+
+**Compliance:** 
 
 **Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as MySQL port 3306.  
+Allowing all external IP addresses to MySQL Browser port 3306 is a security vulnerability and should be avoided. To protect against Denial of Service, Buffer Overflow, and SQL Injection attacks, public access to the SQL server should be blocked, and only inbound traffic from specific IP addresses should be allowed for port 3306. 
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
