@@ -878,6 +878,7 @@ Disable access to the Kubernetes API from outside the node network if it is not 
 
 ## Deny Public Access to ICMP
 **Risk:** Critical
+**Resolution:** [Update Firewall Rules](https://cloud.google.com/vpc/docs/firewalls)
 
 ## Enable Secure Boot for Shielded GKE Nodes
 **Risk:** Medium
