@@ -1009,6 +1009,7 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 
 ## Check for Publicly Accessible Cloud KMS Keys
 **Risk:** Critical
+**Resolution:** [Access Control with IAM](https://cloud.google.com/kms/docs/iam)
 
 ## Disable Log_min_duration_statement Database Flag for PostgreSQL Instance
 **Risk:** Medium
