@@ -1090,16 +1090,17 @@ Your default Security Group should practice the principle of least privilege.
 
 
 ## Restrict Internet Access to Application ELB 
-**Risk:  Critical**
+**Risk:**  Critical
 
-**Target:** [Elastic Load Balancer]
-(https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
+**Target:** App ELB
+
+**Compliance:**
 
 **Description**<br/>
-Do not open you ELB up to the internet.
+The security of a publicly accessible load balancer can be compromised by brute-force login attempts, potentially leading to data leaks or loss. To reduce security risks, it is important to prevent unauthorized access attempts. To restrict internet access to the application ELB, you can disable the 'Publicly Accessible' flag for the database and update the security group associated with the instance in the VPC
 
 **Resolution**<br/>
-[Config internal only ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html)
+[Configure Internal-Only ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html)
 
 
 ## Enable CLB Secure Listener
@@ -1706,7 +1707,18 @@ To implement this security measure, you can create an IAM policy that allows onl
 **Risk:** High
 
 ## Restrict Internet Access to Elastic Search Endpoint
+
 **Risk:** Critical
+
+**Target:** Elasticsearch
+
+**Compliance:**
+
+**Description:**
+AWS Elasticsearch should not be accessible to the public via the internet to prevent unauthorized user access, data loss, and the potential exposure of sensitive data.
+
+**Resolution:**
+
 
 ## Restrict Internet Access to Classic ELB
 **Risk:** Critical
