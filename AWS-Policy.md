@@ -1624,6 +1624,7 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 ## Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port
 **Risk:** Critical
+**Resolution:** [Work with Security Groups](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 ## Encrypt EBS Volume Using Customer Managed Keys
 
