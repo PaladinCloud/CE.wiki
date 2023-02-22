@@ -581,27 +581,31 @@ Allowing all external IP addresses to SQL Browser port 1434 is a security vulner
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny EC2 Public Access on PostgreSQL Port 5432
-**Risk: Critical**
+## Deny Public Access to EC2 Instances on Default PostgreSQL Port 5432
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Risk:** Critical
+
+**Compliance:**
+
+**Target:** EC2
 
 **Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as PostgreSQL port 5432.
+Denying public access to EC2 instances on default PostgreSQL port 5432 can enhance your environment's security. Allowing public internet access to this port can lead to various security threats, including brute-force attacks, SQL injection attacks, and unauthorized data breaches. By restricting public access to this port and using security groups to limit access to trusted IP addresses or specific security groups, you can prevent unauthorized access to your database and reduce the risk of data loss or corruption.
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
 ## Deny Public Access to EC2 Instances on Port 3389
-**Risk: Critical**
+
+**Risk:** Critical
 
 **Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+**Compliance:**
 
 **Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as RDP port 3389.
+To implement the principle of least privilege and reduce the likelihood of a security breach, it is important to review your EC2 security groups for inbound rules that permit unrestricted access (i.e., 0.0.0.0/0 or ::/0) to TCP port 3389. TCP port 3389 is used for secure remote GUI login to Microsoft servers by connecting an RDP (Remote Desktop Protocol) client application with an RDP server. Allowing unrestricted RDP access can increase the potential for malicious activity, such as hacking, man-in-the-middle attacks (MITM), and Pass-the-Hash (PtH) attacks. To mitigate these risks, restrict access to only the IP addresses that require it by modifying your security group's inbound rules.
 
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
@@ -1801,7 +1805,18 @@ Minimizing the risk of network attacks is crucial when an EC2 instance has a rem
 **Risk:** High
 
 ## Deny S5 Vulnerability on EC2 Instance
+
 **Risk:** Critical
+
+**Target:** EC2
+
+**Compliance:**
+
+**Description:**
+S5 vulnerability can enable attackers to gain control of a target system and affects EC2 instances with Intel processors with Intel Management Engine firmware. To prevent the S5 vulnerability from affecting EC2 instances, update the firmware, disable the Management Engine if necessary, implement access controls and security policies, monitor the instance for suspicious activity, and use strong authentication measures. 
+
+**Resolution:**
+[Best practices for Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html)
 
 ## Delete Expired IAM Certificates
 **Risk:** Medium
