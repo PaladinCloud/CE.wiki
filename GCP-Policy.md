@@ -415,10 +415,12 @@ Ensure Cloud SQL is encrypted with Customer Managed Encryption Keys (CMEK) to pr
 
 **Risk:** Critical
 
-**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+**Target:** VM Instance
 
 **Description:** <br/>
-Enable Operating System Multi-Factor Authentication for maximum protection.
+Two-Factor Authentication, also called Multi-Factor Authentication (MFA), offers an extra layer of security besides the existing login credentials. By implementing 2FA/MFA, you can effectively fortify your production and mission-critical applications against malicious actors. Configuring 2FA in conjunction with OS Login requires the user (such as the instance administrator) to provide two or more distinct forms of authorization before being granted access, significantly lowering the risk of attack.
+
+To secure access to your Google Cloud VM instances, it is recommended to configure Two-Factor Authentication (2FA) with the OS Login feature enabled at the virtual machine instance level.
 
 **Resolution:**<br/>
 [Setup MFA](https://cloud.google.com/compute/docs/oslogin/setup-two-factor-authentication)
