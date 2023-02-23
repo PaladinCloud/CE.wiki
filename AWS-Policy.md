@@ -151,7 +151,6 @@
 1. [**Restrict Internet Access to Classic ELB**](#Restrict-Internet-Access-to-Classic-ELB)
 1. [**Delete Expired IAM Certificates**](#Delete-Expired-IAM-Certificates)
 1. [**Ensure that no Guard Duty Findings are Found for an EC2 Instance**](#Ensure-that-no-Guard-Duty-Findings-are-Found-for-an-EC2-Instance)
-1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
 1. [**Set the Rotation Period of IAM Access Keys to 90 Days**](#Set-the-Rotation-Period-of-IAM-Access-Keys-to-90-Days)
 1. [**Enable IAM Policy Password**](#Enable-IAM-Policy-Password)
 1. [**Use Single Access Key for IAM User**](#Use-Single-Access-Key-for-IAM-User)
@@ -1947,6 +1946,15 @@ To prevent security risks in Cloudfront, only approved HTML content should be se
 
 ## Restrict Core Networking Privileges to Non-Allow listed IAM Users 
 **Risk:** Critical
+
+**Target:** IAM User
+
+**Compliance:**
+
+**Description**
+Restricting core networking privileges to non-allow listed IAM users is an important security best practice in AWS that reduces the risk of unauthorized access to your network resources. This is important because it minimizes the attack surface, mitigates the risk of insider threats, and ensures compliance with regulatory and compliance frameworks. By limiting access to only non-allow listed IAM users with specific permissions, you can protect your network resources from unauthorized access, reduce the risk of data breaches, and ensure that only legitimate users have access.
+
+**Resolution:** [Changing Permissions for an IAM User](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_change-permissions.html)
 
 ## Do Not Use Deprecated EC2 Instances Types to Launch Instances
 **Risk:** Medium
