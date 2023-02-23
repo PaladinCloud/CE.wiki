@@ -1020,8 +1020,18 @@ Google Kubernetes Engine (GKE) automatically encrypts all customer content, incl
 **Risk:** High
 
 ## Check for Publicly Accessible Cloud KMS Keys
+
 **Risk:** Critical
+
+**Target:** KMS Key
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+To ensure the security of your Cloud Key Management Service (KMS) keys, it is crucial to configure the associated Cloud Identity and Access Management (IAM) policies to restrict access by anonymous and public users. To achieve this, it is recommended that you remove the "allUsers" and "allAuthenticatedUsers" members from the KMS key's IAM policy bindings. This is because allowing access permissions to these members can pose a significant security risk to your KMS keys and encrypted data, making them susceptible to unauthorized access. Therefore, taking this step is essential in preventing data loss and leakage.
+
 **Resolution:** [Access Control with IAM](https://cloud.google.com/kms/docs/iam)
+
 
 ## Disable Log_min_duration_statement Database Flag for PostgreSQL Instance
 **Risk:** Medium
