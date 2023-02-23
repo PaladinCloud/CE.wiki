@@ -1721,7 +1721,17 @@ AWS Elasticsearch should not be accessible to the public via the internet to pre
 
 
 ## Restrict Internet Access to Classic ELB
+
 **Risk:** Critical
+
+**Target:** Classic ELB
+
+**Compliance:** 
+
+**Description**
+Elastic Load Balancing distributes app traffic across multiple targets like EC2 instances, containers, IP addresses, and virtual appliances. It offers four types of load balancers with high availability, auto-scaling, and security for fault-tolerant apps, across one or multiple Availability Zones. 
+Restricting Internet access to a Classic Load Balancer (ELB) is an essential security measure that can help reduce the potential attack surface of your application and make it harder for attackers to access your resources. It provides protection against DDoS attacks, helps meet compliance requirements, and enables better control over access.
+
 **Resolution:** [Configure security groups for your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-security-groups.html)
 
 ## Delete Idle Load Balancers
