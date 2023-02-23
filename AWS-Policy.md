@@ -1935,6 +1935,16 @@ S5 vulnerability can enable attackers to gain control of a target system and aff
 ## Restrict Unauthorized HTML Content on Cloudfront
 **Risk:** Critical
 
+**Target:** CloudFront
+
+**Compliance:**
+
+**Description**
+To prevent security risks in Cloudfront, only approved HTML content should be served to users. This can be done by configuring Cloudfront to allowlist approved sources through custom headers or cookies to verify the source of the HTML content. AWS WAF can also block requests that do not meet specific criteria. These measures can protect against various security risks, such as cross-site scripting attacks, phishing attacks, and malware infections.
+
+**Resolution:** [Creating a Distribution](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/distribution-web-creating-console.html)
+
+
 ## Restrict Core Networking Privileges to Non-Allow listed IAM Users 
 **Risk:** Critical
 
