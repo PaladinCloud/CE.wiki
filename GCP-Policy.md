@@ -3,7 +3,7 @@
 
 1. [**Configure Application Restrictions for Google Cloud API Key**](#Configure-Application-Restrictions-for-Google-Cloud-API-Key)
 1. [**Configure API Restriction for API Keys**](#Configure-API-Restriction-for-API-Keys)
-1. [**Create Clusters with Private Endpoints**](#Create-Clusters-with-Private-Endpoints)
+
 1. [**Enable Auto-Upgrade for GKE Nodes**](#Enable-Auto-Upgrade-for-GKE-Nodes)
 1. [**Enable Automated Backups for Cloud SQL Database**](#Enable-Automated-Backups-for-Cloud-SQL-Database)
 1. [**Enable Cloud Asset Inventory**](#Enable-Cloud-Asset-Inventory)
@@ -64,6 +64,7 @@
 1. [**Encrypt Application Layer Secrets for GKE Cluster**](#Encrypt-Application-Layer-Secrets-for-GKE-Cluster)
 1. [**Encrypt GKE Cluster Node Using CMK**](#Encrypt-GKE-Cluster-Node-using-CMK)
 1. [**Enforce Separate Service Account Duties for Users**](#Enforce-Separate-Service-Account-Duties-for-Users)
+1. [**Create Clusters with Private Endpoints**](#Create-Clusters-with-Private-Endpoints)
 1. [**Disable Cross DB Ownership Flag for SQL DB Server**](#Disable-Cross-DB-Ownership-Flag-for-SQL-DB-Server)
 1. [**Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys**](#Encrypt-Dataproc-Clusters-Using-Customer-Managed-Encryption-Keys)
 1. [**Encrypt Pub/Sub Topics Using CMK**](#Encrypt-Pub/Sub-Topics-Using-CMK)
