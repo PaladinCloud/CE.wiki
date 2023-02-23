@@ -26,6 +26,8 @@
 1. [**Enforce Cloud SQL Incoming Connections To Use SSL**](#Enforce-cloud-SQL-Incoming-Connections-To-Use-SSL)
 1. [**Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter**](#Set-log_min_error_statement-Database-Flag-for-Postgres-Instance-to-Error-or-Stricter)
 1. [**Enable DNSSEC Security Feature for Google Cloud DNS-Managed Zones**](#Enable-DNSSEC-Security-Feature-for-Google-Cloud-DNS-Managed-Zones)
+1. [**Create Clusters with Private Nodes**](#Create-Clusters-with-Private-Nodes)
+
 1. [**Enable Auto-Repair for GKE Nodes**](#Enable-Auto-Repair-for-GKE-Nodes)
 1. [**Migrate VM Instance During Maintenance**](#Migrate-VM-Instance-During-Maintenance)
 1. [**Enable Shielded VM for Compute Instance**](#Enable-Shielded-VM-for-Compute-Instance)
@@ -1108,4 +1110,7 @@ To ensure the security of your Cloud Key Management Service (KMS) keys, it is cr
 **Risk:** Medium
 
 ## Enforce User Connections Database Flag for SQL Server Instance is Set to Non-limiting Value
+**Risk:** Medium
+
+## Create Clusters with Private Nodes
 **Risk:** Medium
