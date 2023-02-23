@@ -80,6 +80,7 @@
 1. [**Create AWS KMS Customer Master Key for Database-Tier**](#Create-AWS-KMS-Customer-Master-Key-for-Database-Tier)
 1. [**Enable Alert for Azure SQL Advanced Threat Detection**](#Enable-Alert-for-Azure-SQL-Advanced-Threat-Detection)
 1. [**Encrypt Boot Disk**](#Encrypt-Boot-Disk)
+1. [**Deny Public Access to FTP Ports 20 and 21**](#Deny-Public-Access-to-FTP-Ports-20-and-21)
 1. [**Deny Public Access to SQL Server Port 1433**](#Deny-Public-Access-to-SQL-Server-Port-1433)
 1. [**Enable Network Security Groups on Virtual Machines**](#Enable-Network-Security-Groups-on-Virtual-Machines)
 1. [**Enable Web Tier Customer Managed Keys**](#Enable-Web-Tier-Customer-Managed-Keys)
@@ -140,6 +141,7 @@
 1. [**Encrypt Storage Account for Activity Logs using CMK**](#Encrypt-Storage-Account-for-Activity-Logs-using-CMK)
 1. [**Enable Diagnostic Logs in Key Vault**](#Enable-Diagnostic-Logs-in-Key-Vault)
 
+
 </details>
 
 <details>
@@ -163,7 +165,7 @@
 
 </details>
 
-## Public Access to FTP Ports 20 and 21
+## Deny Public Access to FTP Ports 20 and 21
 **Risk: Critical**<br/>
 
 **Target:** 
