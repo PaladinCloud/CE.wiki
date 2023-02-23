@@ -471,14 +471,16 @@ While public access is disabled by default, an IAM principal with appropriate pe
 **Resolution:**<br/>
 [Restrict IAM for Cloud Storage](https://cloud.google.com/storage/docs/access-control/iam-reference)
 
-## Deny Public Access to Egress on all Ports
+## Deny Public Access to Egress on All Ports
 
 **Risk:** Critical
 
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** VPC Firewall
 
-**Description:**
-Do not allow firewall rule with unrestricted outbound (i.e. 0.0.0.0/0) traffic on any ports. 
+**Compliance:**
+
+**Description**
+Allowing unrestricted outbound/egress access on all TCP/UDP ports can create opportunities for malicious activities such as Distributed Denial of Service (DDoS) attacks. To minimize security risks, reviewing your Google Cloud VPC network firewall for any egress rules that allow unrestricted access (i.e., 0.0.0.0/0) to any TCP/UDP ports is recommended. Access should be limited to IP addresses and/or IP ranges that require implementing the principle of least privilege and reducing the attack surface.
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
