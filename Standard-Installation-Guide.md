@@ -82,7 +82,13 @@ This opens the EC2 dashboard.
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 8.
 
 8. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
-9. Run the installer.
+9.  Please add the Cognito Admin user email and unique domain name(used while navigating to login page):
+```
+   COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
+   COGNITO_DOMAIN = ""         #example xyzpaladincloud
+```
+Email with an auto generated password will be sent to admin email. Please try logging into Paladin once installation is complete.
+10. Run the installer.
 
 **Note:** This step may take approximately 15-20 minutes as the AWS resources need to be provisioned.
  ```

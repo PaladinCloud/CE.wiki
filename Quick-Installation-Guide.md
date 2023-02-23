@@ -47,7 +47,14 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
           make it publicly accessible (SECURITY RISK) please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 10.
 
 10. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
-11. Run the installer.
+11. Please add the Cognito Admin user email and unique domain name(used while navigating to login page):
+```
+   COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
+   COGNITO_DOMAIN = ""         #example xyzpaladincloud
+```
+Email with an auto generated password will be sent to admin email. Please try logging into Paladin once installation is complete.
+
+12. Run the installer.
 
  ```
      sudo python3 manager.py install
