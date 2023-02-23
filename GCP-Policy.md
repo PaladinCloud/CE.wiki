@@ -399,12 +399,12 @@ To reduce the risk of common security threats for the SMTP server instances asso
 
 ## Deny Public Access to SQL Port 1433
 
-**Risk: Critical**
+**Risk:** Critical
 
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** VPC Firewall
 
-**Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on SQL port 1433in order to reduce the attack surface. 
+**Description**
+Enabling unrestricted inbound access on TCP port 1433 through VPC network firewall rules for Microsoft SQL Server can increase the risk of hacking, brute-force attacks, and SQL injection attacks. To reduce the attack surface for the virtual machine instances associated with these firewall rules, Google Cloud VPC network firewall rules should not permit unrestricted access (i.e., 0.0.0.0/0) on TCP port 1433.  
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
