@@ -146,6 +146,8 @@
 
 1. [**Install System Updates on Virtual Machines**](#Install-System-Updates-on-Virtual-Machines)
 1. [**Ensure that MySQL Flexible Database Server has the Latest TLS Version**](#Ensure-that-MySQL-Flexible-Database-Server-has-the-Latest-TLS-Version)
+1. [**Deny Public Access to SQL Database**](#Deny-Public-Access-to-SQL-Database)
+
 1. [**Encrypt OS and Data Disk with CMK**](#Encrypt-OS-and-Data-Disk-with-CMK)
 1. [**Encrypt Storage Account for Activity Logs using CMK**](#Encrypt-Storage-Account-for-Activity-Logs-using-CMK)
 1. [**Enable Diagnostic Logs in Key Vault**](#Enable-Diagnostic-Logs-in-Key-Vault)
@@ -319,22 +321,6 @@ To protect against malicious actors and reduce the attack surface, it is importa
 
 <!--- policy --->
 
-## Deny Public Access to SQL database
-**Risk: Critical**<br/>
-
-**Target**<br/>
-[SQL database](https://azure.microsoft.com/en-us/products/azure-sql/database/)
-
-**Requires:**<br/>
-[Firewall](https://docs.microsoft.com/en-us/azure/firewall/overview)
-
-**Description**<br/>
-Restrict associated Firewalls to IP addresses from specific, authorized networks.  Reduce your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
-
-**Remediation**<br/>
-[Update Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/firewall-create-server-level-portal-quickstart?view=azuresql)
-
-<!--- policy --->
 
 ## Deny Public Access to MySQL Database 
 **Risk: Critical**<br/>
@@ -820,10 +806,12 @@ Subnets should be protected by Network Security Groups
 ## Deny Public Access to SQL Database
 **Risk: Critical**
 
-**Target**<br/>[Azure SQL](https://docs.microsoft.com/en-us/azure/azure-sql/)
+**Target** SQL Database
+
+**Compliance:** 
 
 **Description**<br/>
-do not allow public access to SQL Database to prevent data exfiltration
+To ensure security against unauthorized connections, it is important to set up the Microsoft Azure SQL server firewall to only allow inbound access from authorized networks. This can be done by specifying the range of IP addresses from these networks and creating firewall rules with specific IP addresses. This will reduce the risk of attacks on your SQL servers.
 
 **Resolution**<br/>
 [Deny public access](https://docs.microsoft.com/en-us/azure/azure-sql/database/connectivity-settings?view=azuresql#deny-public-network-access)
