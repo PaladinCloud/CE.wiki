@@ -82,6 +82,8 @@
 1. [**Remove User Options Database Flag for Cloud SQL SERVER Instance**](#Remove-User-Options-Database-Flag-for-Cloud-SQL-SERVER-Instance)
 1. [**Rotate Google Cloud API Keys**](#Rotate-Google-Cloud-API-Keys)
 1. [**Secure SSL Cipher Suites**](#Secure-SSL-Cipher-Suites)
+1. [**Deny Public Access to Uncommon Ports**](#Deny-Public-Access-to-Uncommon-Ports)
+
 1. [**Deny Public Access to DNS Port 53**](#Deny-Public-Access-to-DNS-Port-53)
 1. [**Deny Public Access to FTP Ports 20 and 21**](#Deny-Public-Access-to-FTP-Ports-20-and-21)
 1. [**Deny Public Access to ICMP**](#Deny-Public-Access-to-ICMP)
