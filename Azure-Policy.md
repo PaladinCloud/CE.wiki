@@ -81,6 +81,8 @@
 1. [**Enable Alert for Azure SQL Advanced Threat Detection**](#Enable-Alert-for-Azure-SQL-Advanced-Threat-Detection)
 1. [**Encrypt Boot Disk**](#Encrypt-Boot-Disk)
 1. [**Deny Public Access to FTP Ports 20 and 21**](#Deny-Public-Access-to-FTP-Ports-20-and-21)
+1. [**Deny Public Access to RPC Port 135**](#Deny-Public-Access-to-RPC-Port-135)
+
 1. [**Deny Public Access to SQL Server Port 1433**](#Deny-Public-Access-to-SQL-Server-Port-1433)
 1. [**Enable Network Security Groups on Virtual Machines**](#Enable-Network-Security-Groups-on-Virtual-Machines)
 1. [**Enable Web Tier Customer Managed Keys**](#Enable-Web-Tier-Customer-Managed-Keys)
