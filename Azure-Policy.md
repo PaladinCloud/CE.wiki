@@ -226,18 +226,19 @@ Allowing unrestricted access to TCP port 1433 can lead to malicious activities s
 <!--- policy --->
 
 ## Deny Public Access to SQL Server Port 1434
+
 **Risk: Critical**<br/> 
 
-**Target:**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
+**Target:** Network Security Group
 
-**Requires:**<br/>[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+
+**Compliance:**
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1434 to trusted IP addresses only.  
+To implement the principle of least privilege and reduce the attack surface, ensure that your Google Cloud Virtual Private Cloud (VPC) firewall rules do not allow unrestricted access (i.e., 0.0.0.0/0) on TCP port 1434. If such rules are found, restrict them to only trusted IP addresses or IP ranges to ensure that only authorized traffic is allowed access.  
 
 **Resolution**<br/>
-[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
+[Restrict NSG **Source** Setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 <!--- policy --->
 
