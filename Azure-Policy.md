@@ -147,6 +147,8 @@
 1. [**Install System Updates on Virtual Machines**](#Install-System-Updates-on-Virtual-Machines)
 1. [**Ensure that MySQL Flexible Database Server has the Latest TLS Version**](#Ensure-that-MySQL-Flexible-Database-Server-has-the-Latest-TLS-Version)
 1. [**Deny Public Access to SQL Database**](#Deny-Public-Access-to-SQL-Database)
+1. [**Deny Public Access to MySQL Server Port 3306**](#Deny-Public-Access-to-MySQL-Server-Port-3306)
+1. [**Deny Public Access to Oracle Port 1521**](#Deny-Public-Access-to-Oracle-Port-1521)
 
 1. [**Encrypt OS and Data Disk with CMK**](#Encrypt-OS-and-Data-Disk-with-CMK)
 1. [**Encrypt Storage Account for Activity Logs using CMK**](#Encrypt-Storage-Account-for-Activity-Logs-using-CMK)
