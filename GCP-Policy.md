@@ -283,10 +283,12 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TC
 
 **Risk: Critical**
 
-**Target:** [Big Query](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** Big Query Data
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Do not allow public access to Big Query.  Granting permissions to "allUsers" and "allAuthenticatedUsers" members can allow anyone to access your datasets.  
+To ensure the security and privacy of sensitive data in Google Cloud Platform (GCP) BigQuery datasets, it is crucial to restrict access to authorized users or groups. Allowing public access may lead to data breaches, security threats, and compliance violations. To mitigate these risks, custom IAM roles should be created and granted to users or groups based on their roles and responsibilities, designed to provide the least privilege necessary for each user. Additionally, monitoring and auditing dataset access can detect unauthorized or suspicious activity, by enabling BigQuery audit logs and setting up alerting and monitoring systems. Following these security measures reduces the risk of unauthorized access or data breaches and maintains the security and privacy of BigQuery datasets. 
 
 **Resolution:**<br/>
 [Control Access to Data Set](https://cloud.google.com/bigquery/docs/dataset-access-controls)
