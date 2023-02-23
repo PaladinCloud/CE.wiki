@@ -85,6 +85,7 @@
 
 1. [**Deny Public Access to SQL Server Port 1433**](#Deny-Public-Access-to-SQL-Server-Port-1433)
 1. [**Deny Public Access to SSH Port 22**](#Deny-Public-Access-to-SSH-Port-22)
+1. [**Deny Public Access to UDP**](#Deny-Public-Access-to-UDP)
 
 1. [**Enable Network Security Groups on Virtual Machines**](#Enable-Network-Security-Groups-on-Virtual-Machines)
 1. [**Enable Web Tier Customer Managed Keys**](#Enable-Web-Tier-Customer-Managed-Keys)
