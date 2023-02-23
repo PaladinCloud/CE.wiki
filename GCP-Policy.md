@@ -383,12 +383,16 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on RP
 
 ## Deny Public Access to SMTP Port 25
 
-**Risk: Critical**
+**Risk:** Critical
 
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** VPC Firewall
 
-**Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on SMTP port 25 in order to restrict Simple Mail Transfer Protocol (SMTP) traffic to reduce the attack surface. 
+**Compliance:**
+
+**Description**
+TCP port 25 is typically utilized by Simple Mail Transfer Protocol (SMTP) servers for email transmission. Enabling unrestricted inbound/ingress access on TCP port 25 (SMTP) through VPC network firewall rules can create opportunities for various malicious activities, including hacking, spamming, Shellshock, and Distributed Denial-of-Service (DDoS) attacks.
+
+To reduce the risk of common security threats for the SMTP server instances associated with these firewall rules, Google Cloud VPC network firewall rules should not allow unrestricted access (i.e., 0.0.0.0/0) on TCP port 25. 
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
