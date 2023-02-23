@@ -107,6 +107,8 @@
 1. [**Configure Container Security**](#Configure-Container-Security)
 
 1. [**Enable Disk Encryption Monitoring and Recommendations for Microsoft Azure Virtual Machines (VMs)**](#Enable-Disk-Encryption-Monitoring-and-Recommendations-for-Microsoft-Azure-Virtual-Machines-(VMs))
+1. [**Deny Public Access to PostgreSQL Server Port 5432**](#Deny-Public-Access-to-PostgreSQL-Server-Port-5432)
+
 1. [**Enable Transparent Data Encryption on SQL Databases**](#Enable-Transparent-Data-Encryption-on-SQL-Databases)
 1. [**Define Authorized IP Ranges for AKS API Server**](#Define-Authorized-IP-Ranges-for-AKS-API-Server)
 1. [**Deny Full Administrator Privilege to Azure Key Vault**](#Deny-Full-Administrator-Privilege-to-Azure-Key-Vault)
