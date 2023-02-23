@@ -863,6 +863,15 @@ Enable private cluster when creating Kubernetes clusters. A private cluster prev
 ## Deny Public Access to VM Instance
 **Risk:** Critical
 
+**Target:** VM Instance
+
+**Compliance:**
+
+**Description**
+A newly created VM instance in Google Cloud Platform (GCP) is assigned a public IP address by default, which allows it to be accessed from anywhere on the internet. However, this also increases the risk of unauthorized access, data breaches, and security threats. To mitigate these risks, denying public access to the VM instance is highly recommended. By doing so, you can limit access to only authorized users or networks, gain greater control over who can access the instance, and reduce the attack surface of your infrastructure. You can use a VPN connection or a bastion host to securely access the VM instance remotely. These methods provide a secure channel for remote access, further reducing the risk of unauthorized access and enhancing the security of your infrastructure.
+
+**Resolution:** [Securely Connecting to VM Instances](Securely connecting to VM instances)
+
 ## Assign Mandatory Tags to VPC Firewall
 **Risk:** High
 
