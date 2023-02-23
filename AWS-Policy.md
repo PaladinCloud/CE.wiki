@@ -1669,7 +1669,16 @@ To implement this security measure, you can create an IAM policy that allows onl
 
 
 ## Deny Networking Privileges to Non-allow Listed IAM Roles
-**Risk:** Critical
+
+**Risk:** Critical 
+
+**Target:** IAM Role
+
+**Compliance:**
+
+**Description**
+When a new IAM role is created in AWS, it is given complete network access. However, not all roles necessarily need network access and granting it to non-allow listed roles can increase the risk of security threats. To reduce these risks, it is advised to identify and establish security groups that only permit network access to the essential IAM roles.
+
 **Resolution:** [Policies and Permissions in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)
 
 ## Deny Lambda Privilege to Non-allow Listed IAM Roles
