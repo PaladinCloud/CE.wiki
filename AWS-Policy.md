@@ -173,15 +173,13 @@
 1. [**Deny Public Access to Non-Allow listed SQS Resources**](#Deny-Public-Access-to-Non-Allow-listed-SQS-Resources)
 1. [**Deny Listed Privileges to Service Account**](#Deny-Listed-Privileges-to-Service-Account)
 1. [**Deny Lambda Privilege to Non-allow Listed IAM Roles**](#Deny-Lambda-Privilege-to-Non-allow-Listed-IAM-Roles)
-1. [**Prevent Unauthorized Cloudfront Content Distribution**](#Prevent-Unauthorized-Cloudfront-Content-Distribution)
+1. [**Prevent Unauthorized CloudFront Content Distribution**](#Prevent-Unauthorized-Cloudfront-Content-Distribution)
 1. [**Enable VPC Flow Logs for All VPCs**](#Enable-VPC-Flow-Logs-for-All-VPCs)
-1. [**Restrict Unauthorized HTML Content on Cloudfront**](#Restrict-Unauthorized-HTML-Content-on-Cloudfront)
+1. [**Restrict Unauthorized HTML Content on CloudFront**](#Restrict-Unauthorized-HTML-Content-on-Cloudfront)
 1. [**Restrict Core Networking Privileges to Non-Allow listed IAM Users**](#Restrict-Core-Networking-Privileges-to-Non-Allow-listed-IAM-Users)
 1. [**Enable Envelope Encryption for EKS Kubernetes Secrets**](#Enable-Envelope-Encryption-for-EKS-Kubernetes-Secrets)
 1. [**Deny Networking Privileges to Non-allow Listed IAM Roles**](#Deny-Networking-Privileges-to-Non-allow-Listed-IAM-Roles)
-
-
-
+1. [**Deny Public Access to RDS Database Endpoints**](#Deny-Public-Access-to-RDS-Database-Endpoints)
 
 
 </details>
@@ -1048,7 +1046,7 @@ Encryption of production data is essential to prevent unauthorized access and co
 To protect your RDS database instances from unauthorized access and mitigate security risks, disable the Publicly Accessible flag and update the associated VPC security group to disallow unrestricted access (0.0.0.0/0). This will prevent malicious activities such as brute force attacks, PostgreSQL injections, or DoS/DDoS attacks.
 
 **Resolution**<br/>
-[Deny public Access](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html#USER_VPC.Hiding)
+[Deny Public Access](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html#USER_VPC.Hiding)
 
 
 ## Enable IAM Policy Password 
@@ -1754,7 +1752,7 @@ Restricting Internet access to a Classic Load Balancer (ELB) is an essential sec
 ## Assign Mandatory Tags to Elastic Search Resources
 **Risk:** High
 
-## Prevent Unauthorized Cloudfront Content Distribution
+## Prevent Unauthorized CloudFront Content Distribution
 **Risk:** Medium
 
 ## Check the Expiry Status of the ACM Certificate
@@ -1931,7 +1929,7 @@ S5 vulnerability can enable attackers to gain control of a target system and aff
 **Risk:** Critical
 **Resolution:** [IAM Roles for Service Accounts](https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html)
 
-## Restrict Unauthorized HTML Content on Cloudfront
+## Restrict Unauthorized HTML Content on CloudFront
 **Risk:** Critical
 
 **Target:** CloudFront
@@ -1939,7 +1937,7 @@ S5 vulnerability can enable attackers to gain control of a target system and aff
 **Compliance:**
 
 **Description**
-To prevent security risks in Cloudfront, only approved HTML content should be served to users. This can be done by configuring Cloudfront to allowlist approved sources through custom headers or cookies to verify the source of the HTML content. AWS WAF can also block requests that do not meet specific criteria. These measures can protect against various security risks, such as cross-site scripting attacks, phishing attacks, and malware infections.
+To prevent security risks in CloudFront, only approved HTML content should be served to users. This can be done by configuring CloudFront to allowlist approved sources through custom headers or cookies to verify the source of the HTML content. AWS WAF can also block requests that do not meet specific criteria. These measures can protect against various security risks, such as cross-site scripting attacks, phishing attacks, and malware infections.
 
 **Resolution:** [Creating a Distribution](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/distribution-web-creating-console.html)
 
@@ -2052,3 +2050,16 @@ Restricting core networking privileges to non-allow listed IAM users is an impor
 
 ## Assign Mandatory Tags to AWS Key Management Services
 **Risk:** High
+
+## Deny Public Access to RDS Database Endpoints
+
+**Risk:** Critical
+
+**Target:** RDS DB
+
+**Compliance:**
+
+**Description**
+To enhance the security of your RDS database instances in AWS, it is recommended to enable "Deny Public Access to RDS Database Endpoints." This security measure prevents internet-based attacks like SQL injection and brute-force attacks and helps ensure compliance with security standards such as PCI DSS. You can activate this measure by adjusting the "Public accessibility" setting of your RDS instance, which restricts access to your database to only within your VPC or via a VPN connection.
+
+**Resolution:** [Security in Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.html)
