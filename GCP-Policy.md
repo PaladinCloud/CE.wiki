@@ -3,7 +3,7 @@
 
 1. [**Configure Application Restrictions for Google Cloud API Key**](#Configure-Application-Restrictions-for-Google-Cloud-API-Key)
 1. [**Configure API Restriction for API Keys**](#Configure-API-Restriction-for-API-Keys)
-1. [**Create Clusters with Private Nodes**](#Create-Clusters-with-Private-Nodes)
+1. [**Create Clusters with Private Endpoints**](#Create-Clusters-with-Private-Endpoints)
 1. [**Enable Auto-Upgrade for GKE Nodes**](#Enable-Auto-Upgrade-for-GKE-Nodes)
 1. [**Enable Automated Backups for Cloud SQL Database**](#Enable-Automated-Backups-for-Cloud-SQL-Database)
 1. [**Enable Cloud Asset Inventory**](#Enable-Cloud-Asset-Inventory)
@@ -844,31 +844,19 @@ https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-
 ## Disable Legacy Authorization
 **Risk:** Medium
 
-## Create Clusters with Private Nodes
-
-**Risk:** Medium
-
-**Target:** [GCP Kubernetes engine](https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture)<br/>
-
-**Description:**<br/>
-Disable public IP addresses for cluster nodes, so that they only have private IP addresses. Private Nodes are nodes with no public IP addresses.
-
-**Resolution:**<br/>
-1. Go to Kubernetes Engine by visiting https://console.cloud.google.com/kubernetes/list  <br/>
-2. Select the desired cluster, and within the Details pane, make sure 'Private Clusters' is set to 'Enabled'. <br/>
 
 ## Create Clusters with Private Endpoints
 
 **Risk:** Critical
 
-**Target:** [GCP Kubernetes engine](https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture)<br/>
+**Target:** GKE Cluster
+
+**Compliance:**CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 
 
 **Description:**<br/>
-Disable access to the Kubernetes API from outside the node network if it is not required.
+Enable private cluster when creating Kubernetes clusters. A private cluster prevents workloads from being accessible to the public internet by providing the nodes with reserved IP addresses.
 
-**Resolution:**<br/>
-1. Go to Kubernetes Engine by visiting https://console.cloud.google.com/kubernetes/list <br/>
-2. Select the desired cluster, and within the Details pane, make sure the 'Endpoint' does not have a public IP address. <br/>
+**Resolution:**[Creating Private Cluster](https://cloud.google.com/kubernetes-engine/docs/how-to/private-clusters)
 
 ## Deny Public Access to VM Instance
 **Risk:** Critical
@@ -994,7 +982,17 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 **Risk:** Medium
 
 ## Encrypt Application Layer Secrets for GKE Cluster
+
 **Risk:** Critical
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0
+
+**Description**
+Google Kubernetes Engine (GKE) automatically encrypts all customer content, including Secrets, when it's at rest without requiring additional input. Application-layer secrets encryption is another security measure for sensitive data kept in etcd by allowing data encryption at the application level with a Cloud KMS key. This provides added protection against offline attacks. To use this encryption method, it is necessary to first create a Cloud KMS key and give GKE service account access. The Cloud KMS key should be situated in the same location as the cluster to decrease latency and prevent problems with multiple failure domains. When the encryption feature is enabled, both new and existing Secrets are encrypted utilizing the designated encryption key.
+
+**Resolution:**[Encrypt Secrets at the Application Layer](https://cloud.google.com/kubernetes-engine/docs/how-to/encrypting-secrets)
 
 ## Encrypt GKE Cluster Node Using CMK
 **Risk:** High
