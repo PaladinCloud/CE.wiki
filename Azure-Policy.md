@@ -99,6 +99,8 @@
 1. [**Set Expiration Date for RBAC for Secrets in Key Vaults**](#Set-Expiration-Date-for-RBAC-for-Secrets-in-Key-Vaults)
 1. [**Resolve App Service Health Check Issues**](#Resolve-App-Service-Health-Check-Issues)
 1. [**Disable Password Authentication**](#Disable-Password-Authentication)
+1. [**Deny Public Access to RDP Port 3389**](#Deny-Public-Access-to-RDP-Port-3389)
+
 1. [**Enable Azure Threat Detection on SQL Server**](#Enable-Azure-Threat-Detection-on-SQL-Server)
 1. [**Install Endpoint Protection for VM**](#Install-Endpoint-Protection-for-VM)
 1. [**Harden the Network Security Group Rules for Internet-Facing Virtual Machines**](#Harden-the-Network-Security-Group-Rules-for-Internet-Facing-Virtual-Machines)
