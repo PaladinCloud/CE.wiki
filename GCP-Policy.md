@@ -91,6 +91,8 @@
 1. [**Deny Public Access to MySQL Port 3306**](#Deny-Public-Access-to-MySQL-Port-3306)
 1. [**Deny Public Access to Oracle Port 1521**](#Deny-Public-Access-to-Oracle-Port-1521)
 1. [**Deny Public Access to Egress on all Ports**](#Deny-Public-Access-to-Egress-on-all-Ports)
+1. [**Deny Public Access to PostgreSQL Port 5432**](#Deny-Public-Access-to-PostgreSQL-Port-5432)
+1. [**Deny Public Access to RDP Port 3389**](#Deny-Public-Access-to-RDP-Port-3389)
 1. [**Deny Public Access to RPC Port 25**](#Deny-Public-Access-to-RPC-Port-25)
 1. [**Deny Public Access to SMTP Port 25**](#Deny-Public-Access-to-SMTP-Port-25)
 1. [**Deny Public Access to SQL Port 1433**](#Deny-Public-Access-to-SQL-Port-1433)
