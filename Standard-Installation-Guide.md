@@ -83,12 +83,12 @@ This opens the EC2 dashboard.
 
 8. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
 
-9. Add a Cognito Admin user email and unique domain name
+9. Add a Cognito Admin User Email ID and a unique domain name
 ```
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
    COGNITO_DOMAIN = ""         #example xyzpaladincloud
 ```
-An email with an auto-generated password will be sent to the admin email id after installation is completed. 
+An email with an auto-generated password will be sent to the admin email id after the installation is completed. 
 
 10. Run the installer.
 
