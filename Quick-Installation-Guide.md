@@ -47,22 +47,31 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 10.
 
 10. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
-11. Add the Cognito Admin user email ID and unique domain name(used while navigating to the login page):
+11. Add a Cognito Admin User Email ID and a unique domain name
 ```
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
    COGNITO_DOMAIN = ""         #example xyzpaladincloud
 ```
-An email with an auto-generated password will be sent to the admin email id. Please try logging into Paladin once the installation is complete.
+An email with an auto-generated password will be sent to the admin email id after the installation is completed.
 
 12. Run the installer.
 
  ```
      sudo python3 manager.py install
  ```
-12. When prompted for Installation, choose one of the authentication mechanisms. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed steps on choosing an authentication type. 
+13. When prompted for Installation, choose one of the authentication mechanisms. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed steps on choosing an authentication type. 
 
 **Note:** This step may take approximately 15-20 minutes as the AWS resources need to be provisioned.
 
-13. Once the installation is complete, use the Paladin Cloud URL and login credentials displayed on the screen to access the web application. Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
-12. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#troubleshooting).
+Once the installation process is finished, a window named "output" is displayed on the screen. This window contains vital information about the URL, hostname, and other essential credentials.
+
+14. Go to the URL mentioned in the window and click **Login**
+
+15. Enter the admin email id and password you received on the admin email id and click **Sign In**.
+
+You will be prompted to create a new password. Once you create the password, you can access the web application. 
+
+Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
+
+16. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#troubleshooting).
 
