@@ -1723,7 +1723,7 @@ When a new IAM role is created in AWS, it is given complete network access. Howe
 **Description:**
 AWS Elasticsearch should not be accessible to the public via the internet to prevent unauthorized user access, data loss, and the potential exposure of sensitive data.
 
-**Resolution:**
+**Resolution:** [VPC for OpenSearch](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/vpc.html)
 
 
 ## Restrict Internet Access to Classic ELB
