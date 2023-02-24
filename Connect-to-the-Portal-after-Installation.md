@@ -1,9 +1,9 @@
 This document describes the process of connecting to the portal after a successful installation. Once the installation is complete, you get the Paladin Cloud URL. The URL differs based on the configuration (Internal/External). If the installation is configured with AWS Internal URL, you can access it through VPN or Windows VM. If it is configured for a specific domain, you have to do a security group change.
 
 ## For Windows VM
-1. Once the installation is complete, use the Paladin Cloud URL and appropriate login credentials. 
+1. Once the installation is complete, use the Paladin Cloud URL and relevant login credentials. 
 
-<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/PaladinCloudInstaller.png" Height="200" width="700">
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/ConnectToPortal.png" Height="200" width="700">
 
 2. Go to the EC2 Console. 
 3. On the **Instance** page, click **Launch Instance**.
