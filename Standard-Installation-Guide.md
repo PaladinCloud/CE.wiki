@@ -83,12 +83,12 @@ This opens the EC2 dashboard.
 
 8. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
 
-9. Add the Cognito Admin user email and unique domain name (provided when you signed up with Paladin) to local.py 
+9. Add a Cognito Admin user email and unique domain name
 ```
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
    COGNITO_DOMAIN = ""         #example xyzpaladincloud
 ```
-An email with an auto-generated password will be sent to the admin email id. 
+An email with an auto-generated password will be sent to the admin email id after installation is completed. 
 
 10. Run the installer.
 
@@ -103,7 +103,8 @@ An email with an auto-generated password will be sent to the admin email id.
     tail -f log/terraform_install.log -> To see Terraform Installation log
     tail -f log/terraform_destroy.log -> To see Terraform Destroy log
  ```
-12. Once the installation is complete, go to https://dev.paladincloud.io/home and click on **Login**
-13. Enter the admin email id and password you received on the admin email id and click Sign In.
-You will be prompted to change the password. Once you change the password, you can access the web application. Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
+Once the installation process is finished, a window named "output" will appear on the screen. This window contains vital information about the URL, hostname, and other essential credentials.
+12. Go to the URL mentioned in the window and click **Login**
+13. Enter the admin email id and password you received on the admin email id and click **Sign In**.
+You will be prompted to create a new password. Once you create the password, you can access the web application. Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
 14. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#troubleshooting).
