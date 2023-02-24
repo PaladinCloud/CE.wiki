@@ -43,6 +43,7 @@ AWS Cognito can be used to assign roles to users in PaladinCloud. There are two 
 
 1. Select the group you want to add to users to and, Click on **Add Users**.
 <img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Cognito_RoleAdmin.png" Height="400" width="750">
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Cognito_AddUserToGroupRoleAdmin.png" Height="250" width="650">
 
 This opens a list of users. 
 1. Click **+** to add the user to the group.
