@@ -1,7 +1,7 @@
 This document describes the detailed installation process of installing Paladin on AWS Cloud. If you are looking for a Quick Installation, click [here](https://github.com/PaladinCloud/CE/wiki/Quick-Installation-Guide#quick-installation-guide).
 
 ## Install and Deploy Paladin
-Please note that if the AMI, PaladinCloud-Installer is unavailable in your region, copy the AMI from any region (listed in the table below) before launching the machine. 
+Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your region, copy the AMI from any other region (listed in the table below) before launching the machine. 
 
 ### Region-Specific AMI IDs
 
@@ -12,7 +12,7 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
 | Us-west-1(N. California) | ami-0a27b07625c74cf3c |
 | Us-west-2(Oregon) | ami-03e2babb4296bdd60 |
 
-**Note:** Please review the release notes on the release [page](https://github.com/PaladinCloud/CE/releases/latest) before starting the installation.
+**Note:** Please review the release notes on the Release [page](https://github.com/PaladinCloud/CE/releases/latest) before starting the installation.
 
 ### Create EC2 Instance from AMI
 1. Go to the AWS Management Console.
@@ -20,7 +20,7 @@ Please note that if the AMI, PaladinCloud-Installer is unavailable in your regio
 3. In the navigation bar at the top of the screen, Search **EC2** in the search box and select **EC2** from the displayed results.
 This opens the EC2 dashboard.
 4. From the left pane, go to **Images -> AMIs**
-5. In the search bar on top, enter the AMI ID that you selected from the region-specific AMI ID table.
+5. In the search bar on top, enter the AMI ID you selected from the region-specific AMI ID table.
 6. Select the **AMI ID** from the displayed results and click **Launch Instance from AMI**. 
 
    This opens the **Launch an Instance** page.
@@ -32,11 +32,11 @@ This opens the EC2 dashboard.
 12. For **Key pair type**, choose **RSA**.
 13. For **Private Key file format**, choose **.pem** 
 14. Click **Create key pair**.
-15. Ensure that the configured storage is set to **25GB**.
+15. Ensure the configured storage is set to **25GB**.
 16. Click **Launch Instance**.
 
 ### Connect to EC2 Instance
-1. Once the instance is launched successfully, click **View all instances**.
+1. Once the instance is launched successfully, click **View All Instances**.
    This opens the **Instances** page.
 2. Select the Instance from the displayed list of Instances.
 3. Once the **Instance State** changes to **Running**, click **Connect**.
@@ -82,12 +82,12 @@ This opens the EC2 dashboard.
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 8.
 
 8. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
-9.  Please add the Cognito Admin user email and unique domain name(used while navigating to login page):
+9. Add the Cognito Admin user email and unique domain name(used while navigating to the login page):
 ```
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
    COGNITO_DOMAIN = ""         #example xyzpaladincloud
 ```
-Email with an auto generated password will be sent to admin email. Please try logging into Paladin once installation is complete.
+An email with an auto-generated password will be sent to the admin email id. Please try logging into Paladin once the installation is complete.
 10. Run the installer.
 
 **Note:** This step may take approximately 15-20 minutes as the AWS resources need to be provisioned.
