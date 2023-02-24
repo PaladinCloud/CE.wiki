@@ -14,9 +14,18 @@ In this authentication mode, users registered in the Cognito user pool can acces
 **To Create a User:** 
 
 1. Go to AWS Cognito and click Manage User Pool
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/AmazonCognito.png" Height="400" width="750">
+
 1. Click the user pool which was created for PaladinCloud, and click **Users and Groups**
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/PaladinCloud_Cognito.png" Height="300" width="750">
+
 1. Click **Create User**
 1. Fill the details and click **Create User**
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Cognitio_CreateUser.png" Height="400" width="750">
+
 This creates the user identity and sends the invite to the user's email with a temporary password. 
 
 You can log in to the application with these credentials. Please note that during your initial login, you will be prompted to reset your password.
@@ -29,7 +38,11 @@ AWS Cognito can be used to assign roles to users in PaladinCloud. There are two 
 
 1. Navigate to the user pool and click **Users and groups**
 1. Select **Groups**
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Cognito_CreateGroup.png" Height="400" width="750">
+
 1. Select the group you want to add to users to and, Click on **Add Users**.
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Cognito_RoleAdmin.png" Height="400" width="750">
 
 This opens a list of users. 
 1. Click **+** to add the user to the group.
@@ -37,6 +50,8 @@ This opens a list of users.
 Alternatively, you can also add/remove groups to a user.
 
 1. Navigate to the **Users** tab.
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Cognito_Group.png" Height="300" width="650">
 
 1. Click **Add to group** and select a group to be added to the user.
 1. To remove a group, click the **x** icon.
