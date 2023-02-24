@@ -103,8 +103,14 @@ An email with an auto-generated password will be sent to the admin email id afte
     tail -f log/terraform_install.log -> To see Terraform Installation log
     tail -f log/terraform_destroy.log -> To see Terraform Destroy log
  ```
-Once the installation process is finished, a window named "output" will appear on the screen. This window contains vital information about the URL, hostname, and other essential credentials.
+Once the installation process is finished, a window named "output" is displayed on the screen. This window contains vital information about the URL, hostname, and other essential credentials.
+
 12. Go to the URL mentioned in the window and click **Login**
+
 13. Enter the admin email id and password you received on the admin email id and click **Sign In**.
-You will be prompted to create a new password. Once you create the password, you can access the web application. Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
+
+You will be prompted to create a new password. Once you create the password, you can access the web application. 
+
+Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
+
 14. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#troubleshooting).
