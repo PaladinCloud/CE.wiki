@@ -2,9 +2,9 @@
 [**Add an Azure Subscription**](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription)<br/>
 [**Add a GCP Project**](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project)<br/>
 
-[**Enable Azure Active Directory**](enable-azure-active-directory)<br/>
+[**Set Up Azure AD Authentication with Cognito User Pool**](https://github.com/PaladinCloud/CE/wiki/Set-Up-Azure-AD-Authentication-with-Cognito-User-Pool)<br/>
 [**Auto-Fix in Paladin Cloud**](https://github.com/PaladinCloud/CE/wiki/AutoFix-In-PaladinCloud)<br/>
-[**Add Paladin Cloud User**](https://github.com/PaladinCloud/CE/wiki/Add-Paladin-Cloud-User)<br/>
+[**Paladin Cloud User Management with AWS Cognito**](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-User-Management-with-AWS-Cognito)<br/>
 
 [**Connect to Portal after Installation**](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation)
 
