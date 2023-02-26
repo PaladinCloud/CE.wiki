@@ -10,6 +10,7 @@
 1. [**Delete Unused Elastic IPs**](#Delete-Unused-Elastic-IPs)
 1. [**Check for Underutilized EC2 Instances**](#Check-for-Underutilized-EC2-Instances)
 1. [**Delete Unused EBS Volumes**](#Delete-Unused-EBS-Volumes)
+1. [**Use General purpose SSDs for RDS instances**](#Use-General-purpose-SSDs-for-RDS-instances)
 
 
 </details>
@@ -77,6 +78,8 @@
 1. [**Ensure that All CloudWatch Events from all Accounts are sent to the 'Dedicated ACCOUNTID' Default Event Bus**](#Ensure-that-All-CloudWatch-Events-from-all-Accounts-are-sent-to-the-'Dedicated-ACCOUNTID'-Default-Event-Bus)
 1. [**Configure AWS Backup Vault Access Policy**](#Configure-AWS-Backup-Vault-Access-Policy)
 1. [**Delete Unused Security Groups**](#Delete-Unused-Security-Groups)
+1. [**Enable Multi-AZ for RDS Clusters**](#Enable-Multi-AZ-for-RDS-Clusters)
+1. [**Enable Automated Backups for RDS database instances**](#Enable-Automated-Backups-for-RDS-database-instances)
 
 
 
@@ -180,6 +183,10 @@
 1. [**Enable Envelope Encryption for EKS Kubernetes Secrets**](#Enable-Envelope-Encryption-for-EKS-Kubernetes-Secrets)
 1. [**Deny Networking Privileges to Non-allow Listed IAM Roles**](#Deny-Networking-Privileges-to-Non-allow-Listed-IAM-Roles)
 1. [**Deny Public Access to RDS Database Endpoints**](#Deny-Public-Access-to-RDS-Database-Endpoints)
+1. [**Enable Cluster Deletion Protection on Aurora database Cluster**](#Enable-Cluster-Deletion-Protection-on-Aurora-database-Cluster)
+1. [**Enable Instance Deletion Protection on RDS Instance**](#Enable-Instance-Deletion-Protection-on-RDS-Instance)
+1. [**Enable Encryption on RDS Snapshot**](#Enable-Encryption-on-RDS-Snapshot)
+1. [**Enable Transport Encryption on RDS DB**](#Enable-Transport-Encryption-on-RDS-DB)
 
 
 </details>
@@ -391,6 +398,30 @@ Cleaning up unused Security Groups is best practice to keep the Security Groups 
 
 **Resolution:**
 [Delete unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
+
+
+## Enable Multi-AZ for RDS Clusters 
+**Risk:** Medium
+
+**Target:** [RDS Cluster](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
+
+**Description**<br/>
+This feature will maintain a synchronous database standby replica on a dedicated hardware in a different availability zone
+
+**Resolution:**
+[Update RDS clusters configuration and enable Multi-AZ deployment](https://aws.amazon.com/rds/features/multi-az)
+
+
+## Enable Automated Backups for RDS database instances
+**Risk:** High
+
+**Target:** [RDS Databases](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
+
+**Description**<br/>
+By enabling this feature it will allow us to handle efficiently our data restoration process if any error occurred on the source database
+
+**Resolution:**
+[Enable Automated Backup](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html)
 
 
 ## Deny Public Access in Default Security Group
@@ -1258,6 +1289,17 @@ Cleaning up unused EBS saves money and prevents misuse.
 **Resolution:**
 [Delete EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-deleting-volume.html)
 
+## Use General purpose SSDs for RDS instances
+**Risk:** Medium
+
+[RDS DB](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)
+
+**Description**<br/>
+Using general purpose SSDs will cut down on AWS RDS costs
+
+**Resolution:**
+[Modify RDS instances storage type configuration](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.DBInstance.Modifying.html)
+
 ##  Delete Unused Elastic IPs
 **Risk:** High 
 
@@ -2063,3 +2105,52 @@ Restricting core networking privileges to non-allow listed IAM users is an impor
 To enhance the security of your RDS database instances in AWS, it is recommended to enable "Deny Public Access to RDS Database Endpoints." This security measure prevents internet-based attacks like SQL injection and brute-force attacks and helps ensure compliance with security standards such as PCI DSS. You can activate this measure by adjusting the "Public accessibility" setting of your RDS instance, which restricts access to your database to only within your VPC or via a VPN connection.
 
 **Resolution:** [Security in Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.html)
+
+## Enable Cluster Deletion Protection on Aurora database Cluster
+
+**Risk:** Medium
+
+**Target:** [RDS Clusters](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
+
+**Description**<br/>
+By enabling this feature it will protect the database cluster from accidental deletion.
+
+**Resolution:**
+[Modify Amazon Aurora DB Cluster](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html)
+
+## Enable Instance Deletion Protection on RDS Instance
+
+**Risk:** Medium
+
+**Target:** [RDS DB](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
+
+**Description**<br/>
+By enabling this feature it will protect the database instance from accidental deletion.
+
+**Resolution:**
+[Modify Amazon DB Instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.DBInstance.Modifying.html)
+
+## Enable Encryption on RDS Snapshot
+
+**Risk:** Medium
+
+**Target:** [RDS Snapshot](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
+
+**Description**<br/>
+Snapshot encryption will increase data protection of your applications deployed in the cloud, and to fulfill compliance for encryption at rest.
+
+**Resolution:**
+[Encrypt Amazon RDS Resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html)
+
+## Enable Transport Encryption on RDS DB
+
+**Risk:** High
+
+**Target:** [RDS Snapshot](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
+
+**Description**<br/>
+Transport encryption will forces all connections to the SQL Server and PostgreSQL database instances to use SSL and increase data protection of your applications deployed in the cloud.
+
+**Resolution:**
+[Working with DB Parameter Groups](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithParamGroups.html)
+[Encrypt Amazon RDS Resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html)
