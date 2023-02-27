@@ -323,10 +323,10 @@ Ensure that Big Query dataset is encrypted with Customer Managed Encryption Keys
 
 **Risk: Critical**
 
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** VPC Firewall
 
 **Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TCP port 20 and 21 in order to restrict File Transfer Protocol (FTP) traffic to reduce the attack surface. 
+To prevent malicious activities, such as brute-force attacks, FTP bounce attacks, spoofing, and packet capture attacks on virtual machines (VMs) hosted on Google Cloud, it's crucial to prevent unrestricted FTP access through VPC network firewall rules. Specifically, the firewall rules must not allow unrestricted access to TCP ports 20 and 21, which File Transfer Protocol (FTP) client-server applications use for data transfer and communication. By implementing this measure, potential attackers can be prevented from using brute-force methods to gain unauthorized access to VMs associated with the firewall rules. 
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
