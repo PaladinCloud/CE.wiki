@@ -283,10 +283,12 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TC
 
 **Risk: Critical**
 
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** VPC Firewall
+
+**Compliance:**
 
 **Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TCP and UDP port 53 in order to restrict Domain Name Server (DNS) traffic to reduce the attack surface. 
+Do not allow firewall rules that give unrestricted access (i.e., 0.0.0.0/0) on TCP and UDP port 53 to restrict Domain Name Server (DNS) traffic to reduce the attack surface. 
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
