@@ -257,7 +257,7 @@ Reference: https://cloud.google.com/compute/shielded-vm/docs/modifying-shielded-
 
 ## Deny Public Access to RDP Port 3389
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** VPC Firewall
 
@@ -269,7 +269,7 @@ To secure your Google Cloud Virtual Private Cloud (VPC) and reduce the attack su
 
 ## Deny Public Access to SSH Port 22
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** VPC Firewall
 
@@ -283,7 +283,7 @@ To implement the principle of least privilege and reduce the attack surface, rev
 
 ## Deny Public Access to DNS Port 53
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** VPC Firewall
 
@@ -297,7 +297,7 @@ Do not allow firewall rules that give unrestricted access (i.e., 0.0.0.0/0) on T
 
 ## Deny Public Access to Big Query
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** Big Query Data
 
@@ -323,7 +323,7 @@ Ensure that Big Query dataset is encrypted with Customer Managed Encryption Keys
 
 ## Deny Public Access to FTP Ports 20 and 21
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** VPC Firewall
 
@@ -335,7 +335,7 @@ To prevent malicious activities, such as brute-force attacks, FTP bounce attacks
 
 ## Deny Public Access to Uncommon Ports
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** VPC Firewall
 
@@ -349,7 +349,7 @@ A TCP/UDP port that is not included in the common service ports category is cons
 
 ## Deny Public Access to MySQL Port 3306
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** VPC Firewall
 
@@ -358,8 +358,7 @@ A TCP/UDP port that is not included in the common service ports category is cons
 **Description:**
 Enabling unrestricted access on TCP port 3306 can heighten the probability of malicious actions like brute-force, bypass authentication attacks, and SQL injection attacks. To prevent this, VPC firewall rules should be set up to limit access to specific resources solely for those hosts or networks with legitimate access needs. Google Cloud VPC network firewall rules should be set up to disallow unrestricted access on TCP port 3306 to minimize security threats and safeguard the virtual machine (VM) instances targeted by the firewall rules.
 
-**Resolution:**<br/>
-[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+**Resolution:** [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
 ## Deny Public Access to Oracle Port 1521
 
@@ -372,12 +371,11 @@ Enabling unrestricted access on TCP port 3306 can heighten the probability of ma
 **Description:**
 TCP port 1521 is utilized by the Oracle Database (Oracle RDBMS) for communication. Allowing unrestricted ingress access on TCP port 1521 through VPC network firewall rules can open up opportunities for malicious activities like denial-of-service attacks, brute-force, and man-in-the-middle (MITM) attacks, which can ultimately lead to data loss. To prevent this, it is recommended to configure VPC firewall rules that restrict access to specific resources only for those hosts or networks with a legitimate business need for access. To reduce the attack surface and protect the virtual machine (VM) instances that are targeted by the firewall rules, it is advised that Google Cloud VPC network firewall rules should not allow unrestricted access on TCP port 1521. 
 
-**Resolution:**<br/>
-[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+**Resolution:** [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
 ## Deny Public Access to PostgreSQL Port 5432
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** VPC Firewall
 
@@ -386,12 +384,11 @@ TCP port 1521 is utilized by the Oracle Database (Oracle RDBMS) for communicatio
 **Description:**
 To secure your Google Cloud Virtual Private Cloud (VPC) and reduce the attack surface, it is important to set firewall rules that restrict access to the PostgreSQL Server Port 5432 to trusted IP addresses or ranges only. Ensure only authorized traffic is allowed by blocking unrestricted access to this port (i.e., 0.0.0.0/0) 
 
-**Resolution:**<br/>
-[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+**Resolution:** [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
 ## Deny Public Access to RPC Port 25
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
 
@@ -400,8 +397,7 @@ To secure your Google Cloud Virtual Private Cloud (VPC) and reduce the attack su
 **Description:**
 To reduce the attack surface and implement the principle of least privilege, ensure that Microsoft Azure network security groups (NSGs) do not allow unrestricted access to TCP port 135 (i.e., 0.0.0.0/0). MSMQ (Message Queuing Message Queue) and other Microsoft Windows/Windows Server software use RPC TCP port 135 for client-server communications.
 
-**Resolution:**<br/>
-[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+**Resolution:** [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
 ## Deny Public Access to SMTP Port 25
 
@@ -483,7 +479,7 @@ Ensure that Cloud Storage is encrypted with Customer Managed Encryption Keys (CM
 
 
 ## Deny Public Access to Cloud Storage
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target:** Cloud Storage
 
@@ -508,8 +504,7 @@ While public access is disabled by default, an IAM principal with appropriate pe
 **Description**
 Allowing unrestricted outbound/egress access on all TCP/UDP ports can create opportunities for malicious activities such as Distributed Denial of Service (DDoS) attacks. To minimize security risks, reviewing your Google Cloud VPC network firewall for any egress rules that allow unrestricted access (i.e., 0.0.0.0/0) to any TCP/UDP ports is recommended. Access should be limited to IP addresses and/or IP ranges that require implementing the principle of least privilege and reducing the attack surface.
 
-**Resolution:**<br/>
-[Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
+**Resolution:** [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
 
 ## Disable Contained Database Authentication Flag for SQL Server Database Instances
@@ -887,7 +882,7 @@ https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-
 
 **Target:** GKE Cluster
 
-**Compliance:**CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 
 
 **Description:**<br/>
 Enable private cluster when creating Kubernetes clusters. A private cluster prevents workloads from being accessible to the public internet by providing the nodes with reserved IP addresses.
