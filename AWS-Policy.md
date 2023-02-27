@@ -2059,7 +2059,19 @@ Restricting core networking privileges to non-allow listed IAM users is an impor
 **Risk:** High
 
 ## Deny Public Access to Non-Allow listed SQS Resources 
+
 **Risk:** Critical
+
+**Target:** SQS
+
+**Compliance:** 
+
+**Description:** AWS SQS is a cloud-based queue service that enables the integration of distributed software systems and components. It offers a web services API that is compatible with any programming language that is supported by AWS SDK.
+
+When SQS queues are public, they can expose existing interfaces to unwanted third parties, potentially leading to data leaks.
+
+To ensure security, SQS policies must restrict access to the queues. In line with the security principle of least privilege, an SQS policy should grant access only to essential principals.
+
 **Resolution:** [[Authentication and Access Control for Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-authentication-and-access-control.html)
 
 ## Assign Mandatory Tags to Application ELB
