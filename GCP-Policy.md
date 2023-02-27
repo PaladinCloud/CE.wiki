@@ -905,6 +905,14 @@ A newly created VM instance in Google Cloud Platform (GCP) is assigned a public 
 
 ## Deny Public Access to ICMP
 **Risk:** Critical
+
+**Target:** VPC Firewall
+
+**Compliance:** 
+
+**Description**
+To follow the principle of least privilege (POLP) and reduce the attack surface, it is recommended to review your Google Cloud VPC network firewall rules for inbound rules that grant unrestricted access (0.0.0.0/0) to any hosts using ICMP. Instead, access via ICMP should be restricted to trusted IP addresses/IP ranges only. Although ICMP is not a transport protocol, it is an error-reporting protocol commonly used for troubleshooting TCP/IP networks by generating error messages for IP packet delivery issues. However, it can also be used to exploit network vulnerabilities.
+
 **Resolution:** [Update Firewall Rules](https://cloud.google.com/vpc/docs/firewalls)
 
 ## Enable Secure Boot for Shielded GKE Nodes
