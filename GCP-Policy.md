@@ -271,10 +271,12 @@ To secure your Google Cloud Virtual Private Cloud (VPC) and reduce the attack su
 
 **Risk: Critical**
 
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** VPC Firewall
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TCP port 22 in order to restrict Secure Socket Shell (SSH) traffic to reduce the attack surface. 
+To implement the principle of least privilege and reduce the attack surface, review the inbound rules of your Google Cloud Virtual Private Cloud (VPC) firewall for any rules that allow unrestricted access (i.e., 0.0.0.0/0) on TCP port 22. If such rules are found, restrict them to only trusted IP addresses or IP ranges to ensure that only authorized traffic is allowed access.
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
