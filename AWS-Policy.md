@@ -115,7 +115,7 @@
 1. [**Deny Public Access in Default Security Group**](#Deny-Public-Access-in-Default-Security-Group)
 1. [**Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts**](#Remove-any-VPC-Peering-Connections-to-Non-Allowlisted-AWS-Accounts)
 1. [**Encrypt AWS AMI**](#Encrypt-AWS-AMI)
-1. [**Encrypt EBS Volume Using Customer Managed Keys**](#Encrypt-EBS-Volume-Using-Customer-Managed-Keys)
+1. [**Encrypt EBS Volume Using Customer-Managed Keys**](#Encrypt-EBS-Volume-Using-Customer-Managed-Keys)
 1. [**Encrypt DocumentDB**](#Encrypt-DocumentDB)
 1. [**Encrypt DocumentDB Using Customer Managed Keys**](#Encrypt-DocumentDB-using-Customer-Managed-Keys)
 1. [**Encrypt DynamoDB Tables Using Customer Managed Keys**](#Encrypt-DynamoDB-tables-using-Customer-Managed-Keys)
@@ -1720,7 +1720,7 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 **Description:** Use customer-managed Customer Master Keys (CMKs) instead of AWS-managed keys for Amazon EBS volumes for complete control of encryption and decryption. Once CMK-based encryption is enabled, it secures Amazon EBS volumes, volume snapshots, and disk I/O.
 
-Resolution: [EBS Encryption] (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSEncryption.html)
+Resolution: [EBS Encryption](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSEncryption.html)
 
 ## Create AWS KMS Customer Master Key for Database-Tier
 **Risk:** Critical
