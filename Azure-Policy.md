@@ -277,14 +277,14 @@ Restrict Azure Network Security Groups (NSGs) inbound access via TCP port 1521 t
 ## Deny Public Access to MySQL Server Port 3306
 **Risk: Critical** <br/>
 
-**Target:**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:** Network Security Group
 
-**Requires:**<br/>
-[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+**Compliance:**
 
 **Description**<br/>
-Restrict Azure Network Security Groups (NSGs) inbound access via TCP ports 3306 to trusted IP addresses only.   <br/>
+To protect against malicious actors and reduce the attack surface, it is important to ensure that Microsoft Azure network security groups (NSGs) do not permit unrestricted access (e.g., 0.0.0.0/0) on TCP port 3306.
+
+**Resolution:** [Work with Network Security Group](https://learn.microsoft.com/en-us/azure/virtual-network/manage-network-security-group?tabs=network-security-group-portal#work-with-network-security-groups)
 
 **Remediation**<br/>
 [Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
