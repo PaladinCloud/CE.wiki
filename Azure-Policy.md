@@ -1097,9 +1097,10 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 
 ## Deny Public Access to Storage Account
 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** Storage Account
+
 **Compliance:** CIS Microsoft Azure Foundations Benchmark v1.4.0
 
 **Description**<br/>
