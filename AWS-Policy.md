@@ -2006,7 +2006,18 @@ S5 vulnerability can enable attackers to gain control of a target system and aff
 
 
 ## Deny Listed Privileges to Service Account
+
 **Risk:** Critical
+
+**Target:** IAM User
+
+**Compliance:**
+
+**Description**
+Denying listed privileges to a service account in AWS is crucial for securing your AWS resources from unauthorized access or misuse. It helps minimize the risk of unauthorized access, ensures compliance with security standards, prevents accidental changes, and limits the impact of a security breach. 
+
+By denying privileges to service accounts, you can reduce the risk of damage to your resources caused by compromised accounts, comply with regulatory frameworks and avoid penalties, and prevent unauthorized actions that could lead to accidental changes or disruptions to your environment. 
+
 **Resolution:** [IAM Roles for Service Accounts](https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html)
 
 ## Restrict Unauthorized HTML Content on CloudFront
