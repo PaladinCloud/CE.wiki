@@ -259,10 +259,10 @@ Reference: https://cloud.google.com/compute/shielded-vm/docs/modifying-shielded-
 
 **Risk: Critical**
 
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** VPC Firewall
 
 **Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TCP port 3389 in order to restrict Remote Desktop Protocol (RDP) traffic to reduce the attack surface. 
+To secure your Google Cloud Virtual Private Cloud (VPC) and reduce the attack surface, it is important to set firewall rules that restrict access to the Remote Desktop Protocol (RDP) on TCP port 3389 to trusted IP addresses or ranges only. Ensure only authorized traffic is allowed by blocking unrestricted access to this port (i.e., 0.0.0.0/0).
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
