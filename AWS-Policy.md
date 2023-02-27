@@ -723,11 +723,16 @@ To protect the Memcached cache server instances associated with your EC2 securit
 ## Deny Security Group Public Access on Redis Port 6379
 **Risk:** Critical
 
-**Target:** [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)<br/>
-**Requires:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** Security Group
+
+**Compliance:**
 
 **Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as Redis port 6379.
+Redis is an open-source, in-memory data structure store commonly used as a database, cache server, and message broker.
+To prevent malicious activities such as cross-site scripting, remote code execution, and crypto-jacking attacks, it is important to restrict inbound access to TCP port 6379 (Redis) on your Amazon EC2 instances. 
+
+The security groups associated with your Redis cache server instances should be configured to limit communication to only those hosts or networks that require legitimate access. It is crucial to check your Amazon EC2 security groups for inbound rules that allow unrestricted access (i.e., 0.0.0.0/0 or::/0) on TCP port 6379 to minimize the risk of security breaches.
+
 
 **Resolution**<br/>
 [Update your Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
