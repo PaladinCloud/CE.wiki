@@ -1168,7 +1168,7 @@ The security of a publicly accessible load balancer can be compromised by brute-
 Configuring your Amazon Classic Load Balancer listeners to use HTTPS or SSL encryption provides security for sensitive information transmitted between clients and the load balancer, authentication, meets regulatory requirements, and improves the user experience by avoiding browser warnings.
 
 **Resolution**<br/>
-[Secure Listener] (https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-add-or-delete-listeners.html)
+[Secure Listener](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-add-or-delete-listeners.html)
 
 
 ## Encrypt OpenSearch Data at Rest
