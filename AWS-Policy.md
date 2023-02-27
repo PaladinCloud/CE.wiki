@@ -691,13 +691,12 @@ EC2 instances can be vulnerable to network attacks due to their open ports. One 
 ## Deny Public Access to Redshift Attached Security Group
 **Risk:** Critical
 
-**Target:** [Redshift](https://docs.aws.amazon.com/redshift/?id=docs_gateway)<br/>
-**Requires:** <br/>
-    [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
-    [EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** Redshift
+
+**Compliance:** 
 
 **Description**<br/>
-When your Amazon Redshift clusters are publicly accessible via public IP address, every machine on the Internet can establish a connection to your clusters increasing the opportunity for malicious activity such as SQL injections or Distributed Denial of Service (DDoS) attacks.
+Amazon Redshift clusters can be accessed through different methods, including the internet, EC2 Instances outside the VPC through VPN, bastion hosts in the public subnet, or the Publicly Accessible option. The Publicly Accessible option allows Redshift clusters to be fully accessible outside the VPC while disabling it can prevent external access. Allowing public access to Redshift clusters can increase the risk of malicious activities such as SQL injections or DDoS attacks, so evaluating the security implications and implementing security measures like network security and encryption methods is essential.
 
 **Resolution**<br/>
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
