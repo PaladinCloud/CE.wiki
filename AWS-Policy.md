@@ -2098,7 +2098,7 @@ When SQS queues are public, they can expose existing interfaces to unwanted thir
 
 To ensure security, SQS policies must restrict access to the queues. In line with the security principle of least privilege, an SQS policy should grant access only to essential principals.
 
-**Resolution:** [[Authentication and Access Control for Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-authentication-and-access-control.html)
+**Resolution:** [Authentication and Access Control for Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-authentication-and-access-control.html)
 
 ## Assign Mandatory Tags to Application ELB
 **Risk:** High
