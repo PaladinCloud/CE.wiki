@@ -608,7 +608,7 @@ Your organization should implement standard tagging practices.  Each asset shoul
 <!--- policy --->
 
 ## Deny Access to Virtual Machine Management Ports
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target:** Azure Virtual Machine
 
