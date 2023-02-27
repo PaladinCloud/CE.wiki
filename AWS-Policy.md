@@ -1907,7 +1907,8 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 **Description**
 Minimizing the risk of network attacks is crucial when an EC2 instance has a remotely exploitable vulnerability. Key steps to take include identifying the affected instance, restricting inbound traffic via security group rules, using a bastion host to control access, and applying relevant patches or updates. By taking these measures, the vulnerability can be addressed, and the instance can be safeguarded while still allowing legitimate traffic to reach it.
 
-**Resolution:** [Restrict Traffic by Configuring Security Groups](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security-groups.html)
+**Resolution:** 
+[Restrict Traffic by Configuring Security Groups](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security-groups.html)
 
 
 ## Ensure That EC2 Instances Are Not Left in a Stopped State for More than 60 Days
