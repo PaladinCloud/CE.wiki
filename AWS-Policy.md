@@ -357,12 +357,15 @@ Configuring CloudTrail to use SSE-KMS provides additional confidentiality contro
 
 
 ## Enable CloudTrail Global Services
+
 **Risk:** Critical
+
+**Target:**  CloudTrail
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
 To enhance the security and management of API activity in your AWS cloud account, ensure that your Amazon CloudTrail trails record regional and global events.
-
-**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Resolution**<br/>
 [Enable CloudTrail Global Services](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html)
@@ -538,6 +541,8 @@ VPC Flow Logs is a feature that enables you to capture information about the IP 
 **Risk:** Critical
 
 **Target:** ElastiCache
+
+**Compliance:** 
 
 **Description**<br/>
 Securing sensitive data stored on Redis clusters and cache storage systems is essential to meet security and compliance requirements and keep Personally Identifiable Information safe. Data encryption helps ensure that unauthorized users cannot access the data, whether it is stored as data at rest or transmitted as data in transit.
@@ -1074,6 +1079,8 @@ Use of Root Account is inconsistent with the principles of least privilege and s
 
 **Target:** Elastic Map Reduce
 
+**Compliance:** 
+
 **Description**<br/>
 Encryption of production data is essential to prevent unauthorized access and comply with data security regulations. AWS EMR clusters must be encrypted to secure data at rest and in transit. Data encryption prevents unauthorized users from accessing sensitive data stored on EMR clusters and related data storage systems.
 
@@ -1124,7 +1131,7 @@ Least privileges should be granted to lambda functions. Administrative Access an
 
 
 ## Deny Public Access in Default Security Group
-**Risk:** **Critical**
+**Risk:** Critical
 
 **Target:** [Security Group]
 (https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
@@ -1151,7 +1158,7 @@ The security of a publicly accessible load balancer can be compromised by brute-
 
 
 ## Enable CLB Secure Listener
-**Risk:** **Critical**
+**Risk:** Critical
 
 **Target:** Classic ELB
 
@@ -1165,7 +1172,7 @@ Configuring your Amazon Classic Load Balancer listeners to use HTTPS or SSL encr
 
 
 ## Encrypt OpenSearch Data at Rest
-**Risk:** **Critical**
+**Risk:** Critical
 
 **Target:** Elasticsearch
 
@@ -1193,7 +1200,7 @@ Secure your clusters by enabling secure node to node communications
 
 ## Encrypt OpenSearch Using KMS CMK
 
-**Risk:** **Critical**
+**Risk:** Critical
 
 **Target:** ElasticSearch
 
