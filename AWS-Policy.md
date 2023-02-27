@@ -312,14 +312,18 @@ To meet security and compliance standards, it is important to ensure that all yo
 ## Encrypt EFS
 **Risk: Critical**
 
-**Target:** [Elastic File System](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEFS.html)<br/>
+**Target:** Elastic File System
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Amazon EFS supports two forms of encryption for file systems, encryption of data in transit and encryption at rest. You can enable encryption of data at rest when creating an Amazon EFS file system. You can enable encryption of data in transit when you mount the file system.
+It is important to ensure that your Amazon EFS file systems are encrypted to meet security and compliance requirements. This provides transparent encryption of your data as it is being written and decrypted as it is being read, without requiring any extra effort from you or your applications. AWS KMS service manages the encryption keys, so there is no need to establish and maintain a secure key management infrastructure.
+
+Encrypting your EFS file systems is strongly advised to safeguard your data and metadata against unauthorized access and fulfill your organization's data-at-rest encryption compliance requirements.
 
 **Resolution**<br/>
 [Encrypt EFS data at rest](https://docs.aws.amazon.com/efs/latest/ug/encryption-at-rest.html)
-[Encrypt EFS data in transit](https://docs.aws.amazon.com/efs/latest/ug/encryption-in-transit.html)
+
 
 
 ## Enable CloudTrail for Multi-Region
