@@ -1087,10 +1087,13 @@ To protect your RDS database instances from unauthorized access and mitigate sec
 ## Enable IAM Policy Password 
 **Risk:** Critical
 
-**Target:** [IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)<br/>
+**Target:** Account
+
+**Compliance:** 
 
 **Description**<br/>
-Enforce a strong password policy on IAM console authentications. 
+"
+To maintain the security of your AWS account, it's crucial to enforce strong password policies, including password strength, pattern, and rotation. A strong password policy can significantly decrease the risk of password-guessing and brute-force attacks. It's essential to make sure that all AWS IAM users use a strong password policy that specifies password requirements, such as minimum length, expiration date, and whether a specific pattern is necessary. By doing this, you can ensure that your account is well-protected against potential security breaches." 
 
 **Resolution**<br/>
 [Setup password policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html)
