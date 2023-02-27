@@ -1681,10 +1681,18 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 **Risk:** Low
 
 ## Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port
+
 **Risk:** Critical
+
+**Target:** Security Group
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
+
+**Description:** To protect against attackers who use brute force methods to gain access to Amazon EC2 instances, it is important to ensure that the associated security groups do not allow unrestricted access (i.e., 0.0.0.0/0 or::/0) on uncommon ports. Uncommon ports are any TCP/UDP ports not included in the commonly used service ports such as HTTP, HTTPS, FTP, SSH, Telnet, DNS, RDP, SMTP, MySQL, PostgreSQL, Oracle Database, SQL Server, RPC, and SMB/CIFS. Allowing unrestricted inbound access to EC2 instances on uncommon ports can increase the risk of malicious activities such as hacking, data capture, and Denial-of-Service attacks.
+
 **Resolution:** [Work with Security Groups](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
-## Encrypt EBS Volume Using Customer Managed Keys
+## Encrypt EBS Volume Using Customer-Managed Keys
 
 **Risk:** Critical
 
