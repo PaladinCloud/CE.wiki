@@ -179,7 +179,7 @@
 </details>
 
 ## Deny Public Access to FTP Ports 20 and 21
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target:** 
 Network Security Group
@@ -195,7 +195,7 @@ It is crucial to secure your Azure virtual machines associated with these NSGs b
 <!--- policy --->
 
 ## Deny Public Access to SSH Port 22
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target**: Network Security Group
 
@@ -211,7 +211,7 @@ Secure remote login is achieved through TCP port 22, which connects an SSH clien
 <!--- policy --->
 
 ## Deny Public Access to RPC Port 135
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target:** Network Security Group
 
@@ -226,7 +226,7 @@ The Microsoft Message Queuing (MSMQ) and other Microsoft Windows/Windows Server 
 <!--- policy --->
 
 ## Deny Public Access to SQL Server Port 1433
-**Risk: Critical**<br/> 
+**Risk:** Critical<br/> 
 
 **Target:** Network Security Group
 
@@ -242,7 +242,7 @@ Allowing unrestricted access to TCP port 1433 can lead to malicious activities s
 
 ## Deny Public Access to SQL Server Port 1434
 
-**Risk: Critical**<br/> 
+**Risk:** Critical<br/> 
 
 **Target:** Network Security Group
 
@@ -273,7 +273,7 @@ To implement the principle of least privilege and enhance the security of your M
 <!--- policy --->
 
 ## Deny Public Access to MySQL Server Port 3306
-**Risk: Critical** <br/>
+**Risk:** Critical <br/>
 
 **Target:** Network Security Group
 
@@ -283,9 +283,6 @@ To implement the principle of least privilege and enhance the security of your M
 To protect against malicious actors and reduce the attack surface, it is important to ensure that Microsoft Azure network security groups (NSGs) do not permit unrestricted access (e.g., 0.0.0.0/0) on TCP port 3306.
 
 **Resolution:** [Work with Network Security Group](https://learn.microsoft.com/en-us/azure/virtual-network/manage-network-security-group?tabs=network-security-group-portal#work-with-network-security-groups)
-
-**Remediation**<br/>
-[Restrict NSG **Source** setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
 
 <!--- policy --->
 
@@ -307,7 +304,7 @@ To increase security, it is recommended to update your Azure Network Security Gr
 
 ## Deny Public Access to PostgreSQL Server Port 5432
 
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target:**<br/> Network Security Group
 
@@ -421,7 +418,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Disable Password Authentication
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target:** Virtual Machine
 
@@ -521,11 +518,11 @@ Block public access to ports to prevent network attacks and abuse associated wit
 <!--- policy --->
 
 ## Deny Public Access to UDP
-**Risk: Critical**<br/>
+**Risk:** Critical<br/>
 
 **Target:** Network Security Group
 
-Compliance: CIS Microsoft Azure Foundations Benchmark v1.5.0
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
 To reduce the attack surface and implement the principle of least privilege, ensure that Microsoft Azure network security groups (NSGs) do not allow unrestricted access(i.e., 0.0.0.0/0) to UDP ports. The User Datagram Protocol (UDP) is a communication protocol used on the internet for transmitting time-sensitive data, such as video streaming or Domain Name System (DNS) lookups. One of the main benefits of using UDP is that it allows for fast data transfer. However, it is also possible for packets to be lost during transmission, which can create vulnerabilities and potentially allow for malicious activities like Distributed Denial of Service (DDoS) attacks.
@@ -653,7 +650,7 @@ Enable SQL Server auditing to retain, report, and analyze database activity.<br/
 
 **Target:** Vaults
 
-**COmpliance:**
+**Compliance:**
 
 **Description**<br/>
 Ensuring maximum safety for confidential and crucial data stored in Azure Key Vaults requires granting access to specific operations only to relevant principals. It is also crucial to follow security best practices, including implementing the principle of least privilege. No Microsoft Azure user, group, or application should have full administrator privileges for accessing and managing Azure Key Vaults.
@@ -804,7 +801,7 @@ Subnets should be protected by Network Security Groups
 <!--- policy --->
 
 ## Deny Public Access to SQL Database
-**Risk: Critical**
+**Risk:** Critical
 
 **Target** SQL Database
 
