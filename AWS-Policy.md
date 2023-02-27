@@ -1748,7 +1748,16 @@ When a new IAM role is created in AWS, it is given complete network access. Howe
 **Resolution:** [Policies and Permissions in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)
 
 ## Deny Lambda Privilege to Non-allow Listed IAM Roles
+
 **Risk:** Critical
+
+**Target:** IAM Role
+
+**Compliance:** 
+
+**Description**
+To safeguard AWS resources against unauthorized access or misuse, denying Lambda privilege to non-allow listed IAM roles is essential. This practice reduces the likelihood of unauthorized access, helps maintain compliance with security standards, mitigates the risk of accidental changes, and minimizes the impact of security breaches. By limiting the actions that non-allow listed IAM roles can take on your Lambda functions, you can prevent them from harming your resources and ensure that only required privileges are granted.
+
 **Resolution:** [Update AWS Lambda Function Permissions](https://docs.aws.amazon.com/lambda/latest/dg/access-control-resource-based.html)
 
 ## Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool
