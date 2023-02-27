@@ -1869,7 +1869,7 @@ Restricting Internet access to a Classic Load Balancer (ELB) is an essential sec
 
 To fix this, replace the unhealthy ASGs with a valid launch configuration that references one or more active Security Groups (SGs).
 
-**Resolution:** [Change the Launch Configuration for an Auto Scaling Group] (https://docs.aws.amazon.com/autoscaling/ec2/userguide/change-launch-config.html)
+**Resolution:** [Change the Launch Configuration for an Auto Scaling Group](https://docs.aws.amazon.com/autoscaling/ec2/userguide/change-launch-config.html)
 
 
 ## Enable ELB HTTPS Listener
