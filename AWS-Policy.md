@@ -474,10 +474,12 @@ To protect your private data and minimize security risks, it is important to ens
 ## Deny Public Access to RDS Snapshot
 **Risk:** Critical
 
-**Target:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
+**Target:** RDS Snapshot
+
+**Compliance:** 
 
 **Description**<br/>
-An RDS snapshot may contain sensitive or customer information. Best practice is to keep your snapshots private.
+To ensure data security, denying public access to RDS snapshots is essential since they can contain sensitive information, such as database usernames, passwords, and data. Allowing public access could lead to data breaches, theft, or misuse, making controlling access to RDS snapshots necessary. Doing so reduces the risk of unauthorized access or data exposure, thus ensuring the data remains secure. It is crucial to grant access only to those who need it and follow the principle of least privilege while monitoring security measures.
 
 **Resolution**<br/>
 [Make the snapshot private](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ShareSnapshot.html#USER_ShareSnapshot.Sharing)
