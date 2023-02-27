@@ -1722,8 +1722,6 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 
 Resolution: [EBS Encryption](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSEncryption.html)
 
-## Create AWS KMS Customer Master Key for Database-Tier
-**Risk:** Critical
 
 ## Restrict EC2 RunInstance Privilege to Non-allow Listed IAM Role
 
@@ -1738,7 +1736,7 @@ To enhance the security of your AWS infrastructure, it is recommended to restric
 
 To implement this security measure, you can create an IAM policy that allows only specific IAM roles to run EC2 instances and denies this privilege to any other role not explicitly listed. You can then attach this policy to your EC2 instances to restrict the ability to launch new instances to only authorized roles.
 
-**Resolution:** [Using an IAM role to grant permissions to applications running on Amazon EC2 instances] (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2.html)
+**Resolution:** [Using an IAM Role to Grant Permissions to Applications Running on Amazon EC2 Instances](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2.html)
 
 
 ## Deny Networking Privileges to Non-allow Listed IAM Roles
