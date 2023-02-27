@@ -1744,6 +1744,17 @@ When a new IAM role is created in AWS, it is given complete network access. Howe
 ## Deny Public Access to Non-allow Listed S3 Buckets
 **Risk:** Critical
 
+**Target:** S3
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
+
+**Description:**
+To protect against malicious public data exposure, ensure that public access is not enabled for your S3 buckets. By default, S3 buckets and objects are created without public access, but an IAM principal with sufficient S3 permissions can grant public access at either the bucket or object level. 
+
+**Resolution:**
+[Blocking public access to your Amazon S3 storage](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html)
+
+
 ## Assign Standard Region to EBS Volume
 **Risk:** Low
 
