@@ -333,10 +333,12 @@ Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on TC
 
 **Risk: Critical**
 
-**Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** VPC Firewall
+
+**Compliance:** 
 
 **Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) to restrict to uncommon ports  to reduce the attack surface. 
+A TCP/UDP port that is not included in the common service ports category is considered uncommon. A VPC network firewall rule that allows unrestricted access (0.0.0.0/0) to uncommon ports can increase the risk of hacking, data capture, and all kinds of attacks (brute-force attacks, man-in-the-middle attacks, and DDoS attacks). Configure your VPC network firewall rules to allow only trusted, authorized IP addresses or IP ranges to access uncommon TCP/UDP ports.
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
