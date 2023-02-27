@@ -393,8 +393,10 @@ To secure your Google Cloud Virtual Private Cloud (VPC) and reduce the attack su
 
 **Target:** [Firewall](https://cloud.google.com/vpc/docs/firewalls)
 
+**Compliance:**
+
 **Description:**
-Do not allow firewall rules that give unrestricted access (i.e. 0.0.0.0/0) on RPC port 135 in order to restrict Remote Procedure Call (RPC) traffic to reduce the attack surface. 
+To reduce the attack surface and implement the principle of least privilege, ensure that Microsoft Azure network security groups (NSGs) do not allow unrestricted access to TCP port 135 (i.e., 0.0.0.0/0). MSMQ (Message Queuing Message Queue) and other Microsoft Windows/Windows Server software use RPC TCP port 135 for client-server communications.
 
 **Resolution:**<br/>
 [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
