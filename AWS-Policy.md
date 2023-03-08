@@ -67,7 +67,7 @@
 1. [**Assign Standard Region to Snapshot**](#Assign-Standard-Region-to-snapshot)
 1. [**Assign Standard Region to SNS Topic**](#Assign-Standard-Region-to-sns-topic)
 1. [**Assign Standard Region to Stack**](#Assign-Standard-Region-to-stack)
-1. [**Assign Standard Region to Resource**](#Assign-Standard-Region-to-resource)
+1. [**Assign Standard Region to AWS Subnet**](#Assign-Standard-Region-to-AWS Subnet)
 1. [**Assign Standard Region to EBS Volume**](#Assign-Standard-Region-to-ebs-volume)
 1. [**Enable RDS Auto Minor Version Upgrade**](#Enable-RDS-Auto-Minor-Version-Upgrade)
 1. [**Enable Private S3 Buckets with Access Logs**](#Enable-Private-S3-Buckets-with-Access-Logs)
@@ -1281,7 +1281,8 @@ Enabling object-level logging will help you meet data compliance requirements wi
 [Configure Object-level logging for S3 bucket write events](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/enable-cloudtrail-events.html)
 
 
-## Assign Standard Region to Resource 
+## Assign Standard Region to AWS Subnet
+
 **Risk: Low**
 
 **Target:** All Resources<br/>
