@@ -44,3 +44,32 @@ POST assetgroup_stats/compliance/_update_by_query
 }
 ```
 7. This will update the existing trend data pertaining to old policy categories.
+8. Below Query to update the violations data:
+```
+POST aws,gcp,azure/_update_by_query
+{
+  "script": {
+    "inline": "if(ctx._source.policyCategory!=null){ if(ctx._source.policyCategory=='costOptimization') {ctx._source['policyCategory'] = 'cost'} else if(ctx._source.policyCategory=='governance') {ctx._source['policyCategory'] = 'operations'}} ",
+    "lang": "painless"
+  },
+   "query": {
+    "bool":{
+      "must":[
+      {
+        "terms":{
+          "policyCategory.keyword": ["costOptimization","governance"]
+        }
+      },
+      {
+        "match":{
+          "type": {
+            "query":"issue"
+          }
+        }
+        
+      }]}
+}}
+```
+
+Please update the above indices with the clouds you are monitoring. For e.g, remove and `azure` and `gcp` from the post request, if you are monitoring only AWS.
+
