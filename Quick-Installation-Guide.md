@@ -44,9 +44,10 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
 9. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Account) details in local.py to monitor them using Paladin. 
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
-          make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. If you want to add SSL before installation, please see step 10.
+          make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. 
+Amazon Cognito requires an SSL for the callback to function, so an SSL is required.
 
-10. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation. (Optional)
+10. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation.
 11. Add a Cognito Admin User Email ID and a unique domain name
 ```
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
