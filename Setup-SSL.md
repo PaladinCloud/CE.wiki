@@ -1,9 +1,13 @@
 This document describes the process to configure SSL with AWS Internal URL and for a specific domain. 
 
 To secure Paladin by enabling SSL, follow the steps below and configure the following variables in **local.py**
+
+**Note:** With the switch to Amazon Cognito for authentication, Paladin Cloud now requires a domain and public SSL. Engineering is investigating ways to lower that requirement to a self-signed cert but for now Cognito only seems to work on a public SSL with a custom domain/subdomain.
+
+
 1. Set ALB_PROTOCOL to HTTPS
 2. Set SSL_CERTIFICATE_ARN with the ARN obtained from ACM
-3. Set PALADINCLOUD_DOMAIN if you have any, or else remove it.
+3. Set PALADINCLOUD_DOMAIN if you have any, or else remove it. ** 
 
 After making the above changes, you can run the install command if you are installing for the first time or redeploy command if you have already installed Paladin.
 
