@@ -96,7 +96,7 @@
 1. [**Encrypt OpenSearch Data at Rest**](#Encrypt-OpenSearch-Data-at-Rest)
 1. [**Encrypt OpenSearch Data in Transit**](#Encrypt-OpenSearch-Data-in-Transit)
 1. [**Encrypt OpenSearch Using KMS CMK**](#Encrypt-OpenSearch-using-KMS-CMK)
-1. [**Deny Full Administrative Privileges to Customer Managed Policy**](#Deny-Full-Administrative-Privileges-to-Customer-Managed-Policy)
+1. [**Deny Full Administrative Privileges to Customer Managed IAM Policy**](#Deny-Full-Administrative-Privileges-to-Customer-Managed-IAM-Policy)
 1. [**Detach Any Customer-Managed Policy with Full Access from IAM Role**](#Detach-Any-Customer-Managed-Policy-with-Full-Access-from-IAM-Role)
 1. [**Detach Any Customer-Managed Policy with Full Access from IAM User**](#Detach-Any-Customer-Managed-Policy-with-Full-Access-from-IAM-User)
 1. [**Configure Dedicated IAM Role for AWS Support Access**](#Configure-Dedicated-IAM-Role-for-AWS-Support-Access)
@@ -758,7 +758,7 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 **Resolution**<br/>
 [Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
 
-## Deny Full Administrative Privileges to Customer Managed Policy
+## Deny Full Administrative Privileges to Customer Managed IAM Policy
 **Risk:** High
 
 **Target:** IAM Policy
@@ -1624,10 +1624,12 @@ Disable public access to EKS cluster endpoint to avoid exposing private data and
 ## Enable Control Plane Logs for EKS
 **Risk:** high
 
-**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+**Target:** Elastic Kubernetes Service
+
+**Compliance:** CIS Amazon Elastic Kubernetes Service (EKS) Benchmark v1.1.0 PDF
 
 **Description**<br/>
-Enable control plane logs for EKS to send audit and diagnostic logs directly to AWS CloudWatch Logs
+Control plane logs can help identify cluster creation, authentication, authorization, and scheduling issues. They can also help detect security breaches and compliance violations by tracking unauthorized access attempts, changes to permissions, and other activities. Enabling control plane logs for Amazon Elastic Kubernetes Service (EKS) is crucial because it provides visibility into the cluster's control plane activity, making diagnosing and troubleshooting issues easier. In addition, control plane logs are required for auditing and compliance purposes, as they provide a detailed record of the actions taken in the cluster.
 
 **Resolution:**
 [Enable EKS control plane logging for Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/control-plane-logs.html)
@@ -1924,8 +1926,6 @@ Minimizing the risk of network attacks is crucial when an EC2 instance has a rem
 ## Configure Log Metric Filter and Alarm for S3 Bucket Policy Changes
 **Risk:** Medium
 
-## Enable Control Plane Logs for EKS
-**Risk:** High
 
 ## Remove Access Keys Associated with the Root User
 **Risk:** Medium
