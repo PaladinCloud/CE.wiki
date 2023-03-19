@@ -761,13 +761,15 @@ Access keys of IAM accounts should be rotated every 90 days to decrease the like
 ## Deny Full Administrative Privileges to Customer Managed Policy
 **Risk:** High
 
-**Target:** [IAM Customer Managed Policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_managed-vs-inline.html#customer-managed-policies)
+**Target:** IAM Policy
+
+**Compliance:** IAM Policy
 
 **Description**<br/>
-IAM customer managed that allow full '* : *' administrative privileges should not be created.
+To secure AWS cloud resources, it's important to set IAM policies with the minimum permissions required and gradually add more as needed instead of starting with full administrative privileges. This helps to restrict access and prevent undesired actions. IAM policies that provide full administrative privileges should be avoided to prevent potential attacks. It's recommended to use the Principle of Least Privilege by creating and using IAM policies that provide the minimum set of actions required for task completion to ensure the security and privacy of AWS cloud resources.
 
 **Resolution**<br/>
-[Update the customer-managed policy to revoke the access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-edit.html#edit-managed-policy-console)
+[Update the customer-managed policy to revoke access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-edit.html#edit-managed-policy-console)
 
 ## Detach Any Customer-Managed Policy with Full Access from IAM Role
 **Risk:** Medium
