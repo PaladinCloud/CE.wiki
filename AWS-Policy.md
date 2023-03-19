@@ -1192,11 +1192,13 @@ It is crucial to enable encryption at rest to ensure the security and privacy of
 ## Encrypt OpenSearch Data in Transit
 **Risk:** **High**
 
-**Target:** [Open Search]
-(https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html)
+**Target:** ElasticSearch
+
+
+**Compliance:**
 
 **Description**<br/>
-Secure your clusters by enabling secure node to node communications 
+Encrypting OpenSearch data in transit should be considered a best practice for ensuring the security and privacy of data. It helps to ensure the security and integrity of data while it is being transferred between nodes in a distributed system. Without encryption, data can be vulnerable to interception, modification, or tampering during transmission. Encrypting data in transit adds an extra layer of security and safeguards sensitive information from unauthorized access or data breaches. This is especially crucial when dealing with sensitive or confidential data, such as financial or personal information.
 
 **Resolution**<br/>
 [Encrypt OpenSearch data in transit](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/ntn.html)
