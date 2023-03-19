@@ -557,10 +557,14 @@ ElastiCache for Redis has encryption at rest built-in and also allows for the im
 ## Delete Expired ACM Certificates
 **Risk:** High
 
-**Target:** [AWS Certificate Manager](https://aws.amazon.com/certificate-manager/)
+**Target:** ACM Certificate
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Removing expired SSL/TLS certificates eliminates the risk that an invalid certificate will be deployed accidentally to a resource such as AWS Elastic Load Balancer (ELB), which can damage the credibility of the application/website behind the ELB. As a best practice, it is recommended to delete expired certificates.
+AWS Certificate Manager is a service provided by Amazon that allows for rapidly provisioning, managing, and deploying SSL/TLS certificates with other Amazon services, including CloudFront and ELB.
+
+To follow Amazon Security Best Practices and avoid the deployment of invalid SSL/TLS certificates to Elastic Load Balancing (ELB) and other resources, it is essential to remove any expired certificates managed by AWS Certificate Manager. Otherwise, deploying such certificates can cause front-end errors and harm the credibility of the web application or website behind the ELB.
 
 **Resolution**<br/>
 [Delete Certificate](https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-delete.html)
