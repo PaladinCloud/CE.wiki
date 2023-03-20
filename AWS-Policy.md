@@ -1888,7 +1888,17 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 
 ## Enable ELB HTTPS Listener
+
 **Risk:** High
+
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description:** Enabling secure listeners for Elastic Load Balancers (ELBs) is essential to protect web applications and ensure secure communication between clients and servers. Secure listeners use Secure Sockets Layer (SSL) or Transport Layer Security (TLS) encryption to secure the connection between the client and the load balancer. This protects sensitive data, such as login credentials and credit card information, from interception and theft by malicious actors. Enabling secure listeners for ELBs also helps to ensure compliance with various security standards and regulations, such as the Payment Card Industry Data Security Standard (PCI DSS).
+
+**Resolution:**
+[Configure an HTTPS listener for your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-add-or-delete-listeners.html)
 
 
 ## Encrypt AppFlow Using CMK
