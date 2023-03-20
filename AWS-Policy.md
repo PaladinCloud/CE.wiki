@@ -1819,12 +1819,21 @@ To protect against malicious public data exposure, ensure that public access is 
 
 **Compliance:**
 
-**Description:** Ensure that the ports associated with a security group and an Application Load Balancer (ALB) are the same. This is important for ensuring proper communication between the security group and the ALB, as well as for maintaining security and avoiding potential security breaches. Having mismatched ports can lead to security vulnerabilities and communication errors. Therefore, it's recommended to regularly check and confirm that the ports associated with the security group and the ALB are the same.
+**Description:** Ensuring that the ports associated with the security group and ELB are the same is important to avoid any issues related to port mismatch. If there is a port mismatch between the security group and ELB, it can lead to unintended network access and make the application vulnerable to attacks. Therefore, it is crucial to ensure that the same ports are allowed in both the security group and the ELB. This helps to maintain consistency and ensure the security and reliability of the application.
 
 **Resolution:** [Security group rules for different use cases](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/security-group-rules-reference.html)
 
 ## Ensure that Ports Associated with Security Group and ELB are Same
 **Risk:** High
+
+**Target:** Classic ELB
+
+**Compliance:**
+
+**Description:** Ensure that the ports associated with a security group and an Application Load Balancer (ALB) are the same. This is important for ensuring proper communication between the security group and the ALB, as well as for maintaining security and avoiding potential security breaches. Having mismatched ports can lead to security vulnerabilities and communication errors. Therefore, it's recommended to regularly check and confirm that the ports associated with the security group and the ALB are the same.
+
+**Resolution:** [Configure security groups for your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-security-groups.html)
+
 
 ## Encrypt DocumentDB using Customer Managed Keys
 **Risk:** High
