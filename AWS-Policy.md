@@ -811,10 +811,12 @@ Create a dedicated support role to manage incidents with AWS Support.
 ## Enable Hardware MFA for Root Account
 **Risk:** High
 
-**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/accounts-welcome.html)
+**Target:** Account
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description**<br/>
-Enable hardware MFA(Multi-Factor Authentication) for root account to secure access to AWS resources
+Enabling Hardware MFA for the root account adds an extra layer of security to protect the AWS account against unauthorized access. Hardware MFA devices provide an added level of security by generating a unique code that needs to be entered alongside the password. Using a hardware device for MFA reduces the risk of unauthorized access in case of a password compromise. It is strongly recommended to enable MFA for the root account and use hardware devices, which are considered more secure than other MFA options.
 
 **Resolution**<br/>
 [Install and configure a hardware MFA device for the root account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa_enable_physical.html)
