@@ -1637,12 +1637,14 @@ Control plane logs can help identify cluster creation, authentication, authoriza
 [Enable EKS control plane logging for Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/control-plane-logs.html)
 
 ## Update EKS Cluster Version to Latest
-**Risk:** high
+**Risk:** High
 
-**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+**Target:**  Elastic Kubernetes Service
+
+**Compliance:**
 
 **Description**<br/>
-EKS cluster version should be updated to the latest version in order to introduce new software features, bug fixes, security patches and performance improvements.
+Updating the EKS cluster version to the latest is crucial to ensure that the cluster benefits from the latest features and security updates. Running outdated EKS cluster versions may expose the cluster to vulnerabilities and potential attacks, as older versions may not have the latest patches and bug fixes. Therefore, updating the EKS cluster version to the latest version helps ensure the stability, security, and efficiency of the cluster.
 
 **Resolution:**
 [Update the Kubernetes version](https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html)
