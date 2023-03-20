@@ -1812,7 +1812,16 @@ To protect against malicious public data exposure, ensure that public access is 
 **Risk:** High
 
 ## Ensure that Ports Associated with Security Group and ALB are Same
+
 **Risk:** High
+
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description:** Ensure that the ports associated with a security group and an Application Load Balancer (ALB) are the same. This is important for ensuring proper communication between the security group and the ALB, as well as for maintaining security and avoiding potential security breaches. Having mismatched ports can lead to security vulnerabilities and communication errors. Therefore, it's recommended to regularly check and confirm that the ports associated with the security group and the ALB are the same.
+
+**Resolution:** [Security group rules for different use cases](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/security-group-rules-reference.html)
 
 ## Ensure that Ports Associated with Security Group and ELB are Same
 **Risk:** High
