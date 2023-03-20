@@ -1612,10 +1612,12 @@ To set this up, you must create your AWS KMS Customer Master Key (CMK) and link 
 ## Disable Public Access to EKS Cluster Endpoint
 **Risk:** high
 
-**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+**Target:** Elastic Kubernetes Service
+
+**Compliance:** CIS Amazon Elastic Kubernetes Service(EKS) Benchmark v1.1.0 PDF
 
 **Description**<br/>
-Disable public access to EKS cluster endpoint to avoid exposing private data and reducing security risks
+To control access to the managed Kubernetes API server created by Amazon EKS, it is important to use AWS IAM and Kubernetes RBAC to regulate access to the public API server endpoint. Keeping the Kubernetes API server private is recommended to enhance the cluster's security and to allow communication between worker nodes and APIs within the VPC. In situations where public access is necessary, limiting the IP addresses that can access the API server from the internet can help reduce the potential attack surface.
 
 **Resolution:**
 [Disable public accessibility of EKS cluster endpoint](https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html)
