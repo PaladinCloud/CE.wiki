@@ -52,7 +52,7 @@ iv. Once the client secret is added and displayed under client secrets, note the
 
    i. Go to the local.py folder and configure the client ID and secret value of the service principal in each tenant as follows:
 
-    * Set 88ENABLE_AZURE = True** in local.py
+    * Change **ENABLE_AZURE = True** 
     * Add Azure tenants in local.py as shown below:
 
 
