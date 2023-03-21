@@ -38,11 +38,15 @@ This opens the Add Client Secret window.
 
    iii. Enter the description and Expiry date, and click **Add**.
 
-   <img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Step6_AddClientSecret.png" Height="400" width="750">
+    
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Step6_AddClientSecret.png" Height="350" width="500">
+
 
 iv. Once the client secret is added and displayed under client secrets, note the secret value displayed.
 
+
 <img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/Step7_Certificates%26Secrets.png" Height="400" width="750">
+
 
 3. Enable Azure Compliance in Paladin
 
