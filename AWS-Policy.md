@@ -517,14 +517,17 @@ Enabling encryption for Amazon DocumentDB clusters protects data at rest from un
 ## Encrypt DynamoDB Accelerator(DAX) Cluster
 **Risk:** High
 
-**Target:** [DynamoDB Accelerator](https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/DAX.html) 
+**Target:** DAX Cluster
+
+**Compliance:**
 
 **Description**<br/>
-DAX may contain sensitive or customer information. Best practice is encrypt to prevent data exfiltration.
+
+Enabling encryption at rest for Amazon DAX cache clusters ensures data protection for security-sensitive DynamoDB applications that have strict data protection requirements by organizational policies, industry, or government regulations. Server-Side Encryption is recommended to encrypt DAX cluster data at rest, including data in the cache, configuration data, and log files, and protect it from unauthorized access to the underlying storage. Enabling Server-Side Encryption integrates with AWS KMS to manage the default encryption key, adds no storage overhead, and has minimal impact on performance without requiring modifications to your applications.
 
 **Resolution**<br/>
 [Encrypt data at-rest](https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/DAXEncryptionAtRest.html)
-[Encrypt data in-transit](https://docs.amazonaws.cn/en_us/amazondynamodb/latest/developerguide/DAXEncryptionInTransit.html)
+
 
 
 ## Enable VPC Flow Logs for All VPCs
