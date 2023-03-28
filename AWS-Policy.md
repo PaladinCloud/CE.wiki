@@ -1229,13 +1229,15 @@ The AWS KMS service provides a convenient way to create, rotate, disable, and mo
 
 
 ## Encrypt EFS Using Customer-Managed Keys
+
 **Risk:** **high**
 
-**Target:** [Elastic File System]
-(https://docs.aws.amazon.com/efs/index.html)
+**Target:** Elastic File System
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Always use Customer Managed Keys to secure EFS
+Using your own KMS CMK customer-managed keys to encrypt Amazon EFS file systems data and metadata provides complete control over who can access the data, including the system metadata. With the AWS KMS service, you can easily create, rotate, disable, and audit CMK encryption keys for your file systems. It is recommended to use KMS CMK customer-managed keys for Amazon EFS file system encryption instead of AWS-managed keys to have greater control over the data-at-rest encryption/decryption process.
 
 **Resolution**<br/>
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
@@ -1980,7 +1982,20 @@ A Customer Master Key (CMK) is a logical representation of a symmetric master ke
 [Data protection in Amazon AppFlow](https://docs.aws.amazon.com/appflow/latest/userguide/data-protection.html)
 
 ## Encrypt DMS Replication Using CMK
+
 **Risk:** High
+
+**Target:** DMS
+
+**Compliance:**
+
+**Description**
+
+Amazon DMS provides encryption for replication instance storage and endpoint connection information, with the option to use AWS KMS Customer Master Keys (CMKs) for increased data protection. Using your own AWS KMS CMKs allows for greater control over who can access your data, and AWS KMS service enables easy management of Customer Master Keys. To have more control over data-at-rest encryption and decryption for AWS DMS replication instances, it is recommended to use KMS Customer Master Keys instead of AWS managed-keys, ensuring a higher level of control over data and improved data security.
+
+**Resolution**
+[Security in AWS database migration service](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Security.html)
+
 
 ## Configure Task Log Driver
 **Risk:** High
