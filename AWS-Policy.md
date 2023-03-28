@@ -1949,7 +1949,19 @@ To fix this, replace the unhealthy ASGs with a valid launch configuration that r
 
 
 ## Encrypt AppFlow Using CMK
+
 **Risk:** High
+
+**Target:** AppFlow
+
+**Compliance:**
+
+**Description**
+
+A Customer Master Key (CMK) is a logical representation of a symmetric master key managed by Amazon KMS service, containing metadata such as the key ID, creation date, description, and key state, as well as the key material used for encryption and decryption of data. To meet security and compliance requirements and gain full control over encrypted data, it is recommended to encrypt Amazon AppFlow flows using customer-managed Customer Master Keys (CMKs). 
+
+**Resolution**
+[Data protection in Amazon AppFlow](https://docs.aws.amazon.com/appflow/latest/userguide/data-protection.html)
 
 ## Encrypt DMS Replication Using CMK
 **Risk:** High
