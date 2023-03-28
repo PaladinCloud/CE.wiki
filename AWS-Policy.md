@@ -1838,7 +1838,21 @@ To protect against malicious public data exposure, ensure that public access is 
 
 
 ## Encrypt DocumentDB using Customer Managed Keys
+
 **Risk:** High
+
+**Target:** DocumentDB
+
+**Compliance:**
+
+**Description**
+
+Using your own AWS KMS Customer Master Keys (CMKs) to encrypt your DocumentDB data, including indexes, logs, replicas, and snapshots, gives you complete authority over who can access your data using the encryption keys. With Amazon KMS service, creating, rotating, disabling, and auditing Customer Master Keys for your Amazon DocumentDB clusters is straightforward.
+
+To achieve more granular control over DocumentDB data-at-rest encryption and decryption, it is recommended to use KMS Customer Master Keys (CMKs) instead of AWS managed-keys, which are the default keys used by the DocumentDB service when customer-managed keys are not defined.
+
+**Resolution**
+[Key Management](https://docs.aws.amazon.com/documentdb/latest/developerguide/security.encryption.ssl.public-key.html)
 
 ## Encrypt DynamoDB Tables Using Customer Managed Keys
 **Risk:** High
