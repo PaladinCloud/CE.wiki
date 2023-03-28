@@ -2107,7 +2107,23 @@ Restricting core networking privileges to non-allow listed IAM users is an impor
 **Risk:** Medium
 
 ## Encrypt AWS AMI
+
 **Risk:** High
+
+**Target:** AMI
+
+**Compliance:**
+
+**Description**
+
+To comply with data-at-rest encryption requirements, it is important to verify that your Amazon Machine Images (AMIs) are encrypted. The encryption and decryption of AMI data are handled automatically without the need for any additional action from your applications.
+
+When dealing with critical business data in production environments, it is strongly advised to implement data encryption to safeguard against unauthorized access or attacks. The encryption keys used for AMIs employ the AES-256 algorithm and are fully managed and protected by AWS's Key Management Service (KMS).
+
+**Resolution**
+
+[Use encryption with EBS-backed AMIs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIEncryption.html)
+
 
 ## Enable AWS Guard Duty Service across All Regions and Accounts
 **Risk:** High
