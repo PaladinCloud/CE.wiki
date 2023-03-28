@@ -503,10 +503,12 @@ An RDS snapshot may contain sensitive or customer information. Best practice is 
 ## Encrypt DocumentDB
 **Risk:** High
 
-**Target:** [DocumentDB](https://docs.aws.amazon.com/documentdb/?id=docs_gateway) 
+**Target:** DocumentDB
+
+**Compliance:**
 
 **Description**<br/>
-A DocumentDB may contain sensitive or customer information. Best practice is encrypt to prevent data exfiltration.
+Enabling encryption for Amazon DocumentDB clusters protects data at rest from unauthorized access to the underlying storage and meets compliance requirements. It is recommended to activate encryption for your AWS DocumentDB (with MongoDB compatibility) clusters to bolster your data security and meet data-at-rest encryption compliance requirements.  The encryption covers data elements including indexes, logs, replicas, and snapshots, and is managed by the DocumentDB service with minimal impact on performance.
 
 **Resolution**<br/>
 [Encrypt DocumentDB](https://docs.aws.amazon.com/documentdb/latest/developerguide/encryption-at-rest.html)
