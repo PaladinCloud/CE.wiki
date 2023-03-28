@@ -1857,6 +1857,19 @@ To achieve more granular control over DocumentDB data-at-rest encryption and dec
 ## Encrypt DynamoDB Tables Using Customer Managed Keys
 **Risk:** High
 
+**Target:** DynamoDB
+
+**Compliance:**
+
+**Description:**
+
+To have more precise control over your cluster data encryption and decryption process in Amazon DynamoDB, it is advisable to use KMS Customer Master Keys (CMKs) instead of AWS managed-keys or keys owned by the DynamoDB service. Encryption at rest with Customer Master Keys can satisfy stringent encryption compliance and regulatory requirements, especially for security-sensitive applications.
+
+Customer-managed Customer Master Keys (CMKs) are often necessary to comply with organizational policies, industry or government regulations, and internal compliance requirements for data-at-rest encryption. Using your own KMS Customer Master Keys (CMKs) to secure DynamoDB data provides complete control over who can access your data with these keys. The key policy is viewable, and encryption/decryption of your DynamoDB data can be audited by analyzing DynamoDB API calls made to Amazon KMS with CloudTrail.
+
+**Resolution**
+[Managing encrypted tables in DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/encryption.tutorial.html)
+
 ## Restrict Internet Access to Elastic Search Endpoint
 
 **Risk:** Critical
