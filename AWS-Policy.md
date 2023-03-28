@@ -1701,7 +1701,20 @@ RDS database instances should have the Auto Minor Version Upgrade flag enabled t
 [Set AutoUpgrade to true](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html#USER_UpgradeDBInstance.Upgrading.AutoMinorVersionUpgrades)
 
 ## Encrypt Athena Query Results
+
 **Risk:** High
+
+**Target:** AWS Athena
+
+**Compliance:**
+
+**Description**
+
+AWS Athena is an interactive query service that allows you to analyze data in Amazon S3 using standard SQL. While data in transit between Amazon Athena and S3 is encrypted by default using SSL/TLS, query results are not encrypted at rest by default. To ensure the security of your data and meet compliance requirements, it is recommended to enable encryption at rest for Athena query results stored in S3. AWS Athena offers different S3 encryption options including SSE-S3, SSE-KMS, and CSE-KMS, to add an extra layer of security to your data.
+
+**Resolution**
+
+[Encrypting Athena query results stored in Amazon S3](https://docs.aws.amazon.com/athena/latest/ug/encrypting-query-results-stored-in-s3.html)
 
 
 ## Assign Mandatory Tags to ECS Task Definition
