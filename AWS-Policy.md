@@ -2118,6 +2118,18 @@ Restricting core networking privileges to non-allow listed IAM users is an impor
 ## Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts
 **Risk:** High
 
+**Target:** Peering Connection
+
+**Compliance:**
+
+**Description**
+
+Removing any VPC peering connections to non-allow listed AWS accounts is essential for security reasons. VPC peering connections can allow traffic to flow between VPCs in different accounts, which can potentially expose sensitive data or resources to unauthorized access or attacks. Therefore, restricting VPC peering connections to only the allowed and trusted AWS accounts can help prevent potential security breaches and maintain the confidentiality and integrity of your resources.
+
+**Resolution**
+
+[Delete a VPC peering connection](https://docs.aws.amazon.com/vpc/latest/peering/delete-vpc-peering-connection.html)
+
 ## Increase AWS Service Limits to Meet Growing Needs
 **Risk:** Medium
 
