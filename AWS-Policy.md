@@ -187,7 +187,10 @@
 1. [**Enable Instance Deletion Protection on RDS Instance**](#Enable-Instance-Deletion-Protection-on-RDS-Instance)
 1. [**Enable Encryption on RDS Snapshot**](#Enable-Encryption-on-RDS-Snapshot)
 1. [**Enable Transport Encryption on RDS DB**](#Enable-Transport-Encryption-on-RDS-DB)
-
+1. [**Scan Amazon ECR Image with Aqua Security**](#Scan-Amazon-ECR-Image-with-Aqua-Security)
+1. [**Scan and Remediate High Vulnerability Images Policy**](#Scan-and-Remediate-High-Vulnerability-Images-Policy)
+1. [**Scan and Remediate Critical Vulnerability Images Policy**](#Scan-and-Remediate-Critical-Vulnerability-Images-Policy)
+1. [**Scan and Remediate Medium Vulnerability Images Policy**](#Scan-and-Remediate-Medium-Vulnerability-Images-Policy)
 
 </details>
 
@@ -2373,3 +2376,76 @@ Transport encryption will forces all connections to the SQL Server and PostgreSQ
 **Resolution:**
 [Working with DB Parameter Groups](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithParamGroups.html)
 [Encrypt Amazon RDS Resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html)
+
+
+## Scan Amazon ECR Image with Aqua Security
+
+**Risk:** High
+
+**Target:** ECR
+
+**Compliance:**
+
+**Description**
+
+Aqua Security's container security platform can be used to scan the images present in a client's Amazon Elastic Container Registry (ECR) to identify any images that have not been scanned for vulnerabilities. There could be four reasons for a resource (image) not being scanned, such as it not being present in the ECR repository, not having the latest tag, not having any vulnerabilities, or metadata not being collected by cloud discovery. The primary objective of this process is to ensure that all images in the ECR repository are scanned for vulnerabilities to mitigate any potential security risks.
+
+**Resolution**
+
+[Connecting an Amazon ECR registry](https://support.aquasec.com/support/solutions/articles/16000113789-connecting-an-amazon-ecr-registry)
+
+
+## Scan and Remediate High Vulnerability Images Policy
+
+**Risk:** High
+
+**Target:** ECR
+
+**Compliance:**
+
+**Description**
+
+To ensure that high vulnerability images are identified and addressed, Aqua Security's container security platform is used to scan images for vulnerabilities, specifically focusing on high vulnerabilities. The resources are mapped and their vulnerabilities reported by Aqua, and can be adapted to support multiple severity levels.
+Vulnerabilities in images that have been created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
+By scanning and remediating high vulnerability images in AWS, potential security threats can be proactively identified and mitigated, minimizing the risk of security breaches and other damage to the cloud infrastructure.
+
+**Resolution**
+
+[Aqua Vulnerability Database](https://avd.aquasec.com/nvd/2023)
+
+
+## Scan and Remediate Critical Vulnerability Images Policy
+
+**Risk:** Critical
+
+**Target:** ECR
+
+**Compliance:**
+
+**Description**
+
+To ensure that critical vulnerability images are identified and addressed, Aqua Security's container security platform is used to scan images for vulnerabilities, specifically focusing on high vulnerabilities. The resources are mapped, and their vulnerabilities are reported by Aqua and can be adapted to support multiple severity levels.
+Vulnerabilities in images that have been created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
+Scanning and remediating critical-vulnerability images in AWS can proactively identify and mitigate potential security threats, minimizing the risk of security breaches and other damage to the cloud infrastructure.
+
+**Resolution**
+[Aqua Vulnerability Database](https://avd.aquasec.com/nvd/2023)
+
+
+## Scan and Remediate Medium Vulnerability Images Policy
+
+**Risk:** High
+
+**Target:** ECR
+
+**Compliance:**
+
+**Description**
+
+To ensure that critical vulnerability images are identified and addressed, Aqua Security's container security platform is used to scan images for vulnerabilities, specifically focusing on medium vulnerabilities. The resources are mapped, and their vulnerabilities are reported by Aqua and can be adapted to support multiple severity levels.
+Vulnerabilities in images that have been created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
+Scanning and remediating medium-vulnerability images in AWS can proactively identify and mitigate potential security threats, minimizing the risk of security breaches and other damage to the cloud infrastructure.
+
+**Resolution**
+
+[Aqua Vulnerability Database](https://avd.aquasec.com/nvd/2023)
