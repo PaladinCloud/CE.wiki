@@ -1138,10 +1138,12 @@ To maintain the security of your AWS account, it's crucial to enforce strong pas
 ## Deny Administrative Permissions to Lambda Functions
 **Risk:** High
 
-**Target:** [Lambda](https://docs.aws.amazon.com/lambda/index.html)<br/>
+**Target:** Lambda
+
+**Compliance:**
 
 **Description**<br/>
-Least privileges should be granted to lambda functions. Administrative Access and IAM privileges should never be granted to lambda functions. 
+Denying administrative permissions to Lambda functions is crucial for adhering to the principle of least privilege, enhancing security, meeting compliance standards, improving auditability, and maintaining system stability. Limiting permissions reduces the risk of unauthorized actions, data breaches, and unintended changes while simplifying monitoring and ensuring regulatory compliance. 
 
 **Resolution**<br/>
 [Update Lambda Permissions](https://docs.aws.amazon.com/lambda/latest/dg/lambda-permissions.html)
