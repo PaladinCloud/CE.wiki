@@ -1364,10 +1364,12 @@ Cleaning up unused ElasticIP saves money and prevents misuse.
 ## Restrict Inbound Traffic on Remote Server Administration Port 22
 **Risk:** High 
 
-**Target:** [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+**Target:** Network ACL
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Network ACL should not allow public access to administration server ports.
+Restricting inbound traffic on port 22 is crucial for enhancing security, adhering to the principle of least privilege, preventing brute-force and MITM attacks, and improving auditability. This practice ensures only trusted IPs have access, protects your servers from unauthorized access, and simplifies security audits.
 
 **Resolution:**
 [Update or delete the inbound rules to deny the unrestricted inbound traffic](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html#Rules)
