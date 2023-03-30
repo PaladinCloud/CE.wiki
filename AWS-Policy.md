@@ -1813,6 +1813,15 @@ To safeguard AWS resources against unauthorized access or misuse, denying Lambda
 
 ## Remove Inactive IAM Users after 90 Days
 **Risk:** High
+**Target:** IAM User
+
+**Compliance:** 
+
+**Description:**
+Removing inactive IAM users after 90 days is a best practice for security and compliance. It helps prevent users from having open access to your data and resources, which can lead to a data breach or other security threats. Additionally, removing users who are no longer actively using your services helps ensure that you are only paying for the resources you are using. Lastly, it can help simplify the management of your users and ensure that your IAM policies are up to date.
+
+**Resolution:**
+[Finding unused credentials](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_finding-unused.html)
 
 ## Deny Public Access to Non-allow Listed S3 Buckets
 **Risk:** Critical
