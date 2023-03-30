@@ -1807,6 +1807,14 @@ To safeguard AWS resources against unauthorized access or misuse, denying Lambda
 
 ## Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool
 **Risk:** High
+**Target:** EC2
+
+**Compliance:** 
+
+**Description**
+Scanning EC2 instances monthly using the Qualys Vulnerability Assessment Tool is important for understanding and managing security risks on your cloud infrastructure. The tool can help identify vulnerabilities in software, configurations, and networking components, which can be exploited by malicious actors to gain unauthorized access to your systems or data. By scanning your EC2 instances on a regular basis, you can quickly discover and address any potential security threats in a timely manner. This helps to ensure that the security of your cloud environment is top-notch and that your data is safe and secure.
+
+**Resolution:** [Securing Amazon Web Services with Qualys](https://www.qualys.com/docs/qualys-securing-amazon-web-services.pdf)
 
 ## Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images
 **Risk:** High
