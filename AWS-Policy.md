@@ -1664,10 +1664,12 @@ Updating the EKS cluster version to the latest is crucial to ensure that the clu
 ## Disable All Inbound Traffic for EKS Cluster Other than TCP Port 443
 **Risk:** high
 
-**Target:** [Elastic Kubernetes Service](https://docs.aws.amazon.com/eks/index.html)
+**Target:** Elastic Kubernetes Service
+
+**Compliance:**
 
 **Description**<br/>
-EKS cluster should be configured to allow traffic only on port 443 to protect your clusters against malicious activities.
+To improve the security of an EKS cluster, it's advisable to disable all inbound traffic except for TCP port 443. This practice helps protect against network-based attacks, limits access to authorized users, ensures confidentiality through SSL/TLS encryption, and facilitates compliance with applicable regulations.
 
 **Resolution:**
 [Allow access only on TCP port 443 by updating the Security groups associated with AWS EKS cluster](https://docs.aws.amazon.com/eks/latest/userguide/sec-group-reqs.html)
