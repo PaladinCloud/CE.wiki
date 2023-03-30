@@ -1377,10 +1377,12 @@ Restricting inbound traffic on port 22 is crucial for enhancing security, adheri
 ## Restrict Inbound Traffic on Remote Server Administration Port 3389
 **Risk:** High 
 
-**Target:** [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+**Target:** Network ACL
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Network ACL should not allow public access to administration server ports.
+Ensure Amazon VPC NACLs restrict inbound traffic on TCP ports 22 (SSH) and 3389 (RDP) to trusted IPs or IP ranges, implementing the Principle of Least Privilege and minimizing attack surfaces. Exposing these ports to the internet increases the risk of malicious activities; therefore, limit access to known and trusted IP addresses.
 
 **Resolution:**
 [Update or delete the inbound rules to deny the unrestricted inbound traffic](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html#Rules)
