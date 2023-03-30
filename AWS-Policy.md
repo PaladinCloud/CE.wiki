@@ -2093,6 +2093,18 @@ S5 vulnerability can enable attackers to gain control of a target system and aff
 ## Ensure that no Guard Duty Findings are Found for an EC2 Instance
 **Risk:** High
 
+**Target:** EC2
+
+**Compliance:**
+
+**Description:**
+Address AWS GuardDuty findings to protect your AWS infrastructure from security threats. GuardDuty, a managed threat detection service, monitors logs for malicious activity and generates findings for suspicious behavior. By using these findings, you can evaluate your AWS infrastructure in an automated manner without additional security hardware or software and integrate alerts into various communication channels.
+
+**Resolution:**
+[Understanding Amazon GuardDuty Findings](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_findings.html)
+
+
+
 ## Check the Expiry Status of the IAM Certificate
 **Risk:** High
 
