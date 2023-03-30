@@ -2061,6 +2061,15 @@ Minimizing the risk of network attacks is crucial when an EC2 instance has a rem
 
 ## Deny S4 Vulnerability on EC2 Instance
 **Risk:** High
+**Target:** EC2
+
+**Compliance:**
+
+**Description:**
+Denying S4 vulnerability on EC2 instances is important for maintaining the security of these servers. S4 vulnerability is a vulnerability that could allow an attacker to gain access to the underlying operating system, giving them the ability to access resources and data. By denying this vulnerability, organizations can ensure that their data and resources remain secure and private. Additionally, denying the S4 vulnerability can help prevent malicious actors from launching attacks on the server, as they will not be able to exploit the vulnerability.
+
+**Resolution:**
+[Security in Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security.html)
 
 ## Deny S5 Vulnerability on EC2 Instance
 
