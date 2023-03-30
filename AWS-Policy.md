@@ -2118,6 +2118,16 @@ Address AWS GuardDuty findings to protect your AWS infrastructure from security 
 ## Restrict full IAM Access to Non-Admin IAM Roles
 **Risk:** High
 
+**Target:** IAM Role
+
+**Compliance:**
+
+**Description:**
+Restricting full IAM access to non-admin roles is vital for adhering to the principle of least privilege, enhancing security, ensuring compliance, improving auditability, and maintaining system stability. This practice minimizes the risk of unauthorized actions, breaches, and unintended changes while simplifying audits and promoting regulatory compliance.
+
+**Resolution:**
+[Policies and permissions in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)
+
 ## Assign Standard Region to API Resource
 **Risk:** Low
 
