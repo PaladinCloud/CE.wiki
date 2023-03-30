@@ -758,13 +758,14 @@ The security groups associated with your Redis cache server instances should be 
 ## Set the Rotation Period of IAM Access Keys to 90 Days
 **Risk:** High
 
-**Target:** [IAM access keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html)
+**Target:** IAM User
 
 **Description**<br/>
-Access keys of IAM accounts should be rotated every 90 days to decrease the likelihood of accidental exposures and protect AWS resources against unauthorized access
+Updating Identity and Access Management (IAM) credentials periodically significantly lowers the probability of an undetected compromised access key is used to access parts of your AWS account. Make sure to rotate all IAM user access keys monthly, reducing the risk of unintentional exposure and safeguarding your AWS resources from unauthorized access.
 
 **Resolution**<br/>
 [Rotate your keys](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_RotateAccessKey)
+
 
 ## Deny Full Administrative Privileges to Customer Managed IAM Policy
 **Risk:** High
