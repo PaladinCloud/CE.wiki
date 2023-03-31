@@ -1262,10 +1262,12 @@ Encrypt all the s3 buckets at rest to protect the sensitive contents
 ## Deny HTTP Requests to S3 Bucket
 **Risk:** **High**
 
-**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+**Target:** S3 Bucket
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Set S3 Bucket Policy to deny HTTP requests
+Denying HTTP requests to S3 buckets is crucial for enhancing security, data privacy, compliance, and data integrity while promoting industry best practices. By using encrypted protocols like HTTPS instead of HTTP, you protect data during transmission, ensure regulatory compliance, and maintain data integrity.
 
 **Resolution**<br/>
 [Create a bucket policy that explicitly denies access when SecureTransport:false](https://aws.amazon.com/premiumsupport/knowledge-center/s3-bucket-policy-for-config-rule/)
