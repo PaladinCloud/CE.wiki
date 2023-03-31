@@ -1249,12 +1249,15 @@ Using your own KMS CMK customer-managed keys to encrypt Amazon EFS file systems 
 [Create Customer Managed Key](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
 
 ## Encrypt S3 Buckets at Rest
+
 **Risk:** **High**
 
-**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+**Target:** S3 Bucket
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Encrypt all the s3 buckets at rest to protect the sensitive contents
+Enable encryption at rest for Amazon S3 buckets to protect sensitive content using AWS S3-managed or KMS-managed keys. Implement encryption at both the bucket and object levels to defend against unauthorized access and ensure secure data storage and retrieval.
 
 **Resolution**<br/>
 [Enable encryption for S3 buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-encryption.html)
