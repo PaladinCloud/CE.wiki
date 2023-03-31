@@ -1252,7 +1252,7 @@ Using your own KMS CMK customer-managed keys to encrypt Amazon EFS file systems 
 
 **Risk:** **High**
 
-**Target:** S3 Bucket
+**Target:** S3 
 
 **Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
@@ -1265,7 +1265,7 @@ Enable encryption at rest for Amazon S3 buckets to protect sensitive content usi
 ## Deny HTTP Requests to S3 Bucket
 **Risk:** **High**
 
-**Target:** S3 Bucket
+**Target:** S3
 
 **Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
@@ -2199,6 +2199,15 @@ Restricting full IAM access to non-admin roles is vital for adhering to the prin
 ## Deny Hosting Website or Redirecting Requests for S3 Bucket
 **Risk:** High
 
+**Target:** S3
+
+**Compliance:** 
+
+**Description**
+Denying hosting websites or redirecting requests for S3 buckets enhances security, prevents data leakage, ensures access control, maintains compliance, and simplifies resource management. This practice safeguards sensitive data, adheres to regulatory requirements, and promotes efficient infrastructure management.
+
+**Resolution**
+[Setting permissions for website access](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteAccessPermissionsReqd.html)
 
 ## Deny Listed Privileges to Service Account
 
