@@ -377,10 +377,12 @@ To enhance the security and management of API activity in your AWS cloud account
 ## Restrict Internet Access to Security Group with SSH Port 22
 **Risk: High**
 
-**Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** Security Group
+
+**Compliance:**
 
 **Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as SSH to port 22.
+Restricting internet access to the Security Group with SSH Port 22 enhances security by minimizing potential entry points for unauthorized users, controlling access, reducing the risk of brute force attacks, improving auditing and monitoring, and ensuring compliance with security policies.
 
 **Resolution**<br/>
 [Update Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
@@ -536,10 +538,12 @@ Enabling encryption at rest for Amazon DAX cache clusters ensures data protectio
 ## Enable VPC Flow Logs for All VPCs
 **Risk:** High
 
-**Target:** [VPC](https://docs.aws.amazon.com/toolkit-for-visual-studio/latest/user-guide/vpc-tkv.html) 
+**Target:** VPC
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon [CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_architecture.html) Logs. It is recommended that VPC Flow Logs be enabled for packet "Rejects" for VPCs.
+Enabling VPC Flow Logs for all VPCs is important to monitor and analyze network traffic within a VPC environment, investigate security incidents, comply with regulatory requirements related to data protection and security, and improve overall security posture by identifying potential vulnerabilities and taking proactive measures to prevent security threats.
 
 **Resolution**<br/>
 [Enable Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)
