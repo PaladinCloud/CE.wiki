@@ -1366,12 +1366,15 @@ Using general purpose SSDs will cut down on AWS RDS costs
 [Modify RDS instances storage type configuration](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.DBInstance.Modifying.html)
 
 ##  Delete Unused Elastic IPs
+
 **Risk:** High 
 
-**Target:** [ElasticIP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
+**Target:** ElasticIP
+
+**Compliance:**
 
 **Description**<br/>
-Cleaning up unused ElasticIP saves money and prevents misuse.
+Deleting unused Elastic IPs can result in cost savings, resource optimization, simplified management, improved security, and compliance with regulatory requirements. By removing unused Elastic IPs, you can save money, reduce the complexity of your infrastructure, improve security, meet compliance requirements, and optimize your AWS usage.
 
 **Resolution:**
 [Disassociate an ElasticIP](https://docs.aws.amazon.com/cli/latest/reference/ec2/disassociate-address.html)
