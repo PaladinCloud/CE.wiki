@@ -2009,7 +2009,18 @@ To reduce the cost of your monthly AWS bill, it's recommended to identify any Am
 **Risk:** Medium
 
 ## Check the Expiry Status of the ACM Certificate
+
 **Risk:** High
+
+**Target:** ACM Certificate
+
+**Compliance:**
+
+**Description**
+To comply with Amazon Security Best Practices, remove all expired SSL/TLS certificates managed by AWS Certificate Manager. This prevents accidental deployment of invalid certificates to resources like Elastic Load Balancing, which could cause errors and harm your web application or website's reputation.
+
+**Resolution**
+[Check a certificate's renewal status](https://docs.aws.amazon.com/acm/latest/userguide/check-certificate-renewal-status.html)
 
 ## Enable EMR Data Encryption
 **Risk:** Critical
@@ -2022,7 +2033,8 @@ To reduce the cost of your monthly AWS bill, it's recommended to identify any Am
 
 **Compliance:** 
 
-**Description:** It is essential to keep your AWS Auto Scaling Groups (ASGs) launch configuration up to date to prevent your application performance from being negatively impacted and to avoid downtime. If the ASGs fail to launch new EC2 instances due to inactive (deleted) Security Groups, the scaling mechanism cannot add compute resources to handle the traffic load.
+**Description:** 
+It is essential to keep your AWS Auto Scaling Groups (ASGs) launch configuration up to date to prevent your application performance from being negatively impacted and to avoid downtime. If the ASGs fail to launch new EC2 instances due to inactive (deleted) Security Groups, the scaling mechanism cannot add compute resources to handle the traffic load.
 
 To fix this, replace the unhealthy ASGs with a valid launch configuration that references one or more active Security Groups (SGs).
 
