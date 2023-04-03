@@ -2131,7 +2131,18 @@ Enabling access logs for CloudFront and attaching them to a specified S3 bucket 
 
 
 ## Enable Access Log for App ELB and Attach to the Mentioned Bucket
+
 **Risk:** High
+
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+Enabling access logs for App ELB and attaching them to a specified S3 bucket is beneficial for performance monitoring, troubleshooting, security and compliance, user activity analysis, centralized log storage, and cost management. Access logs provide valuable insights into traffic patterns and client behavior, helping you optimize your application, identify potential security threats, and manage resources more effectively.
+
+**Resolution**
+[Enable access logs for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/enable-access-logging.html)
 
 ## Enable Access Log for Classic ELB and Attach to the Mentioned Bucket
 **Risk:** High
