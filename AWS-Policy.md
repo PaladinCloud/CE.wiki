@@ -2497,7 +2497,18 @@ Implementing an Amazon Backup vault access policy not only safeguards AWS backup
 
 
 ## Ensure that All CloudWatch Events from all Accounts are sent to the 'Dedicated ACCOUNTID' Default Event Bus
+
 **Risk:** High
+
+**Target:** Account
+
+**Compliance:**
+
+**Description**
+Sending all CloudWatch Events from all accounts to a dedicated ACCOUNTID default event bus offers advantages such as centralized monitoring and management, simplified cross-account event handling, improved security and governance, efficient incident response, streamlined troubleshooting, and cost optimization. By centralizing events, you can better track activities, maintain consistent security policies, and manage resources more effectively across multiple AWS accounts.
+
+**Resolution**
+[Sending and Receiving Events Between AWS Accounts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/events/CloudWatchEvents-CrossAccountEventDelivery.html)
 
 ## Assign Standard Region to Security Groups
 **Risk:** Low
