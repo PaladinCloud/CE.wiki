@@ -1587,16 +1587,17 @@ Enable CloudFront access logs and attach an S3 bucket
 
 
 ## Check for Underutilized Amazon EBS Volumes
-**Risk:** medium
+**Risk:** High
 
-**Target:**<br/>
-[EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)
+**Target:** Volume
+
+**Compliance:**
 
 **Description**<br/>
-EBS volume with < 1 IOPS per day for the past 7 days 
+Deleting unused Elastic Block Store (EBS) volumes can result in cost savings, improved security, simplified maintenance, and compliance with regulatory requirements. By removing unused volumes, you can reduce costs, decrease your attack surface, simplify maintenance, and meet compliance requirements.
 
 **Resolution:**
-Consider creating a snapshot and deleting the volume to reduce costs.
+[Amazon EBS volumes](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html)
 
 ## Check for Underutilized EC2 Instances
 **Risk:** High
@@ -1705,16 +1706,18 @@ Deleting AWS RDS DB instances running in idle mode can lead to cost savings, imp
 [Deleting a DB instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_DeleteInstance.html)
 
 ## Check for Underutilized Amazon Redshift Clusters
-**Risk:** medium
 
-**Target:**<br/>
-[Redshift](https://docs.aws.amazon.com/redshift/index.html)
+**Risk:** High
+
+**Target:** Redshift
+
+**Compliance:**
 
 **Description**<br/>
-A running cluster has less than 5% cluster-wide average CPU utilization for 99% of the last 7 days.
+Downsizing underused Amazon Redshift clusters can result in cost savings, resource optimization, improved performance, and better scalability. By paying only for the needed resources, you can free up CPU, memory, and storage, improve the performance of other applications, and allocate resources more efficiently.
 
 **Resolution:**
-Consider taking a snapshot and shutting down, or downsize the cluster.
+[Amazon Redshift clusters](https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html)
 
 ## Enable RDS Auto Minor Version Upgrade
 **Risk:** Medium
