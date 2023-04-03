@@ -1601,14 +1601,15 @@ Consider creating a snapshot and deleting the volume to reduce costs.
 ## Check for Underutilized EC2 Instances
 **Risk:** High
 
-**Target:**<br/>
-[EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+**Target:** EC2
+
+**Compliance:**
 
 **Description**<br/>
-EC2 instances running at < 10% CPU and network I/O of 5MB or less for the past 4 or more days will be identiifed.  
+Downsizing underutilized EC2 instances can result in cost savings, resource optimization, improved performance, and better scalability. By paying only for the needed resources, you can free up CPU, memory, and storage, improve the performance of other applications, and allocate resources more efficiently.
 
 **Resolution:**
-Consider a smaller machine or moving the workload to a shared server.
+[Optimizing your cost with Rightsizing Recommendations] (https://docs.aws.amazon.com/cost-management/latest/userguide/ce-rightsizing.html)
 
 
 ## Update Amazon EC2 Instances Generation
@@ -1956,7 +1957,18 @@ Restricting Internet access to a Classic Load Balancer (ELB) is an essential sec
 **Resolution:** [Configure security groups for your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-security-groups.html)
 
 ## Delete Idle Load Balancers
+
 **Risk:** High
+
+**Target:** Classic ELB
+
+**Compliance:**
+
+**Description**
+To reduce the cost of your monthly AWS bill, it's recommended to identify any Amazon Elastic Load Balancers (ELBs) that are not being used and terminate them. An ELB is considered idle when it records less than 100 requests made to it in the past 7 days. The AWS CloudWatch metric 'RequestCount (Sum)' is used to detect such idle ELBs, which records the number of requests completed or connections made during a specified timeframe (1 or 5 minutes) for the HTTP/HTTPS or TCP/SSL listeners.
+
+**Resolution**
+[Delete an Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
 
 ## Assign Standard Region to KMS Resource
 **Risk:** Low
