@@ -2145,7 +2145,18 @@ Enabling access logs for App ELB and attaching them to a specified S3 bucket is 
 [Enable access logs for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/enable-access-logging.html)
 
 ## Enable Access Log for Classic ELB and Attach to the Mentioned Bucket
+
 **Risk:** High
+
+**Target:** Classic ELB
+
+**Compliance:** 
+
+**Description**
+Enabling access logs for Classic ELB and attaching them to a specified S3 bucket provides benefits such as performance monitoring, troubleshooting, security and compliance, user activity analysis, centralized log storage, and cost management. Access logs offer valuable insights into client traffic patterns and user behavior, helping you optimize your application, identify potential security threats, and manage resources more effectively.
+
+**Resolution**
+[Enable access logs for your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/enable-access-logs.html)
 
 ## Restrict Internet Access to EC2 Instance with Remotely Exploitable Vulnerability (S5)
 **Risk:** Critical
@@ -2220,6 +2231,16 @@ Address AWS GuardDuty findings to protect your AWS infrastructure from security 
 
 ## Check the Expiry Status of the IAM Certificate
 **Risk:** High
+
+**Target:** IAM Certificate
+**Compliance:**
+
+**Description**
+Regularly checking the expiry status of IAM certificates is crucial to ensure that they are valid and have not expired. IAM certificates are used for authentication and encryption purposes in AWS, and an expired certificate can lead to security breaches and service interruptions. Renewing IAM certificates before they expire helps maintain the security and availability of AWS resources.
+
+**Resolution**
+[Managed renewal for ACM certificates](https://docs.aws.amazon.com/acm/latest/userguide/managed-renewal.html)
+
 
 ## Restrict full IAM Access to Non-Admin IAM Roles
 **Risk:** High
