@@ -1327,23 +1327,29 @@ Restrict resource execution to default regions to avoid latency and cross-region
 Update identified resource region
 
 ## Clean Up Unused ELB
-**Risk:** Medium
 
-**Target:** [Elastic Load Balancer](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/load-balancer-types.html)
+**Risk:** High
+
+**Target:**  Classic ELB
+
+**Compliance:**
 
 **Description**<br/>
-Cleaning up unused ELB resources saves money and prevents misuse.
+Cleaning up unused Elastic Load Balancers (ELBs) can result in cost savings, resource optimization, improved performance, simplified management, improved security, and free up resources for other applications. By removing unused ELBs, you can save money, prevent conflicts, simplify your infrastructure, improve security, and optimize your AWS usage.
 
 **Resolution:**
 [Delete ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
 
 ## Delete Unused EBS Volumes
+
 **Risk:** High
 
-**Target:** [EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html)
+**Target:** Volume
+
+**Compliance:**
 
 **Description**<br/>
-Cleaning up unused EBS saves money and prevents misuse.
+Deleting unused Elastic Block Store (EBS) volumes can result in cost savings, resource optimization, improved security, simplified maintenance, and compliance with regulatory requirements. By removing unused volumes, you can save money, decrease your attack surface, simplify maintenance, meet compliance requirements, and optimize your AWS usage.
 
 **Resolution:**
 [Delete EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-deleting-volume.html)
@@ -2316,7 +2322,18 @@ Removing any VPC peering connections to non-allow listed AWS accounts is essenti
 **Risk:** Medium
 
 ## Delete Unused Application ELB
+
 **Risk:** High
+
+**Target:** APP ELB
+
+**Compliance:** 
+
+**Description**
+Deleting unused Application Elastic Load Balancers (ELBs) can result in cost savings, resource optimization, improved performance, simplified management, and free up resources for other applications. By removing unused ELBs, you can save money, prevent conflicts, simplify your infrastructure, and optimize your AWS usage.
+
+**Resolution**
+[Delete an Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
 
 ## Enable Private S3 Buckets with Access Logs
 **Risk:** High
