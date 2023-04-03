@@ -1693,14 +1693,15 @@ To improve the security of an EKS cluster, it's advisable to disable all inbound
 ## Delete AWS RDS DB Instances Running in Idle Mode
 **Risk:** High
 
-**Target:**<br/>
-[RDS](https://docs.aws.amazon.com/rds/index.html)
+**Target:** RDS DB
+
+**Compliance:**
 
 **Description**<br/>
-If a DB instance has not had a connection for a prolonged period of time, you can delete the instance to reduce costs. If persistent storage is needed for data on the instance, you can use lower-cost options such as taking and retaining a DB snapshot. Manually created DB snapshots are retained until you delete them.
+Deleting AWS RDS DB instances running in idle mode can lead to cost savings, improved security, simplified maintenance, and better compliance with regulatory requirements. It can help optimize your AWS usage and reduce your attack surface, and ensure that your database is up-to-date and free from vulnerabilities.
 
 **Resolution:**
-Consider taking a snapshot and deleting
+[Deleting a DB instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_DeleteInstance.html)
 
 ## Check for Underutilized Amazon Redshift Clusters
 **Risk:** medium
