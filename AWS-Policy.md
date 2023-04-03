@@ -2114,8 +2114,21 @@ Utilize Amazon IAM Access Analyzer to identify and address security issues relat
 **Resolution**
 [Findings for public and cross-account access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-findings.html)
 
+
 ## Enable Access Log for CloudFront and Attach to the Mentioned Bucket
+
 **Risk:** High
+
+**Target:** Cloud Front
+
+**Compliance:**
+
+**Description**
+Enabling access logs for CloudFront and attaching them to a specified S3 bucket provides several benefits, including monitoring user activity, maintaining security and compliance, troubleshooting issues, optimizing performance, managing costs, and centralizing log storage. These logs offer valuable insights into web traffic patterns and can help improve the overall performance and security of your web application.
+
+**Resolution**
+[Configuring and using standard logs (access logs)](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/AccessLogs.html)
+
 
 ## Enable Access Log for App ELB and Attach to the Mentioned Bucket
 **Risk:** High
