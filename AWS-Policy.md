@@ -2349,7 +2349,19 @@ When dealing with critical business data in production environments, it is stron
 
 
 ## Enable AWS Guard Duty Service across All Regions and Accounts
+
 **Risk:** High
+
+**Target:** Account
+
+**Compliance:**
+
+**Description**
+Enabling AWS GuardDuty across all regions and accounts is essential for comprehensive security coverage. It provides centralized security monitoring, ensures consistent security posture, enables faster detection and response to threats, and can lead to cost savings by reducing the need for manual security monitoring. By covering all AWS resources in your organization, you better protect your environment from unauthorized access, data leaks, and other malicious activities.
+
+**Resolution**
+[Guard duty-enabled-centralized](https://docs.aws.amazon.com/config/latest/developerguide/guardduty-enabled-centralized.html)
+
 
 ## Deny Public Access in Default Security Group
 **Risk:** Critical
