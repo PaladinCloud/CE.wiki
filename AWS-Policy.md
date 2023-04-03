@@ -1849,7 +1849,21 @@ Scanning EC2 instances monthly using the Qualys Vulnerability Assessment Tool is
 **Resolution:** [Securing Amazon Web Services with Qualys](https://www.qualys.com/docs/qualys-securing-amazon-web-services.pdf)
 
 ## Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images
+
 **Risk:** High
+
+**Target:** Auto Scaling Group
+
+**Compliance:**
+
+**Description:**
+
+Make sure your AWS Auto Scaling Groups (ASGs) launch configuration refers to an active Amazon Machine Image (AMI) to keep the auto-scaling process functioning correctly.
+
+If your ASGs cannot launch new EC2 instances due to invalid (removed) AMIs, the scaling mechanism will be unable to allocate additional computing resources to manage the workload, resulting in a substantial negative impact on your application's performance.
+
+**Resolution**
+[Launch configurations](https://docs.aws.amazon.com/autoscaling/ec2/userguide/launch-configurations.html)
 
 ## Remove Inactive IAM Users after 90 Days
 **Risk:** High
@@ -2409,7 +2423,19 @@ To ensure security, SQS policies must restrict access to the queues. In line wit
 **Risk:** High
 
 ## Configure AWS Backup Vault Access Policy
+
 **Risk:** High
+
+**Target:** Backup Vault
+
+**Compliance:**
+
+**Description**
+Implementing an Amazon Backup vault access policy not only safeguards AWS backups but also provides better control over user permissions. This added layer of protection maintains the integrity of your data and ensures a reliable recovery process when needed.
+
+**Resolution**
+[Setting access policies on backup vaults](https://docs.aws.amazon.com/aws-backup/latest/devguide/creating-a-vault-access-policy.html)
+
 
 ## Ensure that All CloudWatch Events from all Accounts are sent to the 'Dedicated ACCOUNTID' Default Event Bus
 **Risk:** High
