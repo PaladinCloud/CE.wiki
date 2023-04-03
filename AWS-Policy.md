@@ -35,7 +35,7 @@
 1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#Configure-Log-Metric-Filter-and-Alarm-for-Unauthorized-API-Calls)
 1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-VPC-Changes)
 1. [**Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images**](#Ensure-AWS-Launch-Configurations-Are-Utilizing-Active-Amazon-Machine-Images)
-1. [**Configure Task Log Driver**](#Configure-Task-Log-Driver)
+1. [**Configure ECS Task Definition Log Driver**](#Configure-ECS-Task-Definition-Log-Driver)
 1. [**Resolve IAM Access Analyzer Findings**](#Resolve-IAM-Access-Analyzer-Findings)
 1. [**Enable AWS Guard Duty Service across All Regions and Accounts**](#Resolve-IAM-Access-Analyzer-Findings)
 1. [**Enable Access Log for CloudFront and Attach to the Mentioned Bucket**](#Enable-Access-Log-for-CloudFront-and-Attach-to-the-Mentioned-Bucket)
@@ -2074,11 +2074,33 @@ Amazon DMS provides encryption for replication instance storage and endpoint con
 [Security in AWS database migration service](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Security.html)
 
 
-## Configure Task Log Driver
+## Configure ECS Task Definition Log Driver
+
 **Risk:** High
 
+**Target:** ECS Task Definition
+
+**Compliance:**
+
+**Description**
+Configure a log driver for containers in Amazon ECS task definitions to effectively manage logs. This enables centralized logging, additional operational capabilities and prevents logs from consuming disk space on ECS container instances.
+
+**Resolution**
+[Using the awslogs log driver](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/using_awslogs.html)
+
 ## Resolve IAM Access Analyzer Findings
+
 **Risk:** High
+
+**Target:** Access Analyzer
+
+**Compliance:**
+
+**Decription**
+Utilize Amazon IAM Access Analyzer to identify and address security issues related to public or untrusted cross-account access in your AWS environment. This feature analyzes resource-based policies, generates findings, and helps maintain the principle of least privilege by continuously monitoring policy changes, thus reducing the need for manual checks.
+
+**Resolution**
+[Findings for public and cross-account access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-findings.html)
 
 ## Enable Access Log for CloudFront and Attach to the Mentioned Bucket
 **Risk:** High
