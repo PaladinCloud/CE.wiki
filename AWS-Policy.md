@@ -2568,44 +2568,59 @@ Assigning mandatory tags to AWS Elastic File System can help with cost managemen
 [Create Tags](https://docs.aws.amazon.com/efs/latest/ug/API_CreateTags.html)
 
 ## Assign Mandatory Tags to AWS Elastic MapReduce
+
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** Elastic Map Reduce
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to AWS Elastic MapReduce can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Enforce tagging of Amazon EMR clusters at launch](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/enforce-tagging-of-amazon-emr-clusters-at-launch.html)
 
 ## Assign Mandatory Tags to Lambda Functions
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** Lambda
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to Lambda functions can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Using tags on Lambda functions](https://docs.aws.amazon.com/lambda/latest/dg/configuration-tags.html)
 
 ## Assign Mandatory Tags to RDS Database
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** RDS DB
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to RDS database can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Enforce automatic tagging of Amazon RDS databases at launch](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/enforce-automatic-tagging-of-amazon-rds-databases-at-launch.html)
+
+
 
 ## Assign Mandatory Tags to Redshift
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** Redshift
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to Redshift can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Tagging resources in Amazon Redshift](https://docs.aws.amazon.com/redshift/latest/mgmt/amazon-redshift-tagging.html)
 
 ## Assign Mandatory Tags to S3
 **Risk:** High
@@ -2748,6 +2763,16 @@ Assigning mandatory tags to Elasticache can help with cost management, resource 
 
 ## Assign Mandatory Tags to AWS Key Management Services
 **Risk:** High
+
+**Target:** Key Management Services
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to AWS Key Management Services can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Tagging Keys](https://docs.aws.amazon.com/kms/latest/developerguide/tagging-keys.html)
 
 ## Deny Public Access to RDS Database Endpoints
 
