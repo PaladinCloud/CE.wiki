@@ -1107,10 +1107,18 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Assign Mandatory Tags to Network Interface
 **Risk: High**
-**Target:**
+
+**Target:** Network Interface
+
 **Compliance:**
+
 **Description**
+Assigning mandatory tags to Network Interface can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
 **Resolution**
+[Network Interfaces - Update Tag](https://learn.microsoft.com/en-us/rest/api/virtualnetwork/network-interfaces/update-tags?tabs=HTTP)
+
+
 
 ## Assign Mandatory Tags to Load Balancer
 **Risk: High**
@@ -1418,19 +1426,42 @@ Assigning mandatory tags to MySQL Server can help with cost management, resource
 ## Assign Mandatory Tags to Network Security Group
 **Risk:** High
 
+**Target:** Network Security Group
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Network Security Group can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Network Security Groups - Update Tags](https://learn.microsoft.com/en-us/rest/api/virtualnetwork/network-security-groups/update-tags?tabs=HTTP)
+
+
 ## Assign Mandatory Tags to Resource Group
 **Risk:** High
-**Target:**
+
+**Target:** Resource Group
+
 **Compliance:**
+
 **Description**
+Assigning mandatory tags to Resource Group can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
 **Resolution**
+[Use tags to organize your Azure resources and management hierarchy](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources?tabs=json)
 
 ## Assign Mandatory Tags to Security Center
 **Risk:** High
-**Target:**
+
+**Target:** Security Centre
+
 **Compliance:**
+
 **Description**
+Assigning mandatory tags to Security center can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
 **Resolution**
+[required-tag](https://docs.aws.amazon.com/config/latest/developerguide/required-tags.html)
 
 ## Assign Mandatory Tags to SQL Database
 **Risk:** High
