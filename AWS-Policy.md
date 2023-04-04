@@ -2004,6 +2004,16 @@ To reduce the cost of your monthly AWS bill, it's recommended to identify any Am
 ## Assign Mandatory Tags to Classic ELB
 **Risk:** High
 
+**Target:** Classic ELB
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Classic ELB (Elastic Load Balancer) can provide several benefits, including improved resource management, cost tracking, enhanced visibility, security, and streamlined operations. These tags can help track and manage ELBs, optimize resource allocation, analyze cost, identify and group related ELBs, restrict access to load balancers, and automate routine tasks.
+
+**Resolution**
+[Tag your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/add-remove-tags.html)
+
 ## Assign Mandatory Tags to Elastic Search Resources
 **Risk:** High
 
@@ -2478,53 +2488,183 @@ To ensure security, SQS policies must restrict access to the queues. In line wit
 ## Assign Mandatory Tags to Application ELB
 **Risk:** High
 
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Application Elastic Load Balancers (ELBs) is important for identifying resources, allocating costs, automation, security, and compliance purposes. Mandatory tags ensure consistency, manageability, cost-effectiveness, security, and compliance across your AWS infrastructure.
+
+**Resolution**
+[Tag your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/add-remove-tags.html)
+
 ## Assign Mandatory Tags to Auto-Scaling Groups
 **Risk:** High
+**Target:** Auto Scaling Group
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Auto-Scaling Groups (ASGs) is important for identifying resources, cost allocation, and automation purposes. This practice guarantees consistency, manageability, and cost-effectiveness across your AWS infrastructure.
+
+**Resolution**
+[Tag Auto Scaling groups and instances](https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-tagging.html)
 
 ## Assign Mandatory Tags to CloudFront
 **Risk:** High
 
+**Target:** CloudFront
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Cloud Front can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Tagging Amazon CloudFront distributions](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/tagging.html)
+
 ## Assign Mandatory Tags to DynamoDB
 **Risk:** High
 
+**Target:** DynamoDB
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to DynamoDB can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Help enforce DynamoDB tagging](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/help-enforce-dynamodb-tagging.html)
+
 ## Assign Mandatory Tags to AWS Elastic File System
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to AWS Elastic MapReduce
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to Lambda Functions
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to RDS Database
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to Redshift
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to S3
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to Network Security Group
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to EBS snapshots
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to Cloud Formation Stacks
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to Subnets
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to VPNGateway
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to EBS Volumes
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Mandatory Tags to VPC
 **Risk:** High
+**Target:** APP ELB
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Configure AWS Backup Vault Access Policy
 
