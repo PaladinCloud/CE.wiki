@@ -1107,9 +1107,23 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 
 ## Assign Mandatory Tags to Network Interface
 **Risk: High**
+**Target:**
+**Compliance:**
+**Description**
+**Resolution**
 
 ## Assign Mandatory Tags to Load Balancer
 **Risk: High**
+
+**Target:** Load Balancer
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Load balancer can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Tags for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-tags.html
 
 ## Enable Auditing for Advanced Data Security SQL Server 
 **Risk: Medium**
@@ -1349,35 +1363,102 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 ## Assign Mandatory Tags to Blob Container
 **Risk:** High
 
+**Target:** Blob Container
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Blob containers can provide several benefits, including improved data governance, better resource allocation, enhanced data visibility, improved security, and streamlined operations. These tags help to properly classify and label data, track resource usage, restrict access to sensitive data, automate routine tasks, and optimize resource allocation.
+
+**Resolution**
+[Set Blob Tags](https://learn.microsoft.com/en-us/rest/api/storageservices/set-blob-tags?tabs=azure-ad)
+
 ## Assign Mandatory Tags to Databricks
 **Risk:** High
+**Target:** Databricks
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Data Bricks can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Monitor usage using cluster and pool tags](https://docs.databricks.com/administration-guide/account-settings/usage-detail-tags-aws.html)
 
 ## Assign Mandatory Tags to Disk
+
 **Risk:** High
 
+**Target:** Disk
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Disks can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Use tags to organize your Azure resources and management hierarchy](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources?tabs=json)
+
+
 ## Assign Mandatory Tags to MySQL Server
+
 **Risk:** High
+
+**Target:** MySQL Server
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to MySQL Server can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Manage MySQL servers](https://learn.microsoft.com/en-us/cli/azure/mysql/server?view=azure-cli-latest)
+
 
 ## Assign Mandatory Tags to Network Security Group
 **Risk:** High
 
 ## Assign Mandatory Tags to Resource Group
 **Risk:** High
+**Target:**
+**Compliance:**
+**Description**
+**Resolution**
 
 ## Assign Mandatory Tags to Security Center
 **Risk:** High
+**Target:**
+**Compliance:**
+**Description**
+**Resolution**
 
 ## Assign Mandatory Tags to SQL Database
 **Risk:** High
+**Target:**
+**Compliance:**
+**Description**
+**Resolution**
 
 ##Assign Mandatory Tags to SQL Server
 **Risk:** High
+**Target:**
+**Compliance:**
+**Description**
+**Resolution**
 
 ## Assign Mandatory Tags to Virtual Machine
 **Risk:** High
+**Target:**
+**Compliance:**
+**Description**
+**Resolution**
 
 ## Assign Mandatory Tags Virtual Network 
 **Risk:** High
+**Target:**
+**Compliance:**
+**Description**
+**Resolution**
 
 ## Create AWS KMS Customer Master Key for Database-Tier
 **Risk:** High
