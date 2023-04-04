@@ -403,10 +403,12 @@ Block public access to ports to prevent network attacks and abuse associated wit
 ## Delete Unused Security Groups 
 **Risk:** High
 
-**Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+**Target:** Security Group
+
+**Compliance:**
 
 **Description**<br/>
-Cleaning up unused Security Groups is best practice to keep the Security Groups up to date, relevant and avoid misuse.
+Deleting unused security groups in AWS is important to ensure security and effective management of AWS resources. Unused security groups can pose a security risk if they contain outdated or unnecessary rules or if they are created for temporary purposes and forgotten. They can also clutter the AWS environment and make it challenging to manage security groups effectively. Regularly reviewing and deleting unused security groups is a security best practice to help prevent unauthorized access and ensure AWS resources are secure and well-managed.
 
 **Resolution:**
 [Delete unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
@@ -2444,7 +2446,18 @@ Deleting unused Application Elastic Load Balancers (ELBs) can result in cost sav
 [Delete an Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
 
 ## Enable Private S3 Buckets with Access Logs
+
 **Risk:** High
+
+**Target:** S3
+
+**Compliance:**
+
+**Description**
+To track access requests for security and access auditability, enable Amazon S3's Server Access Logging feature for your S3 buckets. This feature creates detailed records of request type, resources, and processing date/time, which can provide valuable data for security, compliance audits, user behavior analysis, and S3 billing insights. Note that the feature is not enabled by default.
+
+**Resolution**
+[Blocking public access to your Amazon S3 storage](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html)
 
 ## Deny Public Access to Non-Allow listed SQS Resources 
 
