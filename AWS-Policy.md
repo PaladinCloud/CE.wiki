@@ -2036,6 +2036,16 @@ Assigning mandatory tags to Classic ELB (Elastic Load Balancer) can provide seve
 ## Assign Mandatory Tags to Elastic Search Resources
 **Risk:** High
 
+**Target:** Elasticsearch
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Elastic Search Resources can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Tagging AWS resources](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
+
 ## Prevent Unauthorized CloudFront Content Distribution
 **Risk:** Medium
 
@@ -2677,43 +2687,56 @@ Assigning mandatory tags to Cloud Formation Stacks can help with cost management
 
 ## Assign Mandatory Tags to Subnets
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** Subnet
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to Subnets can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[AWS::EC2::Subnet](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-subnet.html)
 
 ## Assign Mandatory Tags to VPNGateway
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** VPN Gateway
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to VPN Gateway can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[VpnGateway]
+(https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_VpnGateway.html)
 
 ## Assign Mandatory Tags to EBS Volumes
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** Volume
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to EBS Volumes can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Tag your Amazon EC2 resources](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
 
 ## Assign Mandatory Tags to VPC
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** VPC
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to VPC can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Tag your Amazon EC2 resources](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
 
 ## Configure AWS Backup Vault Access Policy
 
