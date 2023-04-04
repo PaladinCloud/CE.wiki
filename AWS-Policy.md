@@ -1762,6 +1762,15 @@ AWS Athena is an interactive query service that allows you to analyze data in Am
 ## Assign Mandatory Tags to ECS Task Definition
 **Risk:** High
 
+**Target:** ECS Task Definition
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to ECS Task Definition can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Tagging your Amazon ECS resources](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-using-tags.html)
 
 ## Assign Standard Regions to Security Groups
 **Risk:** Low
@@ -1898,6 +1907,16 @@ To protect against malicious public data exposure, ensure that public access is 
 
 ## Assign Mandatory Tags to ECS Cluster 
 **Risk:** High
+
+**Target:** ECS Cluster
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to ECS Cluster can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Tagging your Amazon ECS resources](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-using-tags.html)
 
 ## Ensure that Ports Associated with Security Group and ALB are Same
 
@@ -2538,13 +2557,15 @@ Assigning mandatory tags to DynamoDB can help with cost management, resource man
 
 ## Assign Mandatory Tags to AWS Elastic File System
 **Risk:** High
-**Target:** APP ELB
+**Target:** Elastic File System
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to AWS Elastic File System can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Create Tags](https://docs.aws.amazon.com/efs/latest/ug/API_CreateTags.html)
 
 ## Assign Mandatory Tags to AWS Elastic MapReduce
 **Risk:** High
@@ -2699,10 +2720,31 @@ Sending all CloudWatch Events from all accounts to a dedicated ACCOUNTID default
 **Risk:** Low
 
 ## Assign Mandatory Tags to EC2 Instance
+
 **Risk:** High
+
+**Target:** EC2
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to EC2 Instance can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Tag your Amazon EC2 resources](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
 
 ## Assign Mandatory Tags to Elasticache
 **Risk:** High
+
+**Target:** ElastiCache
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Elasticache can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Tag Elasticache](https://docs.aws.amazon.com/AmazonElastiCache/latest/APIReference/API_Tag.html)
 
 ## Assign Mandatory Tags to AWS Key Management Services
 **Risk:** High
