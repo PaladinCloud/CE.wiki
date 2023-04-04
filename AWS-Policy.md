@@ -2624,43 +2624,56 @@ Assigning mandatory tags to Redshift can help with cost management, resource man
 
 ## Assign Mandatory Tags to S3
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** S3
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to S3 can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Tagging and access control policies](https://docs.aws.amazon.com/AmazonS3/latest/userguide/tagging-and-policies.html)
 
 ## Assign Mandatory Tags to Network Security Group
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** Security Group
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to Network Security Group center can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Work with security groups](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+
 
 ## Assign Mandatory Tags to EBS snapshots
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** Snapshot
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to EBS Snapshots center can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Create Amazon EBS snapshots](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-snapshot.html)
 
 ## Assign Mandatory Tags to Cloud Formation Stacks
 **Risk:** High
-**Target:** APP ELB
+
+**Target:** Stack
 
 **Compliance:**
 
 **Description**
+Assigning mandatory tags to Cloud Formation Stacks can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
+[Required-tags](https://docs.aws.amazon.com/config/latest/developerguide/required-tags.html)
 
 ## Assign Mandatory Tags to Subnets
 **Risk:** High
