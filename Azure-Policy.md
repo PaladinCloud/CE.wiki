@@ -1208,6 +1208,16 @@ Enabling log alerts for Load Balancer events in Azure is essential for security,
 ## Enable Log Alert for Account Delete VM
 **Risk:** High
 
+**Target:** Subscription
+
+**Compliance:**
+
+**Description**
+Enabling log alerts for account deletion of virtual machines (VMs) in Microsoft Azure is crucial for preventing accidental or unauthorized deletion of critical VMs and their associated data, maintaining the security and integrity of an organization's cloud infrastructure, and ensuring compliance with regulatory requirements. This alert enables administrators to receive immediate notifications when a specific account deletes a VM, allowing them to take prompt action to restore any deleted VMs and investigate any unauthorized deletion attempts. Log alerts also provide valuable insights into who initiated the deletion and when it occurred, enabling administrators to track any suspicious or malicious activity.
+
+**Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
+
 ## Enable Log Alert for Create/Update SQL DB
 **Risk:** High
 
@@ -1676,25 +1686,30 @@ Enabling log alerts for Delete PostgreSQL Database events in Azure is essential 
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Enabling log alerts for Delete Security Solution events in Azure is essential for security, compliance, configuration management, troubleshooting, visibility, and promoting accountability. It helps detect unauthorized activities, maintain audit trails, identify misconfigurations, minimize downtime, manage security infrastructure effectively, and encourage responsible practices within the organization.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Delete VM
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for deleting virtual machines (VMs) in Microsoft Azure is crucial for preventing accidental or unauthorized VM deletions and maintaining the security and integrity of an organization's cloud infrastructure. This alert provides immediate notifications when a VM is deleted, allowing administrators to take prompt action to restore any deleted VMs and investigate unauthorized deletion attempts. Log alerts also provide insights into who initiated the deletion and when it occurred, enabling administrators to track any suspicious or malicious activity. Moreover, log alerts for deleting VMs are important for compliance and regulatory requirements.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
+
 
 ## Provision Active Directory Administrator for SQL Servers
 
@@ -1715,37 +1730,45 @@ Enabling log alerts for Delete PostgreSQL Database events in Azure is essential 
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for deleting storage accounts in Microsoft Azure is crucial for preventing accidental or unauthorized deletion of critical data, maintaining data security and integrity, and ensuring compliance with regulatory requirements. This alert enables administrators to receive immediate notifications when a storage account is deleted, allowing them to take prompt action to restore any deleted data and investigate any unauthorized deletion attempts. Additionally, log alerts provide insights into who initiated the deletion and when it occurred, enabling administrators to track any suspicious or malicious activity.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable log Alert for Rename SQL DB
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for renaming SQL databases in Microsoft Azure is crucial for preventing accidental or unauthorized renaming of critical databases, maintaining the security and integrity of an organization's cloud infrastructure, and ensuring compliance with regulatory requirements. This alert provides immediate notifications when a database is renamed, allowing administrators to take prompt action to restore any renamed databases and investigate unauthorized renaming attempts. Log alerts also provide insights into who initiated the renaming and when it occurred, enabling administrators to track any suspicious or malicious activity. Moreover, log alerts for renaming databases are important for compliance and regulatory requirements. 
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable log Alert for Create/Update Security Solution
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+"Enabling log alerts for creating or updating security solutions in Microsoft Azure is crucial for maintaining the security and integrity of an organization's cloud infrastructure. This alert provides immediate notifications when a ""Create"" or ""Update Security Solution"" event occurs, enabling administrators to take prompt action to investigate any unauthorized creation or modification attempts. Azure activity log alerts are activated whenever a new activity log event that matches the condition specified in the alert occurs, and in this case, the alert condition searches for Security Activity Logs that have ""any"" level, with ""any"" status and event initiated by ""any"".
+
+By monitoring Azure accounts for ""Create"" or ""Update Security Solution"" events, administrators can gain insights into the changes made for their Azure Security Solutions and can reduce the time it takes to detect suspicious activity. Log alerts for creating or updating security solutions are also important for compliance and regulatory requirements, as most compliance frameworks require organizations to monitor and track activities that involve creating or modifying security solutions. "
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Update Key Vault Activity
 
