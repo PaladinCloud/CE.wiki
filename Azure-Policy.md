@@ -774,12 +774,15 @@ Encrypt data in-transit.
 <!--- policy --->
 
 ## Configure SQL Audit Action Groups
+
 **Risk:** High
 
-**Target:** [Azure SQL](https://docs.microsoft.com/en-us/azure/azure-sql/?view=azuresql)
+**Target:** SQL Server
+
+**Compliance:**
 
 **Description**<br/>
-Capturing Audit information is critical for operational and incident management support.  Set SUCCESSFUL_DATABASE_AUTHENTICATION_GROUP, FAILED_DATABASE_AUTHENTICATION_GROUP, and BATCH_COMPLETED_GROUP to ensure thorough audit logging.
+To capture critical activity on SQL databases and servers, ensure proper configuration of the "AuditActionGroup" property in the auditing policy implemented at the Microsoft Azure SQL server level. Enable SQL database auditing and configure the "AuditActionGroup" property to include the SUCCESSFUL_DATABASE_AUTHENTICATION_GROUP, FAILED_DATABASE_AUTHENTICATION_GROUP, and BATCH_COMPLETED_GROUP action groups for comprehensive audit logging of SQL servers and hosted databases.
 
 **Resolution**<br/>
 [Configure Audit Action Group](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-ver16)
@@ -1182,46 +1185,167 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 **Risk: High**
 
 ## Configure Metric Alert Rules on Batch Accounts
+
 **Risk: High**
+
+**Target:** Batch Accounts
+
+**Compliance:**
+
+**Description**
+Configuring metric alert rules on Batch Accounts in Azure helps proactively monitor system performance and availability, trigger alerts based on defined thresholds for Batch account metrics, and prevent potential downtime or performance issues. This ensures efficient and effective operation of the Batch service.
+
+**Resolution**
+[Batch metrics, alerts, and logs for diagnostic evaluation and monitoring](https://learn.microsoft.com/en-us/azure/batch/batch-diagnostics)
 
 ## Enable Diagnostic Logs in Batch Accounts 
+
 **Risk: High**
 
+**Target:** Batch Accounts
+
+**Compliance:**
+
+**Description**
+Enabling diagnostic logs in Batch Accounts in Azure provides insights into system behavior, improves system uptime, and reduces MTTR by identifying potential issues and their root causes. These logs can be used for performance monitoring, auditing, and security analysis, and analyzed with various Azure tools for valuable insights and trend identification.
+
+**Resolution**
+[Batch metrics, alerts, and logs for diagnostic evaluation and monitoring](https://learn.microsoft.com/en-us/azure/batch/batch-diagnostics)
+
 ## Enable Diagnostic Logs in Service Bus
+
 **Risk: High**
+
+**Target:** Name Spaces
+
+**Compliance:**
+
+**Description**
+Enabling diagnostic logs in Azure Service Bus is essential for maintaining system visibility, identifying potential issues, and improving system uptime and performance. These logs provide insights into messaging operations, message delivery, and security events, and can be analyzed with Azure tools for monitoring, auditing, and security analysis.
+
+**Resolution**
+[Monitoring Azure Service Bus data reference](https://learn.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus-reference)
 
 ## Enable Azure Storage Account Customer Managed Keys
 **Risk: High**
 
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
+
 ## Enable Web Tier Customer Managed Keys
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Install Vulnerability Assessment Solution on Virtual Machines
 **Risk: High**
 
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
+
 ## Install Monitoring Agent on Machines
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Use a Vulnerability Assessment Solution to Remediate Vulnerabilities
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Configure Email in Data Security Settings
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Azure Threat Detection on SQL Server
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Install Endpoint Protection for VM
+
 **Risk: High**
 
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
+
 ## Configure Container Security
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Disable Plain FTP Deployment
 **Risk: Medium**
 
 ## Enable Immutable Blob Storage
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Configure Latest Minimum TLS Version for Storage Account
 **Risk: Medium**
@@ -1230,28 +1354,90 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 **Risk: Medium**
 
 ## Monitor Missing Endpoint Protection in Security Center
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Diagnostics Logs in Namespaces
 **Risk: Medium**
 
 ## Check Encryption for SQL TDE Protector
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Vulnerability Assessment on SQL Servers
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Classify Sensitive Data in SQL Database
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Assign Subnet to Network Security Group
+
 **Risk: High**
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Install System Updates on Virtual Machines
+
 **Risk: High**
 
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
+
 ## Enable Diagnostic logs in Logic Apps
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Trusted Microsoft Services to Access Storage Account
 **Risk: Medium**
@@ -1275,7 +1461,16 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 **Risk: Medium**
 
 ## Restrict Network Ports on Network Security Groups Associated to VM
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Disk Encryption Monitoring and Recommendations for Microsoft Azure Virtual Machines (VMs)
 **Risk: Medium**
@@ -1284,74 +1479,256 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 **Risk: Medium**
 
 ## Set SQL Audit Retention Duration
+
 **Risk: High**
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable AKS Cluster Monitoring
 **Risk:** Medium
 
 ## Enable Control Plane Logs for EKS
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Ensure that MySQL Flexible Database Server has the Latest TLS Version
 **Risk:** Medium
 
 ## Enable Log Alert for Delete Key Vault Events
+
 **Risk:** High
+
+**Target:** Subscription
+
+**Compliance:**
+
+**Description**
+Configure a Microsoft Azure activity log alert to trigger whenever a "Delete Key Vault" event occurs in your Azure cloud account. This alert condition improves Key Vault resource security and management by reducing the time required to mitigate accidental or intentional deletions using the Microsoft Azure Monitor service.
+
+**Resolution**
+[Configure Azure Key Vault alerts](https://learn.microsoft.com/en-us/azure/key-vault/general/alert)
 
 ## Enable Log Alert for Delete SQL DB
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Log Alert for Create/Update MySQL DB
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Log Alert for Deallocate VM Event
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Log Alert for Network Security Group
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Log Alert for Account Delete Network Security Group Rule
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Log Alert for Delete Policy Assignment
+
 **Risk:** High
 
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
+
 ## Enable Log Alert Delete PostgreSQL Database
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 
 ## Enable Log Alert for Delete Security Solution Event
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Log Alert for Delete VM
+
 **Risk:** High
 
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
+
 ## Provision Active Directory Administrator for SQL Servers
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable the Vulnerability Assessment 'Periodic Recurring Scans'
 **Risk:** Medium
 
 ## Enable Log Alert for Delete Storage Account
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable log Alert for Rename SQL DB
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable log Alert for Create/Update Security Solution
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Log Alert for Update Key Vault Activity
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Log Alert for Update Security Policy
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable log Alert for Create/Update Storage Account
+
 **Risk:** High
 
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
+
 ## Enable Log Alert for Create/Update Delete SQL Server Firewall Rule
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Enable Vulnerability Assessment (VA) Setting 'Also Send email Notifications to Admins and Subscription Owners'
 **Risk:** Medium
@@ -1360,15 +1737,34 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 **Risk:** Medium
 
 ## Enable Just-in-Time Network Access Control
+
 **Risk:** High
 
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
+
 ## Create Policy Assignment Log Alert
+
 **Risk:** High
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+
+**Resolution**
 
 ## Set Retention Duration to 'Greater than 90 days' for SQL Server
 **Risk:** Medium
 
 ## Assign Mandatory Tags to Blob Container
+
 **Risk:** High
 
 **Target:** Blob Container
@@ -1376,13 +1772,14 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 **Compliance:**
 
 **Description**
-Assigning mandatory tags to Blob containers can provide several benefits, including improved data governance, better resource allocation, enhanced data visibility, improved security, and streamlined operations. These tags help to properly classify and label data, track resource usage, restrict access to sensitive data, automate routine tasks, and optimize resource allocation.
+Assigning mandatory tags to Blob containers can provide several benefits, including improved data governance, resource allocation, enhanced data visibility, security, and streamlined operations. These tags help to correctly classify and label data, track resource usage, restrict access to sensitive data, automate routine tasks, and optimize resource allocation.
 
 **Resolution**
 [Set Blob Tags](https://learn.microsoft.com/en-us/rest/api/storageservices/set-blob-tags?tabs=azure-ad)
 
 ## Assign Mandatory Tags to Databricks
 **Risk:** High
+
 **Target:** Databricks
 
 **Compliance:**
