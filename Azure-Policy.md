@@ -57,6 +57,7 @@
 1. [**Set the Severity of the Notification Alerts in MS Defender to High**](#Set-the-Severity-of-the-Notification-Alerts-in-MS-Defender-to-High)
 1. [**Enable Diagnostic Logs in Logic Apps**](#Enable-Diagnostic-logs-in-Logic-Apps)
 1. [**Enable Trusted Microsoft Services to Access Storage Account**](#Enable-Trusted-Microsoft-Services-to-Access-Storage-Account)
+1. [**Enable Log Alert for MySQL Database**](#Enable-Log-Alert-for-MySQL-Database)
 
 </details>
 
@@ -1618,50 +1619,58 @@ Enabling log alerts for Deallocate VM events is essential for cost management, s
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription 
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for Network Security Group events in Azure is essential for security, compliance, configuration management, troubleshooting, visibility, and promoting accountability. It helps detect unauthorized activities, maintain audit trails, identify misconfigurations, minimize downtime, manage network traffic effectively, and encourage responsible practices within the organization.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Account Delete Network Security Group Rule
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for Account Delete Network Security Group Rule events is essential for security, compliance, configuration management, troubleshooting, visibility, and promoting accountability. It helps detect unauthorized activities, maintain audit trails, identify misconfigurations, minimize downtime, manage network traffic effectively, and encourage responsible practices within the organization.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Delete Policy Assignment
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Enabling log alerts for Delete Policy Assignment events in Azure is essential for security, compliance, configuration management, troubleshooting, visibility, and promoting accountability. It helps detect unauthorized activities, maintain audit trails, identify misconfigurations, minimize downtime, manage resources according to established policies, and encourage responsible practices within the organization.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
+
 
 ## Enable Log Alert Delete PostgreSQL Database
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for Delete PostgreSQL Database events in Azure is essential for security, compliance, data protection, troubleshooting, resource management, and promoting accountability. It helps detect unauthorized activities, maintain audit trails, protect valuable information, minimize downtime, manage resources effectively, and encourage responsible practices within the organization.
 
 **Resolution**
-
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Delete Security Solution Event
 
@@ -1996,3 +2005,17 @@ Assigning mandatory tags to Storage Account can help with cost management, resou
 
 ## Set Expiration Date for RBAC for Secrets in Key Vaults
 **Risk:** High
+
+## Enable Log Alert for MySQL Database
+
+**Risk:** High
+
+**Target:** Subscription
+
+**Compliance:**
+
+**Description**
+Enabling log alerts for MySQL databases in Azure is essential for security, compliance, performance, troubleshooting, resource management, and promoting accountability. It helps detect unauthorized activities, maintain audit trails, optimize database performance, minimize downtime, manage resources effectively, and encourage responsible practices within the organization.
+
+**Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
