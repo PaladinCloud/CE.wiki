@@ -1464,32 +1464,76 @@ Assigning mandatory tags to Security center can help with cost management, resou
 [required-tag](https://docs.aws.amazon.com/config/latest/developerguide/required-tags.html)
 
 ## Assign Mandatory Tags to SQL Database
+
 **Risk:** High
-**Target:**
+
+**Target:** SQL Database
+
 **Compliance:**
+
 **Description**
+Assigning mandatory tags to SQL Database center can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
 **Resolution**
+[Use tags to organize your Azure resources and management hierarchy](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources?tabs=json)
 
 ##Assign Mandatory Tags to SQL Server
+
 **Risk:** High
-**Target:**
+
+**Target:** SQL Server
+
 **Compliance:**
+
 **Description**
+Assigning mandatory tags to SQL Server center can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
 **Resolution**
+[Use tags to organize your Azure resources and management hierarchy](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources?tabs=json)
 
 ## Assign Mandatory Tags to Virtual Machine
-**Risk:** High
-**Target:**
-**Compliance:**
-**Description**
-**Resolution**
 
-## Assign Mandatory Tags Virtual Network 
 **Risk:** High
-**Target:**
+
+**Target:** Virtual Machine
+
 **Compliance:**
+
 **Description**
+Assigning mandatory tags to Virtual Machines can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
 **Resolution**
+[Use tags to organize your Azure resources and management hierarchy](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources?tabs=json)
+
+
+## Assign Mandatory Tags Virtual Network
+ 
+**Risk:** High
+
+**Target:** VNet
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Virtual Network can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Virtual network service tags](https://learn.microsoft.com/en-us/azure/virtual-network/service-tags-overview)
+
+## Assign Mandatory Tags to Storage Account
+
+**Risk:** High
+
+**Target:** Storage Account
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to Storage Account can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Use tags to organize your Azure resources and management hierarchy](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources?tabs=json)
+
 
 ## Create AWS KMS Customer Master Key for Database-Tier
 **Risk:** High
