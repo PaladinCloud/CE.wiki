@@ -354,7 +354,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Enable Azure Defender for App Service
-**Risk: High**<br/>
+**Risk:** High<br/>
 
 **Target:**<br/>
 [Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-app-service-introduction)
@@ -380,7 +380,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Enable Azure Defender for SQL Database
-**Risk: High**<br/>
+**Risk:** High<br/>
 
 **Target:**<br/>
 [Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
@@ -405,7 +405,7 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Enable Azure Defender for Virtual Machine
-**Risk:** high<br/>
+**Risk:** High<br/>
 
 **Target:**<br/>
 [Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-servers-introduction)
@@ -437,7 +437,7 @@ Remember to store your keys in a vault
 <!--- policy --->
 
 ## Enable Network Security Groups on Virtual Machines
-**Risk: High**<br/>
+**Risk:** High<br/>
 
 **Target**<br/>
 [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
@@ -453,7 +453,7 @@ Always use NSG to secure your Virtual Machines
 <!--- policy --->
 
 ## Enable Adaptive Application Controls
-**Risk: High**
+**Risk:** High
 
 **Target**<br/>
 [Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
@@ -470,7 +470,7 @@ Application control helps you deal with malicious and/or unauthorized software, 
 <!--- policy --->
 
 ## Resolve App Service Health Check Issues 
-**Risk: High**
+**Risk:** High
 
 **Target:**<br/>
 [App Service](https://docs.microsoft.com/en-us/azure/app-service/)
@@ -487,7 +487,7 @@ Identifies security issues
 <!--- policy --->
 
 ## Encrypt Boot Disk
-**Risk: High**
+**Risk:** High
 
 **Target:**<br/>
 [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
@@ -533,7 +533,7 @@ To reduce the attack surface and implement the principle of least privilege, ens
 <!--- policy --->
 
 ## Disable IP Forwarding
-**Risk: High**<br/>
+**Risk:** High<br/>
 
 **Target**<br/>
 [Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
@@ -562,7 +562,7 @@ The remote debugging feature, available for web applications such as ASP.NET, AS
 <!--- policy --->
 
 ## Encrypt Database Using CMK
-**Risk: High**<br/>
+**Risk:** High<br/>
 
 **Target**<br/>
 [Azure Databases](https://docs.microsoft.com/en-us/azure/?product=databases)
@@ -579,7 +579,7 @@ Azure Storage encrypts all data in a storage account at rest. By default, data i
 <!--- policy --->
 
 ## Assign Mandatory Tags
-**Risk: High**<br/>
+**Risk:** High<br/>
 
 **Requires**<br/>
 [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
@@ -618,7 +618,7 @@ Management ports, such as Remote Desktop Protocol (RDP) and Secure Shell (SSH), 
 <!--- policy --->
 
 ## Harden the Network Security Group Rules for Internet-Facing Virtual Machines
-**Risk: High**<br/>
+**Risk:** High<br/>
 
 **Target**<br/>
 [Network Security](https://docs.microsoft.com/en-us/azure/security/fundamentals/network-overview)
@@ -686,7 +686,7 @@ Diagnostic logs provide valuable operational information but are overly descript
 [Disable diagnostic logging](https://docs.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings?tabs=portal)
 
 ## Encrypt Azure Storage Using CMK
-**Risk: **High
+**Risk:** High
 
 **Target**<br/>
 [Azure Storage](https://docs.microsoft.com/en-us/azure/storage/common/storage-introduction)<br/>
@@ -703,7 +703,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 <!--- policy --->
 
 ## Enable Encryption for Application Tier Disk Volumes
-**Risk: **High
+**Risk:** High
 
 **Target**<br/>
 [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
@@ -720,7 +720,7 @@ Use disk encryption to protect App-Tier data
 <!--- policy --->
 
 ## Encrypt Unattached Disk Volumes
-**Risk: **High
+**Risk:** High
 
 **Target:**<br/>
 [Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
@@ -735,7 +735,7 @@ Always encrypt your disk storage.
 <!--- policy --->
 
 ## Enable In-Transit Encryption for PostgreSQL Server
-**Risk: **High
+**Risk:** High
 
 **Target:** [PostgreSQL Server](https://docs.microsoft.com/en-us/azure/postgresql/single-server/concepts-security)
 
@@ -748,7 +748,7 @@ Encrypt data in-transit with SSL/TLS.
 <!--- policy --->
 
 ## Enable In-Transit Encryption for Redis Cache Server
-**Risk: **High
+**Risk:** High
 
 **Target:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-overview)
 
@@ -790,7 +790,7 @@ To capture critical activity on SQL databases and servers, ensure proper configu
 <!--- policy --->
 
 ## Assign Network Security Group to Subnet
-**Risk:** high<br/>
+**Risk:** High<br/>
 
 **Target**<br/>
 [Subnet](https://docs.microsoft.com/en-us/rest/api/virtualnetwork/subnets)
@@ -970,7 +970,7 @@ Ensure that your Microsoft Azure Network Security Groups (NSGs) have a sufficien
 
 <!--- policy --->
 ## Enable Transparent Data Encryption on SQL Databases
-**Risk: High**
+**Risk:** High
 
 **Description**<br/>
 Ensure that Transparent Data Encryption (also known as encryption at rest) is enabled for all SQL databases available within your Microsoft Azure cloud account for protecting your data at rest.
@@ -1083,16 +1083,16 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 3. Ensure that each variable "enableRBAC" is set to true.
 
 ## Enable Azure Key Vault Customer Managed Key
-**Risk: High**
+**Risk:** High
 
 ## Set Expiration Date for Keys in Key Vault
 **Risk: Medium**
 
 ## Set Expiration Date for Secrets in Key Vault
-**Risk: Medium**
+**Risk:** Medium
 
 ## Enable Diagnostic Logs in Key Vault
-**Risk: High**
+**Risk:** High
 
 
 ## Deny Public Access to Storage Account
@@ -1109,7 +1109,7 @@ To improve the security of your Microsoft Azure Storage account, it's advisable 
 **Resolution:** [Configure Azure Storage firewalls and virtual networks](https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security)
 
 ## Assign Mandatory Tags to Network Interface
-**Risk: High**
+**Risk:** High
 
 **Target:** Network Interface
 
@@ -1124,7 +1124,7 @@ Assigning mandatory tags to Network Interface can help with cost management, res
 
 
 ## Assign Mandatory Tags to Load Balancer
-**Risk: High**
+**Risk:** High
 
 **Target:** Load Balancer
 
@@ -1137,34 +1137,78 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 [Tags for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-tags.html
 
 ## Enable Auditing for Advanced Data Security SQL Server 
-**Risk: Medium**
+**Risk:** Medium
 
 ## Enable Log Alert for Delete MySQL Database
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Create/Update Network Security Group
-**Risk: High**
+**Risk:** High
 
 ## Enable Alert for Azure SQL Advanced Threat Detection
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Create/Update PostgreSQL DB
-**Risk: High**
+**Risk:** High
+
+**Target:** Subscription
+
+**Compliance:**
+
+**Description**
+Enabling log alerts for create/update operations in a PostgreSQL database is essential for maintaining security, performance, and compliance. It helps detect unauthorized access, provides an audit trail, identifies performance bottlenecks, enables troubleshooting, ensures accountability, allows proactive maintenance and aids disaster recovery efforts.
+
+**Resolution**
+[set up alerts on metrics for Azure Database for PostgreSQL - Single Server](https://learn.microsoft.com/en-us/azure/postgresql/single-server/how-to-alert-on-metric)
+
 
 ## Enable Log Alert for Create/Update Load Balancer
-**Risk: High**
+
+**Risk:** High
+
+**Target:** Subscription
+
+**Compliance:**
+
+**Description**
+Monitoring "Create or Update Load Balancer" events in your Azure account offers insights into changes and helps detect unauthorized or undesired activities. Configure an Azure activity log alert with the condition "Category='Administrative' and Signal name='Create or Update Load Balancer (loadBalancers)'" to ensure timely detection.
+
+**Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Create/Update Virtual Machine
-**Risk: High**
+
+**Risk:** High
+
+**Target:** Subscription
+
+**Compliance:**
+
+**Description**
+Configure an Azure activity log alert for "Create or Update Virtual Machine" events to detect unauthorized activities quickly. The matching condition is When the Administrative Activity Log "Create or Update Virtual Machine (Microsoft.Compute/virtualMachines)" has "any" Event level, with "any" Status, and Event initiated by "any". This monitoring provides insights into changes related to Azure VMs within your cloud environment.
+
+**Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Load Balancer
-**Risk: High**
+
+**Risk:** High
+
+**Target:** Subscription
+
+**Compliance:**
+
+**Description**
+Enabling log alerts for Load Balancer events in Azure is essential for security, compliance, performance, troubleshooting, resource management, and promoting accountability. It helps detect unauthorized activities, maintain audit trails, optimize network traffic distribution, minimize downtime, manage resources effectively, and encourage responsible practices within the organization.
+
+**Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Account Delete VM
-**Risk: High**
+**Risk:** High
 
 ## Enable Log Alert for Create/Update SQL DB
-**Risk: High**
+**Risk:** High
 
 ## Enable the HTTP/2 protocol Azure App Service Web Applications
 **Risk: Low**
@@ -1179,14 +1223,14 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 **Risk: Medium**
 
 ## Check Unrestricted Network Access to Storage Accounts
-**Risk: High**
+**Risk:** High
 
 ## Check Storage VNet Integration
-**Risk: High**
+**Risk:** High
 
 ## Configure Metric Alert Rules on Batch Accounts
 
-**Risk: High**
+**Risk:** High
 
 **Target:** Batch Accounts
 
@@ -1200,7 +1244,7 @@ Configuring metric alert rules on Batch Accounts in Azure helps proactively moni
 
 ## Enable Diagnostic Logs in Batch Accounts 
 
-**Risk: High**
+**Risk:** High
 
 **Target:** Batch Accounts
 
@@ -1214,7 +1258,7 @@ Enabling diagnostic logs in Batch Accounts in Azure provides insights into syste
 
 ## Enable Diagnostic Logs in Service Bus
 
-**Risk: High**
+**Risk:** High
 
 **Target:** Name Spaces
 
@@ -1227,7 +1271,7 @@ Enabling diagnostic logs in Azure Service Bus is essential for maintaining syste
 [Monitoring Azure Service Bus data reference](https://learn.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus-reference)
 
 ## Enable Azure Storage Account Customer Managed Keys
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1239,7 +1283,7 @@ Enabling diagnostic logs in Azure Service Bus is essential for maintaining syste
 
 ## Enable Web Tier Customer Managed Keys
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1251,7 +1295,7 @@ Enabling diagnostic logs in Azure Service Bus is essential for maintaining syste
 
 ## Install Vulnerability Assessment Solution on Virtual Machines
 
-**Risk: High**
+**Risk:** High
 
 **Target:** Virtual Machine
 
@@ -1265,7 +1309,7 @@ Enable automatic provisioning of vulnerability assessment solutions for Azure VM
 
 ## Install Monitoring Agent on Machines
 
-**Risk: High**
+**Risk:** High
 
 **Target:** Virtual Machine
 
@@ -1279,7 +1323,7 @@ Installing Monitoring Agents on Azure machines is crucial for enhanced visibilit
 
 ## Use a Vulnerability Assessment Solution to Remediate Vulnerabilities
 
-**Risk: High**
+**Risk:** High
 
 **Target:** Virtual Machine
 
@@ -1293,7 +1337,7 @@ Using a Vulnerability Assessment Solution is crucial for enhancing security post
 
 ## Configure Email in Data Security Settings
 
-**Risk: High**
+**Risk:** High
 
 **Target:** SQL Server
 
@@ -1306,8 +1350,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 [Configure email notifications for security alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-email-notifications)
 
 ## Enable Azure Threat Detection on SQL Server
-
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1319,7 +1362,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Install Endpoint Protection for VM
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1331,7 +1374,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Configure Container Security
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1346,7 +1389,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Enable Immutable Blob Storage
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1364,7 +1407,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Monitor Missing Endpoint Protection in Security Center
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1379,7 +1422,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Check Encryption for SQL TDE Protector
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1391,7 +1434,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Enable Vulnerability Assessment on SQL Servers
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1403,7 +1446,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Classify Sensitive Data in SQL Database
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1415,7 +1458,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Assign Subnet to Network Security Group
 
-**Risk: High**
+**Risk:** High
 **Target:** 
 
 **Compliance:**
@@ -1426,7 +1469,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Install System Updates on Virtual Machines
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1438,7 +1481,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Enable Diagnostic logs in Logic Apps
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1471,7 +1514,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Restrict Network Ports on Network Security Groups Associated to VM
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1489,7 +1532,7 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 ## Set SQL Audit Retention Duration
 
-**Risk: High**
+**Risk:** High
 
 **Target:** 
 
@@ -1561,13 +1604,15 @@ Enabling log alerts for creating/updating operations in a MySQL database is cruc
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for Deallocate VM events is essential for cost management, security, compliance, resource management, troubleshooting, and promoting accountability. It helps detect unauthorized activity, maintain audit trails, ensure efficient resource usage, minimize downtime, and encourage responsible practices within the organization.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Network Security Group
 
