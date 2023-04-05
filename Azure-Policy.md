@@ -1250,51 +1250,60 @@ Enabling diagnostic logs in Azure Service Bus is essential for maintaining syste
 **Resolution**
 
 ## Install Vulnerability Assessment Solution on Virtual Machines
+
 **Risk: High**
 
-**Target:** 
+**Target:** Virtual Machine
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Enable automatic provisioning of vulnerability assessment solutions for Azure VM servers using Microsoft Defender for Cloud to monitor security configurations and reduce management overhead. This applies to both Azure and hybrid environments, streamlining the installation of required agents and extensions on VMs.
 
 **Resolution**
+[Automatically configure vulnerability assessment for your machines](https://learn.microsoft.com/en-us/azure/defender-for-cloud/auto-deploy-vulnerability-assessment)
 
 ## Install Monitoring Agent on Machines
 
 **Risk: High**
 
-**Target:** 
+**Target:** Virtual Machine
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Installing Monitoring Agents on Azure machines is crucial for enhanced visibility, performance optimization, log collection, timely alerts, security, compliance, simplified management, and seamless integration with other Azure services. This ensures efficient VM operation, effective troubleshooting, and a secure, compliant infrastructure.
 
 **Resolution**
+[Microsoft Monitoring Agent setup](https://learn.microsoft.com/en-us/services-hub/health/mma-setup)
 
 ## Use a Vulnerability Assessment Solution to Remediate Vulnerabilities
 
 **Risk: High**
 
-**Target:** 
+**Target:** Virtual Machine
 
 **Compliance:**
 
 **Description**
+Using a Vulnerability Assessment Solution is crucial for enhancing security posture, prioritizing risk management, ensuring compliance, providing actionable insights, streamlining security processes, offering visibility and tracking, and minimizing potential damages from cyber attacks. It helps maintain a strong, secure, and compliant infrastructure.
 
 **Resolution**
+[View and remediate findings from vulnerability assessment solutions on your VMs](https://learn.microsoft.com/en-us/azure/defender-for-cloud/remediate-vulnerability-findings-vm)
 
 ## Configure Email in Data Security Settings
 
 **Risk: High**
 
-**Target:** 
+**Target:** SQL Server
 
 **Compliance:**
 
 **Description**
+Configuring email in Data Security Settings in Azure is essential for receiving timely security alerts, compliance notifications, and operational updates. It facilitates prompt incident response, promotes accountability and communication, and aids in auditing and reporting, ultimately improving the overall management of your Azure environment.
 
 **Resolution**
+[Configure email notifications for security alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-email-notifications)
 
 ## Enable Azure Threat Detection on SQL Server
 
@@ -1538,13 +1547,15 @@ Configure a Microsoft Azure activity log alert to trigger whenever a "Delete Key
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for creating/updating operations in a MySQL database is crucial for maintaining security, performance, and compliance. It helps detect unauthorized access, provide an audit trail, identify performance bottlenecks and troubleshoot issues, ensure accountability, enable proactive maintenance, and aid disaster recovery efforts.
 
 **Resolution**
+[Set up alerts on metrics for Azure Database for MySQL - Flexible Server](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-alert-on-metric)
 
 ## Enable Log Alert for Deallocate VM Event
 
