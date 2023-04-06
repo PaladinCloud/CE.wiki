@@ -1402,13 +1402,15 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 
 **Risk:** High
 
-**Target:** 
+**Target:** Blob Container
 
 **Compliance:**
 
 **Description**
+The Immutable Blob Storage feature in Microsoft Azure Storage provides an added layer of protection against the modification and deletion of blob objects, making it suitable for storing sensitive data and meeting regulatory requirements. To ensure data protection, enable the feature for Azure Storage containers that hold critical information, which allows the data to be stored in a non-modifiable and non-erasable WORM state for a user-specified interval. The feature includes two policies: a time-based immutability policy for regulatory compliance and a legal hold policy for indefinite data retention. Once set, these policies protect the data from modifications and deletions.
 
 **Resolution**
+[Store business-critical blob data with immutable storage](https://learn.microsoft.com/en-us/azure/storage/blobs/immutable-storage-overview?tabs=azure-portal)
 
 ## Configure Latest Minimum TLS Version for Storage Account
 **Risk: Medium**
@@ -1774,49 +1776,63 @@ By monitoring Azure accounts for ""Create"" or ""Update Security Solution"" even
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+Enabling log alerts for updating Key Vault activity in Microsoft Azure is crucial for maintaining the security and integrity of an organization's cloud infrastructure. This alert provides immediate notifications when an ""Update Key Vault"" event occurs, allowing administrators to take prompt action to investigate any unauthorized modification attempts. Azure activity log alerts are triggered whenever a new activity log event that matches the condition specified in the alert configuration occurs.
+
+To comply with this rule, an Azure activity log alert must be fired whenever ""Update Key Vault"" events are triggered within the Microsoft Azure cloud account. The alert configuration should match the condition ""Whenever the Activity Log has an event with Category='Administrative', Signal name='Update Key Vault (vaults)'"".
+
+Log alerts for updating Key Vault activity are crucial for maintaining Azure security and ensuring compliance with regulatory requirements. By enabling log alerts for updating Key Vault activity, administrators can gain insights into the changes made to their Key Vault, reduce the time it takes to detect suspicious activity and comply with regulatory requirements that mandate monitoring and tracking of data modifications and access.
 
 **Resolution**
+[Configure Azure Key Vault alerts](https://learn.microsoft.com/en-us/azure/key-vault/general/alert)
+
 
 ## Enable Log Alert for Update Security Policy
 
 **Risk:** High
 
-**Target:** 
+**Target:** Security
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+To quickly detect security policy changes and reduce the risk of unauthorized modifications in your Azure cloud account, it is recommended to monitor the "Update Security Policy" events. You can achieve this by configuring an Azure activity log alert that triggers whenever a new event matching any level, any status, and any entity initiating the event occurs.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
+
 
 ## Enable log Alert for Create/Update Storage Account
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+To detect and prevent unauthorized activity in your Microsoft Azure cloud account, monitor for "Create/Update Storage Account" events using Azure activity log alerts. These alerts trigger notifications whenever events that match the specified configuration occur, which in this case includes the "Administrative" category and "Create/Update Storage Account (Microsoft.Storage/storageAccounts)" signal name in the Activity Log.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Create/Update Delete SQL Server Firewall Rule
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+To detect suspicious activity at the SQL server firewall level in your Microsoft Azure account, monitor for "Create," "Update," or "Delete SQL Server Firewall Rule" events using an Azure activity log alert. This alert triggers notifications whenever the specified events occur, matching the conditions of the "Administrative" activity log and "Create/Update server firewall rule (Microsoft.Sql/servers/firewallRules)" signal name, with any level, any status, and initiated by any entity.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Vulnerability Assessment (VA) Setting 'Also Send email Notifications to Admins and Subscription Owners'
 **Risk:** Medium
