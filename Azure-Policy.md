@@ -614,17 +614,17 @@ Management ports, such as Remote Desktop Protocol (RDP) and Secure Shell (SSH), 
 <!--- policy --->
 
 ## Harden the Network Security Group Rules for Internet-Facing Virtual Machines
-**Risk:** High<br/>
 
-**Target**<br/>
-[Network Security](https://docs.microsoft.com/en-us/azure/security/fundamentals/network-overview)
+**Risk:** High
 
-**Requires** [Virtual Machine inventory](https://docs.microsoft.com/en-us/azure/automation/change-tracking/manage-inventory-vms)<br/>
+**Target** Virtual Machine
+
+**Compliance** 
 
 **Description**<br/>
-Adaptive network hardening is an agentless feature of Microsoft Defender for Cloud - this does not require any installation on your machines to benefit from this network hardening tool
+Hardening the Network Security Group Rules for Internet-Facing Virtual Machines in Azure is critical to ensure the security of your cloud environment. By hardening the rules, you can reduce the attack surface and limit access to only those services and ports necessary for the applications and services running on the virtual machine. This can help protect against malicious actors trying to gain access to your environment and prevent attackers from exploiting any open or vulnerable ports. Hardening the Network Security Group Rules can help you meet compliance requirements, such as those that government regulations or industry standards may impose.
 
-**Remediation**<br/>
+**Resolution**<br/>
 [Setup Network Hardening](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-network-hardening)
 
 <!--- policy --->
@@ -973,19 +973,18 @@ Ensure that your Microsoft Azure Network Security Groups (NSGs) have a sufficien
 
 <!--- policy --->
 ## Enable Transparent Data Encryption on SQL Databases
+
 **Risk:** High
 
-**Description**<br/>
-Ensure that Transparent Data Encryption (also known as encryption at rest) is enabled for all SQL databases available within your Microsoft Azure cloud account for protecting your data at rest.
+**Target:** SQL Database
 
-**Target**<br/>[SQL Database](https://azure.microsoft.com/en-us/products/azure-sql/database/)
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**<br/>
+Transparent Data Encryption (TDE) helps protect sensitive data stored in a SQL Server database by encrypting the data on disk. This ensures that the data is not compromised if the disk or disk backups are stolen. It also helps protect data stored in memory while the server is running, and helps to prevent malicious activity by restricting access to the data. TDE also helps to ensure compliance with various industry data protection regulations and standards.
 
 **Resolution**<br/>
-1.Login to Azure console and navigate to [SQL Databases](https://portal.azure.com/#create/Microsoft.SQLDatabase).<br/>
-2.For each DB instance, go to Security section from left pane.<br/>
-3.Click on Transparent data encryption.<br/>
-4.Set Transparent data encryption to On.<br/>
-5.Click Save.<br/>
+[Transparent data encryption (TDE)](https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/transparent-data-encryption?view=sql-server-ver16)
 
 <!--- policy --->
 ## Configure Mandatory Categories in Diagnostics Setting
@@ -1412,39 +1411,47 @@ Configuring email in Data Security Settings in Azure is essential for receiving 
 [Configure email notifications for security alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-email-notifications)
 
 ## Enable Azure Threat Detection on SQL Server
+
 **Risk:** High
 
-**Target:** 
+**Target:** SQL Database
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Azure Threat Detection for SQL Server provides advanced threat protection for your databases in the cloud. It monitors the security of your databases and detects suspicious activities, such as SQL injection attacks, malicious attempts to access sensitive data, and anomalous database activities. It also provides an easy-to-use dashboard to view the security of your databases and track threats. By enabling Azure Threat Detection on SQL Server, you can gain visibility into potential security threats, protect your databases from attack, and minimize your risk of data loss.
 
 **Resolution**
+[Configure Advanced Threat Protection in Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/threat-detection-configure?view=azuresql)
 
 ## Install Endpoint Protection for VM
 
 **Risk:** High
 
-**Target:** 
+**Target:** Virtual Machine
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Endpoint protection software such as Microsoft Antimalware can help protect Azure virtual machines (VMs) from viruses, spyware, and other malicious software. Azure Security Center monitors the status of anti-malware protection on VMs, alerting users to any unprotected VMs. When installing endpoint protection, it provides real-time detection of malicious software and can prevent it from installing or running on your VMs.
 
 **Resolution**
+[Install endpoint protection solution on virtual machines](https://learn.microsoft.com/en-us/answers/questions/714430/install-endpoint-protection-solution-on-virtual-ma)
+
 
 ## Configure Container Security
 
 **Risk:** High
 
-**Target:** 
+**Target:** Virtual Machine
 
 **Compliance:**
 
 **Description**
+Azure Container Security helps organizations ensure their container workloads are secure and compliant. It provides visibility and control of container images running in Azure and helps to identify potential security risks or misconfigurations. Azure Container Security also offers tools to detect and remediate container vulnerabilities and monitor container health. This helps reduce the risk of attacks and data breaches and ensures that containers comply with organizational standards and industry regulations.
 
 **Resolution**
+[Overview of Microsoft Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction)
 
 ## Disable Plain FTP Deployment
 **Risk: Medium**
