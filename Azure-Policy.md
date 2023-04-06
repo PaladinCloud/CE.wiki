@@ -1234,10 +1234,33 @@ Enabling log alerts for account deletion of virtual machines (VMs) in Microsoft 
 **Risk: Medium**
 
 ## Check Unrestricted Network Access to Storage Accounts
+
 **Risk:** High
 
+**Target:** Storage Account
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description:**
+To secure access to your Microsoft Azure Storage account, you should configure network rules to limit access to specific Azure Virtual Networks or public IP address ranges. Clients and applications that request access should provide proper authorization, such as access keys or Shared Access Signatures (SAS) tokens. To add an extra layer of security, ensure that the default network access is set to "Deny" to prevent unauthorized access from any network.
+
+**Resolution**
+[Azure Policy built-in definitions for Azure Storage](https://learn.microsoft.com/en-us/azure/storage/common/policy-reference)
+
 ## Check Storage VNet Integration
+
 **Risk:** High
+
+**Target:** Storage Account
+
+**Compliance:** 
+
+**Description**
+Checking Storage VNet Integration is important to ensure a secure network boundary for specific applications accessing Microsoft Azure Storage accounts. By configuring network rules, access is limited to allowed networks and IP addresses, and proper authorization (such as a valid access key or Shared Access Signature token) is required for access. To add an extra layer of security, it is recommended to deny access to traffic from all networks and change the default action from "Allow" to "Deny."
+
+**Resolution**
+[Integrate your app with an Azure virtual network](https://learn.microsoft.com/en-us/azure/app-service/overview-vnet-integration)
+
 
 ## Configure Metric Alert Rules on Batch Accounts
 
@@ -1496,13 +1519,16 @@ The Immutable Blob Storage feature in Microsoft Azure Storage provides an added 
 
 **Risk:** High
 
-**Target:** 
+**Target:** Workflows
 
 **Compliance:**
 
 **Description**
+Enabling diagnostic logs in Logic Apps in Azure is important because it provides valuable information for troubleshooting, performance analysis, and activity monitoring. Diagnostic logs capture information such as request and response details, workflow run history, and errors encountered during execution. Without diagnostic logs, identifying the root cause of issues or errors can be difficult and lead to longer downtimes, negatively impacting business operations.
 
 **Resolution**
+[Set up logging to monitor logic apps in Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/logic-apps/healthy-unhealthy-resource)
+
 
 ## Enable Trusted Microsoft Services to Access Storage Account
 **Risk: Medium**
@@ -1529,13 +1555,15 @@ The Immutable Blob Storage feature in Microsoft Azure Storage provides an added 
 
 **Risk:** High
 
-**Target:** 
+**Target:** Virtual Machine
 
 **Compliance:**
 
 **Description**
+Network security groups (NSGs) can control inbound and outbound traffic to VMs; by default, they allow all traffic. Restricting network ports on network security groups associated with VMs is important for improving security in cloud environments. By limiting the range of open network ports, organizations can prevent unauthorized access to their resources and reduce the risk of security breaches. This will also ensure that only the necessary traffic is allowed, reducing the attack surface and improving overall security.
 
 **Resolution**
+[Filter network traffic with a network security group using the Azure portal](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic)
 
 ## Enable Disk Encryption Monitoring and Recommendations for Microsoft Azure Virtual Machines (VMs)
 **Risk: Medium**
@@ -1591,13 +1619,15 @@ Configure a Microsoft Azure activity log alert to trigger whenever a "Delete Key
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
 **Compliance:**
 
 **Description**
+To improve the security and availability of Azure SQL databases and reduce the impact of accidental or intentional deletions, monitor for "Delete Azure SQL Database" events using Microsoft Azure Monitor service and an Azure activity log alert. This alert triggers notifications whenever events matching the conditions of the "Administrative" category and "Delete Azure SQL Database (Microsoft.Sql/servers/databases)" signal name in the Activity Log occur.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Enable Log Alert for Create/Update MySQL DB
 
