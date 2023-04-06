@@ -468,19 +468,18 @@ To enable the scanning of adaptive application controls and control which applic
 <!--- policy --->
 
 ## Resolve App Service Health Check Issues 
+
 **Risk:** High
 
-**Target:**<br/>
-[App Service](https://docs.microsoft.com/en-us/azure/app-service/)
+**Target:** Virtual Machine
 
-**Requires:**<br/>
-[Health check](https://docs.microsoft.com/en-us/azure/app-service/monitor-instances-health-check?tabs=dotnet#enable-health-check)<br/>
-[Monitoring Best Practices](https://docs.microsoft.com/en-us/azure/architecture/framework/resiliency/monitor-best-practices)
+**Compliance:** 
 
 **Description**<br/>
-Identifies security issues
+Proper maintenance of your App Service is essential to guarantee the reliability and efficiency of your application. Regular health checks are necessary to identify and resolve problems that could lead to service interruptions or sluggish performance. By addressing these issues, you can optimize your app for an improved user experience and make it more resilient to unexpected disruptions. Additionally, regular maintenance will help ensure that your application runs at optimal performance and that any potential problems are addressed quickly, resulting in a smoother overall operation.
 
-**Resolution**<br/>
+**Resolution**
+[Monitor App Service instances using Health check](https://learn.microsoft.com/en-us/azure/app-service/monitor-instances-health-check?tabs=dotnet)
 
 <!--- policy --->
 
@@ -745,12 +744,16 @@ Encrypt data in-transit with SSL/TLS.
 <!--- policy --->
 
 ## Enable In-Transit Encryption for Redis Cache Server
+
 **Risk:** High
 
-**Target:** [Azure Cache for Redis](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-overview)
+**Target:** Redis Cache
+
+**Compliance:**
 
 **Description**<br/>
-Encrypt data in-transit with SSL/TLS. 
+Using secure connections between the cache server and the service/application protects data in transit and authenticates users. Encryption is recommended to protect production data from unauthorized access and comply with data encryption requirements. Enabling SSL connection to Azure Redis Cache servers is essential to meet cloud security and compliance requirements, as it helps prevent unauthorized access to sensitive data during transit. Enforcing SSL connection is necessary to ensure data in transit remains secure.
+
 
 **Resolution**<br/>
 [Enable in-transit encryption](https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure#advanced-settings)
@@ -1901,13 +1904,15 @@ To detect suspicious activity at the SQL server firewall level in your Microsoft
 
 **Risk:** High
 
-**Target:** 
+**Target:** Virtual Machine
 
 **Compliance:**
 
 **Description**
+Microsoft Azure Security Center offers Just-in-Time (JIT) access as a threat prevention instrument to reduce surface areas susceptible to attacks. JIT access locks down virtual machines at the network level by blocking inbound traffic to management ports, and allows you to create policies to control access and reduce the attack surface. Enabling JIT access for Azure virtual machines is essential to improve security and reduce exposure to attacks while providing easy SSH/RDP access when needed.
 
 **Resolution**
+[Secure your management ports with just-in-time access](https://learn.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-usage)
 
 ## Create Policy Assignment Log Alert
 
@@ -2109,10 +2114,32 @@ Using your own AWS KMS Customer Master Key (CMK) to encrypt data in your databas
 
 
 ## Set Expiration Date for RBAC for Keys in Key Vaults
+
 **Risk:** High
 
+**Target:** Vaults RBAC
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+It is important to have an explicit expiration time for all Microsoft Azure Key Vault keys to meet cloud security best practices and renew them before their expiration date to maintain security and compliance. Regularly check for expiring keys and create new versions of these keys to ensure security and compliance. Configuration for key renewal before expiration should be set on the Cloud Conformity account dashboard before running this rule.
+
+**Resolution**
+[Azure Policy built-in definitions for Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/policy-reference)
+
 ## Set Expiration Date for RBAC for Secrets in Key Vaults
+
 **Risk:** High
+
+**Target:** Vaults RBAC
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Setting an expiration date for RBAC for secrets in Key Vaults is important to help secure and protect confidential information. It limits access time, ensures timely reviews of users and applications with access to the secret, and helps avoid forgotten secrets becoming security risks.
+
+**Resolution**
+[Azure Policy built-in definitions for Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/policy-reference)
 
 ## Enable Log Alert for MySQL Database
 
