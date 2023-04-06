@@ -355,12 +355,17 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Enable Azure Defender for App Service
-**Risk:** High<br/>
 
-**Target:**<br/>
-[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-app-service-introduction)
+**Risk:** High
 
-**Description**<br/>
+**Target:** Security Pricings
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Enabling Microsoft Defender for Cloud is crucial for improving the security of Microsoft Azure App Service instances. It provides advanced threat detection features such as intelligence, anomaly detection, and behavior analytics designed explicitly for Azure App Service.
+
+Microsoft Defender for Cloud is not activated for App Service instances by default. However, turning it on will activate advanced security defense capabilities that leverage the threat detection services provided by the Microsoft Security Response Center.
 
 **Resolution**<br/>
 [Enable Defender for App Service](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
@@ -381,12 +386,15 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Enable Azure Defender for SQL Database
+
 **Risk:** High<br/>
 
-**Target:**<br/>
-[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction)
+**Target:** Security Pricings
 
-**Description**<br/>
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Enabling Microsoft Defender for Cloud is recommended for Azure SQL database servers to detect and mitigate potential vulnerabilities and anomalous activities. The security feature provides action-oriented security alerts and helps monitor servers for threats like SQL injection and privilege abuse. By default, Defender for Cloud is not enabled.
 
 **Resolution**<br/>
 [Enable Defender for App Service](https://docs.microsoft.com/en-us/azure/defender-for-cloud/enable-enhanced-security)
@@ -406,12 +414,15 @@ Restrict associated Firewalls to IP addresses from specific, authorized networks
 <!--- policy --->
 
 ## Enable Azure Defender for Virtual Machine
+
 **Risk:** High<br/>
 
-**Target:**<br/>
-[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-servers-introduction)
+**Target:** Security Pricings
+
+**Compliance:**
 
 **Description**<br/>
+It is recommended to enable Microsoft Defender for Cloud for virtual machines in an Azure cloud account. This security service provides advanced protection features, including vulnerability scanning, file integrity monitoring, access monitoring, and network hardening. Enabling this service strengthens the defense-in-depth of the Azure environment, as it is not enabled by default.
 
 **Resolution**<br/>
 [Enable Defender for Servers](https://docs.microsoft.com/en-us/azure/defender-for-cloud/enable-enhanced-security#enable-enhanced-security-features-from-the-azure-portal)
@@ -699,16 +710,15 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 <!--- policy --->
 
 ## Enable Encryption for Application Tier Disk Volumes
+
 **Risk:** High
 
-**Target**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target** Virtual Machine
 
-**Requires**<br/>
-[Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Compliance:**
 
 **Description**<br/>
-Use disk encryption to protect App-Tier data
+To meet security and compliance requirements, it is recommended to encrypt all disk volumes attached to Microsoft Azure virtual machines in the application tier. The Cloud Conformity engine can run a rule assuming that all Azure cloud resources in the app tier are tagged with a specific tag name and value. Enabling encryption ensures confidentiality and protects sensitive data from unauthorized access.
 
 **Resolution**<br/>
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
@@ -1925,13 +1935,15 @@ Microsoft Azure Security Center offers Just-in-Time (JIT) access as a threat pre
 
 **Risk:** High
 
-**Target:** 
+**Target:** Subscription
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+It's advisable to configure an Azure activity log alert for detecting "Create Policy Assignment" events in your Microsoft Azure cloud account. This alert is triggered whenever a new activity log event matches the specified condition. Monitoring such events can help you gain visibility into changes made within the "Policy Assignment" Azure policy and quickly identify any unauthorized changes.
 
 **Resolution**
+[Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Set Retention Duration to 'Greater than 90 days' for SQL Server
 **Risk:** Medium
