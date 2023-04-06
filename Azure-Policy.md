@@ -440,16 +440,15 @@ Remember to store your keys in a vault
 ## Enable Network Security Groups on Virtual Machines
 **Risk:** High<br/>
 
-**Target**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:** Virtual Machine
 
-**Requires:**<br/>
-[Azure Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+**Compliance:**
 
 **Description**<br/>
-Always use NSG to secure your Virtual Machines
+Enabling network security group monitoring in Microsoft Azure allows Azure Security Center to audit VM-associated network security groups for overly permissive traffic rules. This feature detects such groups and recommends configuring them to control inbound and outbound traffic to VMs with public endpoints. Subnet-configured security groups are inherited by all VM network interfaces by default.
 
 **Resolution**<br/>
+[Filter Network Traffic](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-group-how-it-works)
 
 <!--- policy --->
 
@@ -486,16 +485,15 @@ Identifies security issues
 <!--- policy --->
 
 ## Encrypt Boot Disk
+
 **Risk:** High
 
-**Target:**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:** Virtual Machine
 
-**Requires:**<br/>
-[Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Compliance:**
 
 **Description**<br/>
-Use disk encryption for Virtual Machine boot volume
+Azure Disk Encryption uses DM-Crypt for Linux and BitLocker for Windows to provide volume encryption for OS and data disks of Azure virtual machines (VMs), integrated with Azure Key Vault for managing encryption keys and secrets. Enabling Azure Disk Encryption is recommended for production data to protect VM disks from unauthorized access and meet compliance requirements. Encrypting boot volumes ensures entire VM data is unrecoverable without a key, providing protection from unwarranted reads. It is essential to encrypt Microsoft Azure virtual machine (VM) boot volumes using Azure Disk Encryption and integrated Azure Key Vault to meet security and compliance requirements.
 
 **Resolution**<br/>
 [Enable disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview)
@@ -1085,7 +1083,18 @@ Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
 3. Ensure that each variable "enableRBAC" is set to true.
 
 ## Enable Azure Key Vault Customer Managed Key
+
 **Risk:** High
+
+**Target:** Vaults
+
+**Compliance:**
+
+**Description**
+Enabling Azure Key Vault Customer Managed Key (CMK) provides increased security, control, and compliance to your data in the cloud. By bringing your own encryption keys to Azure Key Vault, you can manage encryption keys and control access to them, which ensures that only authorized users can access your data. Enabling CMK helps meet regulatory and compliance requirements and provides additional layers of security to your Azure resources.
+
+**Resolution**
+[Enable a customer-managed key](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-enable-customer-managed-keys)
 
 ## Set Expiration Date for Keys in Key Vault
 **Risk: Medium**
@@ -1148,7 +1157,18 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 **Risk:** High
 
 ## Enable Alert for Azure SQL Advanced Threat Detection
+
 **Risk:** High
+
+**Target:** SQL Database
+
+**Compliance:**
+
+**Description**
+Enabling alerts for Azure SQL Advanced Threat Detection is important for detecting and preventing potential data breaches or unauthorized access to sensitive data. It is also necessary for compliance with security standards and regulations, including GDPR and HIPAA, which require regular monitoring and incident detection.
+
+**Resolution**
+[Configure Advanced Threat Protection in Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/threat-detection-configure?view=azuresql)
 
 ## Enable Log Alert for Create/Update PostgreSQL DB
 **Risk:** High
@@ -1322,13 +1342,15 @@ Customer Managed Keys allow customers to control their own encryption keys for A
 
 **Risk:** High
 
-**Target:** 
+**Target:** Vaults
 
 **Compliance:**
 
 **Description**
+To enhance security and compliance in your Microsoft Azure cloud web tier, utilizing a Customer-Managed Key (CMK) or Bring Your Own Key (BYOK) within your Azure Key Vault is recommended. This provides complete control over key usage and ownership, implementing the principle of least privilege. Configuring at least one CMK/BYOK for your web tier is advisable. All Azure cloud resources within the web tier must be tagged with <web_tier_tag>:<web_tier_tag_value>, where <web_tier_tag> refers to the tag name and <web_tier_tag_value> refers to the tag value. Properly configure the tag set for your Azure web tier before implementing the CMK/BYOK key.
 
 **Resolution**
+[Customer-managed keys for Azure Storage encryption](https://learn.microsoft.com/en-us/azure/storage/common/customer-managed-keys-overview)
 
 ## Install Vulnerability Assessment Solution on Virtual Machines
 
