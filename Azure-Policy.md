@@ -154,6 +154,7 @@
 1. [**Encrypt OS and Data Disk with CMK**](#Encrypt-OS-and-Data-Disk-with-CMK)
 1. [**Encrypt Storage Account for Activity Logs using CMK**](#Encrypt-Storage-Account-for-Activity-Logs-using-CMK)
 1. [**Enable Diagnostic Logs in Key Vault**](#Enable-Diagnostic-Logs-in-Key-Vault)
+1. [**Encrypt VM Disk Volume Using CMK**](Encrypt-VM-Disk-Volume-Using-CMK)
 
 
 </details>
@@ -540,13 +541,15 @@ To reduce the attack surface and implement the principle of least privilege, ens
 <!--- policy --->
 
 ## Disable IP Forwarding
+
 **Risk:** High<br/>
 
-**Target**<br/>
-[Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:** Virtual Machine
+
+**Compliance:** 
 
 **Description**<br/>
-Avoid IP forwarding on a Virtual Machine to avoid having the machine act as a router and send traffic addressed to other destinations. 
+Regularly review Microsoft Azure network interfaces with IP forwarding enabled for security and compliance. IP forwarding is mainly used by VMs acting as network virtual appliances. Assess each interface to determine if IP forwarding is necessary. 
 
 **Resolution**<br/>
 [Disable IP forwarding](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-network-interface#enable-or-disable-ip-forwarding)
@@ -726,14 +729,15 @@ To meet security and compliance requirements, it is recommended to encrypt all d
 <!--- policy --->
 
 ## Encrypt Unattached Disk Volumes
+
 **Risk:** High
 
-**Target:**<br/>
-[Azure Virtual Machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-**Requires:** [Azure Disk Encryption](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Target:** Disk
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Always encrypt your disk storage.
+Unencrypted detached disk volumes pose a risk of sensitive information disclosure, even if they are not mounted to any virtual machine. We recommend encrypting all disk volumes attached to Azure virtual machines within the application tier to ensure confidentiality and meet compliance and security requirements. It is also important to encrypt detached disk volumes using Azure Disk Encryption, which uses BitLocker for Windows and DM-Crypt for Linux to encrypt the OS and data disks of Azure virtual machines. Integration with Azure Key Vault allows for controlling and managing disk encryption keys and secrets. 
 
 **Resolution**<br/>
 [Enable Encryption](https://docs.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql&tabs=azure-portal)
@@ -741,12 +745,15 @@ Always encrypt your disk storage.
 <!--- policy --->
 
 ## Enable In-Transit Encryption for PostgreSQL Server
+
 **Risk:** High
 
-**Target:** [PostgreSQL Server](https://docs.microsoft.com/en-us/azure/postgresql/single-server/concepts-security)
+**Target:** PostgreSQL 
+
+**Compliance:**
 
 **Description**<br/>
-Encrypt data in-transit with SSL/TLS. 
+To fulfill security and compliance requirements, it is essential to ensure that data in transit for Microsoft Azure PostgreSQL servers is encrypted. This prevents unauthorized access to sensitive information stored in your Azure PostgreSQL databases. It is highly recommended to enable Secure Sockets Layer (SSL) connections between the PostgreSQL database servers and client applications when working with production data. This additional layer of security protects against Man-In-the-Middle (MITM) attacks and fulfills in-transit encryption compliance requirements within your organization. 
 
 **Resolution**<br/>
 [Enable in-transit encryption](https://docs.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security#information-protection-and-encryption)
@@ -1490,13 +1497,15 @@ The Immutable Blob Storage feature in Microsoft Azure Storage provides an added 
 
 **Risk:** High
 
-**Target:** 
+**Target:** Virtual Machine
 
 **Compliance:**
 
 **Description**
+Enable endpoint protection monitoring in Azure Security Center to safeguard Azure virtual machines from viruses, spyware, and malicious software. This feature provides comprehensive security recommendations and ensures all Windows virtual machines have endpoint protection for enhanced security.
 
 **Resolution**
+[Endpoint protection assessment and recommendations in Microsoft Defender for Cloud] (https://learn.microsoft.com/en-us/azure/defender-for-cloud/endpoint-protection-recommendations-technical)
 
 ## Enable Diagnostics Logs in Namespaces
 **Risk: Medium**
@@ -2173,3 +2182,20 @@ Enabling log alerts for MySQL databases in Azure is essential for security, comp
 
 **Resolution**
 [Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
+
+
+## Encrypt VM Disk Volume Using CMK
+
+**Risk:** High
+
+**Target:** Virtual Machine
+
+**Compliance:**
+
+**Description**
+Microsoft Azure provides multiple layers of encryption protection for virtual machine-managed disks using platform-managed keys. However, it is recommended to use customer-managed keys for finer control over encryption/decryption. This provides complete control over who can access the encrypted data on managed disks, reducing the risk of sensitive data disclosure even for unattached disks.
+
+**Resolution**
+[Create and encrypt a Windows virtual machine with the Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-portal-quickstart)
+
+
