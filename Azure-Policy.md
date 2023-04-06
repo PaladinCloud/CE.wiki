@@ -456,14 +456,12 @@ Always use NSG to secure your Virtual Machines
 ## Enable Adaptive Application Controls
 **Risk:** High
 
-**Target**<br/>
-[Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)
+**Target:** Virtual Machines
 
-**Requires**<br/>
-[Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
+**Compliance:**
 
 **Description**<br/>
-Application control helps you deal with malicious and/or unauthorized software, by allowing only specific applications to run on your VMs and Computers.
+To enable the scanning of adaptive application controls and control which applications can run on eligible virtual machines (VMs) in Microsoft Azure, it is necessary to activate the monitoring of this feature. This allows Microsoft Defender for Cloud to use machine learning to analyze the applications running on each VM and suggest a list of known-safe applications, helping to harden the VMs against malware. By activating the Adaptive Application Control feature, which is an automated application to allowlist solutions provided by Microsoft Defender for Cloud, only specific applications are allowed to run on Azure and non-Azure VMs, using both Windows and Linux.
 
 **Resolution**<br/>
 [Enable Adaptive Application Controls](https://docs.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
@@ -762,12 +760,15 @@ Encrypt data in-transit with SSL/TLS.
 <!--- policy --->
 
 ## Enable Secure Transfer to Storage Accounts
+
 **Risk:** High
 
-**Target:** [Azure Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview)
+**Target:** Azure Storage Account
 
 **Description**<br/>
-Encrypt data in-transit. 
+The Azure Storage account provides a secure and scalable environment for storing various types of data objects, including files, blobs, queues, tables, and disks, with high availability and durability. 
+
+Enabling the "Secure transfer required" feature only restricts access to your Azure storage account to secure connections using HTTPS protocol. This feature enhances the security of your storage account and prevents requests that use unencrypted connections. To ensure the security of your Azure Storage data, all data transfer between clients and the storage account must be encrypted with HTTPS protocol. 
 
 **Resolution**<br/>
 [Enable secure transfer](https://docs.microsoft.com/en-us/azure/storage/common/storage-require-secure-transfer)
@@ -1307,13 +1308,15 @@ Enabling diagnostic logs in Azure Service Bus is essential for maintaining syste
 ## Enable Azure Storage Account Customer Managed Keys
 **Risk:** High
 
-**Target:** 
+**Target:** Storage Account
 
 **Compliance:**
 
 **Description**
+Customer Managed Keys allow customers to control their own encryption keys for Azure Storage accounts, providing an extra layer of security and enabling greater regulatory compliance. This feature allows customers to generate, store, and revoke their own encryption keys in Azure Key Vault, ensuring that they have full control over who can access their data. Additionally, customers can rotate their encryption keys as needed to further enhance security. Using Customer Managed Keys is a best practice for ensuring the highest level of security for Azure Storage account data. 
 
 **Resolution**
+[Customer-managed keys for Azure Storage encryption](https://learn.microsoft.com/en-us/azure/storage/common/customer-managed-keys-overview)
 
 ## Enable Web Tier Customer Managed Keys
 
@@ -1747,13 +1750,15 @@ Enabling log alerts for deleting virtual machines (VMs) in Microsoft Azure is cr
 
 **Risk:** High
 
-**Target:** 
+**Target:** SQL Server
 
 **Compliance:**
 
 **Description**
+Configuring Azure Active Directory authentication allows for central identity management and access to Azure SQL databases through an Active Directory administrator. This simplifies permission management, improves security, and reduces the number of user identities. Additional benefits include password rotation in one place, external group management of permissions, and support for various forms of authentication. Connections from SQL Server Management Studio and SQL Server Data Tools are also enabled.
 
 **Resolution**
+[Configure and manage Azure AD authentication with Azure SQL](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-configure?view=azuresql&tabs=azure-powershell)
 
 ## Enable the Vulnerability Assessment 'Periodic Recurring Scans'
 **Risk:** Medium
@@ -2067,7 +2072,19 @@ Assigning mandatory tags to Storage Account can help with cost management, resou
 
 
 ## Create AWS KMS Customer Master Key for Database-Tier
+
 **Risk:** High
+
+**Target:** Vaults
+
+**Compliance:**
+
+**Description**
+Using your own AWS KMS Customer Master Key (CMK) to encrypt data in your database-tier provides you with complete control over encryption key ownership and usage. It's recommended to create an Amazon KMS Customer Master Key (CMK) for your database tier to protect data-at-rest in your AWS web stack and meet security and compliance requirements. You can easily rotate, audit, and disable the key with Amazon KMS. Additionally, it's advised to tag AWS resources in your database tier to better manage and organize your resources.
+
+**Resolution**
+[Creating keys](https://docs.aws.amazon.com/kms/latest/developerguide/create-keys.html)
+
 
 ## Set Expiration Date for RBAC for Keys in Key Vaults
 **Risk:** High
