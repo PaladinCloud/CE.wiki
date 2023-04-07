@@ -79,7 +79,7 @@
 1. [**Configure AWS Backup Vault Access Policy**](#Configure-AWS-Backup-Vault-Access-Policy)
 1. [**Delete Unused Security Groups**](#Delete-Unused-Security-Groups)
 1. [**Enable Multi-AZ for RDS Clusters**](#Enable-Multi-AZ-for-RDS-Clusters)
-1. [**Enable Automated Backups for RDS database instances**](#Enable-Automated-Backups-for-RDS-database-instances)
+
 
 
 
@@ -426,19 +426,9 @@ This feature will maintain a synchronous database standby replica on a dedicated
 [Update RDS clusters configuration and enable Multi-AZ deployment](https://aws.amazon.com/rds/features/multi-az)
 
 
-## Enable Automated Backups for RDS database instances
-**Risk:** High
-
-**Target:** [RDS Databases](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
-
-**Description**<br/>
-By enabling this feature it will allow us to handle efficiently our data restoration process if any error occurred on the source database
-
-**Resolution:**
-[Enable Automated Backup](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html)
-
 
 ## Deny Public Access in Default Security Group
+
 **Risk:** Critical
 
 **Target:** Security Group
@@ -495,16 +485,7 @@ To ensure data security, denying public access to RDS snapshots is essential sin
 [Make the snapshot private](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ShareSnapshot.html#USER_ShareSnapshot.Sharing)
 
 
-## Encrypt RDS Snapshot
-**Risk:** High
 
-**Target:** [RDS Databases](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/database.html) 
-
-**Description**<br/>
-An RDS snapshot may contain sensitive or customer information. Best practice is encrypt to prevent data exfiltration.
-
-**Resolution**<br/>
-[Encrypt the snapshot](https://aws.amazon.com/premiumsupport/knowledge-center/encrypt-rds-snapshots/)
 
 
 ## Encrypt DocumentDB
@@ -1211,7 +1192,7 @@ It is crucial to enable encryption at rest to ensure the security and privacy of
 
 
 ## Encrypt OpenSearch Data in Transit
-**Risk:** **High**
+**Risk:** High
 
 **Target:** ElasticSearch
 
@@ -1242,7 +1223,7 @@ The AWS KMS service provides a convenient way to create, rotate, disable, and mo
 
 ## Encrypt EFS Using Customer-Managed Keys
 
-**Risk:** **high**
+**Risk:** High
 
 **Target:** Elastic File System
 
@@ -1256,7 +1237,7 @@ Using your own KMS CMK customer-managed keys to encrypt Amazon EFS file systems 
 
 ## Encrypt S3 Buckets at Rest
 
-**Risk:** **High**
+**Risk:** High
 
 **Target:** S3 
 
@@ -1269,7 +1250,7 @@ Enable encryption at rest for Amazon S3 buckets to protect sensitive content usi
 [Enable encryption for S3 buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-encryption.html)
 
 ## Deny HTTP Requests to S3 Bucket
-**Risk:** **High**
+**Risk:** High
 
 **Target:** S3
 
@@ -1407,83 +1388,7 @@ Ensure Amazon VPC NACLs restrict inbound traffic on TCP ports 22 (SSH) and 3389 
 **Resolution:**
 [Update or delete the inbound rules to deny the unrestricted inbound traffic](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html#Rules)
 
-## Renew Expired domain names registered with AWS Route 53
-**Risk:** High 
 
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-Expired domain names will become available for others to register. Restoring on time will allow you to reestablish full control over the domain names.
-
-**Resolution:**
-[Renew registration for a domain](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-renew.html)
-
-## Enable Privacy protection for domain names registered with AWS Route 53
-**Risk:** High 
-
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-When the privacy protection is disabled, their contact information from WHOIS queries, therefore enabling the Privacy Protection feature will hide the contact information.
-
-**Resolution:**
-[Enable or disable privacy protection](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-privacy-protection.html)
-
-## Enable Auto renew for domain names registered with AWS Route 53
-**Risk:** High 
-
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-When the auto renew is disabled the risk of losing the domain ownership increases.
-
-**Resolution:**
-[Renew registration for a domain](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-renew.html)
-
-## Enable Transfer lock for domain names registered with AWS Route 53
-**Risk:** High 
-
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-When the Route 53 Transfer Lock feature is disabled, then the risk of losing the domain ownership increases.
-
-**Resolution:**
-[Enable domain transfer lock](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-lock.html)
-
-## Restore Expired domain names registered with AWS Route 53 within Validity period
-**Risk:** High 
-
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-Expired domain names will become available for others to register. Restoring on time will allow you to reestablish full control over the domain names.
-
-**Resolution:**
-[Renew registration for a domain](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-renew.html)
-
-## Use Route 53 service as DNS service for the registered domains
-**Risk:** Medium 
-
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-Using route53 as DNS service will provide many advantages over other DNS service providers.
-
-**Resolution:**
-[Working with records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/rrsets-working-with.html)
-[Creating a public hosted zone](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/CreatingHostedZone.html)
-
-## Implement sender policy framework for AWS route 53 hosted zones
-**Risk:** High 
-
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-SPF is an open, DNS-based email authentication system that gives domain owners control over which IP addresses are allowed to deliver email on their behalf.
-
-**Resolution:**
-[Working with records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/rrsets-working-with.html)
 
 ## Delete DNS Entry that points to missing EIP
 **Risk:** High 
@@ -1497,27 +1402,6 @@ To protect domains/subdomains delete DNS records that are no longer in use.
 [Working with records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/rrsets-working-with.html)
 [Deleting records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resource-record-sets-deleting.html)
 
-## Enable DNSSEC signing for AWS Route 53 hosted zones
-**Risk:** High 
-
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-DNSSEC signing will help protect your domains against spoofing and cache poisoning attacks.
-
-**Resolution:**
-[Enable DNSSEC](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-configuring-dnssec-enable-signing.html)
-
-## Enable Query Logging for AWS Route 53 hosted zones
-**Risk:** High 
-
-**Target:** [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
-
-**Description**<br/>
-Enabling query logging allows Amazon Route 53 to log information about the queries that Route 53 receives.
-
-**Resolution:**
-[Public DNS Query logging](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/query-logs.html)
 
 ## Encrypt Comprehend Analysis Results
 **Risk:** medium
@@ -1543,28 +1427,6 @@ Cleaning up unused ElasticIP saves money and prevents misuse.
 [Disassociate an ElasticIP](https://docs.aws.amazon.com/cli/latest/reference/ec2/disassociate-address.html)
 
 
-## Assign Mandatory Tags
-**Risk:** High
-
-**Requires:** [AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
-
-**Description**
-All cloud assets should be tagged with following mandatory tags: 
-* Application
-* Environment
-
-Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
-
-Tag name: Application <br/>
-Tag value: Rebellion
-
-Tag name: Environment <br/>
-Tag value: Production | Staging | Test | Performance | Demo <br/>
-OR <br/>
-Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonProd::Demo
-
-**Resolution**<br/>
-Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
 
 ## Enable ELB Access Logs
 **Risk:** medium 
@@ -1582,20 +1444,6 @@ Enable Access Logs for
 [Applciation ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-access-logs.html)
 [Classic ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/enable-access-logs.html)
 [Network ELB](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/load-balancer-access-logs.html#enable-disable-access-logging)
-
-
-
-## Enable CloudFront Access Logs
-**Risk:** high
-
-**Target:** [CloudFront](https://docs.aws.amazon.com/cloudfront/index.html)
-
-**Description**<br/>
-Enable CloudFront access logs and attach an S3 bucket
-
-**Resolution:**
-[Enable access logs](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/AccessLogs.html)
-
 
 ## Check for Underutilized Amazon EBS Volumes
 **Risk:** High
@@ -1625,7 +1473,7 @@ Downsizing underutilized EC2 instances can result in cost savings, resource opti
 
 
 ## Update Amazon EC2 Instances Generation
-**Risk:** high
+**Risk:** High
 
 **Target:** Cost
 
@@ -1651,7 +1499,7 @@ To set this up, you must create your AWS KMS Customer Master Key (CMK) and link 
 [Encrypt Secrets](https://docs.aws.amazon.com/eks/latest/userguide/enable-kms.html)
 
 ## Disable Public Access to EKS Cluster Endpoint
-**Risk:** high
+**Risk:** High
 
 **Target:** Elastic Kubernetes Service
 
@@ -1665,7 +1513,7 @@ To control access to the managed Kubernetes API server created by Amazon EKS, it
 
 
 ## Enable Control Plane Logs for EKS
-**Risk:** high
+**Risk:** High
 
 **Target:** Elastic Kubernetes Service
 
@@ -1691,7 +1539,7 @@ Updating the EKS cluster version to the latest is crucial to ensure that the clu
 [Update the Kubernetes version](https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html)
 
 ## Disable All Inbound Traffic for EKS Cluster Other than TCP Port 443
-**Risk:** high
+**Risk:** High
 
 **Target:** Elastic Kubernetes Service
 
@@ -2859,18 +2707,7 @@ Snapshot encryption will increase data protection of your applications deployed 
 **Resolution:**
 [Encrypt Amazon RDS Resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html)
 
-## Enable Transport Encryption on RDS DB
 
-**Risk:** High
-
-**Target:** [RDS Snapshot](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
-
-**Description**<br/>
-Transport encryption will forces all connections to the SQL Server and PostgreSQL database instances to use SSL and increase data protection of your applications deployed in the cloud.
-
-**Resolution:**
-[Working with DB Parameter Groups](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithParamGroups.html)
-[Encrypt Amazon RDS Resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html)
 
 
 ## Scan Amazon ECR Image with Aqua Security
@@ -2899,7 +2736,6 @@ Aqua Security's container security platform can be used to scan the images prese
 **Compliance:**
 
 **Description**
-
 To ensure that high vulnerability images are identified and addressed, Aqua Security's container security platform is used to scan images for vulnerabilities, specifically focusing on high vulnerabilities. The resources are mapped and their vulnerabilities reported by Aqua, and can be adapted to support multiple severity levels.
 Vulnerabilities in images that have been created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
 By scanning and remediating high vulnerability images in AWS, potential security threats can be proactively identified and mitigated, minimizing the risk of security breaches and other damage to the cloud infrastructure.
