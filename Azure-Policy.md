@@ -1124,6 +1124,16 @@ Enabling Azure Key Vault Customer Managed Key (CMK) provides increased security,
 ## Enable Diagnostic Logs in Key Vault
 **Risk:** High
 
+**Target:** Vaults
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.4.0
+
+**Description**<br/>
+Enabling diagnostic logs in Key Vault is important to monitor and audit activities, troubleshoot issues, comply with regulatory requirements related to data protection and security, and improve overall security posture by identifying potential vulnerabilities and taking proactive measures to prevent security threats.
+
+**Resolution**
+[Enable Key Vault logging](https://learn.microsoft.com/en-us/azure/key-vault/general/howto-logging?tabs=azure-cli)
+
 
 ## Deny Public Access to Storage Account
 
@@ -1514,60 +1524,71 @@ Enable endpoint protection monitoring in Azure Security Center to safeguard Azur
 
 **Risk:** High
 
-**Target:** 
+**Target:** SQL Server
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Checking the encryption for SQL TDE Protector is important to ensure the security and integrity of sensitive data stored in a Microsoft SQL Server database. It helps identify vulnerabilities or weaknesses in security measures and ensures compliance with data protection regulations.
 
 **Resolution**
+[Transparent data encryption (TDE)](https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/transparent-data-encryption?view=sql-server-ver16)
 
 ## Enable Vulnerability Assessment on SQL Servers
 
 **Risk:** High
 
-**Target:** 
+**Target:** SQL Server
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Enabling Vulnerability Assessment on SQL Servers is important to identify and address potential security vulnerabilities in the database environment, prevent security breaches and data loss, ensure compliance with data protection regulations, and establish a culture of security awareness and best practices for database security.
 
 **Resolution**
+[Enable vulnerability assessment on your Azure SQL databases](https://learn.microsoft.com/en-us/azure/defender-for-cloud/sql-azure-vulnerability-assessment-enable?tabs=express)
 
 ## Classify Sensitive Data in SQL Database
 
 **Risk:** High
 
-**Target:** 
+**Target:** SQL Database
 
 **Compliance:**
 
 **Description**
+Classifying sensitive data in SQL databases is important to identify and manage access to sensitive data, define appropriate security controls, comply with regulatory requirements, and effectively manage data storage and retention.
 
 **Resolution**
+[SQL Data Discovery and Classification](https://learn.microsoft.com/en-us/sql/relational-databases/security/sql-data-discovery-and-classification?view=sql-server-ver16&tabs=t-sql)
 
 ## Assign Subnet to Network Security Group
 
 **Risk:** High
-**Target:** 
+
+**Target:** Subnets
 
 **Compliance:**
 
 **Description**
+Assigning a subnet to a Network Security Group (NSG) is important for managing network traffic flow in Azure Virtual Networks, protecting resources from unauthorized access and potential security threats, and enabling centralized control and management of network security policies ensuring consistent security policies across all resources within the subnet.
 
 **Resolution**
+[Filtering network traffic](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-group-how-it-works)
 
 ## Install System Updates on Virtual Machines
 
 **Risk:** High
 
-**Target:** 
+**Target:** Virtual Machine
 
 **Compliance:**
 
 **Description**
+Installing system updates on virtual machines is essential to ensure the security and stability of the virtual environment, reduce the risk of cyber-attacks and other security threats, and comply with regulatory requirements related to data protection. It helps fix vulnerabilities and software bugs that attackers can exploit and maintain the integrity and availability of the virtual environment.
 
 **Resolution**
+[Manage updates and patches for your VMs](https://learn.microsoft.com/en-us/azure/automation/update-management/manage-updates-for-vm)
 
 ## Enable Diagnostic logs in Logic Apps
 
@@ -1629,13 +1650,15 @@ Network security groups (NSGs) can control inbound and outbound traffic to VMs; 
 
 **Risk:** High
 
-**Target:** 
+**Target:** SQL Server
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
+Setting SQL Audit Retention Duration is essential for maintaining compliance with industry regulations, optimizing storage management, enhancing data security, simplifying data analysis, and ensuring consistency with overall data retention policies.
 
 **Resolution**
+[Auditing for Azure SQL Database and Azure Synapse Analytics](https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql)
 
 ## Enable AKS Cluster Monitoring
 **Risk:** Medium
