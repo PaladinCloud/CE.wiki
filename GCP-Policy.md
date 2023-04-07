@@ -916,7 +916,18 @@ A newly created VM instance in Google Cloud Platform (GCP) is assigned a public 
 **Resolution:** [Securely Connecting to VM Instances](Securely connecting to VM instances)
 
 ## Assign Mandatory Tags to VPC Firewall
+
 **Risk:** High
+
+**Target:** VPC Firewall
+
+**Compliance:** 
+
+**Description**
+Assigning mandatory tags to VPC Firewall can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Use Tags for firewalls](https://cloud.google.com/vpc/docs/use-tags-for-firewalls)
 
 ## Deny Public Access to ICMP
 **Risk:** Critical
@@ -934,7 +945,18 @@ To follow the principle of least privilege (POLP) and reduce the attack surface,
 **Risk:** Medium
 
 ## Assign Mandatory Tags to PubSub Topics
+
 **Risk:** High
+
+**Target:** Pub/Sub
+
+**Compliance:** 
+
+**Description**
+Assigning mandatory tags to PubSub Topics can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Create and manage topics](https://cloud.google.com/pubsub/docs/create-topic)
 
 ## Deny Usage of Public IP Addresses for SQL Database Instances
 **Risk:** Medium
@@ -1031,7 +1053,18 @@ Assigning mandatory tags with BigQuery tables can provide several benefits, incl
 [Tag datasets](https://cloud.google.com/bigquery/docs/tags)
 
 ## Assign Mandatory Tags to CloudStorage
+
 **Risk:** High
+
+**Target:** Cloud Storage
+
+**Compliance**
+
+**Description**
+Assigning mandatory tags to Cloud Storage can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Creating and managing tags](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing)
 
 ## Avoid Assigning Service Roles to IAM Users on a Project Level
 **Risk:** Medium
@@ -1245,7 +1278,19 @@ Enforcing HTTPS for your Google Cloud load balancers is crucial to protect the c
 
 
 ## Assign Mandatory Tags to VM
+
 **Risk:** High
+
+**Target:** VM Instance
+
+**Compliance:**
+
+**Description**
+Assigning mandatory tags to VMs can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+(https://cloud.google.com/vpc/docs/add-remove-network-tags)
+
 
 ## Enable Log_disconnections DB Flag for PostgreSQL
 **Risk:** Medium
