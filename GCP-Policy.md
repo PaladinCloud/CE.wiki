@@ -318,10 +318,12 @@ To ensure the security and privacy of sensitive data in Google Cloud Platform (G
 
 **Risk:** High
 
-**Target:** [Big Query](https://cloud.google.com/vpc/docs/firewalls)
+**Target:** Big Query Table
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**<br/>
-Ensure that Big Query dataset is encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-at-rest.
+For more granular control over data encryption and decryption, encrypt Google Cloud BigQuery dataset tables with Customer-Managed Keys (CMKs). Although BigQuery automatically encrypts content at rest, using CMKs allows you to independently manage encryption for sensitive or confidential data with Google Cloud Key Management Service (Cloud KMS).
 
 **Resolution:**<br/>
 [Encrypt Data Set](https://cloud.google.com/bigquery/docs/encryption-at-rest)
@@ -436,13 +438,16 @@ Enabling unrestricted inbound access on TCP port 1433 through VPC network firewa
 
 **Risk:** High
 
-**Target:** [Cloud SQL](https://cloud.google.com/sql/docs/introduction)<br/>
+**Target:** Cloud SQL
+
+**Compliance:**
 
 **Description:** <br/>
-Ensure Cloud SQL is encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-at-rest.
+For greater control over data encryption and decryption in Google Cloud SQL database instances, use Customer-Managed Keys (CMKs). Create and manage CMKs with Cloud Key Management Service (Cloud KMS). Although Google Cloud SQL encrypts data at rest by default, using your own CMKs allows for independent encryption management, particularly in environments with strict security and compliance requirements.
 
 **Resolution:**<br/>
 [Encrypt Cloud SQL](https://cloud.google.com/sql/docs/mysql/configure-cmek)
+
 
 ## Enable MFA for OS Login
 
@@ -938,7 +943,18 @@ To follow the principle of least privilege (POLP) and reduce the attack surface,
 **Risk:** Medium
 
 ## Assign Mandatory Tags to CloudSQL
+
 **Risk:** High
+
+**Target:** Cloud SQL
+
+**Compliance:** 
+
+**Description**
+Assigning mandatory tags to CloudSQL resources can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
+
+**Resolution**
+[Attach and Manage Tags on CloudSQL instances](https://cloud.google.com/sql/docs/mysql/manage-tags)
 
 ## Enable Automated Backups for Cloud SQL Database
 **Risk:** Medium
@@ -973,13 +989,46 @@ Compute Engine service performs maintenance events that may require moving virtu
 [Virtual machine instances](https://cloud.google.com/compute/docs/instances)
 
 ## Configure Production Cloud SQL Database Instances for High Availability
+
 **Risk:** High 
 
+**Target:** Cloud SQL
+
+**Compliance:**
+
+**Description**
+Enabling High Availability (HA) configuration in Google Cloud SQL service provides data redundancy and reduces downtime during outages or planned maintenance disruptions. A regional instance with a primary and standby instance is created when configuring a Cloud SQL database instance for high availability. All writes are synchronously replicated to each zone's persistent disk, ensuring data availability to client applications in case of instance, network, or zone failure. To ensure the availability and automatic failover support of production and mission-critical Google Cloud SQL database instances, configure them for High Availability (HA).
+
+**Resolution**
+[Enable and disable high availability](https://cloud.google.com/sql/docs/postgres/configure-ha)
+
 ## Assign Mandatory Tags to BigQueryDataset
+
 **Risk:** High
 
+**Target:** Big Query Dataset
+
+**Compliance**
+
+**Description**
+Assigning mandatory tags to BigQuery datasets provides several benefits, including improved visibility and organization, enhanced security and compliance, simplified billing and cost management, and streamlined operations and automation. Mandatory tags can help categorize and manage datasets, enforce access controls and audit policies, track and manage costs, and automate specific tasks.
+
+**Resolution**
+[Tag datasets](https://cloud.google.com/bigquery/docs/tags)
+
 ## Assign Mandatory Tags with BigQueryTable
+
 **Risk:** High
+
+**Target:** Big Query Table
+
+**Compliance**
+
+**Description**
+Assigning mandatory tags with BigQuery tables can provide several benefits, including improved data governance, better resource allocation, enhanced data visibility, improved security, and streamlined operations. These tags help to correctly classify and label data, track resource usage, restrict access to sensitive data, automate routine tasks, and optimize resource allocation.
+
+**Resolution**
+[Tag datasets](https://cloud.google.com/bigquery/docs/tags)
 
 ## Assign Mandatory Tags to CloudStorage
 **Risk:** High
