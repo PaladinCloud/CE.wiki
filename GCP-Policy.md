@@ -216,10 +216,13 @@ Configure Custom SSL policy for https target proxy instead of default gcp policy
 
 **Risk:** High
 
-**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+**Target:** VM Instance
 
-**Description:** <br/>
-Ensure that the disks attached to your Virtual Machine Instance are encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-at-rest.
+**Compliance**
+
+**Description**
+Use Customer-Managed Keys (CMKs) to encrypt persistent disks on Google Compute Engine instances to gain greater control over sensitive data encryption and decryption. Create and manage CMKs with Cloud KMS, which provides secure key management. Although Compute Engine encrypts data at rest by default, using your own CMKs allows independent control of disk encryption, especially in environments with strict compliance and security requirements.
+
 
 **Resolution:**<br/>
 [Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-managed-encryption)
@@ -228,10 +231,12 @@ Ensure that the disks attached to your Virtual Machine Instance are encrypted wi
 
 **Risk:** High
 
-**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+**Target:** VM Instance
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:** <br/>
-Ensure that the disks attached to your Virtual Machine Instance are encrypted with Customer Supplied Encryption Keys (CSEK) to protect your data at rest.
+To completely control data-at-rest encryption and decryption and meet strict compliance requirements, use Customer-Supplied Encryption Keys (CSEKs) for disks attached to Google Compute Engine instances. While Compute Engine automatically encrypts data at rest, providing your own encryption keys allows for independent control and management of instance disk encryption.
 
 **Resolution:**<br/>
 [Encrypt Virtual Machine Disks](https://cloud.google.com/compute/docs/disks/customer-supplied-encryption)
@@ -457,10 +462,12 @@ To secure access to your Google Cloud VM instances, it is recommended to configu
 
 **Risk:** High
 
-**Target:** [Pub/Sub](https://cloud.google.com/pubsub/docs/overview)
+**Target:** Pub/Sub
+
+**Compliance:**
 
 **Description:**<br/>
-Ensure that Pub/Sub messages are encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-in-transit.
+To fully control data encryption and decryption, use Customer-Managed Keys (CMKs) for Google Cloud Pub/Sub topics. Although Pub/Sub encrypts messages by default, using your own CMKs provides independent encryption management. The service utilizes envelope encryption with CMKs, where Cloud KMS encrypts Data Encryption Keys (DEKs) created by Pub/Sub for each topic.
 
 **Resolution:**<br/>
 [Encrypt Data Set](https://cloud.google.com/pubsub/docs/encryption)
@@ -937,10 +944,33 @@ To follow the principle of least privilege (POLP) and reduce the attack surface,
 **Risk:** Medium
 
 ## Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys
+
 **Risk:** High
 
+**Target:** Dataproc
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Ensure your Google Cloud Dataproc clusters on Compute Engine use Customer-Managed Keys (CMKs) for controlling encryption/decryption processes. Cloud KMS enables the creation and management of CMKs, providing secure encryption key management. While Dataproc encrypts data at rest by default, using your own CMKs offers an additional security layer, particularly in environments with strict compliance and security controls.
+
+**Resolution**
+[Use customer-managed encryption keys](https://cloud.google.com/dataproc-metastore/docs/cmek#:~:text=Create%20a%20Dataproc%20Metastore%20service%20with%20a%20CMEK%20key,-Use%20the%20following&text=Configure%20your%20service%20as%20desired,Click%20Submit.)
+
+
 ## Migrate VM Instance During Maintenance
+
 **Risk:** High
+
+**Target:** VM Instance
+
+**Compliance:**
+
+**Description**
+Compute Engine service performs maintenance events that may require moving virtual machine (VM) instances to a different host, which can cause disruptions to production applications. To prevent this, set the VM instance's availability policy to use live migration instead of instance termination, which ensures uninterrupted application availability. Periodic infrastructure maintenance can also migrate VM instances to new hardware. To ensure VM instances are migrated instead of terminated during maintenance events, set the "On Host Maintenance" configuration setting to "Migrate".
+
+**Resolution**
+[Virtual machine instances](https://cloud.google.com/compute/docs/instances)
 
 ## Configure Production Cloud SQL Database Instances for High Availability
 **Risk:** High 
