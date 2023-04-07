@@ -469,10 +469,12 @@ Ensure that Pub/Sub messages are encrypted with Customer Managed Encryption Keys
 
 **Risk:** High
 
-**Target:** [Cloud Storage](https://cloud.google.com/storage/docs/introduction)
+**Target:** Cloud Storage
+
+**Compliance:**
 
 **Description:**<br/>
-Ensure that Cloud Storage is encrypted with Customer Managed Encryption Keys (CMEK) to protect your data-at-rest.
+To protect your data stored in Google Cloud Storage, you can use Customer-Managed Keys (CMKs) with the Cloud Key Management Service (Cloud KMS). This way, you can have complete control over your data encryption/decryption process, create, rotate, manage, and destroy your own CMKs. Google Cloud Storage encrypts data by default with Google-managed encryption keys, but with CMKs you can have an extra layer of security for your sensitive and confidential data, which is particularly important in companies where compliance and security are paramount.
 
 **Resolution:**<br/>
 [Encrypt with CMEK](https://cloud.google.com/storage/docs/encryption/customer-managed-keys)
@@ -1002,7 +1004,19 @@ It is recommended to disable Basic Authentication as it uses static passwords wi
 **Risk:** Medium
 
 ## Enforce Separate Service Account Duties for Users
+
 **Risk:** High
+
+**Target:** IAM Users
+
+**Compliance:**
+
+**Description**
+Ensure that the principle of separation of duties (SoD) is applied to all Google Cloud Platform (GCP) service-account related roles. SoD, aimed at preventing fraud and human error, distributes tasks and associated privileges for a specific business process among multiple users/members. Adhering to security best practices, GCP service accounts should not concurrently have the Service Account Admin and Service Account User roles assigned. Enforcing SoD helps eliminate the need for high-privileged IAM members, reducing the risk of malicious or unwanted actions.
+
+**Resolution**
+[Best practices for using service accounts])https://cloud.google.com/iam/docs/best-practices-service-accounts)
+
 
 ## Enforce Separation of Duties while Assigning KMS Related Roles to Users
 **Risk:** Medium
@@ -1043,7 +1057,19 @@ Google Kubernetes Engine (GKE) automatically encrypts all customer content, incl
 **Resolution:**[Encrypt Secrets at the Application Layer](https://cloud.google.com/kubernetes-engine/docs/how-to/encrypting-secrets)
 
 ## Encrypt GKE Cluster Node Using CMK
+
 **Risk:** High
+
+**Target:** GKE Cluster
+
+**Compliance:**
+
+**Description**
+To gain finer control over your GKE data encryption/decryption process, use Customer-Managed Keys (CMKs) to encrypt cluster nodes. Cloud KMS allows you to create and manage your own CMKs, offering secure encryption key management. Although GKE automatically encrypts data at rest, using your own CMKs is recommended to meet strict compliance requirements and protect sensitive GKE data.
+
+**Resolution**
+[Use customer-managed encryption keys (CMEK)](https://cloud.google.com/kubernetes-engine/docs/how-to/using-cmek)
+
 
 ## Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter
 **Risk:** Medium
@@ -1052,7 +1078,18 @@ Google Kubernetes Engine (GKE) automatically encrypts all customer content, incl
 **Risk:** Medium
 
 ## Disable Cross DB Ownership Flag for SQL DB Server
+
 **Risk:** High
+
+**Target:** Cloud SQL
+
+**Compliance:**
+
+**Description**
+Ensure the "cross db ownership chaining" flag is disabled for Google Cloud SQL Server database instances, as enabling it may have security implications. Only activate this flag if all hosted databases must participate in cross-database ownership chaining and you understand the potential risks.
+
+**Resolution**
+[Configure database flags](https://cloud.google.com/sql/docs/sqlserver/flags)
 
 ## Check for Publicly Accessible Cloud KMS Keys
 
@@ -1114,7 +1151,19 @@ To ensure the security of your Cloud Key Management Service (KMS) keys, it is cr
 **Risk:** Medium
 
 ## Enable HTTPS for Google Cloud Load Balancers
-**Risk:** Medium
+
+**Risk:** High
+
+**Target:** GCP Load Balancer
+
+**Compliance:**
+
+**Description**
+Enforcing HTTPS for your Google Cloud load balancers is crucial to protect the communication between clients and load balancers from eavesdropping and MITM attacks. This is especially important when sensitive data is involved. Configuring valid SSL/TLS certificates on GCP load balancers is essential to ensure encrypted web traffic between clients and load balancers.
+
+**Resolution**
+[Set up a global external HTTP(S) load balancer (classic) with a managed instance group backend](https://cloud.google.com/load-balancing/docs/https/ext-https-lb-simple)
+
 
 ## Assign Mandatory Tags to VM
 **Risk:** High
