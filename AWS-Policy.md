@@ -10,7 +10,7 @@
 1. [**Delete Unused Elastic IPs**](#Delete-Unused-Elastic-IPs)
 1. [**Check for Underutilized EC2 Instances**](#Check-for-Underutilized-EC2-Instances)
 1. [**Delete Unused EBS Volumes**](#Delete-Unused-EBS-Volumes)
-1. [**Use General purpose SSDs for RDS instances**](#Use-General-purpose-SSDs-for-RDS-instances)
+
 
 
 </details>
@@ -1337,16 +1337,6 @@ Deleting unused Elastic Block Store (EBS) volumes can result in cost savings, re
 **Resolution:**
 [Delete EBS](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-deleting-volume.html)
 
-## Use General purpose SSDs for RDS instances
-**Risk:** Medium
-
-[RDS DB](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)
-
-**Description**<br/>
-Using general purpose SSDs will cut down on AWS RDS costs
-
-**Resolution:**
-[Modify RDS instances storage type configuration](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.DBInstance.Modifying.html)
 
 ##  Delete Unused Elastic IPs
 
