@@ -183,10 +183,6 @@
 1. [**Enable Envelope Encryption for EKS Kubernetes Secrets**](#Enable-Envelope-Encryption-for-EKS-Kubernetes-Secrets)
 1. [**Deny Networking Privileges to Non-allow Listed IAM Roles**](#Deny-Networking-Privileges-to-Non-allow-Listed-IAM-Roles)
 1. [**Deny Public Access to RDS Database Endpoints**](#Deny-Public-Access-to-RDS-Database-Endpoints)
-1. [**Enable Cluster Deletion Protection on Aurora database Cluster**](#Enable-Cluster-Deletion-Protection-on-Aurora-database-Cluster)
-1. [**Enable Instance Deletion Protection on RDS Instance**](#Enable-Instance-Deletion-Protection-on-RDS-Instance)
-1. [**Enable Encryption on RDS Snapshot**](#Enable-Encryption-on-RDS-Snapshot)
-1. [**Enable Transport Encryption on RDS DB**](#Enable-Transport-Encryption-on-RDS-DB)
 1. [**Scan Amazon ECR Image with Aqua Security**](#Scan-Amazon-ECR-Image-with-Aqua-Security)
 1. [**Scan and Remediate High Vulnerability Images Policy**](#Scan-and-Remediate-High-Vulnerability-Images-Policy)
 1. [**Scan and Remediate Critical Vulnerability Images Policy**](#Scan-and-Remediate-Critical-Vulnerability-Images-Policy)
@@ -2647,41 +2643,8 @@ To enhance the security of your RDS database instances in AWS, it is recommended
 
 **Resolution:** [Security in Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.html)
 
-## Enable Cluster Deletion Protection on Aurora database Cluster
 
-**Risk:** Medium
 
-**Target:** [RDS Clusters](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
-
-**Description**<br/>
-By enabling this feature it will protect the database cluster from accidental deletion.
-
-**Resolution:**
-[Modify Amazon Aurora DB Cluster](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html)
-
-## Enable Instance Deletion Protection on RDS Instance
-
-**Risk:** Medium
-
-**Target:** [RDS DB](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
-
-**Description**<br/>
-By enabling this feature it will protect the database instance from accidental deletion.
-
-**Resolution:**
-[Modify Amazon DB Instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.DBInstance.Modifying.html)
-
-## Enable Encryption on RDS Snapshot
-
-**Risk:** Medium
-
-**Target:** [RDS Snapshot](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
-
-**Description**<br/>
-Snapshot encryption will increase data protection of your applications deployed in the cloud, and to fulfill compliance for encryption at rest.
-
-**Resolution:**
-[Encrypt Amazon RDS Resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html)
 
 
 
