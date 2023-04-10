@@ -34,7 +34,7 @@
 1. [**Configure Log Metric Filter and Alarm for Security Group Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-Security-Group-Changes)
 1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#Configure-Log-Metric-Filter-and-Alarm-for-Unauthorized-API-Calls)
 1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-VPC-Changes)
-1. [**Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images**](#Ensure-AWS-Launch-Configurations-Are-Utilizing-Active-Amazon-Machine-Images)
+1. [**Optimize Auto Scaling Performance by Referencing Active AMIs**](#Optimize-Auto-Scaling-Performance-by-Referencing-Active-AMIs)
 1. [**Configure ECS Task Definition Log Driver**](#Configure-ECS-Task-Definition-Log-Driver)
 1. [**Resolve IAM Access Analyzer Findings**](#Resolve-IAM-Access-Analyzer-Findings)
 1. [**Enable AWS Guard Duty Service across All Regions and Accounts**](#Resolve-IAM-Access-Analyzer-Findings)
@@ -1697,7 +1697,7 @@ Scanning EC2 instances monthly using the Qualys Vulnerability Assessment Tool is
 
 **Resolution:** [Securing Amazon Web Services with Qualys](https://www.qualys.com/docs/qualys-securing-amazon-web-services.pdf)
 
-## Ensure AWS Launch Configurations Are Utilizing Active Amazon Machine Images
+## Optimize Auto Scaling Performance by Referencing Active AMIs
 
 **Risk:** High
 
@@ -1706,7 +1706,6 @@ Scanning EC2 instances monthly using the Qualys Vulnerability Assessment Tool is
 **Compliance:**
 
 **Description:**
-
 Make sure your AWS Auto Scaling Groups (ASGs) launch configuration refers to an active Amazon Machine Image (AMI) to keep the auto-scaling process functioning correctly.
 
 If your ASGs cannot launch new EC2 instances due to invalid (removed) AMIs, the scaling mechanism will be unable to allocate additional computing resources to manage the workload, resulting in a substantial negative impact on your application's performance.
