@@ -43,7 +43,7 @@ This opens the EC2 dashboard.
    This opens the Connect to Instance page.
 4. Click **SSH client** and copy the **.pem** command.
 5. Open your Terminal and change the directory with the command CD, where you downloaded your .pem file (generally, it is in the Downloads folder). 
-6. Paste the copied command under downloads and press **Enter**.
+6. Paste the copied command under downloads and change user from ````root``` to ```ec2-user``` then press **Enter**.
 7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
 8. You are now logged into your AWS Instance.
 
@@ -62,7 +62,7 @@ This opens the EC2 dashboard.
    ```
    git checkout 1.2.0
    ```
-5. Create a **settings/local.py** file by copying from **settings/default.local.py**
+5. Change the directory using the command CD to the **insaller** directory. Then create a **settings/local.py** file by copying from **settings/default.local.py** ```cp settings/default.local.py settings/local.py```
 6. Update **settings/local.py** file with the following values:
 
 ```
@@ -81,6 +81,8 @@ This opens the EC2 dashboard.
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. 
 Amazon Cognito requires an SSL for the callback to function, so an SSL is required.
+Since Paladin Cloud installs in AWS, at a minimum, you will need to add the ```Account ID``` and ```Account Name``` for the AWS account Paladin Cloud is installed in.
+
 
 8. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation.
 
