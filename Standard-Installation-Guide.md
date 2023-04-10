@@ -62,7 +62,7 @@ This opens the EC2 dashboard.
    ```
    git checkout 1.2.0
    ```
-5. Change the directory using the command CD to the **insaller** directory. Then create a **settings/local.py** file by copying from **settings/default.local.py** ```cp settings/default.local.py settings/local.py```
+5. Change the directory using the command CD to the **installer** directory. Then create a **settings/local.py** file by copying from **settings/default.local.py** ```cp settings/default.local.py settings/local.py```
 6. Update **settings/local.py** file with the following values:
 
 ```
