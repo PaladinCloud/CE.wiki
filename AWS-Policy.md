@@ -67,7 +67,7 @@
 1. [**Assign Standard Region to Snapshot**](#Assign-Standard-Region-to-snapshot)
 1. [**Assign Standard Region to SNS Topic**](#Assign-Standard-Region-to-sns-topic)
 1. [**Assign Standard Region to Stack**](#Assign-Standard-Region-to-stack)
-1. [**Assign Standard Region to AWS Subnet**](#Assign-Standard-Region-to-AWS Subnet)
+1. [**Assign Standard Region to AWS Subnet**](#Assign-Standard-Region-to-AWS-Subnet)
 1. [**Assign Standard Region to EBS Volume**](#Assign-Standard-Region-to-ebs-volume)
 1. [**Enable RDS Auto Minor Version Upgrade**](#Enable-RDS-Auto-Minor-Version-Upgrade)
 1. [**Enable Private S3 Buckets with Access Logs**](#Enable-Private-S3-Buckets-with-Access-Logs)
@@ -78,7 +78,7 @@
 1. [**Ensure that All CloudWatch Events from all Accounts are sent to the 'Dedicated ACCOUNTID' Default Event Bus**](#Ensure-that-All-CloudWatch-Events-from-all-Accounts-are-sent-to-the-'Dedicated-ACCOUNTID'-Default-Event-Bus)
 1. [**Configure AWS Backup Vault Access Policy**](#Configure-AWS-Backup-Vault-Access-Policy)
 1. [**Delete Unused Security Groups**](#Delete-Unused-Security-Groups)
-1. [**Enable Multi-AZ for RDS Clusters**](#Enable-Multi-AZ-for-RDS-Clusters)
+
 
 
 
@@ -412,19 +412,6 @@ Deleting unused security groups in AWS is important to ensure security and effec
 
 **Resolution:**
 [Delete unused Security Groups](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-ec2-sg.html#deleting-a-security-group)
-
-
-## Enable Multi-AZ for RDS Clusters 
-**Risk:** Medium
-
-**Target:** [RDS Cluster](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) 
-
-**Description**<br/>
-This feature will maintain a synchronous database standby replica on a dedicated hardware in a different availability zone
-
-**Resolution:**
-[Update RDS clusters configuration and enable Multi-AZ deployment](https://aws.amazon.com/rds/features/multi-az)
-
 
 
 ## Deny Public Access in Default Security Group
