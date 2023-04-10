@@ -28,7 +28,7 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
    ```
        git checkout 1.2.0
    ```
-7. Create a **settings/local.py** file by copying from **settings/default.local.py**
+7. CD into the ***installer* directory. Create a **settings/local.py** file by copying from **settings/default.local.py**
 8. Update **settings/local.py** file with the following values:
 
 ```
@@ -41,7 +41,7 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
 
    - Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly. 
 
-9. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Account) details in local.py to monitor them using Paladin. 
+9. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Account) details in local.py to monitor them using Paladin. Since Paladin Cloud installs in AWS, at a minimum, you should add the ```Account ID``` and ```Account Name``` for the AWS account Paladin Cloud is installed in.
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. 
