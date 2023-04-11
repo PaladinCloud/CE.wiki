@@ -1,8 +1,22 @@
-### Adding Azure Subscriptions to Monitor
+## Adding Azure Subscriptions to Monitor
 
-Paladin utilizes Service Principals to enable Azure data collection. A Service Principal must be provisioned in each tenant to have read access to the services in subscriptions to be monitored.
+Adding Azure subscriptions to your monitoring solution requires creating an App Registration and obtaining the client ID, tenant ID, and secret value for authentication and configuration in each tenant. Paladin utilizes Service Principals to enable Azure data collection. A Service Principal must be provisioned in each tenant to have read access to the services in subscriptions to be monitored. 
 
-Follow these steps to create an App Registration and obtain the client ID, tenant ID, and secret value for configuration in each tenant:
+### Provide Read Access to the Service Principal
+
+Follow the steps below to provide read access to the Service Principal:
+
+1. In the left-hand menu, click **Access control (IAM)**.
+1. Click **Add** and select **Add role assignment**.
+1. In the **Add role assignment** dialog, select **Reader** as the role to assign.
+1. In the **Assign access to** section, select **Service principal** as the principal type.
+1. In the **Select** section, enter the name of the Service Principal to grant access to.
+1. Click **Save** to complete the role assignment.
+Once these steps are completed, the specified Service Principal will have read access to the designated subscription or resource group.
+
+### Create App Registration
+
+You must create an App Registration to obtain the client ID, tenant ID, and secret value needed for configuring each tenant. Follow the steps below to create an App Registration and obtain the necessary values:
 
 1. Create an App Registration in Azure Portal
    1. Log in to your Azure portal and navigate to the Azure Active Directory.
