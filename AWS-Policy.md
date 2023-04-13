@@ -169,7 +169,7 @@
 1. [**Deny Public Access to Non-allow Listed S3 Buckets**](#Deny-Public-Access-to-Non-allow-Listed-S3-Buckets)
 1. [**Deny Hosting Website or Redirecting Requests for S3 Bucket**](#Deny-Hosting-Website-or-Redirecting-Requests-for-S3-Bucket)
 1. [**Enable MFA Delete on S3 Bucket**](#Enable-Delete-on-S3-Bucket)
-1. [**Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port**](#Restrict-Inbound-Rules-Allowing-0.0.0.0/0-for-Any-Port)
+1. [**Deny Public Access to any Port**](#Deny-Public-Access-to-any-Port)
 1. [**Restrict Internet Access to Security Group with SSH Port 22**](#Restrict-Internet-Access-to-Security-Group-with-SSH-Port-22)
 1. [**Deny Security Group Public Access on Memcached Port 11211**](#Deny-Security-Group-Public-Access-on-Memcached-Port-11211)
 1. [**Deny Security Group Public Access on Redis Port 6379**](#Deny-Security-Group-Public-Access-on-Redis-Port-6379)
@@ -1602,7 +1602,7 @@ Assigning mandatory tags to ECS Task Definition can help with cost management, r
 ## Assign Standard Region to VPC Resource
 **Risk:** Low
 
-## Restrict Inbound Rules Allowing 0.0.0.0/0 for Any Port
+## Deny Public Access to any Port
 
 **Risk:** Critical
 
