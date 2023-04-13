@@ -73,7 +73,7 @@
 1. [**Check Storage VNet Integration**](#Check-Storage-VNet-Integration)
 1. [**Enable Secure Transfer to Storage Accounts**](#Enable-Secure-Transfer-to-Storage-Accounts)
 1. [**Provision Active Directory Administrator for SQL Servers**](#Provision-Active-Directory-Administrator-for-SQL-Servers)
-1. [**Deny Public Access to Storage Account**](#Deny-Public-Access-to-Storage-Account)
+1. [**Deny Public Access to Storage Account with Blob Containers**](#Deny-Public-Access-to-Storage-Account-with-blob-containers)
 1. [**Deny Access to Virtual Machine Management Ports**](#Deny-Access-to-Virtual-Machine-Management-Ports)
 1. [**Enable Adaptive Application Controls**](#Enable-Adaptive-Application-Controls)
 
@@ -1135,7 +1135,7 @@ Enabling diagnostic logs in Key Vault is important to monitor and audit activiti
 [Enable Key Vault logging](https://learn.microsoft.com/en-us/azure/key-vault/general/howto-logging?tabs=azure-cli)
 
 
-## Deny Public Access to Storage Account
+## Deny Public Access to Storage Accounts with Blob Containers
 
 **Risk:** Critical
 
