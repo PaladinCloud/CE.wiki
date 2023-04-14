@@ -118,7 +118,6 @@ Paladin can monitor multiple AWS accounts. It can also monitor your Azure or GCP
 AWS Fargate is not available in all AWS regions. Please visit [AWS Region Table](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#region-specific-ami-ids) for more information on AWS regions and services.
 
 ## Important Links
-* [How to Setup SSL](https://github.com/PaladinCloud/CE/wiki/Setup-SSL)
 * [Upgrade Redeploy Paladin](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin)
 * [Scale Up Paladin Infrastructure](https://github.com/PaladinCloud/CE/wiki/Scale-Paladin-Infrastructure)
 * [List of AWS Resources Created by the Installer](https://github.com/PaladinCloud/CE/wiki/List-of-AWS-Resources-Created-by-the-Installer)
