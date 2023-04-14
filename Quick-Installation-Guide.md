@@ -47,7 +47,9 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. 
 Amazon Cognito requires an SSL for the callback to function, so an SSL is required.
 
-10. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation.
+Paladin supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. You can select the suitable mode of deployment.
+
+10. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin) to check and copy the configuration for the deployment mode you want to select.
 11. Add a Cognito Admin User Email ID and a unique domain name
 ```
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
