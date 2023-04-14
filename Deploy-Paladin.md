@@ -10,7 +10,7 @@ To deploy Paladin internally using HTTP,
 
     `git checkout chore/http_deployment_fix`
 
-2. Update the following variables in your configuration:
+2. Update the following variables in your local.py:
 
     `MAKE_ALB_INTERNAL = True`
 
@@ -24,7 +24,7 @@ To deploy Paladin internally using HTTP,
 
 ### Internal Deployment with HTTPS, Custom Domain, and Amazon Certificate Manager
 
-To deploy Paladin internally using HTTPS and a custom domain, update the following variables in your configuration:
+To deploy Paladin internally using HTTPS and a custom domain, update the following variables in your local.py:
 
     `MAKE_ALB_INTERNAL = True`
 
@@ -39,7 +39,7 @@ To deploy Paladin internally using HTTPS and a custom domain, update the followi
  
 ### External Deployment with HTTPS, Custom Domain, and Amazon Certificate Manager
 
-To deploy Paladin externally using HTTPS and a custom domain, update the following variables in your configuration:
+To deploy Paladin externally using HTTPS and a custom domain, update the following variables in your local.py:
 
     `MAKE_ALB_INTERNAL = False`
 
