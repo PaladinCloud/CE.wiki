@@ -1,4 +1,4 @@
-Paladin supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. This guide will walk you through the steps to deploy Paladin in each mode. **Note that, with the HTTP mode, you need a self-signed certificate for Cognito authentication**. The other two modes will work with a self-signed SSL or a Trusted CA Signed SSL Certificate. Paladin uses Amazon Certificate Manager (ACM) for Trusted CA Signed SSL Certificates.
+Paladin supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. This guide will walk you through the steps to deploy Paladin in each mode. **Note that, with the HTTP mode, you need a self-signed certificate for Cognito authentication**. The other two modes will work with a Trusted CA Signed SSL Certificate. Paladin uses Amazon Certificate Manager (ACM) for Trusted CA Signed SSL Certificates.
 
 ### Internal Deployment with HTTP and Self-Signed Certificate
 
@@ -14,11 +14,11 @@ To deploy Paladin internally using HTTP,
 
     `MAKE_ALB_INTERNAL = True`
 
-    `ALB_PROTOCOL = "HTTPS"`
+    `ALB_PROTOCOL = "HTTP"`
 
     `SSL_CERTIFICATE_ARN = "arn:aws:acm:us-east-1:xxxxxxxxxxxxxxxxx"`
 
-    `PALADINCLOUD_DOMAIN = "paladincloud.example.io"`
+    `PALADINCLOUD_DOMAIN = ""`
 
 **A self-signed certificate is required for Cognito authentication in this mode.**
 
@@ -26,7 +26,7 @@ To deploy Paladin internally using HTTP,
 
 To deploy Paladin internally using HTTPS and a custom domain, update the following variables in your configuration:
 
-    `MAKE_ALB_INTERNAL = False`
+    `MAKE_ALB_INTERNAL = True`
 
     `ALB_PROTOCOL = "HTTPS"`
 
