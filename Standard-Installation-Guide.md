@@ -83,8 +83,9 @@ This opens the EC2 dashboard.
 Amazon Cognito requires an SSL for the callback to function, so an SSL is required.
 Since Paladin Cloud installs in AWS, at a minimum, you will need to add the ```Account ID``` and ```Account Name``` for the AWS account Paladin Cloud is installed in.
 
+Paladin supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. You can select the suitable mode of deployment.
 
-8. Click [here](https://github.com/PaladinCloud/CE/wiki/Setup-SSL) for the steps to set up SSL before installation.
+10. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin) to check and copy the configuration for the deployment mode you want to select.
 
 9. Add a Cognito Admin User Email ID and a unique domain name
 ```
