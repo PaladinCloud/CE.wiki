@@ -20,7 +20,6 @@
 
 [**Select AWS Authentication Mechanism**](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism)
 
-[**Setup SSL**](https://github.com/PaladinCloud/CE/wiki/Setup-SSL)
 
 [**Upgrade/Redeploy Paladin**](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin)
 
