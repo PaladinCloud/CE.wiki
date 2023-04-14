@@ -12,6 +12,7 @@
 
 
 [**Configure the UI**](https://github.com/PaladinCloud/CE/wiki/Configure-the-UI)<br/>
+[**Deploy Paladin**](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin)<br/>
 [**Dev and Build UI**](https://github.com/PaladinCloud/CE/wiki/Dev-and-Build-the-UI)<br/>
 
 [**Scale Paladin Cloud Infrastructure**](https://github.com/PaladinCloud/CE/wiki/Scale-Paladin-Infrastructure)<br/>
