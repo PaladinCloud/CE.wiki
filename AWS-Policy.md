@@ -136,7 +136,7 @@
 1. [**Deny Public Access to EC2 Instances on SSH Port 22**](#Deny-Public-Access-to-EC2-Instances-on-SSH-Port-22)
 1. [**Deny Public Access to Ports on EC2 Instances**](#Deny-Public-Access-to-Ports-on-EC2-Instances)
 1. [**Deny Public Access to EBS Snapshots**](#Deny-Public-Access-to-EBS-Snapshots)
-1. [**Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool**](#Scan-EC2-Instances-Monthly-Using-the-Qualys-Vulnerability-Assessment-Tool)
+1. [**Enable Qualys Scan for AWS EC2 Instances**](#Enable-Qualys-Scan-for-AWS-EC2-Instances)
 1. [**Restrict Internet Access to EC2 Instance with Remotely Exploitable Vulnerability (S5)**](#Restrict-Internet-Access-to-EC2-Instance-with-Remotely-Exploitable-Vulnerability-S5)
 1. [**Deny Public Access to EC2 Instances on Default SQL Browser Port 1434**](#Deny-Public-Access-to-EC2-Instances-on-Default-SQL-Browser-Port-1434)
 1. [**Deny Public Access to EC2 Instances on Default MySQL Port 3306**](#Deny-Public-Access-to-EC2-Instances-on-Default-MySQL-Port-3306)
@@ -145,9 +145,9 @@
 1. [**Deny Public Access to EC2 Instances on Port 8080**](#Deny-Public-Access-to-EC2-Instances-on-Port-8080)
 1. [**Deny Public Access to EC2 Instances on Default PostgreSQL Port 5432**](#Deny-Public-Access-to-EC2-Instances-on-Default-PostgreSQL-Port-5432)
 1. [**Deny Public Access to EC2 Instances on Port 3389**](#Deny-Public-Access-to-EC2-Instances-on-Port-3389)
-1. [**Deny S3 Vulnerability on EC2 Instance**](#Deny-S3-Vulnerability-on-EC2-Instance)
-1. [**Deny S4 Vulnerability on EC2 Instance**](#Deny-S4-Vulnerability-on-EC2-Instance)
-1. [**Deny S5 Vulnerability on EC2 Instance**](#Deny-S5-Vulnerability-on-EC2-Instance)
+1. [**Qualys found S3 Vulnerabilities for AWS EC2 Instance**](#Qualys-found-S3-Vulnerabilities-for-AWS-EC2-Instance)
+1. [**Qualys found S4 Vulnerabilities for AWS EC2 Instance**](#Qualys-found-S4-Vulnerabilities-for-AWS-EC2-Instance)
+1. [**Qualys found S5 Vulnerabilities for AWS EC2 Instance**](#Qualys-found-S5-Vulnerabilities-for-AWS-EC2-Instance)
 1. [**Disable All Inbound Traffic for EKS Cluster Other than TCP Port 443**](#Disable-All-Inbound-Traffic-for-EKS-Cluster-Other-than-TCP-Port-443)
 1. [**Restrict Internet Access to Elastic Search Endpoint**](#Restrict-Internet-Access-to-Elastic-Search-Endpoint)
 1. [**Restrict Internet Access to Application ELB**](#Restrict-Internet-Access-to-Application-ELB)
@@ -184,9 +184,9 @@
 1. [**Deny Networking Privileges to Non-allow Listed IAM Roles**](#Deny-Networking-Privileges-to-Non-allow-Listed-IAM-Roles)
 1. [**Deny Public Access to RDS Database Endpoints**](#Deny-Public-Access-to-RDS-Database-Endpoints)
 1. [**Scan Amazon ECR Image with Aqua Security**](#Scan-Amazon-ECR-Image-with-Aqua-Security)
-1. [**Scan and Remediate High Vulnerability Images Policy**](#Scan-and-Remediate-High-Vulnerability-Images-Policy)
-1. [**Scan and Remediate Critical Vulnerability Images Policy**](#Scan-and-Remediate-Critical-Vulnerability-Images-Policy)
-1. [**Scan and Remediate Medium Vulnerability Images Policy**](#Scan-and-Remediate-Medium-Vulnerability-Images-Policy)
+1. [**Aqua found High Vulnerabilities for AWS ECR**](#Aqua-found-High-Vulnerabilities-for-AWS-ECR)
+1. [**Aqua found Critical Vulnerabilities for AWS ECR**](#Aqua-found-Critical-Vulnerabilities-for-AWS-ECR)
+1. [**Aqua found Medium Vulnerabilities for AWS ECR**](#Aqua-found-Medium-Vulnerabilities-for-AWS-ECR)
 
 </details>
 
@@ -1669,16 +1669,21 @@ To safeguard AWS resources against unauthorized access or misuse, denying Lambda
 
 **Resolution:** [Update AWS Lambda Function Permissions](https://docs.aws.amazon.com/lambda/latest/dg/access-control-resource-based.html)
 
-## Scan EC2 Instances Monthly Using the Qualys Vulnerability Assessment Tool
+## Enable Qualys Scan for AWS EC2 Instances
+
 **Risk:** High
+
 **Target:** EC2
 
 **Compliance:** 
 
 **Description**
-Scanning EC2 instances monthly using the Qualys Vulnerability Assessment Tool is important for understanding and managing security risks on your cloud infrastructure. The tool can help identify vulnerabilities in software, configurations, and networking components, which can be exploited by malicious actors to gain unauthorized access to your systems or data. By scanning your EC2 instances on a regular basis, you can quickly discover and address any potential security threats in a timely manner. This helps to ensure that the security of your cloud environment is top-notch and that your data is safe and secure.
+Scanning EC2 instances monthly using the Qualys Vulnerability Assessment Tool is important for understanding and managing security risks on your cloud infrastructure. The tool can help identify vulnerabilities in software, configurations, and networking components, which malicious actors can exploit to gain unauthorized access to your systems or data. 
+By scanning your EC2 instances regularly, you can discover and promptly address any potential security threats. This helps to ensure that the security of your cloud environment is top-notch and that your data is safe and secure.
+
 
 **Resolution:** [Securing Amazon Web Services with Qualys](https://www.qualys.com/docs/qualys-securing-amazon-web-services.pdf)
+
 
 ## Optimize Auto Scaling Performance by Referencing Active AMIs
 
@@ -2043,22 +2048,37 @@ Minimizing the risk of network attacks is crucial when an EC2 instance has a rem
 ## Remove Access Keys Associated with the Root User
 **Risk:** Medium
 
-## Deny S3 Vulnerability on EC2 Instance
+
+## Qualys found S3 Vulnerabilities for AWS EC2 Instance
+
 **Risk:** Medium
 
-## Deny S4 Vulnerability on EC2 Instance
+**Target:** EC2
+
+**Compliance:**
+
+**Description**
+S3 vulnerability could allow attackers to access the underlying operating system, resources, and data. To prevent the S3 vulnerability from affecting EC2 instances, update the firmware, disable the Management Engine if necessary, implement access controls and security policies, monitor the instance for suspicious activity, and use strong authentication measures.
+
+**Resolution**
+[Best practices for Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html)
+
+
+## Qualys found S4 Vulnerabilities for AWS EC2 Instance
+
 **Risk:** High
+
 **Target:** EC2
 
 **Compliance:**
 
 **Description:**
-Denying S4 vulnerability on EC2 instances is important for maintaining the security of these servers. S4 vulnerability is a vulnerability that could allow an attacker to gain access to the underlying operating system, giving them the ability to access resources and data. By denying this vulnerability, organizations can ensure that their data and resources remain secure and private. Additionally, denying the S4 vulnerability can help prevent malicious actors from launching attacks on the server, as they will not be able to exploit the vulnerability.
+S4 vulnerability could allow attackers to access the underlying operating system, resources, and data. To prevent the S4 vulnerability from affecting EC2 instances, update the firmware, disable the Management Engine if necessary, implement access controls and security policies, monitor the instance for suspicious activity, and use strong authentication measures. 
 
 **Resolution:**
 [Security in Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security.html)
 
-## Deny S5 Vulnerability on EC2 Instance
+## Qualys found S5 Vulnerabilities for AWS EC2 Instance
 
 **Risk:** Critical
 
@@ -2658,15 +2678,14 @@ To enhance the security of your RDS database instances in AWS, it is recommended
 **Compliance:**
 
 **Description**
-
-Aqua Security's container security platform can be used to scan the images present in a client's Amazon Elastic Container Registry (ECR) to identify any images that have not been scanned for vulnerabilities. There could be four reasons for a resource (image) not being scanned, such as it not being present in the ECR repository, not having the latest tag, not having any vulnerabilities, or metadata not being collected by cloud discovery. The primary objective of this process is to ensure that all images in the ECR repository are scanned for vulnerabilities to mitigate any potential security risks.
+Aqua Security's container security platform can scan images stored in a client's Amazon Elastic Container Registry (ECR) to identify any images not scanned for vulnerabilities. There are four possible reasons for a resource (image) not being scanned: it is not present in the ECR repository, it does not have the latest tag, it has no vulnerabilities, or its metadata has not been collected by cloud discovery. The primary objective of this process is to ensure that all images in the ECR repository are scanned for vulnerabilities, thereby mitigating potential security risks.
 
 **Resolution**
 
 [Connecting an Amazon ECR registry](https://support.aquasec.com/support/solutions/articles/16000113789-connecting-an-amazon-ecr-registry)
 
 
-## Scan and Remediate High Vulnerability Images Policy
+## Aqua found High Vulnerabilities for AWS ECR
 
 **Risk:** High
 
@@ -2675,16 +2694,16 @@ Aqua Security's container security platform can be used to scan the images prese
 **Compliance:**
 
 **Description**
-To ensure that high vulnerability images are identified and addressed, Aqua Security's container security platform is used to scan images for vulnerabilities, specifically focusing on high vulnerabilities. The resources are mapped and their vulnerabilities reported by Aqua, and can be adapted to support multiple severity levels.
-Vulnerabilities in images that have been created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
-By scanning and remediating high vulnerability images in AWS, potential security threats can be proactively identified and mitigated, minimizing the risk of security breaches and other damage to the cloud infrastructure.
+Vulnerabilities in images created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
+
+Scanning and remediating high-vulnerability images in AWS can proactively identify and mitigate potential security threats, minimizing the risk of security breaches and other damage to the cloud infrastructure.
 
 **Resolution**
 
 [Aqua Vulnerability Database](https://avd.aquasec.com/nvd/2023)
 
 
-## Scan and Remediate Critical Vulnerability Images Policy
+## Aqua found Critical Vulnerabilities for AWS ECR
 
 **Risk:** Critical
 
@@ -2693,28 +2712,27 @@ By scanning and remediating high vulnerability images in AWS, potential security
 **Compliance:**
 
 **Description**
+Vulnerabilities in images created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
 
-To ensure that critical vulnerability images are identified and addressed, Aqua Security's container security platform is used to scan images for vulnerabilities, specifically focusing on high vulnerabilities. The resources are mapped, and their vulnerabilities are reported by Aqua and can be adapted to support multiple severity levels.
-Vulnerabilities in images that have been created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
 Scanning and remediating critical-vulnerability images in AWS can proactively identify and mitigate potential security threats, minimizing the risk of security breaches and other damage to the cloud infrastructure.
 
 **Resolution**
 [Aqua Vulnerability Database](https://avd.aquasec.com/nvd/2023)
 
 
-## Scan and Remediate Medium Vulnerability Images Policy
+## Aqua found Medium Vulnerabilities for AWS ECR
 
-**Risk:** High
+**Risk:** Medium
 
 **Target:** ECR
 
 **Compliance:**
 
 **Description**
+Vulnerabilities in images created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
 
-To ensure that critical vulnerability images are identified and addressed, Aqua Security's container security platform is used to scan images for vulnerabilities, specifically focusing on medium vulnerabilities. The resources are mapped, and their vulnerabilities are reported by Aqua and can be adapted to support multiple severity levels.
-Vulnerabilities in images that have been created or updated within a configurable threshold timeline of 10 days are scanned using Aqua's vulnerability data to gather key information about the vulnerabilities, including the CVE number, NVD URL, solution, resource, Aqua severity classification, and description.
-Scanning and remediating medium-vulnerability images in AWS can proactively identify and mitigate potential security threats, minimizing the risk of security breaches and other damage to the cloud infrastructure.
+Scanning and remediating medium vulnerability images in AWS can proactively identify and mitigate potential security threats, minimizing the risk of security breaches and other damage to the cloud infrastructure.
+
 
 **Resolution**
 
