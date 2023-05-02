@@ -820,12 +820,15 @@ Enabling Hardware MFA for the root account adds an extra layer of security to pr
 [Install and configure a hardware MFA device for the root account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa_enable_physical.html)
 
 ## Use Single Access Key for IAM User
+
 **Risk:** Medium
 
-**Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
+**Target:** IAM User
+
+**Compliance:**
 
 **Description**<br/>
-Only one active access key should be available for any single IAM user
+Using a single access key for an IAM user is not a recommended best practice, as it can compromise security. However, organizations might use a single access key for simplified management, limited use cases, or small-scale environments. It is crucial to weigh the trade-offs and risks of using a single access key and determine if it suits a specific use case.
 
 **Resolution**<br/>
 [Update to make the key inactive or delete the access keys which are no longer used](https://aws.amazon.com/blogs/security/how-to-find-update-access-keys-password-mfa-aws-management-console/)
@@ -833,10 +836,12 @@ Only one active access key should be available for any single IAM user
 ## Delete Expired IAM Certificates
 **Risk:** Medium
 
-**Target:** [IAM Certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html)
+**Target:** IAM Certificate
+
+**Compliance:**
 
 **Description**<br/>
-All the expired SSL/TLS certificates stored in AWS IAM should be removed to conform IAM security best practices
+Deleting expired IAM certificates is essential for security, resource optimization, compliance, maintaining trust, and reducing confusion. By removing outdated certificates, you minimize security risks, simplify management, adhere to industry regulations, and ensure that only valid certificates are used within your AWS environment.
 
 **Resolution**<br/>
 [Remove the expired IAM certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html#delete-server-certificate)
@@ -854,12 +859,15 @@ To ensure the principle of least privilege, provide permissions to IAM users onl
 [Detach the policy from user](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html#remove-policies-console)
 
 ## Remove Root User Account Access Key
+
 **Risk:** Medium
 
-**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
+**Target:** Account
+
+**Compliance:**
 
 **Description**<br/>
-Root user access keys should be removed so that it limits vectors by which the account can be compromised.
+Removing the root user account access key in AWS is essential for security, following the principle of least privilege, separation of duties, auditing, monitoring, and compliance. Using IAM users and roles helps mitigate the risk of unauthorized access, human error, and insider threats while simplifying access management and meeting regulatory requirements.
 
 **Resolution**<br/>
 [Delete Account access keys for Root user](https://docs.aws.amazon.com/general/latest/gr/aws-access-keys-best-practices.html)<br/>
@@ -1327,12 +1335,15 @@ Enabling object-level logging will help you meet data compliance requirements wi
 [Configure Object-level logging for S3 bucket read events](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/enable-cloudtrail-events.html)
 
 ## Enable S3 Bucket Object-Level Logging for Write Events
+
 **Risk:** **medium**
 
-**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+**Target:** S3 Bucket
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Enabling object-level logging will help you meet data compliance requirements within your organization, perform comprehensive security analysis, monitor specific patterns of user behavior in your AWS account
+Enabling S3 bucket object-level logging for write events is important for security, data integrity, compliance, forensic analysis, and following best practices. It helps you track changes to your data, detect potential security threats, ensure data authenticity, meet regulatory requirements, and follow recommended security practices.
 
 **Resolution**<br/>
 [Configure Object-level logging for S3 bucket write events](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/enable-cloudtrail-events.html)
@@ -1614,15 +1625,17 @@ Downsizing underused Amazon Redshift clusters can result in cost savings, resour
 [Amazon Redshift clusters](https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html)
 
 ## Enable RDS Auto Minor Version Upgrade
+
 **Risk:** Medium
 
-**Target:**<br/>
-[RDS DB](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)
+**Target:** RDS DB
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-RDS database instances should have the Auto Minor Version Upgrade flag enabled to receive minor engine upgrades automatically.
+Enabling RDS Auto Minor Version Upgrade is important for maintaining security, improving performance, simplifying maintenance, ensuring compliance, maintaining high availability, and reducing technical debt. Automating the update process ensures your database instances are regularly patched with the latest security updates and performance enhancements while minimizing administrative overhead and downtime.
 
-**Resolution:**
+**Resolution**
 [Set AutoUpgrade to true](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html#USER_UpgradeDBInstance.Upgrading.AutoMinorVersionUpgrades)
 
 ## Encrypt Athena Query Results
@@ -2164,8 +2177,6 @@ S5 vulnerability can enable attackers to gain control of a target system and aff
 **Resolution:**
 [Best practices for Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html)
 
-## Delete Expired IAM Certificates
-**Risk:** Medium
 
 ## Ensure that no Guard Duty Findings are Found for an EC2 Instance
 **Risk:** High
