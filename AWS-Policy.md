@@ -751,41 +751,47 @@ To secure AWS cloud resources, it's important to set IAM policies with the minim
 [Update the customer-managed policy to revoke access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-edit.html#edit-managed-policy-console)
 
 ## Detach Any Customer-Managed Policy with Full Access from IAM Role
+
 **Risk:** Medium
 
-**Target:** [IAM Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
+**Target:** IAM Role
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-IAM customer managed or inline policies that allow full '* : *' administrative privileges should not be attached to roles.
+By detaching customer-managed policies with full access from IAM roles and adhering to the Principle of Least Privilege, you can enhance security, compliance, access control, and auditing while minimizing the impact of human errors. This practice involves granting only necessary actions for tasks, thus minimizing AWS cloud resource permissions, reducing risks, and protecting your resources from unwanted actions.
 
 **Resolution**<br/>
 [Detach policy from role](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)
 
 ## Detach Any Customer-Managed Policy with Full Access from IAM User
+
 **Risk:** Medium
 
-**Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
+**Target:** IAM User
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-IAM customer managed or inline policies that allow full '* : *' administrative privileges should not be attached to user or user's group.
+By detaching customer-managed policies with full access from IAM users and adhering to the Principle of Least Privilege, you can enhance security, compliance, access control, and auditing while minimizing the impact of human errors. This practice involves granting only necessary actions for tasks, thus minimizing AWS cloud resource permissions, reducing risks, and protecting your resources from unwanted actions.
 
 **Resolution**<br/>
 [Detach policy from user or group](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)
 
 ## Configure Dedicated IAM Role for AWS Support Access
+
 **Risk:** Medium
 
-**Target:**<br/>
-[Account](https://docs.aws.amazon.com/accounts/latest/reference/accounts-welcome.html)<br/>
-[IAM role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
+**Target:** Account
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Create a dedicated support role to manage incidents with AWS Support.
+Configuring a dedicated IAM role for AWS Support access is important for maintaining security, enabling efficient troubleshooting, and ensuring proper access control. By creating a specific role for AWS Support, you can grant the necessary permissions for support personnel to resolve issues, while adhering to the Principle of Least Privilege and preventing unauthorized access to your AWS resources.
 
 **Resolution**<br/>
-[Create separate support role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user.html)<br/>
-[Attach AWSSupportAccess to the role](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html)<br/>
-[Use the role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use.html)
+[Manage access to AWS Support Center](https://docs.aws.amazon.com/awssupport/latest/user/accessing-support.html)<br/>
+
 
 ## Enable Hardware MFA for Root Account
 **Risk:** High
@@ -1028,15 +1034,19 @@ Monitoring AWS Organizations changes can help you prevent any unwanted, accident
 [Configure alarms for CloudTrail events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudwatch-alarms-for-cloudtrail.html)<br/>
 
 ## Enable AWS Security Hub
+
 **Risk:** Medium
 
-**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
+**Target:** Account
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Security Hub collects security data from across AWS accounts, services, and supported third-party partner products and helps you analyze your security trends and identify the highest priority security issues.
+Enabling AWS Security Hub enhances your security posture by centralizing security monitoring, automating compliance checks, integrating threat detection, offering customizable insights, and continuously monitoring your AWS environment.
 
 **Resolution**<br/>
-[Grant the permissions required to enable Security Hub, attach the Security Hub managed policy AWSSecurityHubFullAccess to an IAM user, group, or role.](https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-get-started.html)<br/>
+[Setting up AWS Security Hub](https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-settingup.html)
+
 
 ## Enable Automatic Rotation for Customer Master Keys
 **Risk:** Medium
@@ -1597,8 +1607,20 @@ Assigning mandatory tags to ECS Task Definition can help with cost management, r
 **Risk:** Low
 
 ## Assign User Permission Only through IAM Groups
+
 **Risk:** Medium
- 
+
+**Target:** IAM User
+
+**Compliance:**
+
+**Description**
+Assigning user permissions through IAM groups simplifies management, promotes consistency, improves scalability, enhances security, and eases auditing of access control in your AWS environment, streamlining the application of the Principle of Least Privilege.
+
+**Resolution**
+[Adding and removing users in an IAM user group](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups_manage_add-remove-users.html)
+
+
 ## Assign Standard Region to VPC Resource
 **Risk:** Low
 
