@@ -326,30 +326,43 @@ Encrypting your EFS file systems is strongly advised to safeguard your data and 
 
 
 ## Enable CloudTrail for Multi-Region
-**Risk:** Medium
+
+**Risk:** Medium,
+
+**Target:** Account
 
 **Description**<br/>
 AWS CloudTrail is an AWS service that helps you enable governance, compliance, and operational and risk auditing of your AWS account. Actions taken by a user, role, or an AWS service are recorded as events in CloudTrail. Events include actions taken in the AWS Management Console, AWS Command Line Interface, and AWS SDKs and APIs.
 
 **Resolution**<br/>
-Set ```IsMultiRegionTrail:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html) configuration
+[Creating, updating, and managing trails with the AWS Command Line Interface](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-and-update-a-trail-by-using-the-aws-cli.html)
 
 
 ## Enable Validation for CloudTrail Log File
+
 **Risk:** Medium
 
+**Target:** Cloud Trail
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
+
 **Description**<br/>
-Enabling validation for CloudTrail log file can be used to determine whether a log file was changed, deleted, or unchanged after CloudTrail delivered the log.
+Enabling validation for CloudTrail log files is essential to maintain data integrity, ensure security, meet compliance requirements, establish accountability, support forensic analysis, and build trust. It helps detect unauthorized changes, comply with regulations, trace actions, and serves as a reliable source of information during security investigations.
 
 **Resolution**<br/>
-Set ```logfilevalidationenabled:true``` in [CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-enabling.html) configuration
+[Enabling log file integrity validation for CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-enabling.html)
 
 
 ## Encrypt CloudTrail to use Key Management Service Customer Managed Keys
+
 **Risk:** Medium
 
+**Target:** Cloud Trail
+
+**Compliance:**
+
 **Description**<br/>
-Configuring CloudTrail to use SSE-KMS provides additional confidentiality controls on log data
+Encrypting CloudTrail logs with KMS Customer Managed Keys is essential for enhanced security, control over encryption keys, compliance, auditing, key rotation, and granular access control. Using KMS CMKs provides greater protection for log data, ensures adherence to industry regulations, and allows for better key management and access control in AWS environments.
 
 **Resolution**<br/>
 [Configure CloudTrail to use SSE KMS](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/encrypting-cloudtrail-log-files-with-aws-kms.html)
@@ -1423,12 +1436,15 @@ To protect domains/subdomains delete DNS records that are no longer in use.
 
 
 ## Encrypt Comprehend Analysis Results
+
 **Risk:** medium
 
-**Target:** [Comprehend](https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html)
+**Target:** AWS Comprehend
+
+**Compliance:** 
 
 **Description**<br/>
-Ensure that AWS Comprehend analysis job results stored in Amazon S3 are encrypted at rest.
+Encrypting Comprehend Analysis results is essential to safeguard sensitive information, maintain privacy, ensure data integrity, comply with regulations, prevent data breaches, and build trust. Encryption protects data from unauthorized access, tampering, and theft, helping organizations adhere to industry standards and maintain a positive reputation.
 
 **Resolution:**
 [Enable Encryption](https://docs.aws.amazon.com/comprehend/latest/dg/kms-in-comprehend.html)
