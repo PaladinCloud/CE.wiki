@@ -1324,12 +1324,15 @@ Enabling MFA Delete on S3 buckets can help prevent accidental bucket deletions
 [Enable MFA Delete on S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/MultiFactorAuthenticationDelete.html)
 
 ## Enable S3 Bucket Object-Level Logging for Read Events
+
 **Risk:** **medium**
 
-**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+**Target:** S3 Bucket
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Enabling object-level logging will help you meet data compliance requirements within your organization, perform comprehensive security analysis, monitor specific patterns of user behavior in your AWS account
+Enabling S3 bucket object-level logging for read events is important for security, compliance, and forensic analysis. Logging read events for S3 objects allows you to track access to your data, detect unauthorized access or suspicious activity, and investigate potential security incidents. It can also help you meet regulatory requirements and support forensic analysis during a security breach.
 
 **Resolution**<br/>
 [Configure Object-level logging for S3 bucket read events](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/enable-cloudtrail-events.html)
@@ -1959,7 +1962,18 @@ Assigning mandatory tags to Elastic Search Resources can help with cost manageme
 [Tagging AWS resources](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
 
 ## Prevent Unauthorized CloudFront Content Distribution
+
 **Risk:** Medium
+
+**Target:** Cloud Front
+
+**Compliance:**
+
+**Description**
+Preventing unauthorized CloudFront content distribution is essential for content protection, data privacy, compliance, reputation management, and resource optimization. It helps maintain data privacy, protect against data breaches, ensure compliance with regulations, and maintain the integrity of your brand. Preventing unauthorized CloudFront content distribution is a recommended best practice for managing your AWS environment and ensuring your content is used appropriately.
+
+**Resolution**
+[Configuring secure access and restricting access to content](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/SecurityAndPrivateContent.html)
 
 ## Check the Expiry Status of the ACM Certificate
 
@@ -2331,12 +2345,25 @@ To prevent security risks in CloudFront, only approved HTML content should be se
 **Compliance:**
 
 **Description**
-Restricting core networking privileges to non-allow listed IAM users is an important security best practice in AWS that reduces the risk of unauthorized access to your network resources. This is important because it minimizes the attack surface, mitigates the risk of insider threats, and ensures compliance with regulatory and compliance frameworks. By limiting access to only non-allow listed IAM users with specific permissions, you can protect your network resources from unauthorized access, reduce the risk of data breaches, and ensure that only legitimate users have access.
+Restricting core networking privileges to non-allow listed IAM users is an important security best practice in AWS that reduces the risk of unauthorized access to your network resources. This is important because it minimizes the attack surface, mitigates the risk of insider threats, and ensures compliance with regulatory and compliance frameworks. Limiting access to only non-allow listed IAM users with specific permissions can protect your network resources from unauthorized access, reduce the risk of data breaches, and ensure that only legitimate users have access.
 
 **Resolution:** [Changing Permissions for an IAM User](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_change-permissions.html)
 
 ## Do Not Use Deprecated EC2 Instances Types to Launch Instances
+
 **Risk:** Medium
+
+**Target:** EC2
+
+**Compliance:**
+
+**Description:**
+Not using deprecated EC2 instance types is crucial for maintaining your AWS infrastructure's security, reliability, performance, compatibility, and compliance. Using deprecated instances increases the risk of security threats, service disruptions, and data loss, limits your options, and hinders your ability to innovate and adapt. Using up-to-date EC2 instance types is a recommended best practice for managing your AWS environment and ensuring optimal performance and cost efficiency.
+
+**Resolution**
+[Deprecate an AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ami-deprecate.html)
+
+
 
 ## Encrypt AWS AMI
 
@@ -2391,7 +2418,19 @@ Removing any VPC peering connections to non-allow listed AWS accounts is essenti
 [Delete a VPC peering connection](https://docs.aws.amazon.com/vpc/latest/peering/delete-vpc-peering-connection.html)
 
 ## Increase AWS Service Limits to Meet Growing Needs
+
 **Risk:** Medium
+
+**Target:** Account
+
+**Compliance:**
+
+**Description**
+Increasing AWS service limits is crucial for ensuring scalability, performance optimization, cost optimization, innovation, and future-proofing your AWS infrastructure. It helps accommodate more users, resources, and workloads, reduce bottlenecks, optimize costs, explore new use cases, and prepare for future growth and expansion. Increasing AWS service limits is a recommended best practice for managing your AWS environment and meeting growing needs and demands.
+
+**Resolution**
+[AWS service quotas](https://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html)
+
 
 ## Delete Unused Application ELB
 
