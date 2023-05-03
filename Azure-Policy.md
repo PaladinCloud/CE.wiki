@@ -907,7 +907,7 @@ Ensure that  Storage account is configured to deny access to traffic from all ne
 
 **Target:** Web App
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
 Configuring the latest TLS version for a WebApp in Azure provides several benefits, including improved security through encryption, compliance with regulatory requirements, improved compatibility with modern web browsers and applications, and potential performance improvements. Keeping up with the latest security protocols is considered a best practice to protect user data and maintain customer trust.
@@ -922,7 +922,7 @@ Configuring the latest TLS version for a WebApp in Azure provides several benefi
 
 **Target:** Blob Service
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
 Enabling Soft Delete for Blob Storage is crucial for protecting against accidental or malicious data deletion, ensuring compliance, simplifying data recovery, providing a cost-effective solution for data protection, and maintaining data integrity.
@@ -933,20 +933,17 @@ Enabling Soft Delete for Blob Storage is crucial for protecting against accident
 
 
 ## Encrypt Storage Account for Activity Logs Using CMK
-**Risk: Medium**
+**Risk:** Medium
+
+**Target:** Subscription
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Ensure that your Microsoft Azure activity log storage container is encrypted with BYOK (Bring Your Own Key) in order to protect your activity log data at rest with a key from your own Azure key vault. 
+Encrypting a storage account for activity logs using a CMK provides data protection, custom key management, auditing and monitoring, key rotation, and compliance with industry regulations. Using services like Azure Storage Service Encryption and following key management best practices helps maintain a secure environment and protect sensitive log data. 
 
-**Target**<br/>Subscription
-
-**Resolution**<br/>
-1.Login to [Azure Portal](https://portal.azure.com/).<br/>
-2.Go to Storage Accounts.<br/>
-3.For each storage account, go to Encryption.<br/>
-4.Select Customer Managed Keys.<br/>
-5.Select the Encryption key and enter the appropriate setting value.<br/>
-6.Click Save.<br/>
+**Resolution**
+[Customer-managed keys for Azure Storage Encryption](https://learn.microsoft.com/en-us/azure/storage/common/customer-managed-keys-overview)
 
 <!--- policy --->
 ## Configure Network Security Group Flow Log Retention Period to More Than 90 Days
@@ -955,7 +952,7 @@ Ensure that your Microsoft Azure activity log storage container is encrypted wit
 
 **Target:** Network Security Group
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
 Configuring the Network Security Group (NSG) flow log retention period to more than 90 days in Azure provides several benefits, including compliance with regulatory requirements, improved incident response capabilities, the ability to perform forensic analysis, and historical analysis to optimize network performance. Retaining NSG flow logs for a longer period is considered a best practice to gain valuable insights into network behavior and improve the security and performance of your Azure environment.
@@ -1006,7 +1003,7 @@ Selecting mandatory categories (Administrative, Alert, Policy, and Security) ens
 
 **Target:** Web App
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
 Enabling Active Directory (AD) on Application Services provides several benefits, including single sign-on, centralized access control, security, compliance, and simplified management of user identities and access control.
@@ -1018,23 +1015,18 @@ Enabling Active Directory (AD) on Application Services provides several benefits
 
 <!--- policy --->
 ## Encrypt OS and Data Disk with CMK
-**Risk: Medium**
 
-**Target**<br/>(https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-email-notifications)
+**Risk:** Medium
+
+**Target:** Disk
+
+**Compliance:**
 
 **Description**<br/>
-Ensure that your Microsoft Azure Virtual Hard Disk (VHD) volumes are using Customer Managed Keys (CMKs) instead of Platform-Managed Keys (PMKs – default keys used by Microsoft Azure for disk encryption) in order to have full control over your VHD data encryption and decryption process.
+Encrypting OS and data disks with a CMK provides enhanced data protection, custom key management, auditing and monitoring capabilities, key rotation, and compliance with industry regulations. Using services like Azure Disk Encryption and following best practices for key management helps maintain a secure environment and protect sensitive data.
 
 **Resolution**<br/>
-1.Go to Virtual machines<br/>
-2.For each virtual machine, go to Settings<br/>
-3.Click on Disks<br/>
-4.Click the ellipsis ( ... ), then click Detach to detach the disk from the VM<br/>
-5.Now search for Disks and locate the unattached disk<br/>
-6.Click the disk then select Encryption<br/>
-7.Change your encryption type, then select your encryption set<br/>
-8.Click Save<br/>
-9Go back to the VM and re-attach the disk<br/>
+[Use the Azure portal to enable server-side encryption with customer-managed keys for managed disks](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-customer-managed-keys-portal)
 
 ## Configure Additional E-mail Address in MS Defender
 **Risk: Medium**
@@ -1053,19 +1045,18 @@ Microsoft Defender for Cloud emails the subscription owners whenever a high-seve
 
 <!--- policy --->
 ## Set the Severity of the Notification Alerts in MS Defender to High
-**Risk: Medium**
 
-**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Risk:** Medium
+
+**Target:** Defender
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Enables emailing security alerts to the subscription owner or other designated security contact.
+Setting the severity of notification alerts in Microsoft Defender to "high" helps prioritize critical issues, allocate resources effectively, reduce alert fatigue, enable faster response times, and ensure compliance with regulations. However, it's crucial to maintain a comprehensive strategy for managing security alerts across all severity levels to maintain a robust security posture.
 
 **Resolution**<br/>
-1.Login to Azure console and navigate to Microsoft defender for cloud.
-2.Click on Environment settings option.
-3.Click on the subscription.
-4.Click on Email Notifications.
-5. Select checkbox 'Notify about alerts with the following severity (or higher):' and select 'High' in the dropdown.
+[Configure alert notifications in Microsoft 365 Defender](https://learn.microsoft.com/en-us/microsoft-365/security/defender/configure-email-notifications?view=o365-worldwide)
 
 <!--- policy --->
 ## Enable RBAC for Azure Kubernetes Services
@@ -1263,7 +1254,7 @@ Enabling log alerts for account deletion of virtual machines (VMs) in Microsoft 
 
 **Target:** SQL Server
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
 Configuring the "Send Scan Report to" option within SQL Server's Vulnerability Assessment is important for timely notifications, accountability, centralized documentation, compliance, improved collaboration, and monitoring of remediation progress. It helps ensure potential security risks are addressed proactively and promotes a robust security posture within the organization.
@@ -1278,7 +1269,7 @@ Configuring the "Send Scan Report to" option within SQL Server's Vulnerability A
 
 **Target:** Defender
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
 Setting all users as owners in email notifications for Microsoft Defender in Azure is not recommended due to security risks and management challenges. Instead, follow best practices such as the principle of least privilege, role-based access control, targeted notifications, separation of duties, and regular monitoring and auditing to maintain a secure and efficient environment.
@@ -1509,7 +1500,7 @@ The Immutable Blob Storage feature in Microsoft Azure Storage provides an added 
 
 **Target:** Storage Account
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
 Configuring a storage account's latest minimum TLS version is crucial for maintaining robust security, protecting sensitive data, complying with regulatory frameworks, and staying up-to-date with industry standards. It helps prevent cyber threats, maintains data integrity, and ensures the use of the most robust encryption and security protocols.
@@ -1525,7 +1516,7 @@ Configuring a storage account's latest minimum TLS version is crucial for mainta
 
 **Target:** SQL Database
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
 Enabling Transparent Data Encryption (TDE) for SQL Database is crucial for protecting sensitive data at rest, ensuring compliance, protecting data privacy, minimizing performance impact, and simplifying management of encrypted databases and backups. TDE encrypts the data stored in the database and associated backups, making it unreadable without the appropriate encryption keys, and has a minimal performance impact on SQL Database.
@@ -1649,7 +1640,19 @@ Enabling diagnostic logs in Logic Apps in Azure is important because it provides
 
 
 ## Enable Trusted Microsoft Services to Access Storage Account
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Storage Account
+
+**Compliance:**
+
+**Description**
+Enabling Trusted Microsoft Services to access your storage account provides seamless integration, simplified management, security, scalability, and improved productivity. It allows for secure and efficient integration with various Azure services while adhering to the principle of least privilege, making it easier to scale and manage access permissions.
+
+**Resolution**
+[Configure Azure Storage firewalls and virtual networks](https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security?tabs=azure-portal)
+
 
 ## Define Authorized IP Ranges for AKS API Server
 **Risk: Low**
@@ -1663,7 +1666,7 @@ Enabling diagnostic logs in Logic Apps in Azure is important because it provides
 
 **Target:** Defender
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
 Enabling 'Auto-Provisioning Policy for Defender Log Analytics Agent' streamlines deployment ensures consistent security, minimizes human error, saves time and resources, supports scalability, and aids in compliance. This results in a comprehensive and efficient security monitoring solution across your infrastructure.
@@ -1683,7 +1686,7 @@ Enabling 'Auto-Provisioning Policy for Defender Log Analytics Agent' streamlines
 
 **Target:** Subscription
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
 Removing custom owner roles can be beneficial in simplifying access control, enhancing security, ensuring compliance, promoting standardization, reducing redundancy, and aligning with changing organizational needs. However, it's crucial to carefully evaluate the potential impact and consult with stakeholders before making changes to avoid unintended consequences.
@@ -1753,7 +1756,18 @@ Enabling AKS cluster monitoring is crucial for gaining performance insights, pro
 **Resolution**
 
 ## Ensure that MySQL Flexible Database Server has the Latest TLS Version
+
 **Risk:** Medium
+
+**Target:** My SQL Flexible
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Ensuring that your MySQL Flexible Database Server has the latest TLS version is crucial for enhanced security, compliance with regulations, compatibility with other systems, improved performance, and maintaining trust and reputation. Regularly updating and monitoring TLS configurations helps maintain a secure environment and protects sensitive data.
+
+**Resolution**
+[SSL/TLS connectivity in Azure Database for MySQL](https://learn.microsoft.com/en-us/azure/mysql/single-server/concepts-ssl-connection-security)
 
 ## Enable Log Alert for Delete Key Vault Events
 
@@ -2042,7 +2056,7 @@ Enabling periodic recurring scans in Vulnerability Assessment maintains continuo
 
 **Target:** Web App
 
-**Compliance:**
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
 Redirecting all web application traffic from HTTP to HTTPS in Azure provides several benefits, including improved security through encryption, compliance with regulatory requirements, improved search engine optimization, and avoiding mixed content warnings. It is considered a best practice to ensure a seamless and secure user experience.
