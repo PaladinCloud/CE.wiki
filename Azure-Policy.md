@@ -902,36 +902,18 @@ Ensure that  Storage account is configured to deny access to traffic from all ne
 
 <!--- policy --->
 ## Configure the Latest TLS Version for WebApp
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Web App
+
+**Compliance:**
 
 **Description**<br/>
-Ensure that latest version of TLS encryption protocol to secure the applications traffic over the Internet and comply with the industry standards.<br/><br/>
-**Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
+Configuring the latest TLS version for a WebApp in Azure provides several benefits, including improved security through encryption, compliance with regulatory requirements, improved compatibility with modern web browsers and applications, and potential performance improvements. Keeping up with the latest security protocols is considered a best practice to protect user data and maintain customer trust.
 
-**Resolution**<br/>
-1.Go to Azure portal <br/>
-2.Navigate to App Services blade at https://portal.azure.com/#blade/HubsExtension/BrowseResourceBlade/resourceType/Microsoft.Web%2Fsites.<br/>
-3.Click on the name of the App Service web application that you want to examine. <br/>
-4.In the navigation panel, under Settings, select TLS/SSL settings to access the Transport Layer Security (TLS)/Secure Sockets Layer (SSL) configuration settings available for the selected app.<br/>
-5.On the TLS/SSL settings panel, under Protocol Settings, check the Minimum TLS Version configuration to determine the TLS version used by the application. If Minimum TLS Version setting value is not set to 1.2, the selected Microsoft Azure App Service web application is not configured to use the latest version of TLS protocol (i.e. TLS 1.2) to encrypt data in transit.<br/>
-
-**Target**<br/>[Storage Account](https://docs.microsoft.com/en-us/azure/storage/)
-
-**Resolution**<br/>
-1.Go to Azure portal <br/>
-2.Navigate to App Services blade at https://portal.azure.com/#blade/HubsExtension/BrowseResourceBlade/resourceType/Microsoft.Storage%2FStorageAccounts.<br/>
-3.Click on the name of the Azure Storage accoun  that you want to examine. <br/>
-4.In the navigation panel, under Settings, choose Configuration to access the selected storage account configuration settings.<br/>
-5.On the Configuration page, under Minimum TLS Version, select Version 1.2 to enable the latest version of the TLS protocol (TLS version 1.2) for the selected Microsoft Azure Storage account. Choose Save to apply the changes.<br/>
-
-**Target**<br/>[MySQL Flexible server](https://docs.microsoft.com/en-us/azure/mysql/flexible-server/)
-
-**Resolution**<br/>
-1.Go to Azure portal <br/>
-2.Search for MySQL flexible server<br/>
-3.For each database , click on on Server parameters under Settings <br/>
-4.Type tls_version in search box.<br/>
-5.Select value as TLSV1.2<br/>
+**Resolution**
+[Secure a custom DNS name with a TLS/SSL binding in Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-bindings#enforce-tls-versions)
 
 <!--- policy --->
 ## Enable Soft Delete for Blob Storage
@@ -968,22 +950,20 @@ Ensure that your Microsoft Azure activity log storage container is encrypted wit
 
 <!--- policy --->
 ## Configure Network Security Group Flow Log Retention Period to More Than 90 Days
-**Risk: Medium**
 
-**Description**<br/>
-Ensure that your Microsoft Azure Network Security Groups (NSGs) have a sufficient flow log retention period, i.e. greater than or equal to 90 days, configured for reliability and compliance purposes.
+**Risk:** Medium
 
-**Target**<br/>[NSG](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
+**Target:** Network Security Group
+
+**Compliance:**
+
+**Description**
+Configuring the Network Security Group (NSG) flow log retention period to more than 90 days in Azure provides several benefits, including compliance with regulatory requirements, improved incident response capabilities, the ability to perform forensic analysis, and historical analysis to optimize network performance. Retaining NSG flow logs for a longer period is considered a best practice to gain valuable insights into network behavior and improve the security and performance of your Azure environment.
 
 **Resolution**<br/>
-1.Go to Azure console<br/>
-2.Go to Network Watcher<br/>
-3.Select NSG flow logs blade in the Logs section<br/>
-4.Select each Network Security Group from the list<br/>
-5.Ensure Status is set to On<br/>
-6.Ensure Retention (days) setting greater than 90 days<br/>
-7.Select your storage account in the Storage account field<br/>
-8.Select Save<br/>
+[Flow logs for network security groups](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-nsg-flow-logging-overview)
+
+
 
 
 <!--- policy --->
@@ -1278,13 +1258,25 @@ Enabling log alerts for account deletion of virtual machines (VMs) in Microsoft 
 **Risk: Low**
 
 ## Configure 'Send Scan Report to' within Vulnerability Assessment under SQL Server
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** SQL Server
+
+**Compliance:**
+
+**Description**
+Configuring the "Send Scan Report to" option within SQL Server's Vulnerability Assessment is important for timely notifications, accountability, centralized documentation, compliance, improved collaboration, and monitoring of remediation progress. It helps ensure potential security risks are addressed proactively and promotes a robust security posture within the organization.
+
+**Resolution**
+[Vulnerability Assessment for SQL Server](https://learn.microsoft.com/en-us/sql/relational-databases/security/sql-vulnerability-assessment?view=sql-server-ver16)
+
 
 ## Set all Users Option to Owner in Email Notifications for MS Defender
-**Risk: Medium**
+**Risk:** Medium
 
 ## Enable Adaptive Application Controls on Virtual Machines
-**Risk: Medium**
+**Risk:** Medium
 
 ## Check Unrestricted Network Access to Storage Accounts
 
@@ -1547,7 +1539,18 @@ Enable endpoint protection monitoring in Azure Security Center to safeguard Azur
 [Endpoint protection assessment and recommendations in Microsoft Defender for Cloud] (https://learn.microsoft.com/en-us/azure/defender-for-cloud/endpoint-protection-recommendations-technical)
 
 ## Enable Diagnostics Logs in Namespaces
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Name Spaces
+
+**Compliance:**
+
+**Description**
+Enabling diagnostics logs in namespaces in Azure provides several benefits, including troubleshooting issues with your application, monitoring performance, complying with regulatory requirements, and optimizing costs. By capturing detailed information about the behavior of your application, you can gain valuable insights that can help you improve the quality of your application and optimize resource consumption. It is considered a best practice to enable diagnostics logs to ensure the smooth operation of your application and meet compliance requirements.
+
+**Resolution**
+[Enable diagnostics logs for Notification Hubs](https://learn.microsoft.com/en-us/azure/notification-hubs/notification-hubs-diagnostic-logs)
 
 ## Check Encryption for SQL TDE Protector
 
@@ -1664,7 +1667,19 @@ Enabling 'Auto-Provisioning Policy for Defender Log Analytics Agent' streamlines
 **Risk: Low**
 
 ## Remove Custom Owner Roles
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Subscription
+
+**Compliance:**
+
+**Description**
+Removing custom owner roles can be beneficial in simplifying access control, enhancing security, ensuring compliance, promoting standardization, reducing redundancy, and aligning with changing organizational needs. However, it's crucial to carefully evaluate the potential impact and consult with stakeholders before making changes to avoid unintended consequences.
+
+**Resolution**
+[Create or update Azure custom roles using the Azure portal](https://learn.microsoft.com/en-us/azure/role-based-access-control/custom-roles-portal)
+
 
 ## Restrict Network Ports on Network Security Groups Associated to VM
 
@@ -2047,13 +2062,24 @@ Microsoft Azure Security Center offers Just-in-Time (JIT) access as a threat pre
 **Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**
-It's advisable to configure an Azure activity log alert for detecting "Create Policy Assignment" events in your Microsoft Azure cloud account. This alert is triggered whenever a new activity log event matches the specified condition. Monitoring such events can help you gain visibility into changes made within the "Policy Assignment" Azure policy and quickly identify any unauthorized changes.
+It's recommended to configure an Azure activity log alert for detecting "Create Policy Assignment" events in your Microsoft Azure cloud account. This alert is triggered whenever a new activity log event matches the specified condition. Monitoring such events can help you gain visibility into changes made within the "Policy Assignment" Azure policy and quickly identify any unauthorized changes.
 
 **Resolution**
 [Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
 ## Set Retention Duration to 'Greater than 90 days' for SQL Server
+
 **Risk:** Medium
+
+**Target:** SQL Server
+
+**Compliance:**
+
+**Description**
+Setting the retention duration to greater than 90 days for SQL Server in Azure can benefit data recovery, compliance, auditing and reporting, troubleshooting, and disaster recovery. However, consider the potential increase in storage costs and management resources before determining the appropriate retention duration for your organization's needs.
+
+**Resolution**
+[Manage Azure SQL Database long-term backup retention](https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-backup-retention-configure?view=azuresql&tabs=portal)
 
 ## Assign Mandatory Tags to Blob Container
 
