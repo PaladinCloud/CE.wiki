@@ -838,33 +838,33 @@ To ensure security against unauthorized connections, it is important to set up t
 
 <!--- policy --->
 ## Enable Client Certificate for Web Applications
-**Risk: Medium**
 
-**Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
+**Risk:** Medium
+
+**Target:** Web App
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Ensure that your Microsoft Azure App Service web applications are configured to request an SSL certificate for all incoming requests, for security and compliance purposes. Once the certificate is implemented, only web clients that have this valid SSL certificate will be able to reach your application. By default, incoming client certificates are disabled for Azure App Service web applications.
+Enabling client certificates for web applications using mutual TLS authentication enhances security by verifying both client and server identities. To implement this, obtain and configure SSL/TLS certificates, distribute client certificates to authorized users, enable mTLS on the web server, update the application's authentication mechanism, and test the setup for proper functioning.
 
 **Resolution**<br/>
-1.Go to Azure portal <br/>
-2.navigate to Appservice<br/>
-3.select the webapp and In the navigation panel, under Settings, select TLS/SSL settings to access the TLS/SSL configuration settings available for the selected web application.<br/>
-4.On the TLS/SSL settings panel, in the Protocol Settings section, select On next to Incoming client certificates to enable the "Incoming client certificates" feature for the selected application. Once the feature becomes active, the Azure Management Console should display the following confirmation message: "Successfully enabled client certificate".<br/>
+[Secure a custom DNS name with a TLS/SSL binding in Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-bindings)
 
 <!--- policy --->
 ## Enable Incoming Client Certificates for Function App
-**Risk: Medium**
 
-**Target**<br/>[Function App](https://docs.microsoft.com/en-us/azure/app-service/)
+**Risk:** Medium
+
+**Target:** Function App
+
+**Compliance:** 
 
 **Description**<br/>
-Ensure that function apps have client certificates enabled for incoming request. Client certificates allow for the app to request a certificate for incoming requests. Only clients with valid certificates can reach the app.
+Enabling incoming client certificates for a Function App can enhance security by implementing mutual TLS (mTLS) authentication. This process requires the client and the server to present their respective certificates during the TLS handshake, thus verifying each other's identities. As a result, only authorized clients can access the Function App, reducing the risk of unauthorized access and enhancing the system's overall security.
 
 **Resolution**<br/>
-1. Go to function app in azure portal
-2. Select your function app
-3. Select Configuration->General Settings
-4. In Client certificate mode, select Require and click Save.<br/>
+[Secure a custom DNS name with a TLS/SSL binding in Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-bindings)
 
 <!--- policy --->
 ## Enable Delete Protection for the Key Vault
@@ -2418,5 +2418,19 @@ Microsoft Azure provides multiple layers of encryption protection for virtual ma
 
 **Resolution**
 [Create and encrypt a Windows virtual machine with the Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-portal-quickstart)
+
+## Enable Vulnerability Assessment (VA) Setting 'Also Send Email Notifications to Admins and Subscription Owners'
+
+**Risk:** Medium
+
+**Target:** SQL Server
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Enabling the "Also Send Email Notifications to Admins and Subscription Owners" setting in Vulnerability Assessment promotes timely remediation, improved security awareness, shared accountability, centralized communication, and comprehensive reporting. This helps maintain a proactive security posture and fosters a security-aware culture within the organization.
+
+**Resolution**
+[SQL vulnerability assessment helps you identify database vulnerabilities](https://learn.microsoft.com/en-us/azure/defender-for-cloud/sql-azure-vulnerability-assessment-overview?tabs=azure-powershell&view=azuresql)
 
 
