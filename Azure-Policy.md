@@ -50,7 +50,7 @@
 1. [**Enable Soft Delete for Blob Storage**](#Enable-Soft-Delete-for-Blob-Storage)
 1. [**Enable Transparent Data Encryption for SQL Database**](#Enable-Transparent-Data-Encryption-for-SQL-Database)
 1. [**Enable Active Directory on Application Services**](#Enable-Active-Directory-on-Application-Services)
-1. [**Redirect All Traffic from HTTP to HTTPS**](#Redirect-All-Traffic-from-HTTP-to-HTTPS)
+1. [**Redirect All Web Application Traffic from HTTP to HTTPS**](#Redirect-All-Web-Application-Traffic-from-HTTP-to-HTTPS)
 1. [**Configure the Latest TLS Version for WebApp**](#Configure-the-Latest-TLS-Version-for-WebApp)
 1. [**Configure Network Security Group Flow Log Retention Period to More Than 90 Days**](#Configure-Network-Security-Group-Flow-Log-Retention-Period-to-More-Than-90-Days)
 1. [**Set all Users Option to Owner in Email Notifications for MS Defender**](#Set-all-Users-Option-to-Owner-in-Email-Notifications-for-MS-Defender)
@@ -935,20 +935,20 @@ Ensure that latest version of TLS encryption protocol to secure the applications
 
 <!--- policy --->
 ## Enable Soft Delete for Blob Storage
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Blob Service
+
+**Compliance:**
 
 **Description**<br/>
-Ensure that Soft Delete feature is enabled for Microsoft Azure Storage blob objects which enables you to save and recover blob data in case your Azure Storage blobs or blob snapshots are deleted.
-
-**Target**<br/>[Blob Service](https://docs.microsoft.com/en-us/azure/storage/blobs/)
+Enabling Soft Delete for Blob Storage is crucial for protecting against accidental or malicious data deletion, ensuring compliance, simplifying data recovery, providing a cost-effective solution for data protection, and maintaining data integrity.
 
 **Resolution**<br/>
-1.Go to Azure portal<br/>
-2.Navigate to storage accounts<br/>
-3.select the storage account which needs to be configured<br/>
-4.under bob services click on enable soft delete<br/>
-5.check enable soft delete for blob and add 30 days<br/>
-6.save the changes<br/>
+[Enable soft delete for blobs](https://learn.microsoft.com/en-us/azure/storage/blobs/soft-delete-blob-enable?tabs=azure-portal)
+
+
 
 ## Encrypt Storage Account for Activity Logs Using CMK
 **Risk: Medium**
@@ -1021,18 +1021,20 @@ Selecting mandatory categories (Administrative, Alert, Policy, and Security) ens
 
 <!--- policy --->
 ## Enable Active Directory on Application Services
-**Risk: Medium**
 
-**Target**<br/>[Web App](https://docs.microsoft.com/en-us/azure/app-service/)
+**Risk:** Medium
+
+**Target:** Web App
+
+**Compliance:**
 
 **Description**<br/>
-Active directory needs to be enabled for app services so that user's application can connect to other azure cloud services without need of credentials like user names and password
+Enabling Active Directory (AD) on Application Services provides several benefits, including single sign-on, centralized access control, security, compliance, and simplified management of user identities and access control.
 
 **Resolution**<br/>
-1.Navigate to App services<br/>
-2.Select the webapp you want to configure<br/>
-3.Under Settings, select identity<br/>
-4.On the identity panel, select On for the Status configuration setting to enable system assigned manged identity<br/>
+[Configure the Active Directory Web Services (ADWS) to start automatically on all servers](https://learn.microsoft.com/en-us/services-hub/health/remediation-steps-ad/configure-the-active-directory-web-services-adws-to-start-automatically-on-all-servers)
+
+
 
 <!--- policy --->
 ## Encrypt OS and Data Disk with CMK
@@ -1087,17 +1089,20 @@ Enables emailing security alerts to the subscription owner or other designated s
 
 <!--- policy --->
 ## Enable RBAC for Azure Kubernetes Services
-**Risk: Medium**
 
-**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Risk:** Medium
+
+**Target** Kubernetes
+
+**Compliance:**
 
 **Description**<br/>
-Ensure that RBAC is enabled on all Azure Kubernetes Services Instances.
+Enabling Role-Based Access Control (RBAC) for Azure Kubernetes Services (AKS) is crucial for maintaining a secure and compliant environment. It provides granular control over access to AKS resources, limits the attack surface, ensures compliance with regulatory frameworks, enables audit trails, and provides flexibility in managing access to AKS resources.
 
 **Resolution**<br/>
-1. Login to Azure and navigate to Kubernetes Services.
-2. For each Kubernetes Services instance, click on Automation Script.
-3. Ensure that each variable "enableRBAC" is set to true.
+[Use Kubernetes role-based access control with Azure Active Directory in Azure Kubernetes Service](https://learn.microsoft.com/en-us/azure/aks/azure-ad-rbac?tabs=portal)
+
+
 
 ## Enable Azure Key Vault Customer Managed Key
 
@@ -1512,7 +1517,20 @@ Configuring a storage account's latest minimum TLS version is crucial for mainta
 
 
 ## Enable Transparent Data Encryption for SQL Database
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** SQL Database
+
+**Compliance:**
+
+**Description**
+Enabling Transparent Data Encryption (TDE) for SQL Database is crucial for protecting sensitive data at rest, ensuring compliance, protecting data privacy, minimizing performance impact, and simplifying management of encrypted databases and backups. TDE encrypts the data stored in the database and associated backups, making it unreadable without the appropriate encryption keys, and has a minimal performance impact on SQL Database.
+
+**Resolution**
+[Transparent data encryption (TDE)](https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/transparent-data-encryption?view=sql-server-ver16)
+
+
 
 ## Monitor Missing Endpoint Protection in Security Center
 
@@ -1992,8 +2010,19 @@ Enabling periodic recurring scans in Vulnerability Assessment maintains continuo
 
 
 
-## Redirect All Traffic from HTTP to HTTPS
+## Redirect All Web Application Traffic from HTTP to HTTPS
+
 **Risk:** Medium
+
+**Target:** Web App
+
+**Compliance:**
+
+**Description**
+Redirecting all web application traffic from HTTP to HTTPS in Azure provides several benefits, including improved security through encryption, compliance with regulatory requirements, improved search engine optimization, and avoiding mixed content warnings. It is considered a best practice to ensure a seamless and secure user experience.
+
+**Resolution**
+[Create an application gateway with HTTP to HTTPS redirection using the Azure portal](https://learn.microsoft.com/en-us/azure/application-gateway/redirect-http-to-https-portal)
 
 ## Enable Just-in-Time Network Access Control
 
