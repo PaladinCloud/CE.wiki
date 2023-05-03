@@ -884,21 +884,19 @@ Enabling delete protection for a Key Vault adds an extra layer of security again
 
 <!--- policy --->
 ## Deny Network Access Rule for Storage Accounts
-**Risk: Medium**
 
-**Target**<br/>[Storage Account](https://docs.microsoft.com/en-us/azure/storage/)
+**Risk:** Medium
+
+**Target:** Storage Account
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Ensure that  Storage account is configured to deny access to traffic from all networks which results in adding new  layer of security, since the default action is to accept connections from clients on any network.
+A Deny Network Access Rule for Storage Accounts is a security control that blocks network traffic to a storage account from specified IP addresses or ranges. It provides benefits such as improved security, compliance, granular access control, and reduced attack surface. Deny Network Access Rules limit access to only authorized users or applications, reduce the risk of unauthorized access or data exfiltration, and help organizations meet compliance requirements. It is an important best practice for protecting sensitive data in Azure storage accounts and preventing security breaches.
 
 **Resolution**<br/>
-1. Go to azure portal <br/>
-2. Navigate to Storage Accounts<br/>
-3. In the navigation panel, under Settings, select Networking.<br/>
-4. the Firewalls and virtual networks page select Enabled from selected virtual networks and IP addresses option for Public Network acccess.<br/>
-5. Save the Changes<br/>
+[Configure Azure Storage firewalls and virtual networks](https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security?tabs=azure-portal)
 
-**Reference** : [FireWall and Virtual Networks](https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security?tabs=azure-portal) <br/>
 
 <!--- policy --->
 ## Configure the Latest TLS Version for WebApp
@@ -980,21 +978,18 @@ Transparent Data Encryption (TDE) helps protect sensitive data stored in a SQL S
 
 <!--- policy --->
 ## Configure Mandatory Categories in Diagnostics Setting
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Subscription
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Selecting mandatory categories (Administrative, Alert, Policy, and Security) ensures alerting for activities performed within your Azure subscription
-
-**Target**<br/>[Diagnostic Settings](https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings?tabs=portal)
+Configuring mandatory categories in diagnostics settings is a best practice that provides benefits such as improved visibility, compliance, simplified logging, and improved troubleshooting. It ensures important logs and metrics are collected for analysis, meets compliance requirements, simplifies logging, and improves troubleshooting by providing necessary information to identify and resolve issues. It is essential for organizations that need to monitor and analyze the health and performance of their applications and infrastructure to ensure optimal performance and reduce downtime.
 
 **Resolution**<br/>
-1.Navigate to Azure monitor : https://portal.azure.com/#blade/Microsoft_Azure_Monitoring/AzureMonitoringBrowseBlade/overview<br/>
-2.Choose "Activity log" in left navigation bar<br/>
-3.Choose the subscription you want to examine<br/>
-4.Click on the "Export activity logs" in top menu<br/>
-5.Create a new diagnostic setting or Edit existing diagnostic setting<br/>
-6.Select "Administrative","Alert,"Policy","Security" in Category section<br/>
-7.Select Save<br/>
+[az monitor diagnostic-settings](https://learn.microsoft.com/en-us/cli/azure/monitor/diagnostic-settings?view=azure-cli-latest)
 
 <!--- policy --->
 ## Enable Active Directory on Application Services
@@ -1029,19 +1024,18 @@ Encrypting OS and data disks with a CMK provides enhanced data protection, custo
 [Use the Azure portal to enable server-side encryption with customer-managed keys for managed disks](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-customer-managed-keys-portal)
 
 ## Configure Additional E-mail Address in MS Defender
-**Risk: Medium**
 
-**Target**<br/>[Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview)
+**Risk:** Medium
+
+**Target:** Defender
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Microsoft Defender for Cloud emails the subscription owners whenever a high-severity alert is triggered for their subscription. You should provide a security contact email address as an additional email address.
+Configuring additional email addresses in Microsoft Defender provides benefits such as improved notification coverage, better collaboration, redundancy, and flexibility. It ensures that relevant personnel receive security incident alerts and can collaborate to resolve them, provides redundancy in case of email address unavailability, and provides flexibility in managing notifications based on alert severity or incident type. It is an important best practice to ensure security incidents are promptly addressed and critical alerts are not missed.
 
 **Resolution**<br/>
-1.Login to Azure console and navigate to Microsoft defender for cloud.
-2.Click on Environment settings option.
-3.Click on the subscription.
-4.Click on Email Notifications.
-5. In the input field 'Additional email addresses (separated by commas)', provide security contact email id.
+[Quickstart: Configure email notifications for security alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-email-notifications)
 
 <!--- policy --->
 ## Set the Severity of the Notification Alerts in MS Defender to High
@@ -1522,7 +1516,19 @@ Azure Container Security helps organizations ensure their container workloads ar
 [Overview of Microsoft Defender for Containers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction)
 
 ## Disable Plain FTP Deployment
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Web App
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Disabling Plain FTP Deployment is a security measure that provides benefits such as improved security, compliance, better control, and improved performance. It improves security by requiring the use of secure file transfer protocols, such as SFTP or FTPS, and avoids the vulnerabilities of plain FTP. It helps organizations meet compliance requirements and provides better control over access to the deployment. Additionally, it improves performance by using encryption and compression to improve transfer speeds and reduce latency. It is an important best practice for organizations that deploy applications or services and must protect sensitive data.
+
+**Resolution**
+[Deploy your app to Azure App Service using FTP/S](https://learn.microsoft.com/en-us/azure/app-service/deploy-ftp?tabs=portal)
+
 
 ## Enable Immutable Blob Storage
 
@@ -1768,7 +1774,18 @@ Enabling disk encryption monitoring and recommendations for Microsoft Azure virt
 [Use asset inventory to manage your resources' security posture](https://learn.microsoft.com/en-us/azure/defender-for-cloud/asset-inventory)
 
 ## Enable App Service Web App Authentication
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Web App
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Enabling App Service Web App Authentication is a security measure that provides benefits such as improved security, compliance, simplified authentication, customizable authentication, and single sign-on. It improves security by preventing unauthorized access to web applications and protecting against security threats. It helps meet compliance requirements and simplifies the process of adding authentication to web applications. It allows authentication customization and supports single sign-on, enabling users to log in once and access multiple applications. It is an essential best practice for organizations that deploy web applications and need to protect sensitive data.
+
+**Resolution**
+[Authentication and authorization in Azure App Service and Azure Functions](https://learn.microsoft.com/en-us/azure/app-service/overview-authentication-authorization)
 
 ## Set SQL Audit Retention Duration
 
