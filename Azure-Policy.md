@@ -1273,7 +1273,18 @@ Configuring the "Send Scan Report to" option within SQL Server's Vulnerability A
 
 
 ## Set all Users Option to Owner in Email Notifications for MS Defender
+
 **Risk:** Medium
+
+**Target:** Defender
+
+**Compliance:**
+
+**Description**
+Setting all users as owners in email notifications for Microsoft Defender in Azure is not recommended due to security risks and management challenges. Instead, follow best practices such as the principle of least privilege, role-based access control, targeted notifications, separation of duties, and regular monitoring and auditing to maintain a secure and efficient environment.
+
+**Resolution**
+[Defender for Identity notifications in Microsoft 365 Defender](https://docs.paloaltonetworks.com/prisma/prisma-cloud/prisma-cloud-code-security-policy-reference/azure-policies/azure-general-policies/bc-azr-general-5)
 
 ## Enable Adaptive Application Controls on Virtual Machines
 **Risk:** Medium
