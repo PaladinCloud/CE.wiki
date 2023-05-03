@@ -58,6 +58,7 @@
 1. [**Enable Diagnostic Logs in Logic Apps**](#Enable-Diagnostic-logs-in-Logic-Apps)
 1. [**Enable Trusted Microsoft Services to Access Storage Account**](#Enable-Trusted-Microsoft-Services-to-Access-Storage-Account)
 1. [**Enable Log Alert for MySQL Database**](#Enable-Log-Alert-for-MySQL-Database)
+1. [**Enable Vulnerability Assessment (VA) Setting 'Also Send Email Notifications to Admins and Subscription Owners'**](Enable-Vulnerability-Assessment-(VA)-Setting-'Also-Send-Email-Notifications-to-Admins-and-Subscription-Owners')
 
 </details>
 
