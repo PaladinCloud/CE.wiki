@@ -1090,10 +1090,32 @@ Enabling Azure Key Vault Customer Managed Key (CMK) provides increased security,
 [Enable a customer-managed key](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-enable-customer-managed-keys)
 
 ## Set Expiration Date for Keys in Key Vault
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Vaults
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Setting an expiration date for keys in Key Vault provides benefits such as enhanced security, compliance, simplified key management, improved auditing and accountability, and better performance. It reduces the risk of compromised keys, helps ensure compliance, simplifies key management, provides a clear record of key usage, and helps maintain robust security and system performance over time. It is a critical best practice to follow for the security and integrity of cryptographic systems.
+
+**Resolution**
+[Manage Key Vault using the Azure CLI](https://learn.microsoft.com/en-us/azure/key-vault/general/manage-with-cli2)
 
 ## Set Expiration Date for Secrets in Key Vault
+
 **Risk:** Medium
+
+**Target:** Vaults
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Setting an expiration date for secrets in Key Vault provides benefits such as the reduced risk of compromise, simplified secret management, improved auditing and accountability, compliance, and maintaining security over time. Secrets, like passwords and connection strings, are critical to security systems, and their compromise can pose a significant risk. Setting an expiration date for secrets in Key Vault can limit their lifespan, reducing the risk of compromise, simplifying secret management, and improving auditing and accountability. It is an important best practice to ensure the security and integrity of systems.
+
+**Resolution**
+[Manage Key Vault using the Azure CLI](https://learn.microsoft.com/en-us/azure/key-vault/general/manage-with-cli2)
 
 ## Enable Diagnostic Logs in Key Vault
 **Risk:** High
@@ -1151,7 +1173,18 @@ Assigning mandatory tags to Load balancer can help with cost management, resourc
 [Tags for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-tags.html
 
 ## Enable Auditing for Advanced Data Security SQL Server 
+
 **Risk:** Medium
+
+**Target:** SQL Server
+
+**Compliance:**
+
+**Description**
+Enabling auditing for Advanced Data Security on SQL Servers provides benefits such as enhanced security, compliance, improved visibility, forensic analysis, and continuous monitoring. Auditing allows you to track and log security-related events, detect potential security threats, meet compliance requirements, provide greater visibility into user activity, conduct forensic analysis, and proactively monitor for suspicious activity. It is an essential component of a robust security strategy for organizations handling sensitive SQL server data.
+
+**Resolution**
+[Auditing for Azure SQL Database and Azure Synapse Analytics](https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql)
 
 ## Enable Log Alert for Delete MySQL Database
 **Risk:** High
@@ -1278,7 +1311,18 @@ Setting all users as owners in email notifications for Microsoft Defender in Azu
 [Defender for Identity notifications in Microsoft 365 Defender](https://docs.paloaltonetworks.com/prisma/prisma-cloud/prisma-cloud-code-security-policy-reference/azure-policies/azure-general-policies/bc-azr-general-5)
 
 ## Enable Adaptive Application Controls on Virtual Machines
+
 **Risk:** Medium
+
+**Target:** Virtual Machine
+
+**Compliance:**
+
+**Description**
+Enabling Adaptive Application Controls on Virtual Machines brings benefits such as increased security, reduced risk of configuration errors, improved performance, and simplified management. It uses machine learning algorithms to identify and prevent potentially harmful activities, automatically adjusts security policies based on application behavior, and can be managed centrally.
+
+**Resolution**
+[Use adaptive application controls to reduce your machines' attack surfaces](https://learn.microsoft.com/en-us/azure/defender-for-cloud/adaptive-application-controls)
 
 ## Check Unrestricted Network Access to Storage Accounts
 
@@ -1710,7 +1754,18 @@ Network security groups (NSGs) can control inbound and outbound traffic to VMs; 
 [Filter network traffic with a network security group using the Azure portal](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic)
 
 ## Enable Disk Encryption Monitoring and Recommendations for Microsoft Azure Virtual Machines (VMs)
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Virtual Machine
+
+**Compliance:**
+
+**Description**
+Enabling disk encryption monitoring and recommendations for Microsoft Azure virtual machines (VMs) provides benefits such as enhanced security, compliance, improved visibility, simplified management, and cost savings. It helps protect data, ensures compliance, provides greater visibility into the encryption status of VMs, simplifies management, and identifies opportunities for cost savings. It is an essential component of a robust security strategy for organizations handling sensitive data on their Azure VMs.
+
+**Resolution**
+[Use asset inventory to manage your resources' security posture](https://learn.microsoft.com/en-us/azure/defender-for-cloud/asset-inventory)
 
 ## Enable App Service Web App Authentication
 **Risk: Medium**
