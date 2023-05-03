@@ -41,9 +41,9 @@
 1. [**Enable Client Certificate for Web Applications**](#Enable-Client-Certificate-for-Web-Applications)
 1. [**Enable AKS Cluster Monitoring**](#Enable-AKS-Cluster-Monitoring)
 1. [**Enable Log Alert for Create/Update Delete SQL Server Firewall Rule**](#Enable-Log-Alert-for-Create/Update-Delete-SQL-Server-Firewall-Rule)
-1. [**Enable Vulnerability Assessment (VA) Setting 'Also Send email Notifications to Admins and Subscription Owners'**](#Enable-Vulnerability-Assessment-(VA)-Setting-'Also-Send-email-Notifications-to-Admins-and-Subscription-Owners')
+1. [**Enable 'Periodic Recurring Scans' in SQL Server Vulnerability Assessment'**](Enable-Periodic-Recurring-Scans-in-SQL-Server-Vulnerability-Assessment)
 1. [**Enable the Vulnerability Assessment 'Periodic Recurring Scans'**](#Enable-the-Vulnerability-Assessment-'Periodic-Recurring-Scans')
-1. [**Enable Auto-Provisioning of Log Analytics Agent**](#Enable-Auto-Provisioning-of-Log-Analytics-Agent)
+1. [**Enable Auto-Provisioning Policy for Defender Log Analytics Agent**](#Enable-Auto-Provisioning-Policy-for-Defender-Log-Analytics-Agent)
 1. [**Enable Delete Protection for the Key Vault**](#Enable-Delete-Protection-for-the-Key-Vault)
 1. [**Configure Latest Minimum TLS Version for Storage Account**](#Configure-Latest-Minimum-TLS-Version-for-Storage-Account)
 1. [**Enable RBAC for Azure Kubernetes Services**](#Enable-RBAC-for-Azure-Kubernetes-Services)
@@ -868,21 +868,19 @@ Ensure that function apps have client certificates enabled for incoming request.
 
 <!--- policy --->
 ## Enable Delete Protection for the Key Vault
-**Risk: Medium**
 
-**Target**<br/>[Vaults](https://docs.microsoft.com/en-us/azure/key-vault/)
+**Risk:** Medium
+
+**Target:** Vaults
+
+**Compliance:**
 
 **Description**<br/>
-Ensure that production Azure Key Vaults are recoverable to prevent permanent deletion/purging of encryption keys, secrets and certificates stored within these vaults. To make your Azure Key Vault instances recoverable, you need to enable both "Soft Delete" and "Do Not Purge" 
+Enabling delete protection for a Key Vault adds an extra layer of security against accidental or intentional deletion of sensitive data, minimizing the risk of unauthorized access and maintaining data integrity and confidentiality.
 
 **Resolution**<br/>
-1.Go to azure portal<br/>
-2.navigate to keyvault<br/>
-3.click on create new keyvault<br/>
-4.select enable Purge protection and by default Soft-delete will be enabled<br/>
-5.save the changes and click on create Keyvault<br/>
+[Azure Key Vault recovery management with soft delete and purge protection](https://learn.microsoft.com/en-us/azure/key-vault/general/key-vault-recovery?tabs=azure-cli)
 
-**Reference** : [Key vaults soft delete](https://docs.microsoft.com/en-us/azure/key-vault/general/soft-delete-overview) <br/>
 
 <!--- policy --->
 ## Deny Network Access Rule for Storage Accounts
@@ -1498,7 +1496,20 @@ The Immutable Blob Storage feature in Microsoft Azure Storage provides an added 
 [Store business-critical blob data with immutable storage](https://learn.microsoft.com/en-us/azure/storage/blobs/immutable-storage-overview?tabs=azure-portal)
 
 ## Configure Latest Minimum TLS Version for Storage Account
-**Risk: Medium**
+
+**Risk:** Medium
+
+**Target:** Storage Account
+
+**Compliance:**
+
+**Description**
+Configuring a storage account's latest minimum TLS version is crucial for maintaining robust security, protecting sensitive data, complying with regulatory frameworks, and staying up-to-date with industry standards. It helps prevent cyber threats, maintains data integrity, and ensures the use of the most robust encryption and security protocols.
+
+**Resolution**
+[Enforce a minimum required version of Transport Layer Security (TLS) for requests to a storage account](https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-minimum-version?tabs=portal)
+
+
 
 ## Enable Transparent Data Encryption for SQL Database
 **Risk: Medium**
@@ -1612,13 +1623,24 @@ Enabling diagnostic logs in Logic Apps in Azure is important because it provides
 **Risk: Low**
 
 ## Enable Add-on Policies for AKS
-**Risk: Low**
+**Risk:** Low
 
-## Enable Auto-Provisioning of Log Analytics Agent
-**Risk: Medium**
+## Enable Auto-Provisioning Policy for Defender Log Analytics Agent
+
+**Risk:** Medium
+
+**Target:** Defender
+
+**Compliance:**
+
+**Description**
+Enabling 'Auto-Provisioning Policy for Defender Log Analytics Agent' streamlines deployment ensures consistent security, minimizes human error, saves time and resources, supports scalability, and aids in compliance. This results in a comprehensive and efficient security monitoring solution across your infrastructure.
+
+**Resolution**
+[Deploy the Azure Monitor Agent to protect your servers with Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/auto-deploy-azure-monitoring-agent)
 
 ## Disable Kubernetes Dashboard
-**Risk: Low**
+**Risk:** Low
 
 ## Enable Private Cluster for AKS
 **Risk: Low**
@@ -1661,7 +1683,18 @@ Setting SQL Audit Retention Duration is essential for maintaining compliance wit
 [Auditing for Azure SQL Database and Azure Synapse Analytics](https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql)
 
 ## Enable AKS Cluster Monitoring
+
 **Risk:** Medium
+
+**Target:** Kubernetes
+
+**Compliance:**
+
+**Description**
+Enabling AKS cluster monitoring is crucial for gaining performance insights, proactive troubleshooting, resource optimization, custom alerting, compliance maintenance, and ensuring security. It aids in identifying and resolving issues promptly, enhancing overall efficiency and reducing downtime.
+
+**Resolution**
+[Enable Container insights for Azure Kubernetes Service (AKS) cluster](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-enable-aks?tabs=azure-cli)
 
 ## Enable Control Plane Logs for EKS
 
@@ -1943,8 +1976,21 @@ To detect suspicious activity at the SQL server firewall level in your Microsoft
 **Resolution**
 [Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
-## Enable Vulnerability Assessment (VA) Setting 'Also Send email Notifications to Admins and Subscription Owners'
+## Enable 'Periodic Recurring Scans' in SQL Server Vulnerability Assessment'
+
 **Risk:** Medium
+
+**Target:** SQL Server
+
+**Compliance:**
+
+**Description**
+Enabling periodic recurring scans in Vulnerability Assessment maintains continuous security, detects new threats, ensures compliance, tracks remediation progress, prioritizes risk management, and adapts to evolving threats. This protects your systems and data by staying proactive and informed.
+
+**Resolution**
+[SQL vulnerability assessment helps you identify database vulnerabilities](https://learn.microsoft.com/en-us/azure/defender-for-cloud/sql-azure-vulnerability-assessment-overview?tabs=azure-powershell&view=azuresql)
+
+
 
 ## Redirect All Traffic from HTTP to HTTPS
 **Risk:** Medium
