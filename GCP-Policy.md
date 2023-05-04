@@ -50,7 +50,7 @@
 1. [**Deny Usage of Default Service Accounts for Instances**](#Deny-Usage-of-Default-Service-Accounts-for-Instances)
 1. [**Disable 3625 (trace flag) Database Flag for Cloud SQL Server Instance**](#Disable-3625-(trace-flag)-Database-Flag-for-Cloud-SQL-Server-Instance)
 1. [**Disable Alpha Clusters for Production Workloads**](#Disable-Alpha-Clusters-for-Production-Workloads)
-1. [**Disable Basic Authentication Using Static Passwords**](#Disable-Basic-Authentication-Using-Static-Passwords)
+1. [**Disable Basic Authentication with Static Passwords on GKE Cluster**](#Disable-Basic-Authentication-with-Static-Passwords-on-GKE-Cluster)
 
 1. [**Disable Contained Database Authentication Flag for SQL Server Database Instances**](#Disable-Contained-Database-Authentication-Flag-for-SQL-Server-Database-Instances)
 1. [**Disable External Scripts Enabled Flag for SQL Server Database Instances**](#Disable-External-Scripts-Enabled-Flag-for-SQL-Server-Database-Instances)
@@ -1107,7 +1107,7 @@ Alpha clusters are temporary clusters that run stable Kubernetes releases with a
 [Alpha Clusters](https://cloud.google.com/kubernetes-engine/docs/concepts/alpha-clusters)
 
 
-## Disable Basic Authentication Using Static Passwords
+## Disable Basic Authentication with Static Passwords on GKE Cluster
 
 **Risk:** Critical
 
