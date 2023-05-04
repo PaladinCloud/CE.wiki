@@ -522,25 +522,18 @@ Allowing unrestricted outbound/egress access on all TCP/UDP ports can create opp
 
 
 ## Disable Contained Database Authentication Flag for SQL Server Database Instances
-**Risk: Medium**<br/>
+**Risk:** Medium<br/>
 
-**Target:** [SQL SERVER](https://cloud.google.com/sql/docs/sqlserver)<br/>
+**Target:** Cloud SQL 
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Ensure contained database authentication  flag is disabled for your Google Cloud SQL Server database instances.
+Disabling the contained database authentication flag for SQL Server database instances is an important security measure that can help reduce the attack surface, improve the security of your database, comply with security standards, and have better control over user access. Disabling this feature can help prevent unauthorized access and data breaches and ensure all user accounts are centrally managed and audited. Enabling the contained database authentication feature can increase the attack surface and allow users to authenticate to the database without relying on a login in the master database.
 
 **Resolution:**<br/>
-1.Sign in to Google Cloud Management Console.<br/>
-2.Navigate to Cloud SQL Instances<br/>
-3.Click inside the Filter tree box, select Type and SQL Server then press Enter, to display only the SQL Server instances available for the selected project.<br/>
-4.Click on the name/ID of the database instance that you want to reconfigure.<br/>
-5.In the navigation panel, select Overview to access the configuration details of the selected instance.<br/>
-6.Click on the Edit button from the dashboard top menu to access the instance edit mode.<br/>
-7.In the Customize your instance section, click on Flags and parameters to expand the panel with the database flags configured for the selected instance.<br/>
-8.Find the contained database authentication flag and turn it off by selecting off from the flag configuration dropdown list. If the flag has not been set on the selected instance before, click Add item, choose the contained database authentication flag from the Choose one dropdown menu, and set its value to off. Click Close to close the panel.<br/>
-9.Click Save to apply the configuration changes.<br/>
+[Configure database flags](https://cloud.google.com/sql/docs/sqlserver/flags)
 
-**Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
 
 ## Disable Database Remote Access Flag for SQL Server Database Instances
 **Risk: Medium**<br/>
@@ -564,25 +557,20 @@ Ensure that "remote access" database flag is disabled for your Google Cloud SQL 
 **Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
 
 ## Disable 3625 (Trace Flag) Database Flag for Cloud SQL Server Instance
-**Risk: Medium**<br/>
 
-**Target:** [SQL SERVER](https://cloud.google.com/sql/docs/sqlserver)<br/>
+**Risk:** Medium<br/>
+
+**Target:** Cloud SQL 
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Ensure that "3625(trace flag)" database flag is disabled for your Google Cloud SQL Server database instances.
+Disabling the 3625 (trace flag) database flag for a Cloud SQL Server instance is an important security measure that can help improve the security of your database. This can help you achieve compliance with security standards, have better control over administrative access, and reduce the attack surface. Disabling this flag can prevent remote administrative connections to your SQL Server instance, limiting the potential for unauthorized access and data breaches.
 
 **Resolution:**<br/>
-1.Sign in to Google Cloud Management Console.<br/>
-2.Navigate to Cloud SQL Instances<br/>
-3.Click inside the Filter tree box, select Type and SQL Server then press Enter, to display only the SQL Server instances available for the selected project.<br/>
-4.Click on the name/ID of the database instance that you want to reconfigure.<br/>
-5.In the navigation panel, select Overview to access the configuration details of the selected instance.<br/>
-6.Click on the Edit button from the dashboard top menu to access the instance edit mode.<br/>
-7.In the Customize your instance section, click on Flags and parameters to expand the panel with the database flags configured for the selected instance.<br/>
-8.Find the 3625 flag and turn it off by selecting off from the flag configuration dropdown list. If the flag has not been set on the selected instance before, click Add item, choose the contained 3625 flag from the Choose one dropdown menu, and set its value to off. Click Close to close the panel.<br/>
-9.Click Save to apply the configuration changes.<br/>
+[Configure database flags](https://docs.datadoghq.com/security/default_rules/cis-gcp-1.3.0-6.3.6/)
 
-**Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
+
 
 ## Disable Local_infile DB Flag for Cloud SQL
 **Risk: Low**<br/>
@@ -663,6 +651,7 @@ Enforce all incoming connections to your Cloud SQL database instances to use SSL
 **Reference:** https://cloud.google.com/sql/docs/mysql/configure-ssl-instance
 
 ## Ensure that Default Network does not Exist in a Project
+
 **Risk:** Medium<br/>
 
 **Target:** Networks
@@ -670,7 +659,7 @@ Enforce all incoming connections to your Cloud SQL database instances to use SSL
 **Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-It is recommended to disable or delete the default network in a GCP project for security reasons. The default network has firewall rules that may expose your resources to external attacks. By disabling or deleting the default network, you can have greater control over the network security of your project and prevent the accidental creation of new resources in the default network. This can help you reduce the risk of unauthorized access, and data breaches and simplify your network management tasks.
+It is recommended to disable or delete the default network in a GCP project for security reasons. The default network has firewall rules that may expose your resources to external attacks. By disabling or deleting the default network, you can have greater control over the network security of your project and prevent the accidental creation of new resources in the default network. This can help you reduce the risk of unauthorized access and data breaches and simplify your network management tasks.
 
 **Resolution:**<br/>
 [Create and Modify VPC networks](https://[cloud.google.com/vpc/docs](https://cloud.google.com/vpc/docs/create-modify-vpc-networks))<br/> 
@@ -805,13 +794,15 @@ https://cloud.google.com/compute/docs/troubleshooting/troubleshooting-using-seri
 
 **Risk:** Medium
 
-**Target:** [Service account](https://cloud.google.com/iam/docs/service-accounts)
+**Target:** Service Account
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**<br/>
-Service accounts should not be given admin privilege to avoid to prevent any accidental or intentional modifications that may lead to data loss or data leaks
+Denying administrative privileges to service accounts in GCP is a critical security measure that can help reduce the risk of unauthorized access, data breaches, and other security incidents. Service accounts often provide applications and other services with the credentials to access cloud resources, but granting them administrative privileges can pose a security risk. Removing unnecessary administrative privileges from service accounts can help achieve better security posture and compliance with regulatory requirements. It is generally recommended to follow the principle of least privilege, which means granting the minimum necessary permissions to service accounts to perform their intended functions.
 
 **Resolution:**<br/>
-Delete the Admin/ Owner/Editor role for the service accounts
+[Manage access to service accounts](https://cloud.google.com/iam/docs/manage-access-service-accounts)
 
 ## Deny Usage of Service Accounts with Full Cloud API Access for VM Instances
 **Risk: medium**<br/>
@@ -849,11 +840,10 @@ https://cloud.google.com/asset-inventory/docs
 **Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0<br/>
 
 **Description:**<br/>
-Make sure Google Compute Engine instances are not configured with the default service account for protection against potential privilege escalation.
+Denying the usage of default service accounts for instances in GCP is an important security measure that can help protect your cloud resources from unauthorized access and malicious activities. This can reduce the attack surface, give you better control over permissions, comply with security requirements, and avoid accidental privilege escalation. Custom service accounts with the minimum necessary permissions can help achieve the principle of least privilege and improve the overall security of your cloud environment.
 
 **Resolution:**<br/>
-https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances
-
+[Service accounts](https://cloud.google.com/compute/docs/access/service-accounts)
 
 ## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
 **Risk:** Medium
@@ -937,7 +927,19 @@ Assigning mandatory tags to PubSub Topics can help with cost management, resourc
 [Create and manage topics](https://cloud.google.com/pubsub/docs/create-topic)
 
 ## Deny Usage of Public IP Addresses for SQL Database Instances
+
 **Risk:** Medium
+
+**Target:** Cloud SQL
+
+**Compliance:**
+
+**Description**
+Denying the usage of public IP addresses for SQL database instances is an important security measure that can help protect your database from unauthorized access and malicious activities. This can reduce the attack surface, give you better control over network traffic, help you comply with security requirements, and save on costs. By using private IP addresses and virtual private cloud (VPC) peering, you can enforce stricter security policies and protect your data from unauthorized access and data breaches.
+
+**Resolution**
+[Configure public IP](https://cloud.google.com/sql/docs/mysql/configure-ip)
+
 
 ## Disable IP Forwarding for Compute Instances
 **Risk:** Medium
@@ -1249,7 +1251,18 @@ To ensure the security of your Cloud Key Management Service (KMS) keys, it is cr
 **Risk:** Medium
 
 ## Disable Public IP for Cloud SQL Database Instance
+
 **Risk:** Medium
+
+**Target:** Cloud SQL
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Disabling the public IP for a Cloud SQL database instance is an important security measure that can help protect your database from unauthorized access and malicious activities. This can reduce the attack surface, give you better control over network traffic, help you comply with security requirements, and save on costs. By using private IP addresses and virtual private cloud (VPC) peering, you can enforce stricter security policies and protect your data from unauthorized access and data breaches.
+
+**Resolution**
+[Configure public IP](https://cloud.google.com/sql/docs/mysql/configure-ip)
 
 ## Enable HTTPS for Google Cloud Load Balancers
 
