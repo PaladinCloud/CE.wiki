@@ -135,7 +135,7 @@
 1. [**Enable the HTTP/2 Protocol Azure App Service Web Applications**](#Enable-the-HTTP/2-Protocol-Azure-App-Service-Web-Applications)
 1. [**Disable IP Forwarding on VM Network Interfaces**](#Disable-IP-Forwarding-on-VM-Network-Interfaces)
 
-1. [**Monitor Missing Endpoint Protection in Security Center**](#Monitor-missing-Endpoint-Protection-in-Security-Center)
+1. [**Monitor Missing Endpoint Protection on VM in Security Center**](#Monitor-Missing-Endpoint-Protection-on-VM-in-Security-Center)
 1. [**Enable Diagnostics Logs in Namespaces**](#Enable-Diagnostics-Logs-in-Namespaces)
 1. [**Remove Custom Owner Roles**](#Remove-Custom-Owner-Roles)
 1. [**Set SQL Audit Retention Duration**](#Set-SQL-Audit-Retention-Duration)
@@ -1577,7 +1577,7 @@ Enabling Transparent Data Encryption (TDE) for SQL Database is crucial for prote
 
 
 
-## Monitor Missing Endpoint Protection in Security Center
+## Monitor Missing Endpoint Protection on VM in Security Center
 
 **Risk:** High
 
