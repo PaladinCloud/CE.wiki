@@ -107,7 +107,7 @@
 1. [**Enable Hardware MFA for Root Account**](#Enable-Hardware-MFA-for-Root-Account)
 1. [**Assign User Permission Only through IAM Groups**](#Assign-User-Permission-Only-through-IAM-Groups)
 1. [**Encrypt EBS Volume**](#Encrypt-EBS-Volume)
-1. [**Ensure the Validity of Security Group Reference in the Launch Config**](#Ensure-the-Validity-of-Security-Group-Reference-in-the-Launch-Config)
+1. [**Ensure the Launch Config for ASG Contains Updated Information**](#Ensure-the-Launch-Config-for-ASG-Contains-Updated-Information)
 1. [**Enable CLB Secure Listener**](#Enable-CLB-Secure-Listener)
 1. [**Enable ELB HTTPS Listener**](#Enable-ELB-HTTPS-Listener)
 1. [**Ensure that Ports Associated with Security Group and ALB are Same**](#Ensure-that-Ports-Associated-with-Security-Group-and-ALB-are-Same)
@@ -1992,7 +1992,7 @@ To comply with Amazon Security Best Practices, remove all expired SSL/TLS certif
 ## Enable EMR Data Encryption
 **Risk:** Critical
 
-## Ensure the Validity of Security Group Reference in the Launch Config 
+## Ensure the Launch Config for ASG Contains Updated Information
 
 **Risk:** Critical
 
