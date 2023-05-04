@@ -846,17 +846,6 @@ Deleting expired IAM certificates is essential for security, resource optimizati
 **Resolution**<br/>
 [Remove the expired IAM certificates](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_server-certs.html#delete-server-certificate)
 
-## Assign User Permission Only through IAM Groups 
-**Risk:** Medium
-
-**Target:** [IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html)
-
-**Description**<br/>
-To ensure the principle of least privilege, provide permissions to IAM users only though IAM groups.
-
-**Resolution**<br/>
-[Create an IAM group and attach policies and add user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups_create.html)<br/>
-[Detach the policy from user](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_manage-attach-detach.html#remove-policies-console)
 
 ## Remove Root User Account Access Key
 
