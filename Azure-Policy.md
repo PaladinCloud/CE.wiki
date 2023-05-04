@@ -81,7 +81,7 @@
 1. [**Enable Azure Storage Account Customer Managed Keys**](#Enable-Azure-Storage-Account-Customer-Managed-Keys)
 1. [**Create AWS KMS Customer Master Key for Database-Tier**](#Create-AWS-KMS-Customer-Master-Key-for-Database-Tier)
 1. [**Enable Alert for Azure SQL Advanced Threat Detection**](#Enable-Alert-for-Azure-SQL-Advanced-Threat-Detection)
-1. [**Encrypt Boot Disk**](#Encrypt-Boot-Disk)
+1. [**Encrypt VMs with Disk Encryption using Key Vault**](#Encrypt-VMs-with-Disk-Encryption-using-Key-Vault)
 1. [**Deny Public Access to FTP Ports 20 and 21**](#Deny-Public-Access-to-FTP-Ports-20-and-21)
 1. [**Deny Public Access to RPC Port 135**](#Deny-Public-Access-to-RPC-Port-135)
 
@@ -496,7 +496,7 @@ Proper maintenance of your App Service is essential to guarantee the reliability
 
 <!--- policy --->
 
-## Encrypt Boot Disk
+## Encrypt VMs with Disk Encryption using Key Vault
 
 **Risk:** High
 
