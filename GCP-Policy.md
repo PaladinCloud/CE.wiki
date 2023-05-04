@@ -245,20 +245,15 @@ To completely control data-at-rest encryption and decryption and meet strict com
 
 **Risk:** Medium
 
-**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+**Target:** VM Instance
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:** <br/>
-Google compute engines should be configured to use Shielded VM Security feature
+Enabling a Shielded VM for compute instances can improve security by protecting against malicious software, enhance compliance by providing advanced security measures, increase trustworthiness by ensuring the integrity of the boot process, and provide flexibility in deployment options.
 
 **Resolution:**<br/>
-1. Select the VM instance you want to reconfigure
-2. Stop the VM
-3. Click Edit to enter the Edit mode
-4. Under "Shielded VM" : select "turn on vTPM" , "Turn on Integrity Monitoring" and "Turn on Secure Boot "
-5. Click on Save
-6. Click on Start
-
-Reference: https://cloud.google.com/compute/shielded-vm/docs/modifying-shielded-vm
+[Modifying Shielded VM options on a VM instance](https://cloud.google.com/compute/shielded-vm/docs/modifying-shielded-vm)
 
 ## Deny Public Access to RDP Port 3389
 
@@ -669,18 +664,19 @@ Enabling uniform bucket-level access in Google Cloud Storage simplifies access c
 
 ## Deny Legacy Subnet Mode for VPC
 
-**Risk: Medium**<br/>
+**Risk:** Medium<br/>
 
-**Target:** [networks](https://cloud.google.com/vpc/docs)<br/>
+**Target:** Networks
+
+**Compliance:**
 
 **Description:**
-Ensure Legacy Networks Do Not Exist for Older Projects
+Denying the use of legacy subnet mode for Virtual Private Clouds (VPCs) can improve security by reducing the attack surface, meeting compliance requirements, providing better network segmentation and improving scalability.
 
 **Resolution:**<br/>
-1. Create a new VPC with subnet mode as CUSTOM <br/>
-2. Migrate the old VPC to this newly created VPC
+[Manage legacy networks](https://cloud.google.com/vpc/docs/using-legacy)
 
-**Reference:** https://cloud.google.com/vpc/docs/using-legacy
+
 
 ## Enable Compute Engine Using Instance-level SSH Keys
 
@@ -775,17 +771,18 @@ Denying administrative privileges to service accounts in GCP is a critical secur
 [Manage access to service accounts](https://cloud.google.com/iam/docs/manage-access-service-accounts)
 
 ## Deny Usage of Service Accounts with Full Cloud API Access for VM Instances
-**Risk: medium**<br/>
 
-**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
+**Risk: Medium**<br/>
+
+**Target:** VM Instance
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description**<br/>
-Enforce the principle of least privilege to prevent privilege escalation, ensure that compute engine instances are not configured to use default service account with the cloud api access scope set to "Allow full acess to all cloud Apis"
+Denying the usage of service accounts with full Cloud API access for VM instances can improve security by reducing the risk of unauthorized access or data breaches, meeting compliance requirements, following the principle of least privilege, and improving audibility by providing a clearer audit trail.
   
 **Resolution:**<br/>
-To ensure the principle of least privilege execute one of the two options:<br/>
-1.replace default service account with a secure and compliant service account<br/>
-2.change the access scope for default service account<br/>
+[Authenticate workloads using service accounts](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances)
 
 ## Enable Cloud Asset Inventory
 
@@ -958,7 +955,18 @@ Denying the usage of public IP addresses for SQL database instances is an import
 
 
 ## Disable IP Forwarding for Compute Instances
+
 **Risk:** Medium
+
+**Target:** VM Instance
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Disabling IP forwarding for compute instances can improve security by preventing IP spoofing attacks, meeting compliance requirements, reducing network traffic, and simplifying network management.
+
+**Resolution**
+[Create and start a VM instance](https://cloud.google.com/compute/docs/instances/create-start-instance)
 
 ## Assign Mandatory Tags to CloudSQL
 
@@ -1285,7 +1293,18 @@ Setting the log_min_error_statement database flag for a PostgreSQL instance to "
 [Configure database flags](https://cloud.google.com/sql/docs/postgres/flags)
 
 ## Enable DNSSEC Security Feature for Google Cloud DNS-Managed Zones
+
 **Risk:** Medium
+
+**Target:** Cloud DNS
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Enabling DNSSEC security feature for Google Cloud DNS-managed zones can improve security by preventing DNS spoofing and other attacks, provide authentication, meet compliance requirements, and improve reputation management by ensuring trustworthy DNS data.
+
+**Resolution**
+[Manage DNSSEC configuration](https://cloud.google.com/dns/docs/dnssec-config)
 
 ## Disable Cross DB Ownership Flag for SQL DB Server
 
