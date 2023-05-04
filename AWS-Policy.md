@@ -34,7 +34,7 @@
 1. [**Configure Log Metric Filter and Alarm for Security Group Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-Security-Group-Changes)
 1. [**Configure Log Metric Filter and Alarm for Unauthorized API Calls**](#Configure-Log-Metric-Filter-and-Alarm-for-Unauthorized-API-Calls)
 1. [**Configure Log Metric Filter and Alarm for VPC Changes**](#Configure-Log-Metric-Filter-and-Alarm-for-VPC-Changes)
-1. [**Optimize Auto Scaling Performance by Referencing Active AMIs**](#Optimize-Auto-Scaling-Performance-by-Referencing-Active-AMIs)
+1. [**Ensure AWS ASG Launch Configurations Are Utilizing Active Amazon Machine Images**](#Ensure-AWS-ASG-Launch-Configurations-Are-Utilizing-Active-Amazon-Machine-Images)
 1. [**Configure ECS Task Definition Log Driver**](#Configure-ECS-Task-Definition-Log-Driver)
 1. [**Resolve IAM Access Analyzer Findings**](#Resolve-IAM-Access-Analyzer-Findings)
 1. [**Enable AWS Guard Duty Service across All Regions and Accounts**](#Resolve-IAM-Access-Analyzer-Findings)
@@ -1775,7 +1775,7 @@ By scanning your EC2 instances regularly, you can discover and promptly address 
 **Resolution:** [Securing Amazon Web Services with Qualys](https://www.qualys.com/docs/qualys-securing-amazon-web-services.pdf)
 
 
-## Optimize Auto Scaling Performance by Referencing Active AMIs
+## Ensure AWS ASG Launch Configurations Are Utilizing Active Amazon Machine Images
 
 **Risk:** High
 
