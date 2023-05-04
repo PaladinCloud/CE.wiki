@@ -727,18 +727,15 @@ Disabling user-managed service account key creation is an important security mea
 
 **Risk:** Medium
 
-**Target:** [kmsKeys](https://cloud.google.com/security-key-management)
+**Target:** KMS
+
+**Compliance:**
 
 **Description:**<br/>
-Ensure that all your Cloud Key Management Service (KMS) keys are rotated within a period of 90 days in order to meet security and compliance requirements.
+Rotating Key Management Service (KMS) encryption keys every 90 days can improve security by reducing the risk of unauthorized access or data breaches, meeting compliance requirements, following best practices in security, and providing better control over access to sensitive data.
 
 **Resolution:**<br/>
-1.Log in to the GCP Console at https://console.cloud.google.com/.<br/>
-2.Navigate to [Cryptographic Keys](https://console.cloud.google.com/security/kms).<br/>
-3.Select the specific key ring.<br/>
-4.From the list of keys, select the specific key and Click on the blade (3 dots) on the right side of the pop up.<br/>
-5.Click Edit rotation period.<br/>
-6.On the pop-up window, Select a new rotation period in days; this should be less than 90 days. Then select a Starting on date; this is when the rotation period begins.<br/>
+[Key rotation](https://cloud.google.com/kms/docs/key-rotation)
 
 
 ## Disable Connecting to Serial Ports for VM Instance
@@ -1389,7 +1386,18 @@ Configuring API restrictions for API keys is important for securing your APIs an
 [API security best practices](https://developers.google.com/maps/api-security-best-practices)
 
 ## Rotate Google Cloud API Keys
+
 **Risk:** Medium
+
+**Target:** API Keys
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Rotating Google Cloud API keys can improve security by reducing the risk of unauthorized access or data breaches, meeting compliance requirements, following best practices in security, and providing better control over access to resources.
+
+**Resolution**
+[API security best practices](https://developers.google.com/maps/api-security-best-practices)
 
 ## Configure Application Restrictions for Google Cloud API Key
 
@@ -1453,7 +1461,18 @@ Enabling HTTPS logging for load-balancing backend services provides benefits suc
 **Risk:** Medium
 
 ## Secure SSL Cipher Suites
+
 **Risk:** Medium
+
+**Target:** GCP 
+
+**Compliance:**CIS Google Cloud Platform Foundation Benchmark v1.3.0**
+
+**Description**
+Securing SSL cipher suites can improve security by providing stronger encryption algorithms and key exchange protocols, meeting compliance requirements, improving reputation, and ensure compatibility with modern browsers and operating systems.
+
+**Resolution**
+[SSL policies for SSL and TLS protocols](https://cloud.google.com/load-balancing/docs/ssl-policies-concepts)
 
 ## Disable Public IP for Cloud SQL Database Instance
 
