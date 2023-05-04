@@ -1131,8 +1131,7 @@ To protect your RDS database instances from unauthorized access and mitigate sec
 **Compliance:** 
 
 **Description**<br/>
-"
-To maintain the security of your AWS account, it's crucial to enforce strong password policies, including password strength, pattern, and rotation. A strong password policy can significantly decrease the risk of password-guessing and brute-force attacks. It's essential to make sure that all AWS IAM users use a strong password policy that specifies password requirements, such as minimum length, expiration date, and whether a specific pattern is necessary. By doing this, you can ensure that your account is well-protected against potential security breaches." 
+To maintain the security of your AWS account, it's crucial to enforce strong password policies, including password strength, pattern, and rotation. A strong password policy can significantly decrease the risk of password-guessing and brute-force attacks. It's essential to ensure that all AWS IAM users use a strong password policy specifying password requirements, such as minimum length, expiration date, and whether a specific pattern is necessary. By doing this, you can ensure that your account is well-protected against potential security breaches. 
 
 **Resolution**<br/>
 [Setup password policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html)
@@ -1955,8 +1954,6 @@ To comply with Amazon Security Best Practices, remove all expired SSL/TLS certif
 **Resolution**
 [Check a certificate's renewal status](https://docs.aws.amazon.com/acm/latest/userguide/check-certificate-renewal-status.html)
 
-## Enable EMR Data Encryption
-**Risk:** Critical
 
 ## Ensure the Launch Config for ASG Contains Updated Information
 
