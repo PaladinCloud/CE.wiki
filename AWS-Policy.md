@@ -1094,29 +1094,6 @@ Enabling AWS Security Hub enhances your security posture by centralizing securit
 [Setting up AWS Security Hub](https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-settingup.html)
 
 
-## Enable Automatic Rotation for Customer Master Keys
-**Risk:** Medium
-
-**Target:** [KMS](https://docs.aws.amazon.com/kms/index.html)<br/>
-
-**Description**<br/>
-This feature will reduce the chance of compromised CMKs.
-
-**Resolution**<br/>
-[Enable automatic rotation for your customer-managed Customer Master Keys](https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html)<br/>
-
-## Limit the Usage of the Root User Account
-**Risk:** high
-
-**Target:** [Account](https://docs.aws.amazon.com/accounts/latest/reference/managing-accounts.html)<br/>
-
-**Description**<br/>
-Use of Root Account is inconsistent with the principles of least privilege and separation of duties, and can lead to unnecessary harm due to error or account compromise.
-
-**Resolution**<br/>
-[Change the 'root' user password](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)<br/>
-[Deactivate or delete any access keys associate with the 'root' user](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html)<br/>
-
 ## Enable EMR Data Encryption
 **Risk:** Critical
 
