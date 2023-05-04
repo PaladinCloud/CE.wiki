@@ -93,7 +93,7 @@
 1. [**Enable Web Tier Customer Managed Keys**](#Enable-Web-Tier-Customer-Managed-Keys)
 1. [**Enable Azure Key Vault Customer Managed Key**](#Enable-Azure-Key-Vault-Customer-Managed-Key)
 1. [**Enable In-Transit Encryption for Redis Cache Server**](#Enable-In-Transit-Encryption-for-Redis-Cache-Server)
-1. [**Enable Just-in-Time Network Access Control**](#Enable-Just-in-Time-Network-Access-Control)
+1. [**Enable JIT Access to secure VM Management**](#Enable*-JIT-Access-to-secure-VM-Management)
 
 1. [**Set Expiration Date for Keys in Key Vault**](#Set-Expiration-Date-for-Keys-in-Key-Vault)
 1. [**Set Expiration Date for RBAC for Keys in Key Vaults**](#Set-Expiration-Date-for-RBAC-for-Keys-in-Key-vaults)
@@ -2137,7 +2137,7 @@ Redirecting all web application traffic from HTTP to HTTPS in Azure provides sev
 **Resolution**
 [Create an application gateway with HTTP to HTTPS redirection using the Azure portal](https://learn.microsoft.com/en-us/azure/application-gateway/redirect-http-to-https-portal)
 
-## Enable Just-in-Time Network Access Control
+## Enable JIT Access to secure VM Management
 
 **Risk:** High
 
