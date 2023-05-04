@@ -1151,18 +1151,6 @@ Denying administrative permissions to Lambda functions is crucial for adhering t
 [Update Lambda Permissions](https://docs.aws.amazon.com/lambda/latest/dg/lambda-permissions.html)
 
 
-## Deny Public Access in Default Security Group
-**Risk:** Critical
-
-**Target:** [Security Group]
-(https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
-
-**Description**<br/>
-Your default Security Group should practice the principle of least privilege.
-
-**Resolution**<br/>
-[Update Default Security Group](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/default-custom-security-groups.html)
-
 
 ## Restrict Internet Access to Application ELB 
 **Risk:**  Critical
@@ -2361,9 +2349,6 @@ Enabling AWS GuardDuty across all regions and accounts is essential for comprehe
 **Resolution**
 [Guard duty-enabled-centralized](https://docs.aws.amazon.com/config/latest/developerguide/guardduty-enabled-centralized.html)
 
-
-## Deny Public Access in Default Security Group
-**Risk:** Critical
 
 ## Remove any VPC Peering Connections to Non-Allowlisted AWS Accounts
 **Risk:** High
