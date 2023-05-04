@@ -66,12 +66,12 @@
 1. [**Encrypt Application Layer Secrets for GKE Cluster**](#Encrypt-Application-Layer-Secrets-for-GKE-Cluster)
 1. [**Encrypt GKE Cluster Node Using CMK**](#Encrypt-GKE-Cluster-Node-using-CMK)
 1. [**Enforce Separate Service Account Duties for Users**](#Enforce-Separate-Service-Account-Duties-for-Users)
-1. [**Create Clusters with Private Endpoints**](#Create-Clusters-with-Private-Endpoints)
+1. [**Secure GKE Clusters with Private Cluster Configuration**](#Secure-GKE-Clusters-with-Private-Cluster-Configuration)
 1. [**Disable Cross DB Ownership Flag for SQL DB Server**](#Disable-Cross-DB-Ownership-Flag-for-SQL-DB-Server)
 1. [**Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys**](#Encrypt-Dataproc-Clusters-Using-Customer-Managed-Encryption-Keys)
 1. [**Encrypt Pub/Sub Topics Using CMK**](#Encrypt-Pub/Sub-Topics-Using-CMK)
 1. [**Deny Usage of Service Accounts with Full Cloud API Access for VM Instances**](#Deny-Usage-of-Service-Accounts-with-Full-Cloud-API-Access-for-VM-Instances)
-1. [**Enable MFA for OS Login**](#Enable-MFA-for-OS-Login)
+1. [**Enable MFA on Google Cloud VM Instances for OS Login**](#Enable-MFA-on-Google-Cloud-VM-Instances-for-OS-Login)
 1. [**Encrypt VM Disk with Customer-Managed Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Managed-Encryption-Keys)
 1. [**Encrypt VM Disk with Customer-Supplied Encryption Keys**](#Encrypt-VM-Disk-with-Customer-Supplied-Encryption-Keys)
 1. [**Deny Public Access to VM Instance**](#Deny-Public-Access-to-VM-Instance)
@@ -857,7 +857,7 @@ Disabling legacy authorization for GKE clusters is an important security measure
 
 
 
-## Create Clusters with Private Endpoints
+## Secure GKE Clusters with Private Cluster Configuration
 
 **Risk:** Critical
 
