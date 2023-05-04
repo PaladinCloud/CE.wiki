@@ -629,19 +629,15 @@ Ensure that "log_connections" database flag is enabled for your Google Cloud Pos
 ## Enforce cloud SQL incoming Connections To Use SSL
 **Risk: Medium**<br/>
 
-**Target:** [Cloud SQL](https://cloud.google.com/sql/docs)<br/>
+**Target:** Cloud SQL
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Enforce all incoming connections to your Cloud SQL database instances to use SSL/TLS only. If the SSL/TLS protocol is not enforced for all Cloud SQL connections, clients without a valid certificate are not allowed to connect to the database.
+Enforcing SSL for incoming connections to Cloud SQL can improve security by encrypting data in transit, meeting compliance requirements, providing authentication and adhering to best practices for database security.
 
 **Resolution:**<br/>
-1.Go to GCP portal<br/>
-2.navigate to Cloud SQL Instances<br/>
-3.select database instance that you want to examine<br/>
-4.In the navigation panel, select Connections to access the connectivity configuration details available for the selected instance.<br/>
-5.In the SSL section, under SSL connections, check the configuration status of the SSL Connections feature. If the feature status is set to "Unsecured connections are allowed to connect to this instance.", the selected Cloud SQL database instance is not configured to require all incoming connections to use SSL/TLS.<br/>
-
-**Reference:** https://cloud.google.com/sql/docs/mysql/configure-ssl-instance
+[Configure SSL/TLS certificates](https://cloud.google.com/sql/docs/mysql/configure-ssl-instance)
 
 ## Ensure that Default Network does not Exist in a Project
 
@@ -1186,7 +1182,21 @@ Ensure that the principle of separation of duties (SoD) is applied to all Google
 
 
 ## Enforce Separation of Duties while Assigning KMS Related Roles to Users
+
 **Risk:** Medium
+
+**Target:** IAM Users
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Enforcing separation of duties while assigning Key Management Service (KMS) related roles to users can provide benefits such as reduced risk of unauthorized access, compliance with regulatory standards, improved accountability, and better resource management.\
+
+**Resolution**
+[Separation of duties](https://cloud.google.com/kms/docs/separation-of-duties)
+
+
+
 
 ## Deny Access to GKE Cluster
 **Risk:** Critical
@@ -1219,7 +1229,18 @@ Disabling the External Scripts Enabled flag for SQL Server database instances is
 [Configure database flags](https://cloud.google.com/sql/docs/sqlserver/flags)
 
 ## Enable skip_show_database Flag for Cloud SQL
+
 **Risk:** Medium
+
+**Target:** CloudSQL MySQLServer
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Enabling the skip_show_database flag for Cloud SQL can hide the names of databases from users who do not have the necessary privileges to view them, which can provide some additional security benefits. However, it may not be appropriate for all use cases, such as multi-tenant applications or cases where specific users or groups require access to specific databases. It's important to carefully consider whether this flag is appropriate for your specific use case and to use other methods to restrict access to specific databases if needed.
+
+**Resolution**
+[Configure database flags](https://cloud.google.com/sql/docs/mysql/flags)
 
 ## Encrypt Application Layer Secrets for GKE Cluster
 
@@ -1250,7 +1271,18 @@ To gain finer control over your GKE data encryption/decryption process, use Cust
 
 
 ## Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter
+
 **Risk:** Medium
+
+**Target:** CloudSQL PostGres
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Setting the log_min_error_statement database flag for a PostgreSQL instance to "error" or a stricter level can improve error tracking, enhance performance by reducing disk usage, help identify potential security issues, and meet compliance requirements for auditing and reporting.
+
+**Resolution**
+[Configure database flags](https://cloud.google.com/sql/docs/postgres/flags)
 
 ## Enable DNSSEC Security Feature for Google Cloud DNS-Managed Zones
 **Risk:** Medium
@@ -1464,7 +1496,19 @@ Enabling the log_disconnections flag in PostgreSQL allows the database server to
 
 
 ## Enforce User Connections Database Flag for SQL Server Instance is Set to Non-limiting Value
+
 **Risk:** Medium
+
+**Target:** CloudSQL SQLServer
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Enforcing a non-limiting value for a SQL Server instance's "user connections" database flag can improve stability, optimize resource usage, improve security, and ensure compliance with license restrictions. Limiting the number of concurrent connections can prevent overloading, optimize system resources, reduce the attack surface, and ensure compliance with licensing restrictions.
+
+**Resolution**
+[Configure database flags](https://cloud.google.com/sql/docs/sqlserver/flags)
+
 
 ## Create Clusters with Private Nodes
 
