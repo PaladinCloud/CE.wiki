@@ -133,7 +133,7 @@
 1. [**Encrypt Database Using CMK**](#Encrypt-Database-Using-CMK)
 1. [**Enable Private Cluster for AKS**](#Enable-Private-Cluster-for-AKS)
 1. [**Enable the HTTP/2 Protocol Azure App Service Web Applications**](#Enable-the-HTTP/2-Protocol-Azure-App-Service-Web-Applications)
-1. [**Disable IP Forwarding**](#Disable-IP-Forwarding)
+1. [**Disable IP Forwarding on VM Network Interfaces**](#Disable-IP-Forwarding-on-VM-Network-Interfaces)
 
 1. [**Monitor Missing Endpoint Protection in Security Center**](#Monitor-missing-Endpoint-Protection-in-Security-Center)
 1. [**Enable Diagnostics Logs in Namespaces**](#Enable-Diagnostics-Logs-in-Namespaces)
@@ -541,7 +541,7 @@ To reduce the attack surface and implement the principle of least privilege, ens
 
 <!--- policy --->
 
-## Disable IP Forwarding
+## Disable IP Forwarding on VM Network Interfaces
 
 **Risk:** High<br/>
 
