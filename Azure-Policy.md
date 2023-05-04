@@ -126,7 +126,7 @@
 1. [**Enable Azure Defender for SQL Database**](#Enable-Azure-Defender-for-SQL-Database)
 1. [**Enable Azure Defender for Virtual Machine**](#Enable-Azure-Defender-for-Virtual-Machine)
 
-1. [**Enable Encryption for Application Tier Disk Volumes**](#Enable-Encryption-for-Application-Tier-Disk-Volumes)
+1. [**Enable Encryption for Application Tier Disk Volumes on VM**](#Enable-Encryption-for-Application-Tier-Disk-Volumes-on-VM)
 1. [**Encrypt Unattached Disk Volumes**](#Encrypt-Unattached-Disk-Volumes)
 1. [**Deny Public Access to SQL Server Port 1434**](#Deny-Public-Access-to-SQL-Server-Port-1434)
 1. [**Enable In-Transit Encryption for PostgreSQL Server**](#Enable-In-Transit-Encryption-for-PostgreSQL-Server)
@@ -713,7 +713,7 @@ Alerts proactively notify you when issues are found with your infrastructure or 
 
 <!--- policy --->
 
-## Enable Encryption for Application Tier Disk Volumes
+## Enable Encryption for Application Tier Disk Volumes on VM
 
 **Risk:** High
 
