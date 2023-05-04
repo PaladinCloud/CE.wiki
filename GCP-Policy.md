@@ -46,7 +46,7 @@
 1. [**Deny Admin Privileges to Service Accounts**](#Deny-Admin-Privileges-to-Service-Accounts)
 1. [**Deny Access to GKE Cluster**](#Deny-Access-to-GKE-Cluster)
 1. [**Disable Public IP for Cloud SQL Database Instance**](#Disable-Public-IP-for-Cloud-SQL-Database-Instance)
-1. [**Deny Usage of Public IP Addresses for SQL Database Instances**](#Deny-Usage-of-Public-IP-Addresses-for-SQL-Database-Instances)
+1. [**Deny Usage of Public IP Addresses for Cloud SQL Database Instances**](#Deny-Usage-of-Public-IP-Addresses-for-Cloud-SQL-Database-Instances)
 1. [**Deny Usage of Default Service Accounts for Instances**](#Deny-Usage-of-Default-Service-Accounts-for-Instances)
 1. [**Disable 3625 (trace flag) Database Flag for Cloud SQL Server Instance**](#Disable-3625-(trace-flag)-Database-Flag-for-Cloud-SQL-Server-Instance)
 1. [**Disable Alpha Clusters for Production Workloads**](#Disable-Alpha-Clusters-for-Production-Workloads)
@@ -936,7 +936,7 @@ Assigning mandatory tags to PubSub Topics can help with cost management, resourc
 **Resolution**
 [Create and manage topics](https://cloud.google.com/pubsub/docs/create-topic)
 
-## Deny Usage of Public IP Addresses for SQL Database Instances
+## Deny Usage of Public IP Addresses for Cloud SQL Database Instances
 
 **Risk:** Medium
 
