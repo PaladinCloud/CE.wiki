@@ -55,7 +55,7 @@
 1. [**Disable Contained Database Authentication Flag for SQL Server Database Instances**](#Disable-Contained-Database-Authentication-Flag-for-SQL-Server-Database-Instances)
 1. [**Disable External Scripts Enabled Flag for SQL Server Database Instances**](#Disable-External-Scripts-Enabled-Flag-for-SQL-Server-Database-Instances)
 1. [**Disable Kubernetes Web UI**](#Disable-Kubernetes-Web-UI)
-1. [**Disable Legacy Authorization**](#Disable-Legacy-Authorization)
+1. [**Disable Legacy Authorization for GKE Cluster**](#Disable-Legacy-Authorization-for-GKE-Cluster)
 1. [**Disable Local_infile DB Flag for Cloud SQL**](#Disable-Local_infile-DB-Flag-for-Cloud-SQL)
 1. [**Disable Log_min_duration_statement Database Flag for PostgreSQL Instance**](#Disable-Log_min_duration_statement-Database-Flag-for-PostgreSQL-Instance)
 1. [**Disable Database Remote Access Flag for SQL Server Database Instances**](#Disable-Database-Remote-Access-Flag-for-SQL-Server-Database-Instances)
@@ -516,7 +516,7 @@ While public access is disabled by default, an IAM principal with appropriate pe
 **Compliance:**
 
 **Description**
-Allowing unrestricted outbound/egress access on all TCP/UDP ports can create opportunities for malicious activities such as Distributed Denial of Service (DDoS) attacks. To minimize security risks, reviewing your Google Cloud VPC network firewall for any egress rules that allow unrestricted access (i.e., 0.0.0.0/0) to any TCP/UDP ports is recommended. Access should be limited to IP addresses and/or IP ranges that require implementing the principle of least privilege and reducing the attack surface.
+Allowing unrestricted outbound/egress access on all TCP/UDP ports can create opportunities for malicious activities such as Distributed Denial of Service (DDoS) attacks. Reviewing your Google Cloud VPC network firewall for any egress rules that allow unrestricted access (i.e., 0.0.0.0/0) to any TCP/UDP ports is recommended to minimize security risks. Access should be limited to IP addresses and/or IP ranges that require implementing the principle of least privilege and reducing the attack surface.
 
 **Resolution:** [Update Firewall](https://cloud.google.com/vpc/docs/using-firewalls)
 
@@ -524,43 +524,36 @@ Allowing unrestricted outbound/egress access on all TCP/UDP ports can create opp
 ## Disable Contained Database Authentication Flag for SQL Server Database Instances
 **Risk:** Medium<br/>
 
-**Target:** Cloud SQL 
+**Target:** Cloud SQL Server
 
 **Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Disabling the contained database authentication flag for SQL Server database instances is an important security measure that can help reduce the attack surface, improve the security of your database, comply with security standards, and have better control over user access. Disabling this feature can help prevent unauthorized access and data breaches and ensure all user accounts are centrally managed and audited. Enabling the contained database authentication feature can increase the attack surface and allow users to authenticate to the database without relying on a login in the master database.
+Disabling the contained database authentication flag for SQL Server database instances is an important security measure that can help reduce the attack surface, improve the security of your database, comply with security standards, and have better control over user access. Disabling this feature can help prevent unauthorized access and data breaches and ensure all user accounts are centrally managed and audited. 
 
 **Resolution:**<br/>
 [Configure database flags](https://cloud.google.com/sql/docs/sqlserver/flags)
 
 
 ## Disable Database Remote Access Flag for SQL Server Database Instances
-**Risk: Medium**<br/>
 
-**Target:** [SQL SERVER](https://cloud.google.com/sql/docs/sqlserver)<br/>
+**Risk:** Medium<br/>
+
+**Target:** Cloud SQL Server
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Ensure that "remote access" database flag is disabled for your Google Cloud SQL Server database instances.
+Disabling the database remote access flag for SQL Server database instances is an important security measure that can help improve the security of your database server, achieve compliance with security standards, have better control over database access, and reduce the attack surface. Enabling database remote access can increase the risk of unauthorized access and data breaches, potentially compromising the security of your database server. Disabling this feature can limit access to only authorized personnel and reduce the number of entry points that an attacker can use to access your database server.
 
 **Resolution:**<br/>
-1.Sign in to Google Cloud Management Console.<br/>
-2.Navigate to Cloud SQL Instances<br/>
-3.Click inside the Filter tree box, select Type and SQL Server then press Enter, to display only the SQL Server instances available for the selected project.<br/>
-4.Click on the name/ID of the database instance that you want to reconfigure.<br/>
-5.In the navigation panel, select Overview to access the configuration details of the selected instance.<br/>
-6.Click on the Edit button from the dashboard top menu to access the instance edit mode.<br/>
-7.In the Customize your instance section, click on Flags and parameters to expand the panel with the database flags configured for the selected instance.<br/>
-8.Find the remote access flag and turn it off by selecting off from the flag configuration dropdown list. If the flag has not been set on the selected instance before, click Add item, choose the contained remote access flag from the Choose one dropdown menu, and set its value to off. Click Close to close the panel.<br/>
-9.Click Save to apply the configuration changes.<br/>
-
-**Reference:** https://cloud.google.com/sql/docs/sqlserver/flags
+[Configure database flags](https://cloud.google.com/sql/docs/postgres/flags)
 
 ## Disable 3625 (Trace Flag) Database Flag for Cloud SQL Server Instance
 
 **Risk:** Medium<br/>
 
-**Target:** Cloud SQL 
+**Target:** Cloud SQL Server
 
 **Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
@@ -745,18 +738,15 @@ Ensure that the OS Login feature is enabled at the Google Cloud Platform  projec
 
 **Risk:** Medium
 
-**Target:** [Service account](https://cloud.google.com/iam/docs/service-accounts)
+**Target:** Service accounts
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**<br/>
-Ensure that the OS Login feature is enabled at the Google Cloud Platform  project level in order to provide you with centralized and automated SSH key pair management.
+Disabling user-managed service account key creation is an important security measure that can help improve the security of your cloud resources, achieve compliance with security standards, have better control over access to cloud resources, and protect against insider threats. User-managed service account keys can provide access to your cloud resources without requiring a password or other form of authentication, potentially compromising the security of your cloud environment. Disabling this feature can enforce more secure authentication and access control mechanisms, ensure all access is granted through secure authentication mechanisms, and reduce the risk of unauthorized access and data breaches.
 
 **Resolution:**<br/>
-1.Go to GCP portal<br/>
-2.Navigate to Service account<br/>
-3.select the email account address of the user-managed service account which need to be configured.<br/>
-4.click on edit button to edit the changes<br/>
-5.Click on the delete icon next to each corresponding user-managed key ID to remove the key resource<br/>
-6.save the changes<br/>
+[Restricting service account usage](https://cloud.google.com/resource-manager/docs/organization-policy/restricting-service-accounts)
 
 ## Rotate Key Management Service Encryption Keys Every 90 Days
 
@@ -854,8 +844,20 @@ Denying the usage of default service accounts for instances in GCP is an importa
 ## Enable VPC Flow Logs and Intranode Visibility
 **Risk:** Medium
 
-## Disable Legacy Authorization
+## Disable Legacy Authorization for GKE Cluster
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Disabling legacy authorization for GKE clusters is an important security measure that can help improve the security of your Kubernetes workloads, achieve compliance with security standards, have better control over user access, and protect against insider threats. Enabling legacy authorization can increase the risk of unauthorized access and data breaches, compromising your cloud environment's security. Proper authentication and authorization mechanisms can help enforce security policies and reduce the risk of unauthorized access and data breaches.
+
+**Resolution**
+[Harden your cluster's security](https://cloud.google.com/kubernetes-engine/docs/how-to/hardening-your-cluster)
+
 
 
 ## Create Clusters with Private Endpoints
@@ -1141,7 +1143,18 @@ By adding master authorized networks to your GKE cluster, you can enjoy improved
 
 
 ## Disable External Scripts Enabled Flag for SQL Server Database Instances
+
 **Risk:** Medium
+
+**Target:** Cloud SQL Server
+
+**Compliance:**
+
+**Description**
+Disabling the External Scripts Enabled flag for SQL Server database instances is an important security measure that can help reduce the attack surface, improve the security of your database, comply with security standards, and have better control over code execution. This can help prevent unauthorized access and data breaches and ensure that only trusted code is executed on your database server. 
+
+**Resolution**
+[Configure database flags](https://cloud.google.com/sql/docs/sqlserver/flags)
 
 ## Enable skip_show_database Flag for Cloud SQL
 **Risk:** Medium
@@ -1209,7 +1222,18 @@ To ensure the security of your Cloud Key Management Service (KMS) keys, it is cr
 
 
 ## Disable Log_min_duration_statement Database Flag for PostgreSQL Instance
+
 **Risk:** Medium
+
+**Target:** Cloud SQL Postgres
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Disabling the log_min_duration_statement database flag for PostgreSQL instances is an important security measure that can help reduce the exposure of sensitive data, improve performance, achieve compliance with security standards, and have better control over logging policies. Logging all SQL statements that take longer than a certain duration to execute can impact the performance of your database and expose sensitive data to unauthorized access or disclosure. Disabling this flag can help protect your database from potential vulnerabilities and security threats.
+
+**Resolution**
+[Configure database flags](https://cloud.google.com/sql/docs/postgres/flags)
 
 ## Enable Integrity Monitoring for Shielded GKE Nodes
 **Risk:** Medium
