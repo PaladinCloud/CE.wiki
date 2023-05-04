@@ -7,7 +7,7 @@
 1. [**Enable Auto-Upgrade for GKE Nodes**](#Enable-Auto-Upgrade-for-GKE-Nodes)
 1. [**Enable Automated Backups for Cloud SQL Database**](#Enable-Automated-Backups-for-Cloud-SQL-Database)
 1. [**Enable Cloud Asset Inventory**](#Enable-Cloud-Asset-Inventory)
-1. [**Enable Cloud Logging and Monitoring**](#Enable-Cloud-Logging-and-Monitoring)
+1. [**Enable Cloud Logging and Monitoring for GKE Cluster**](#Enable-Cloud-Logging-and-Monitoring-for-GKE-Cluster)
 1. [**Enable Compute Engine Using Instance-level SSH Keys**](#Enable-Compute-Engine-Using-Instance-level-SSH-Keys)
 1. [**Enable Confidential Computing for Compute Instances**](#Enable-Confidential-Computing-for-Compute-Instances)
 1. [**Enable Integrity Monitoring for Shielded GKE Nodes**](#Enable-Integrity-Monitoring-for-Shielded-GKE-Nodes)
@@ -698,21 +698,16 @@ Ensure Legacy Networks Do Not Exist for Older Projects
 
 **Risk: Medium**<br/>
 
-**Target:** [Virtual Machine](https://cloud.google.com/vpc/docs)<br/>
+**Target:** VM Instance
+
+**Compliance:**
 
 **Description:**
-To improve the security of your instances, access them with instance-specific SSH key(s) instead of common/shared project-wide SSH key(s).
+Enabling Compute Engine using instance-level SSH keys is important for securing access to your virtual machines (VMs) running on the Google Cloud Platform (GCP). Using instance-level SSH keys provides fine-grained access control, reduces the risk of privilege escalation, and allows you to enforce key rotation policies per-VM. This is a best practice for ensuring the security of your VMs on GCP.
 
 **Resolution:**<br/>
-1.In the [Google Cloud Console](https://console.cloud.google.com/compute/instances), go to the VM instances page.<br/>
-2.Select the VM instance.<br/>
-3.Click EDIT.Under Security and access navigate to SSH Keys.<br/>
-4.Enable Block project-wide SSH keys.<br/>
-5.Alternatively,under Metadata Click on Add Item.<br/>
-6.Add a new entry that uses the key block-project-wide-ssh-keys and value true.<br/>
-7.Click on Save to save the applied changes.<br/>
+[Add SSH keys to VMs](https://cloud.google.com/compute/docs/connect/add-ssh-keys)
 
-**Reference:** https://cloud.google.com/compute/docs/connect/restrict-ssh-keys<br/>
 
 ## Enable OS Login for a Project
 
@@ -817,10 +812,11 @@ To ensure the principle of least privilege execute one of the two options:<br/>
 **Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0<br/>
 
 **Description:**<br/>
-Enable the Cloud Asset Inventory for all your GCP projects to effectively manage your cloud resources' history and inventory.
+Enabling Cloud Asset Inventory is important for maintaining visibility and control over your Google Cloud Platform (GCP) resources. It provides a unified view of all your resources, enables easy search and filtering, and allows you to monitor resource changes over time. Cloud Asset Inventory can help ensure compliance, detect security issues, and optimize your cloud resources. This is a best practice for maintaining a secure and efficient cloud environment.
 
 **Resolution:**<br/>
-https://cloud.google.com/asset-inventory/docs
+[Export asset metadata by using Cloud Asset Inventory](https://cloud.google.com/asset-inventory/docs/export-asset-metadata)
+
 
 ## Deny Usage of Default Service Accounts for Instances
 
@@ -962,7 +958,18 @@ Assigning mandatory tags to CloudSQL resources can help with cost management, re
 [Attach and Manage Tags on CloudSQL instances](https://cloud.google.com/sql/docs/mysql/manage-tags)
 
 ## Enable Automated Backups for Cloud SQL Database
+
 **Risk:** Medium
+
+**Target:** Cloud Storage
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Enabling automated backups for Google Cloud SQL databases is important for ensuring the availability and durability of your data and minimizing the risk of data loss. Automated backups allow you to schedule regular database backups, customize backup frequency and retention, and enable point-in-time recovery. This is a best practice for ensuring your data is always available and recoverable when needed.
+
+**Resolution**
+[Create and manage on-demand and automatic backups](https://cloud.google.com/sql/docs/postgres/backup-recovery/backing-up)
 
 ## Encrypt Dataproc Clusters Using Customer-Managed Encryption Keys
 
@@ -1111,8 +1118,19 @@ Disabling client certificate authentication for GKE clusters is an important sec
 ## Disable Kubernetes Web UI
 **Risk:** Low
 
-## Enable Cloud Logging and Monitoring
+## Enable Cloud Logging and Monitoring for GKE Cluster
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:**
+
+**Description**
+Enabling Cloud Logging and Monitoring for Google Kubernetes Engine (GKE) clusters is important for monitoring and troubleshooting applications running on Kubernetes and ensuring their performance and reliability. Cloud Logging allows capturing and analyzing logs, while Cloud Monitoring allows monitoring performance and availability. Both features help identify and respond to issues in a timely manner, optimize resource usage, and ensure that applications are running smoothly. This is a best practice for maintaining the reliability and performance of applications running on GKE clusters.
+
+**Resolution**
+[Configuring Cloud Operations for GKE](https://all.docs.genesys.com/PrivateEdition/Current/Operations/EnableMonitoringServicesGKE)
 
 ## Enable VPC Flow Logs and Intranode Visibility.
 **Risk:** Medium
@@ -1294,7 +1312,18 @@ Configuring application restrictions for a Google Cloud API key is important for
 [Adding restrictions to API keys](https://cloud.google.com/api-keys/docs/add-restrictions-api-keys)
 
 ## Enable Auto-Upgrade for GKE Nodes
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Enabling auto-upgrade for Google Kubernetes Engine (GKE) nodes is important for ensuring the security and reliability of your Kubernetes cluster. Auto-upgrade automatically upgrades the nodes in your cluster to the latest version, ensuring that your cluster is always up-to-date with the latest security patches and improvements. This is a best practice for ensuring the security and reliability of your Kubernetes cluster while reducing the burden of manual upgrades and maintenance.
+
+**Resolution**
+[Auto-upgrading nodes](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-upgrades)
 
 ## Enable Confidential Computing for Compute Instances
 **Risk:** Medium
