@@ -100,7 +100,7 @@
 1. [**Set Expiration Date for Secrets in Key Vault**](#Set-Expiration-Date-for-Secrets-in-Key-Vault)
 1. [**Set Expiration Date for RBAC for Secrets in Key Vaults**](#Set-Expiration-Date-for-RBAC-for-Secrets-in-Key-Vaults)
 1. [**Resolve App Service Health Check Issues**](#Resolve-App-Service-Health-Check-Issues)
-1. [**Disable Password Authentication**](#Disable-Password-Authentication)
+1. [**Authenticate VM Access Using SSH Keys for Enhanced Security**](#Authenticate-VM-Access-Using-SSH-Keys-for-Enhanced-Security)
 1. [**Deny Public Access to RDP Port 3389**](#Deny-Public-Access-to-RDP-Port-3389)
 
 1. [**Enable Azure Threat Detection on SQL Server**](#Enable-Azure-Threat-Detection-on-SQL-Server)
@@ -431,7 +431,7 @@ It is recommended to enable Microsoft Defender for Cloud for virtual machines in
 
 <!--- policy --->
 
-## Disable Password Authentication
+## Authenticate VM Access Using SSH Keys for Enhanced Security
 **Risk:** Critical<br/>
 
 **Target:** Virtual Machine
