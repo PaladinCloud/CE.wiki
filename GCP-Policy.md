@@ -909,7 +909,18 @@ To follow the principle of least privilege (POLP) and reduce the attack surface,
 **Resolution:** [Update Firewall Rules](https://cloud.google.com/vpc/docs/firewalls)
 
 ## Enable Secure Boot for Shielded GKE Nodes
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:**
+
+**Description**
+Enabling secure boot for Shielded GKE nodes provides protection against rootkits, boot kits, and firmware tampering and ensures the verification of the OS image. It helps comply with security requirements and provides an additional layer of security that protects against firmware and operating system attacks, ensuring that only trusted images are used.
+
+**Resolution**
+[Using Shielded GKE Nodes](https://cloud.google.com/kubernetes-engine/docs/how-to/shielded-gke-nodes)
 
 ## Assign Mandatory Tags to PubSub Topics
 
@@ -1266,7 +1277,18 @@ Disabling the log_min_duration_statement database flag for PostgreSQL instances 
 [Configure database flags](https://cloud.google.com/sql/docs/postgres/flags)
 
 ## Enable Integrity Monitoring for Shielded GKE Nodes
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Enabling integrity monitoring for Shielded Google Kubernetes Engine (GKE) nodes is important for ensuring the security and integrity of your Kubernetes clusters. Shielded GKE nodes use advanced security features to protect the nodes from potential attacks or tampering, and integrity monitoring ensures that the nodes have not been modified in an unauthorized way. Enabling integrity monitoring can help detect potential security breaches, configure alerts and notifications, and respond to potential threats in a timely manner. This is a best practice for maintaining the security and integrity of your Kubernetes clusters.
+
+**Resolution**
+[Monitoring integrity on Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/integrity-monitoring)
 
 ## Remove User Options Database Flag for Cloud SQL SERVER Instance
 **Risk:** Low
@@ -1326,10 +1348,34 @@ Enabling auto-upgrade for Google Kubernetes Engine (GKE) nodes is important for 
 [Auto-upgrading nodes](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-upgrades)
 
 ## Enable Confidential Computing for Compute Instances
+
 **Risk:** Medium
 
+**Target:** VM Instance
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Enabling confidential computing for compute instances protects sensitive data and workloads from potential attacks or unauthorized access. It uses hardware-based Trusted Execution Environments (TEEs) to create secure enclaves that isolate the data and code being processed from the rest of the system. Enabling confidential computing can help meet compliance requirements and protect reputation in case of a security breach. This is a best practice for securing sensitive data and workloads and maintaining trust with customers and stakeholders.
+
+**Resolution**
+[Creating a Confidential VM instance](https://cloud.google.com/compute/confidential-vm/docs/creating-cvm-instance)
+
+
 ## Enable HTTPS Logging for Load Balancing Backend Services
+
 **Risk:** Medium
+
+**Target:** GCP Load Balancer
+
+**Compliance:** 
+
+**Description**
+Enabling HTTPS logging for load-balancing backend services provides benefits such as enhanced security, compliance with regulatory requirements, improved troubleshooting capabilities, and performance tuning. It allows you to identify suspicious activity, troubleshoot issues, and optimize performance, contributing to your application's overall security, compliance, and performance.
+
+**Resolution**
+[Global external HTTP(S) load balancer logging and monitoring](https://cloud.google.com/load-balancing/docs/https/https-logging-monitoring)
+
 
 ## Enable Auto-Repair for GKE Nodes
 **Risk:** Medium
@@ -1382,7 +1428,19 @@ Assigning mandatory tags to VMs can help with cost management, resource manageme
 
 
 ## Enable Log_disconnections DB Flag for PostgreSQL
+
 **Risk:** Medium
+
+**Target:** Cloud SQL Postgres
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Enabling the log_disconnections flag in PostgreSQL allows the database server to log all client disconnections. This can help with debugging, security monitoring, and performance tuning. It provides useful information to identify unusual behavior, detect suspicious activity, and optimize performance.
+
+**Resolution**
+[Configure database flags](https://cloud.google.com/sql/docs/postgres/flags)
+
 
 ## Enforce User Connections Database Flag for SQL Server Instance is Set to Non-limiting Value
 **Risk:** Medium
