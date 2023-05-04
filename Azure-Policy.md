@@ -55,7 +55,7 @@
 1. [**Configure Network Security Group Flow Log Retention Period to More Than 90 Days**](#Configure-Network-Security-Group-Flow-Log-Retention-Period-to-More-Than-90-Days)
 1. [**Set all Users Option to Owner in Email Notifications for MS Defender**](#Set-all-Users-Option-to-Owner-in-Email-Notifications-for-MS-Defender)
 1. [**Set the Severity of the Notification Alerts in MS Defender to High**](#Set-the-Severity-of-the-Notification-Alerts-in-MS-Defender-to-High)
-1. [**Enable Diagnostic Logs in Logic Apps**](#Enable-Diagnostic-logs-in-Logic-Apps)
+1. [**Enable Diagnostic Logs for Azure Logic Apps Workflows**](#Enable-Diagnostic-Logs-for-Azure-Logic-Apps-Workflows)
 1. [**Enable Trusted Microsoft Services to Access Storage Account**](#Enable-Trusted-Microsoft-Services-to-Access-Storage-Account)
 1. [**Enable Log Alert for MySQL Database**](#Enable-Log-Alert-for-MySQL-Database)
 1. [**Enable Vulnerability Assessment (VA) Setting 'Also Send Email Notifications to Admins and Subscription Owners'**](Enable-Vulnerability-Assessment-(VA)-Setting-'Also-Send-Email-Notifications-to-Admins-and-Subscription-Owners')
@@ -1675,7 +1675,7 @@ Installing system updates on virtual machines is essential to ensure the securit
 **Resolution**
 [Manage updates and patches for your VMs](https://learn.microsoft.com/en-us/azure/automation/update-management/manage-updates-for-vm)
 
-## Enable Diagnostic logs in Logic Apps
+## Enable Diagnostic Logs for Azure Logic Apps Workflows
 
 **Risk:** High
 
