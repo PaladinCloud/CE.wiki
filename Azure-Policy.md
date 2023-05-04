@@ -11,7 +11,7 @@
 1. [**Install Vulnerability Assessment Solution on Virtual Machines**](#Install-Vulnerability-Assessment-Solution-on-Virtual-Machines)
 1. [**Install Monitoring Agent on Machines**](#Install-Monitoring-Agent-on-Machines)
 1. [**Use a Vulnerability Assessment Solution to Remediate Vulnerabilities**](#Use-a-Vulnerability-Assessment-Solution-to-Remediate-Vulnerabilities)
-1. [**Configure Email in Data Security Settings**](#Configure-Email-in-Data-Security-Settings)
+1. [**Configure Email in SQL Server Data Security Settings**](#Configure-Email-in-SQL-Server-Data-Security-Settings)
 1. [**Configure Additional E-mail Address in MS Defender**](#Configure-Additional-E-mail-Address-in-MS-Defender)
 1. [**Enable App Service Web App Authentication**](#Enable-App-Service-Web-App-Authentication)
 1. [**Enable Log Alert for Create/Update MySQL DB**](#Enable-Log-Alert-for-Create/Update-MySQL-DB)
@@ -1459,7 +1459,7 @@ Using a Vulnerability Assessment Solution is crucial for enhancing security post
 **Resolution**
 [View and remediate findings from vulnerability assessment solutions on your VMs](https://learn.microsoft.com/en-us/azure/defender-for-cloud/remediate-vulnerability-findings-vm)
 
-## Configure Email in Data Security Settings
+## Configure Email in SQL Server Data Security Settings
 
 **Risk:** High
 
