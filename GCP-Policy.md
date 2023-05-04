@@ -16,7 +16,7 @@
 1. [**Enable HTTPS Logging for Load Balancing Backend Services**](#Enable-HTTPS-Logging-for-Load-Balancing-Backend-Services)
 1. [**Enable Secure Boot for Shielded GKE Nodes**](#Enable-Secure-Boot-for-Shielded-GKE-Nodes)
 1. [**Enable Uniform Bucket Level Access**](#Enable-Uniform-Bucket-Level-Access)
-1. [**Enable VPC Flow Logs and Intranode Visibility**](#Enable-VPC-Flow-Logs-and-Intranode-Visibility)
+1. [**Enable VPC Flow Logs and Intranode Visibility for GKE Cluster**](#Enable-VPC-Flow-Logs-and-Intranode-Visibility-for-GKE-Cluster)
 1. [**Configure VPC-Native for Clusters in GKE**](#Configure-VPC-Native-for-Clusters-in-GKE)
 1. [**Enable OS Login for a Project**](#Enable-OS-Login-for-a-Project)
 1. [**Enable cloudsql.enable_pgaudit Database Flag for PostgreSQL Instance**](#Enable-cloudsqlenable_pgaudit-Database-Flag-for-PostgreSQL-Instance)
@@ -658,26 +658,18 @@ It is recommended to disable or delete the default network in a GCP project for 
 [Create and Modify VPC networks](https://[cloud.google.com/vpc/docs](https://cloud.google.com/vpc/docs/create-modify-vpc-networks))<br/> 
 
 ## Enable Uniform Bucket Level Access
+
 **Risk: Medium**<br/>
 
-**Target:** [cloudstorage](https://cloud.google.com/storage/?utm_source=google&utm_medium=cpc&utm_campaign=japac-IN-all-en-dr-bkws-all-all-trial-e-dr-1009882&utm_content=text-ad-none-none-DEV_c-CRE_504956337033-ADGP_Hybrid%20%7C%20BKWS%20-%20EXA%20%7C%20Txt%20~%20Storage%20~%20Cloud%20Storage_cloud%20storage-archive-KWID_43700027059360896-kwd-373909473269&userloc_9303633-network_g&utm_term=KW_g%20cloud%20archival%20storage&ds_rl=1264446&gclid=Cj0KCQjwpeaYBhDXARIsAEzItbECSMBcJ-6cDCdGDlKjukw_damMlUl2_xbTsVryTByvNkJQGo5-e7kaArx8EALw_wcB&gclsrc=aw.ds)<br/>
+**Target:** Cloud Storage
 
-**Description:**
-Ensure that uniform bucket-level access is enabled for all your Google Cloud Storage buckets. With this level of access, object access is controlled entirely through bucket-level permissions (IAM) to ensure uniform access to all the objects within a storage bucket.
+**Compliance:**
+
+**Description**
+Enabling uniform bucket-level access in Google Cloud Storage simplifies access control management, ensures consistent access, helps comply with security requirements, provides better security, and makes migration easier. With uniform bucket-level access, all objects in a bucket are subject to the same access controls, eliminating the need for object-level IAM policies.
 
 **Resolution:**<br/>
-1.Go to Google Cloud Management Console.<br/>
-2.Select the Google Cloud Platform (GCP) project that you want to access from the console top navigation bar and navigate to Cloud Storage dashboard at https://console.cloud.google.com/storage.<br/>
-3.In the navigation panel, select Browser to access the list with all the Cloud Storage buckets provisioned for the selected project and Click on the name of the storage bucket that you want to reconfigure.<br/>
-4.Select the Permissions tab to access the permissions available for selected bucket.<br/>
-5.On the Permissions panel, click on the Edit button inside the box with the following description: "This bucket uses fine-grained access control, allowing you to specify access to individual objects. To control access uniformly at the bucket level, switch to uniform access control", to enter the edit access control mode.<br/>
-6.Inside the Edit access control configuration box, -<br/>
-a)Select Uniform to enable uniform access to all objects available in the selected bucket by using only bucket-level permissions (IAM).<br/>
-b)Select the Add project role ACLs to the bucket IAM policy checkbox to ensure that the users who rely on project owner, editor, and viewer roles can still access the bucket's objects.<br/>
-c)Click SAVE to apply the changes and enable uniform bucket-level access for the selected Google Cloud Storage bucket.<br/>
-
-
-**Reference:** https://cloud.google.com/storage/docs/uniform-bucket-level-access
+[Uniform bucket-level access](https://cloud.google.com/storage/docs/uniform-bucket-level-access)
 
 ## Deny Legacy Subnet Mode for VPC
 
@@ -713,19 +705,15 @@ Enabling Compute Engine using instance-level SSH keys is important for securing 
 
 **Risk:** Medium
 
-**Target:** [GCP Tagging](https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing)
+**Target:** VM Instance
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Ensure that the OS Login feature is enabled at the Google Cloud Platform  project level in order to provide you with centralized and automated SSH key pair management.
+Enabling OS Login for GCP projects can improve security by allowing you to manage access to VM instances using IAM roles and permissions, simplify user management by centralizing SSH access, provide detailed logging and audit trails for SSH access, and streamline SSH access using gcloud or the Google Cloud Console.
 
 **Resolution:**<br/>
-1.Go to GCP portal<br/>
-2.Navigate to Google Compute Engine<br/>
-3.In navigation panel under setting select Metadata for selected project<br/>
-4. click on edit and if enable-oslogin key exists and  value is set to false change the value to true.if the  enable-oslogin key is not addded click on Add item and add enable-oslogin key with value set to true<br/>
-5.save the changes. <br/>
-
-**Reference:** [OS LogIn](https://cloud.google.com/compute/docs/oslogin/set-up-oslogin#:~:text=In%20the%20Google%20Cloud%20console%2C%20go%20to%20the%20VM%20instances%20page.&text=Click%20the%20name%20of%20the,and%20the%20value%20to%20TRUE%20.)<br/>
+[Set up OS Login](https://cloud.google.com/compute/docs/oslogin/set-up-oslogin)
 
 
 
@@ -836,10 +824,32 @@ Denying the usage of default service accounts for instances in GCP is an importa
 **Risk:** Medium
 
 ## Enable cloudsql.enable_pgaudit Database Flag for PostgreSQL Instance
+
 **Risk:** Medium
 
-## Enable VPC Flow Logs and Intranode Visibility
+**Target:** Cloud SQL Postgres
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Enabling the cloudsql.enable_pgaudit database flag for a PostgreSQL instance in Google Cloud Platform (GCP) can help improve security by enabling the PostgreSQL Audit Extension to log all SQL statements and other activities on the database. It can also help meet compliance requirements, improve performance tuning, and provide valuable information for debugging issues with the application or database.
+
+**Resolution**
+[Audit for PostgreSQL using pgAudit](https://cloud.google.com/sql/docs/postgres/pg-audit)
+
+## Enable VPC Flow Logs and Intranode Visibility for GKE Cluster
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Enabling VPC flow logs and intranode visibility for the GKE cluster provides benefits such as enhanced security, compliance with regulatory requirements, improved troubleshooting capabilities, and performance tuning. It lets you detect security threats, troubleshoot issues, optimize performance, and comply with security requirements.
+
+**Resolution**
+[Setting up intranode visibility](https://cloud.google.com/kubernetes-engine/docs/how-to/intranode-visibility)
 
 ## Disable Legacy Authorization for GKE Cluster
 
@@ -1147,7 +1157,18 @@ Enabling Cloud Logging and Monitoring for Google Kubernetes Engine (GKE) cluster
 **Risk:** Medium
 
 ## Configure VPC-Native for Clusters in GKE
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Configuring VPC-native for clusters in GKE provides benefits such as improved performance, security, compatibility with other Google Cloud services, compliance with security requirements, and simplified networking configuration. It allows for faster communication between pods and services, improved security and isolation, easier integration with other services, compliance with security requirements, and simplified networking.
+
+**Resolution**
+[VPC-native clusters](https://cloud.google.com/kubernetes-engine/docs/concepts/alias-ips)
 
 ## Enforce Separate Service Account Duties for Users
 
