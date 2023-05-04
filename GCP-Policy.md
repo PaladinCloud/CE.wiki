@@ -26,9 +26,9 @@
 1. [**Enforce Cloud SQL Incoming Connections To Use SSL**](#Enforce-cloud-SQL-Incoming-Connections-To-Use-SSL)
 1. [**Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter**](#Set-log_min_error_statement-Database-Flag-for-Postgres-Instance-to-Error-or-Stricter)
 1. [**Enable DNSSEC Security Feature for Google Cloud DNS-Managed Zones**](#Enable-DNSSEC-Security-Feature-for-Google-Cloud-DNS-Managed-Zones)
-1. [**Create Clusters with Private Nodes**](#Create-Clusters-with-Private-Nodes)
-
 1. [**Enable Auto-Repair for GKE Nodes**](#Enable-Auto-Repair-for-GKE-Nodes)
+
+1. [**Create Clusters with Private Nodes**](#Create-Clusters-with-Private-Nodes)
 1. [**Migrate VM Instance During Maintenance**](#Migrate-VM-Instance-During-Maintenance)
 1. [**Enable Shielded VM for Compute Instance**](#Enable-Shielded-VM-for-Compute-Instance)
 1. [**Configure Production Cloud SQL Database Instances for High Availability**](#Configure-Production-Cloud-SQL-Database-Instances-for-High-Availability)
@@ -1548,7 +1548,7 @@ Enforcing a non-limiting value for a SQL Server instance's "user connections" da
 [Configure database flags](https://cloud.google.com/sql/docs/sqlserver/flags)
 
 
-## Create Clusters with Private Nodes
+## Enable Auto-Repair for GKE Nodes
 
 **Risk:** Medium
 
@@ -1561,3 +1561,17 @@ Enabling auto-repair for Google Kubernetes Engine (GKE) nodes is important for e
 
 **Resolution**
 [Auto-repair nodes](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-repair)
+
+## Create Clusters with Private Nodes
+
+**Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Creating clusters with private nodes can improve security by reducing the attack surface and preventing unauthorized access, reducing exposure to the public internet, meeting compliance requirements for protecting sensitive data, enhancing performance by reducing network latency, and reducing costs associated with network egress.
+
+**Resolution**
+[Private clusters in GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/private-cluster-concept)
