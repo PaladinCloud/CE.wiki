@@ -106,7 +106,7 @@
 1. [**Enable Azure Threat Detection on SQL Server**](#Enable-Azure-Threat-Detection-on-SQL-Server)
 1. [**Install Endpoint Protection for VM**](#Install-Endpoint-Protection-for-VM)
 1. [**Harden the Network Security Group Rules for Internet-Facing Virtual Machines**](#Harden-the-Network-Security-Group-Rules-for-Internet-Facing-Virtual-Machines)
-1. [**Configure Container Security**](#Configure-Container-Security)
+1. [**Strengthen VM Security using Azure Container Security**](#Strengthen-VM-Security-using-Azure-Container-Security)
 
 1. [**Enable Disk Encryption Monitoring and Recommendations for Microsoft Azure Virtual Machines (VMs)**](#Enable-Disk-Encryption-Monitoring-and-Recommendations-for-Microsoft-Azure-Virtual-Machines-(VMs))
 1. [**Deny Public Access to PostgreSQL Server Port 5432**](#Deny-Public-Access-to-PostgreSQL-Server-Port-5432)
@@ -1502,7 +1502,7 @@ Endpoint protection software such as Microsoft Antimalware can help protect Azur
 [Install endpoint protection solution on virtual machines](https://learn.microsoft.com/en-us/answers/questions/714430/install-endpoint-protection-solution-on-virtual-ma)
 
 
-## Configure Container Security
+## Strengthen VM Security using Azure Container Security
 
 **Risk:** High
 
