@@ -775,10 +775,11 @@ Ensure that all your Cloud Key Management Service (KMS) keys are rotated within 
 **Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**<br/>
-Disable the 'Enable connecting to serial ports' configuration setting for all your production Google Compute Engine instances. If the interactive serial console is enabled on an instance, clients can connect from any IP address. For this reason, the interactive serial console support should be disabled.
+Disabling the ability to connect to serial ports for VM instances is an important security measure that can help improve the security of your cloud resources, achieve compliance with security standards, have better control over access to cloud resources, and reduce the attack surface. Allowing users to connect to serial ports on VM instances can provide unauthorized access to your cloud resources, potentially compromising the security of your cloud environment. Disabling this feature can limit access to only authorized personnel, enforce strong authentication mechanisms, and reduce the risk of unauthorized access and data breaches.
 
 **Resolution:**<br/>
-https://cloud.google.com/compute/docs/troubleshooting/troubleshooting-using-serial-console<br/>
+[Troubleshooting using the serial console](https://cloud.google.com/compute/docs/troubleshooting/troubleshooting-using-serial-console)
+
 
 ## Deny Admin Privileges to Service Accounts
 
@@ -1094,7 +1095,18 @@ It is recommended to disable Basic Authentication as it uses static passwords wi
 
 
 ## Disable Client Certificate Authentication for GKE Cluster
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Disabling client certificate authentication for GKE clusters is an important security measure that can help improve the security of your Kubernetes workloads, achieve compliance with security standards, have better control over user access, and simplify authentication management. Client certificate authentication can increase the attack surface and risk of unauthorized access to your cluster, potentially compromising the security of your cloud environment. Disabling this feature can enforce proper authentication mechanisms, ensure all user accounts are properly authenticated, simplify authentication management, and improve the overall security of your GKE cluster.
+
+**Resolution**
+[Authenticating to the Kubernetes API server](https://cloud.google.com/kubernetes-engine/docs/how-to/api-server-authentication#:~:text=To%20stop%20using%20client%20certificate,legacy%20GKE%20client%20certificate%20issuance.)
 
 ## Disable Kubernetes Web UI
 **Risk:** Low
@@ -1251,13 +1263,35 @@ Disabling the log_min_duration_statement database flag for PostgreSQL instances 
 **Risk:** Medium
 
 ## Configure API Restriction for API Keys
+
 **Risk:** Medium
+
+**Target:** API Keys
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Configuring API restrictions for API keys is important for securing your APIs and protecting your resources from unauthorized access or misuse. By limiting the usage of your API key to specific APIs or API methods, you can ensure that only authorized requests are allowed and prevent potential security breaches or financial loss. This is a best practice for ensuring the security of your APIs and preventing unauthorized access to your resources.
+
+**Resolution**
+[API security best practices](https://developers.google.com/maps/api-security-best-practices)
 
 ## Rotate Google Cloud API Keys
 **Risk:** Medium
 
 ## Configure Application Restrictions for Google Cloud API Key
+
 **Risk:** Medium
+
+**Target:** API Keys
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Configuring application restrictions for a Google Cloud API key is important for securing your resources and protecting your applications from unauthorized access and malicious attacks. By limiting the usage of your API key to specific applications or APIs, you can ensure that only authorized requests are allowed and prevent potential security breaches, data loss, or financial loss.
+
+**Resolution**
+[Adding restrictions to API keys](https://cloud.google.com/api-keys/docs/add-restrictions-api-keys)
 
 ## Enable Auto-Upgrade for GKE Nodes
 **Risk:** Medium
@@ -1325,4 +1359,15 @@ Assigning mandatory tags to VMs can help with cost management, resource manageme
 **Risk:** Medium
 
 ## Create Clusters with Private Nodes
+
 **Risk:** Medium
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Enabling auto-repair for Google Kubernetes Engine (GKE) nodes is important for ensuring the availability and reliability of your applications running on the Kubernetes cluster. Auto-repair detects and repairs or replaces unhealthy nodes automatically, helping to prevent downtime or other issues caused by unhealthy nodes. This is a best practice for ensuring the availability and reliability of your applications running on GKE.
+
+**Resolution**
+[Auto-repair nodes](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-repair)
