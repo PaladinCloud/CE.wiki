@@ -1090,7 +1090,7 @@ Configuring VPC-native for clusters in GKE provides benefits such as improved pe
 Ensure that the principle of separation of duties (SoD) is applied to all Google Cloud Platform (GCP) service-account related roles. SoD, aimed at preventing fraud and human error, distributes tasks and associated privileges for a specific business process among multiple users/members. Adhering to security best practices, GCP service accounts should not concurrently have the Service Account Admin and Service Account User roles assigned. Enforcing SoD helps eliminate the need for high-privileged IAM members, reducing the risk of malicious or unwanted actions.
 
 **Resolution**
-[Best practices for using service accounts])https://cloud.google.com/iam/docs/best-practices-service-accounts)
+[Best practices for using service accounts](https://cloud.google.com/iam/docs/best-practices-service-accounts)
 
 
 ## Enforce Separation of Duties while Assigning KMS Related Roles to Users
