@@ -17,11 +17,10 @@
 1. [**Enable Log Alert for Create/Update MySQL DB**](#Enable-Log-Alert-for-Create/Update-MySQL-DB)
 1. [**Enable Log Alert for Create/Update PostgreSQL DB**](#Enable-log-Alert-for-Create/Update-PostgreSQL-DB)
 1. [**Enable Log Alert for Create/Update Load Balancer**](#Enable-log-Alert-for-Create/Update-Load-Balancer)
-1. [**Enable Log Alert for Create/Update Network Security Group**](#Enable-Log-Alert-for-Create/Update-Network-Security-Group)
 1. [**Enable Log Alert for Create/Update Virtual Machine**](#Enable-log-Alert-for-Create/Update-Virtual-Machine)
 1. [**Enable Log Alert for Deallocate VM Event**](#Enable-log-Alert-for-Deallocate-VM-Event)
 1. [**Enable Log Alert for Load Balancer**](#Enable-log-Alert-for-Load-Balancer)
-1. [**Enable Log Alert for Delete MySQL Database**](#Enable-Log-Alert-for-Delete-MySQL-Database)
+
 1. [**Enable Log Alert for Network Security Group**](#Enable-log-Alert-for-Network-Security-Group)
 1. [**Enable Log Alert for Account Delete Network Security Group Rule**](#Enable-log-Alert-for-Account-Delete-Network-Security-Group-Rule)
 1. [**Enable Log Alert for Delete Policy Assignment**](#Enable-log-Alert-for-Delete-Policy-Assignment)
@@ -1003,11 +1002,6 @@ Enabling auditing for Advanced Data Security on SQL Servers provides benefits su
 **Resolution**
 [Auditing for Azure SQL Database and Azure Synapse Analytics](https://learn.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql)
 
-## Enable Log Alert for Delete MySQL Database
-**Risk:** High
-
-## Enable Log Alert for Create/Update Network Security Group
-**Risk:** High
 
 ## Enable Alert for Azure SQL Advanced Threat Detection
 
