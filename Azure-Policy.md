@@ -533,18 +533,6 @@ Hardening the Network Security Group Rules for Internet-Facing Virtual Machines 
 
 <!--- policy --->
 
-## Enable SQL Server Auditing
-**Risk:** High<br/>
-
-**Target**<br/>
-[Azure SQL Server on Virtual Machine](https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql)<br/>
-
-**Description**<br/>
-Enable SQL Server auditing to retain, report, and analyze database activity.<br/>
-
-**Resolution**<br/>
-[Enable Auditing](https://docs.microsoft.com/en-us/azure/azure-sql/database/auditing-overview?view=azuresql#setup-auditing)
-
 ## Deny Full Administrator Privilege to Azure Key Vault 
 **Risk:** Critical
 
