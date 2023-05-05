@@ -387,9 +387,8 @@ It is recommended to enable Microsoft Defender for Cloud for virtual machines in
 To ensure a higher level of security and mitigate the risks associated with passwords, it is advisable to authenticate access to virtual machines using SSH keys. Removing the option of password authentication enforces more secure methods and eliminates the vulnerabilities that come with passwords.
 
 **Resolution**<br/>
-[Create and use SSH keys for Linux VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/mac-create-ssh-keys)<br/>
 [Create and use SSH keys for Windows VM](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/ssh-from-windows)<br/>
-Remember to store your keys in a vault 
+
 
 <!--- policy --->
 
