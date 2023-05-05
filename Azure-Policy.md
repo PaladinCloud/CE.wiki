@@ -2089,7 +2089,7 @@ Assigning mandatory tags to SQL Database center can help with cost management, r
 **Resolution**
 [Use tags to organize your Azure resources and management hierarchy](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources?tabs=json)
 
-##Assign Mandatory Tags to SQL Server
+## Assign Mandatory Tags to SQL Server
 
 **Risk:** High
 
