@@ -1906,7 +1906,7 @@ To detect suspicious activity at the SQL server firewall level in your Microsoft
 **Resolution**
 [Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
-## Enable 'Periodic Recurring Scans' in SQL Server Vulnerability Assessment'
+## Enable 'Periodic Recurring Scans' in SQL Server Vulnerability Assessment
 
 **Risk:** Medium
 
