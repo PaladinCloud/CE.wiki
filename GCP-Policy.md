@@ -23,7 +23,7 @@
 1. [**Enable skip_show_database Flag for Cloud SQL**](#Enable-skip_show_database-Flag-for-Cloud-SQL)
 1. [**Enforce Separation of Duties while Assigning KMS Related Roles to Users**](#Enforce-Separation-of-Duties-While-Assigning-KMS-Related-Roles-to-Users)
 1. [**Enforce User Connections Database Flag for SQL Server Instance is Set to Non-limiting Value**](#Enforce-user-Connections-Database-Flag-for-Sql-Server-Instance-is-Set-to-Non-limiting-Value)
-1. [**Enforce Cloud SQL Incoming Connections To Use SSL**](#Enforce-cloud-SQL-Incoming-Connections-To-Use-SSL)
+1. [**Enforce Cloud SQL Incoming Connections To Use SSL**](#Enforce-Cloud-SQL-Incoming-Connections-To-Use-SSL)
 1. [**Set log_min_error_statement Database Flag for Postgres Instance to Error or Stricter**](#Set-log_min_error_statement-Database-Flag-for-Postgres-Instance-to-Error-or-Stricter)
 1. [**Enable DNSSEC Security Feature for Google Cloud DNS-Managed Zones**](#Enable-DNSSEC-Security-Feature-for-Google-Cloud-DNS-Managed-Zones)
 1. [**Enable Auto-Repair for GKE Nodes**](#Enable-Auto-Repair-for-GKE-Nodes)
@@ -532,7 +532,7 @@ Ensure that "log_connections" database flag is enabled for your Google Cloud Pos
 
 **Reference:** https://cloud.google.com/sql/docs/postgres/flags
 
-## Enforce cloud SQL incoming Connections To Use SSL
+## Enforce Cloud SQL incoming Connections To Use SSL
 **Risk: Medium**<br/>
 
 **Target:** Cloud SQL
