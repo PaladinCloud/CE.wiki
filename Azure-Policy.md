@@ -987,7 +987,7 @@ Assigning mandatory tags to Network Interface can help with cost management, res
 Assigning mandatory tags to Load balancer can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
 **Resolution**
-[Tags for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-tags.html
+[Tags for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-tags.html)
 
 ## Enable Auditing for Advanced Data Security SQL Server 
 
