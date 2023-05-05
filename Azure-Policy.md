@@ -1402,7 +1402,7 @@ Enabling Transparent Data Encryption (TDE) for SQL Database is crucial for prote
 Enable endpoint protection monitoring in Azure Security Center to safeguard Azure virtual machines from viruses, spyware, and malicious software. This feature provides comprehensive security recommendations and ensures all Windows virtual machines have endpoint protection for enhanced security.
 
 **Resolution**
-[Endpoint protection assessment and recommendations in Microsoft Defender for Cloud] (https://learn.microsoft.com/en-us/azure/defender-for-cloud/endpoint-protection-recommendations-technical)
+[Endpoint protection assessment and recommendations in Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/endpoint-protection-recommendations-technical)
 
 ## Enable Diagnostics Logs in Namespaces
 
