@@ -532,7 +532,7 @@ Ensure that "log_connections" database flag is enabled for your Google Cloud Pos
 
 **Reference:** https://cloud.google.com/sql/docs/postgres/flags
 
-## Enforce Cloud SQL incoming Connections To Use SSL
+## Enforce Cloud SQL Incoming Connections To Use SSL
 **Risk: Medium**<br/>
 
 **Target:** Cloud SQL
