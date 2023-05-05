@@ -5,7 +5,6 @@
 1. [**Enable Diagnostic Logs in Batch Accounts**](#Enable-Diagnostic-Logs-in-Batch-Accounts)
 1. [**Enable Diagnostic Logs in Service Bus**](#Enable-Diagnostic-Logs-in-Service-Bus)
 1. [**Configure SQL Audit Action Groups**](#Configure-SQL-Audit-Action-Groups)
-1. [**Enable Log Alert for Create/Update SQL DB**](#Enable-log-Alert-for-Create/Update-SQL-DB)
 1. [**Enable Log Alert for Delete Key Vault Events**](#Enable-Log-Alert-for-Delete-Key-Vault-Events)
 1. [**Enable Log Alert for Delete SQL DB**](#Enable-log-Alert-for-Delete-SQL-DB)
 1. [**Install Vulnerability Assessment Solution on Virtual Machines**](#Install-Vulnerability-Assessment-Solution-on-Virtual-Machines)
@@ -1086,8 +1085,6 @@ Enabling log alerts for account deletion of virtual machines (VMs) in Microsoft 
 **Resolution**
 [Create a new alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-new-alert-rule?tabs=metric)
 
-## Enable Log Alert for Create/Update SQL DB
-**Risk:** High
 
 ## Enable the HTTP/2 protocol Azure App Service Web Applications
 **Risk: Low**
