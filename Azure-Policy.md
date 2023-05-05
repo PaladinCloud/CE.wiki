@@ -1629,17 +1629,6 @@ Enabling AKS cluster monitoring is crucial for gaining performance insights, pro
 **Resolution**
 [Enable Container insights for Azure Kubernetes Service (AKS) cluster](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-enable-aks?tabs=azure-cli)
 
-## Enable Control Plane Logs for EKS
-
-**Risk:** High
-
-**Target:** 
-
-**Compliance:**
-
-**Description**
-
-**Resolution**
 
 ## Ensure that MySQL Flexible Database Server has the Latest TLS Version
 
