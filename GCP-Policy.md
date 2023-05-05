@@ -721,8 +721,6 @@ Denying the usage of default service accounts for instances in GCP is an importa
 **Resolution:**<br/>
 [Service accounts](https://cloud.google.com/compute/docs/access/service-accounts)
 
-## Enforce log_min_error_statement database flag for Postgres Instance is set to Error or Stricter
-**Risk:** Medium
 
 ## Enable cloudsql.enable_pgaudit Database Flag for PostgreSQL Instance
 
