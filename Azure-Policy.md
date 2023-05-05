@@ -548,48 +548,6 @@ Ensuring maximum safety for confidential and crucial data stored in Azure Key Va
 
 <!--- policy --->
 
-## Disable Logic App Diagnostic Logs
-**Risk:** medium<br/>
-
-**Target**<br/>
-[Logic App](https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)<br/>
-
-**Description**<br/>
-Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
-
-**Resolution**<br/>
-[Enable diagnostic logging](https://docs.microsoft.com/en-us/azure/key-vault/general/howto-logging?tabs=azure-cli)
-
-<!--- policy --->
-
-## Disable Service Bus Diagnostic Logs
-**Risk:** high<br/>
-
-**Target:** Security<br/>
-
-**Description**<br/>
-Diagnostic logs provide valuable operational information but are overly descriptive.  Limit the time you enable to diagnostics to specific triage events.
-
-**Resolution**<br/>
-[Disable diagnostic logging](https://docs.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings?tabs=portal)
-
-## Encrypt Azure Storage Using CMK
-**Risk:** High
-
-**Target**<br/>
-[Azure Storage](https://docs.microsoft.com/en-us/azure/storage/common/storage-introduction)<br/>
-
-**Requires**<br/>
-[Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/general/basic-concepts)
-
-**Description**<br/>
-Alerts proactively notify you when issues are found with your infrastructure or application using your monitoring data in Azure Monitor. 
-
-**Resolution**<br/>
-[Use Customer Managed Key](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
-
-<!--- policy --->
-
 ## Enable Encryption for Application Tier Disk Volumes on VM
 
 **Risk:** High
