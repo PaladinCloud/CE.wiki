@@ -1361,10 +1361,10 @@ Enabling HTTPS logging for load-balancing backend services provides benefits suc
 
 **Target:** GCP 
 
-**Compliance:**CIS Google Cloud Platform Foundation Benchmark v1.3.0**
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description**
-Securing SSL cipher suites can improve security by providing stronger encryption algorithms and key exchange protocols, meeting compliance requirements, improving reputation, and ensure compatibility with modern browsers and operating systems.
+Securing SSL cipher suites can improve security by providing stronger encryption algorithms and key exchange protocols, meeting compliance requirements, improving reputation, and ensuring compatibility with modern browsers and operating systems.
 
 **Resolution**
 [SSL policies for SSL and TLS protocols](https://cloud.google.com/load-balancing/docs/ssl-policies-concepts)
