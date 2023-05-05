@@ -39,8 +39,7 @@
 1. [**Enable Client Certificate for Web Applications**](#Enable-Client-Certificate-for-Web-Applications)
 1. [**Enable AKS Cluster Monitoring**](#Enable-AKS-Cluster-Monitoring)
 1. [**Enable Log Alert for Create/Update Delete SQL Server Firewall Rule**](#Enable-Log-Alert-for-Create/Update-Delete-SQL-Server-Firewall-Rule)
-1. [**Enable 'Periodic Recurring Scans' in SQL Server Vulnerability Assessment'**](Enable-Periodic-Recurring-Scans-in-SQL-Server-Vulnerability-Assessment)
-1. [**Enable the Vulnerability Assessment 'Periodic Recurring Scans'**](#Enable-the-Vulnerability-Assessment-'Periodic-Recurring-Scans')
+1. [**Enable 'Periodic Recurring Scans' in SQL Server Vulnerability Assessment**](Enable-Periodic-Recurring-Scans-in-SQL-Server-Vulnerability-Assessment)
 1. [**Enable Auto-Provisioning Policy for Defender Log Analytics Agent**](#Enable-Auto-Provisioning-Policy-for-Defender-Log-Analytics-Agent)
 1. [**Enable Delete Protection for the Key Vault**](#Enable-Delete-Protection-for-the-Key-Vault)
 1. [**Configure Latest Minimum TLS Version for Storage Account**](#Configure-Latest-Minimum-TLS-Version-for-Storage-Account)
@@ -1800,8 +1799,6 @@ Configuring Azure Active Directory authentication allows for central identity ma
 **Resolution**
 [Configure and manage Azure AD authentication with Azure SQL](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-configure?view=azuresql&tabs=azure-powershell)
 
-## Enable the Vulnerability Assessment 'Periodic Recurring Scans'
-**Risk:** Medium
 
 ## Enable Log Alert for Delete Storage Account
 
