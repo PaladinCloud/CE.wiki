@@ -129,7 +129,6 @@
 1. [**Encrypt Unattached Disk Volumes**](#Encrypt-Unattached-Disk-Volumes)
 1. [**Deny Public Access to SQL Server Port 1434**](#Deny-Public-Access-to-SQL-Server-Port-1434)
 1. [**Enable In-Transit Encryption for PostgreSQL Server**](#Enable-In-Transit-Encryption-for-PostgreSQL-Server)
-1. [**Encrypt Database Using CMK**](#Encrypt-Database-Using-CMK)
 1. [**Enable Private Cluster for AKS**](#Enable-Private-Cluster-for-AKS)
 1. [**Enable the HTTP/2 Protocol Azure App Service Web Applications**](#Enable-the-HTTP/2-Protocol-Azure-App-Service-Web-Applications)
 1. [**Disable IP Forwarding on VM Network Interfaces**](#Disable-IP-Forwarding-on-VM-Network-Interfaces)
@@ -504,48 +503,6 @@ The remote debugging feature, available for web applications such as ASP.NET, AS
 
 <!--- policy --->
 
-## Encrypt Database Using CMK
-**Risk:** High<br/>
-
-**Target**<br/>
-[Azure Databases](https://docs.microsoft.com/en-us/azure/?product=databases)
-
-**Requires:**<br/>
-[Customer Managed Keys](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
-
-**Description**<br/>
-Azure Storage encrypts all data in a storage account at rest. By default, data is encrypted with Microsoft-managed keys. For additional control over encryption keys, you can manage your own keys. 
-
-**Resolution**<br/>
-[Configure Customer Managed Keys](https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-configure-key-vault?tabs=portal)
-
-<!--- policy --->
-
-## Assign Mandatory Tags
-**Risk:** High<br/>
-
-**Requires**<br/>
-[AWS Tagging](https://docs.aws.amazon.com/general/latest/gr/aws_tagging.html)
-
-**Description**
-All cloud assets should be tagged with following mandatory tags: 
-* Application
-* Environment
-
-Assets without these mandatory tags will be marked as non-complaint. Below are tagging examples.
-
-Tag name: Application <br/>
-Tag value: Rebellion
-
-Tag name: Environment <br/>
-Tag value: Production | Staging | Test | Performance | Demo <br/>
-OR <br/>
-Tag value: Prod | NonProd::Staging | NonProd::Test | NonProd::Performance | NonProd::Demo
-
-**Resolution**<br/>
-Your organization should implement standard tagging practices.  Each asset should at least have these 4 mandatory tags, you can have additional tags as well.  Define your tagging standard and implement on all assets.  If you add more tags we recommend you create a custom Tagging Policy to maintain compliance.
-
-<!--- policy --->
 
 ## Deny Access to Virtual Machine Management Ports
 **Risk:** Critical<br/>
