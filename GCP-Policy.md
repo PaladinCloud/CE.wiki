@@ -1269,15 +1269,6 @@ Enabling integrity monitoring for Shielded Google Kubernetes Engine (GKE) nodes 
 ## Remove User Options Database Flag for Cloud SQL SERVER Instance
 **Risk:** Low
 
-## Delete Unused Application ELB
-**Risk:** High
-
-## Disable Public Access to EKS Cluster Endpoint
-**Risk:** High
-
-## Enable AWS Security Hub
-**Risk:** Medium
-
 ## Configure API Restriction for API Keys
 
 **Risk:** Medium
