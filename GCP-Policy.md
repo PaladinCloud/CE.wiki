@@ -1355,9 +1355,6 @@ Enabling HTTPS logging for load-balancing backend services provides benefits suc
 [Global external HTTP(S) load balancer logging and monitoring](https://cloud.google.com/load-balancing/docs/https/https-logging-monitoring)
 
 
-## Enable Auto-Repair for GKE Nodes
-**Risk:** Medium
-
 ## Secure SSL Cipher Suites
 
 **Risk:** Medium
