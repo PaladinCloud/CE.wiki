@@ -122,7 +122,6 @@
 1. [**Create Policy Assignment Log Alert**](#Create-Policy-Assignment-Log-Alert)
 
 1. [**Enable Azure Defender for App Service**](#Enable-Azure-Defender-for-App-Service)
-1. [**Enable Azure Defender for Storage Account**](#Enable-Azure-Defender-for-Storage-Account)
 1. [**Enable Azure Defender for SQL Database**](#Enable-Azure-Defender-for-SQL-Database)
 1. [**Enable Azure Defender for Virtual Machine**](#Enable-Azure-Defender-for-Virtual-Machine)
 
@@ -322,39 +321,7 @@ To protect against malicious actors and reduce the attack surface, it is importa
 <!--- policy --->
 
 
-## Deny Public Access to MySQL Database 
-**Risk: Critical**<br/>
 
-**Target**<br/>
-[MySQL database](https://docs.microsoft.com/en-us/azure/mysql/concepts-security)
-
-**Requires:**<br/>[Firewall](https://docs.microsoft.com/en-us/azure/firewall/overview)
-
-**Description**<br/>
-Restrict associated Firewalls to IP addresses from specific, authorized networks.  Reduce your attack surface by implementing the principle of least privilege.  By default, a Microsoft SQL server firewall contains a StartIP of 0.0.0.0 and an EndIP of 0.0.0.0, allowing access to all Microsoft Azure services.  Custom rules can be set up with StartIP of 0.0.0.0 and EndIP of 255.255.255.255 to allow access from any IP address over the Internet. If your Firewall is open to the Internet (0.0.0.0/0) anyone can access your SQL Database.<br/>
-
-**Remediation**<br/>
-[Update Firewall Rules](https://docs.microsoft.com/en-us/azure/azure-sql/database/firewall-create-server-level-portal-quickstart?view=azuresql)
-
-<!--- policy --->
-
-## Deny Public Access to Oracle Database 
-
-**Risk: Critical**<br/>
-
-**Target**<br/>
-[Oracle database](https://docs.microsoft.com/en-us/azure/virtual-machines/workloads/oracle/oracle-overview)
-
-**Requires**<br/>
-[Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)<br/>
-[Virtual machine](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/overview)<br/>
-
-**Description**<br/>
-
-**Remediation**<br/>
-[Update network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
-
-<!--- policy --->
 
 ## Enable Azure Defender for App Service
 
@@ -374,18 +341,7 @@ Microsoft Defender for Cloud is not activated for App Service instances by defau
 
 <!--- policy --->
 
-## Enable Azure Defender for Storage Account
-**Risk: Critical**<br/>
 
-**Target:**<br/>
-[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction)
-
-**Description**<br/>
-
-**Resolution**<br/>
-[Enable Defender for Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/azure-defender-storage-configure?toc=%2Fazure%2Fdefender-for-cloud%2Ftoc.json&tabs=azure-security-center#set-up-microsoft-defender-for-cloud)
-
-<!--- policy --->
 
 ## Enable Azure Defender for SQL Database
 
