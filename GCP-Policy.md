@@ -354,7 +354,7 @@ For greater control over data encryption and decryption in Google Cloud SQL data
 [Encrypt Cloud SQL](https://cloud.google.com/sql/docs/mysql/configure-cmek)
 
 
-## Enable MFA for OS Login
+## Enable MFA on Google Cloud VM Instances for OS Login
 
 **Risk:** Critical
 
@@ -367,6 +367,7 @@ To secure access to your Google Cloud VM instances, it is recommended to configu
 
 **Resolution:**<br/>
 [Setup MFA](https://cloud.google.com/compute/docs/oslogin/setup-two-factor-authentication)
+
 
 ## Encrypt Pub/Sub Topics Using CMK
 
