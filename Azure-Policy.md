@@ -359,17 +359,6 @@ Enabling Microsoft Defender for Cloud is recommended for Azure SQL database serv
 
 <!--- policy --->
 
-## Enable Azure Defender Alerts for SQL
-**Risk: Critical**<br/>
-
-[Azure Defender](https://docs.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-introduction)
-
-**Description**<br/>
-
-**Resolution**<br/>
-[Enable Defender Alerts for SQL Database](https://docs.microsoft.com/en-us/azure/defender-for-cloud/alerts-reference#alerts-sql-db-and-warehouse)
-
-<!--- policy --->
 
 ## Enable Azure Defender for Virtual Machine
 
