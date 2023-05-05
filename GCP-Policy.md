@@ -121,16 +121,6 @@
 
 </details>
 
-## Deny Public Access to Virtual Machine
-**Risk: Critical**<br/>
-
-**Target:** [Virtual Machine](https://cloud.google.com/compute/docs/instances)<br/>
-
-**Description**<br/>
-Restrict firewall rule to maintain the principle of least privilege
-  
-**Resolution:**<br/>
-[Restrict firewall](https://cloud.google.com/vpc/docs/firewalls#alwaysallowed)
 
 
 ## Configure HTTPS Target Proxy with Quic Protocol for Google Cloud Load Balancers
