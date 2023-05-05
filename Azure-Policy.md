@@ -645,19 +645,6 @@ To capture critical activity on SQL databases and servers, ensure proper configu
 
 <!--- policy --->
 
-## Assign Network Security Group to Subnet
-**Risk:** High<br/>
-
-**Target**<br/>
-[Subnet](https://docs.microsoft.com/en-us/rest/api/virtualnetwork/subnets)
-
-**Description**<br/>
-Subnets should be protected by Network Security Groups
-
-**Resolution**<br/>
-[Associate Network Security Group to Subnet](https://docs.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic#associate-network-security-group-to-subnet)
-
-<!--- policy --->
 
 ## Deny Public Access to SQL Database
 **Risk:** Critical
