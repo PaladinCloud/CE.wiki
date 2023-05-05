@@ -1063,8 +1063,6 @@ Enabling Cloud Logging and Monitoring for Google Kubernetes Engine (GKE) cluster
 **Resolution**
 [Configuring Cloud Operations for GKE](https://all.docs.genesys.com/PrivateEdition/Current/Operations/EnableMonitoringServicesGKE)
 
-## Enable VPC Flow Logs and Intranode Visibility.
-**Risk:** Medium
 
 ## Configure VPC-Native for Clusters in GKE
 
