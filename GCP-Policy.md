@@ -1409,8 +1409,7 @@ Enforcing HTTPS for your Google Cloud load balancers is crucial to protect the c
 **Description**
 Assigning mandatory tags to VMs can help with cost management, resource management, access management, and automation. Mandatory tags can streamline operations and reduce the risk of mismanaging resources.
 
-**Resolution**
-(https://cloud.google.com/vpc/docs/add-remove-network-tags)
+**Resolution** [Add/Remove Tags](https://cloud.google.com/vpc/docs/add-remove-network-tags)
 
 
 ## Enable Log_disconnections DB Flag for PostgreSQL
