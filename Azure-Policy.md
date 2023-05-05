@@ -456,19 +456,7 @@ Azure Disk Encryption uses DM-Crypt for Linux and BitLocker for Windows to provi
 
 <!--- policy --->
 
-## Deny NSG Public Access to RDP port 3389
-**Risk:** **Critical**
 
-**Target:**<br/>
-[Network Security Group](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
-
-**Description**<br/>
-Block public access to ports to prevent network attacks and abuse associated with common ports related to particular application and service protocols, such as RDP to port 3389.
-
-**Resolution**<br/>
-[Block inbound port 3389](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
-
-<!--- policy --->
 
 ## Deny Public Access to UDP
 **Risk:** Critical<br/>
