@@ -2253,19 +2253,75 @@ Assigning a standard region to EFS resource is a best practice that can provide 
 [Amazon EFS](https://docs.aws.amazon.com/efs/latest/ug/how-it-works.html)
 
 ## Assign Standard Region to Elasticache Resource
+
 **Risk:** Low
+
+**Target:** Elasticache
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to Elasticache resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your Elasticache resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
 
 ## Assign Standard Region to Elastic IP Resource
+
 **Risk:** Low
+
+**Target:** Elastic IP
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to ElasticIP resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your Elastic resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
 
 ## Assign Standard Region to Elasticsearch Resource
+
 **Risk:** Low
+
+**Target:** Elastic Search
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to Elasticsearch resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. You can improve latency, ensure data compliance, and maintain application availability by choosing a region closest to your users and replicating your Elasticsearch resource across multiple regions. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
 
 ## Assign Standard Region to EMR Resource
+
 **Risk:** Low
 
+**Target:** EMR
+
+**Compliance:** 
+
+**Description**
+Assigning a standard region to EMR resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your EMR resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
+
+
 ## Assign Standard Region to Elastic Network Interfaces (ENI) Resource
+
 **Risk:** Low
+
+**Target:** ENI
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to ENI resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your ENI resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
 
 ## Assign Standard Region to RDS DB Resource
 **Risk:** Low
