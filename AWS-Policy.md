@@ -2091,7 +2091,18 @@ Minimizing the risk of network attacks is crucial when an EC2 instance has a rem
 
 
 ## Ensure That EC2 Instances Are Not Left in a Stopped State for More than 60 Days
+
 **Risk:** Low
+
+**Target:** EC2
+
+**Compliance:**
+
+**Description**
+EC2 instances should not be left in a stopped state for more than 60 days because it can result in increased costs due to storage charges, security vulnerabilities, compliance violations, and performance issues.
+
+**Resolution**
+[Stop and start your instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
 
 
 
@@ -2185,16 +2196,61 @@ Restricting full IAM access to non-admin roles is vital for adhering to the prin
 [Policies and permissions in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)
 
 ## Assign Standard Region to API Resource
+
 **Risk:** Low
+
+**Target:** API
+
+**Compliance:** 
+
+**Description**
+Assigning a standard region to an API resource is a best practice that brings several benefits, such as improved performance, compliance with regulations, disaster recovery, availability, and simplified management. It also helps organizations avoid legal or regulatory issues and maintain customer trust by ensuring data is stored in compliance with regulations. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions, and if assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Choosing a Region](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/select-region.html)
 
 ## Assign Standard Region to App ELB Resource
+
 **Risk:** Low
+
+**Target:** 
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to an App ELB (Elastic Load Balancer) resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region that is closest to your users and replicating your App ELB across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions, and if assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Configuring an Application Load Balancer](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environments-cfg-alb.html)
 
 ## Assign Standard Region to DynamoDB
+
 **Risk:** Low
 
+**Target:** DynamoDB
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to DynamoDB resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your DynamoDB across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Multi-Region replication for DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GlobalTables.html)
+
+
 ## Assign Standard Region to EFS Resource
+
 **Risk:** Low
+
+**Target:** EFS
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to EFS resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your EFS resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Amazon EFS](https://docs.aws.amazon.com/efs/latest/ug/how-it-works.html)
 
 ## Assign Standard Region to Elasticache Resource
 **Risk:** Low
