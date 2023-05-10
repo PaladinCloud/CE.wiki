@@ -573,7 +573,8 @@ To follow Amazon Security Best Practices and avoid the deployment of invalid SSL
 **Description**<br/>
 SSH (Secure Shell) port 22 should be restricted for inbound traffic from external IP addresses since unrestricted access could result in banner grabbing or brute force attacks. These risks can be minimized by configuring specific IP addresses for incoming connections.
 
-**Resolution:** [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
+**Resolution** 
+[Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
 ## Deny Public Access to EC2 Instances on Port 8080
