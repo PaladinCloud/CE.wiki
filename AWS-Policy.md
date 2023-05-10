@@ -1266,15 +1266,18 @@ Denying HTTP requests to S3 buckets is crucial for enhancing security, data priv
 [Create a bucket policy that explicitly denies access when SecureTransport:false](https://aws.amazon.com/premiumsupport/knowledge-center/s3-bucket-policy-for-config-rule/)
 
 ## Enable MFA Delete on S3 Bucket
-**Risk:** **Low**
+**Risk:** Low
 
-**Target:** [S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+**Target:** S3
+
+**Compliance:** CIS Amazon Web Services Foundations Benchmark v1.5.0
 
 **Description**<br/>
-Enabling MFA Delete on S3 buckets can help prevent accidental bucket deletions
+Enabling MFA (Multi-Factor Authentication) Delete on an S3 bucket can enhance security by adding an extra layer of authentication, ensuring compliance with regulations such as PCI DSS, protecting against data loss, and providing control over the deletion process.
 
 **Resolution**<br/>
-[Enable MFA Delete on S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/MultiFactorAuthenticationDelete.html)
+[Configuring MFA delete](https://docs.aws.amazon.com/AmazonS3/latest/userguide/MultiFactorAuthenticationDelete.html)
+
 
 ## Enable S3 Bucket Object-Level Logging for Read Events
 
@@ -1794,7 +1797,18 @@ To protect against malicious public data exposure, ensure that public access is 
 
 
 ## Assign Standard Region to EBS Volume
+
 **Risk:** Low
+
+**Target:** Volume
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to an EBS (Elastic Block Store) volume in AWS is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your volume across multiple regions, you can reduce latency and ensure data compliance, as well as maintain volume availability. Using a standard region can also simplify management and make it easier to maintain and scale your volume over time. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Mandatory Tags to ECS Cluster 
 **Risk:** High
