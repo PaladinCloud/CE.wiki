@@ -1,5 +1,5 @@
 # Overview
-This document describes the installation process of Paladin. Currently, Paladin is built to be deployed in AWS using managed services. There are 4 major components in Paladin:
+This document describes the installation process of Paladin Cloud. Currently, Paladin is built to be deployed in AWS using managed services. There are 4 major components in Paladin:
 * Paladin Rule Engine
 * Paladin Web Application (UI & APIs)
 * Paladin Inventory Collector
@@ -49,7 +49,7 @@ Our Installation Guide is available in two formats: Quick Installation and Stand
 Click [here](https://github.com/PaladinCloud/CE/wiki/Quick-Installation-Guide#quick-installation-guide) for the Quick Installation Guide with minimal instructions for those already comfortable with performing such installations.
 
 ## Standard Installation Guide
-Click [here](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#standard-installation-guide) for the Standard Installation Guide with detailed step-by-step instructions to install Paladin.
+Click [here](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#standard-installation-guide) for the Standard Installation Guide with detailed step-by-step instructions to install Paladin Cloud.
 
 ## Status
 If you need to check the status after deployment, use the following command:
@@ -58,11 +58,11 @@ If you need to check the status after deployment, use the following command:
 
 This command gives the list of resources deployed in AWS. It also gives DB details, user, password, and ALB URL.
 
-## Redeploy Paladin
-Please use the redeploy option to make changes and rerun the Install. Click [here](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin) for steps to Redeploy Paladin.
+## Redeploy Paladin Cloud
+Please use the redeploy option to make changes and rerun the Install. Click [here](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin) for steps to Redeploy Paladin Cloud.
  
 ## Uninstall
-If you need to remove Paladin, run the following command to uninstall Paladin.
+If you need to remove Paladin Cloud, run the following command to uninstall Paladin Cloud.
 
 `Sudo python3 manager.py destroy`
  
@@ -108,7 +108,7 @@ Along with the above errors, please verify the following:
 * If the issues persist, contact CommunitySupport@PaladinCloud.io or raise an issue [here](https://github.com/PaladinCloud/CE/issues/new/choose).
 
 ## Monitoring other Cloud Providers
-Paladin can monitor multiple AWS accounts. It can also monitor your Azure or GCP clouds. To enable these, please review the below guides.
+Paladin Cloud can monitor multiple AWS accounts. It can also monitor your Azure or GCP clouds. To enable these, please review the below guides.
 
 * [How to Connect to an AWS Account](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account)
 * [How to Connect to an Azure Account](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account)
@@ -118,10 +118,10 @@ Paladin can monitor multiple AWS accounts. It can also monitor your Azure or GCP
 AWS Fargate is not available in all AWS regions. Please visit [AWS Region Table](https://github.com/PaladinCloud/CE/wiki/Installation/_edit#region-specific-ami-ids) for more information on AWS regions and services.
 
 ## Important Links
-* [Upgrade Redeploy Paladin](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin)
-* [Scale Up Paladin Infrastructure](https://github.com/PaladinCloud/CE/wiki/Scale-Paladin-Infrastructure)
+* [Upgrade Redeploy Paladin Cloud](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin-Cloud)
+* [Scale Up Paladin Cloud Infrastructure](https://github.com/PaladinCloud/CE/wiki/Scale-Paladin-Cloud-Infrastructure)
 * [List of AWS Resources Created by the Installer](https://github.com/PaladinCloud/CE/wiki/List-of-AWS-Resources-Created-by-the-Installer)
 * [Changing the Scheduler Interval for Running the Jobs and Rules](https://github.com/PaladinCloud/CE/wiki/Changing-the-Scheduler-Interval-for-Running-the-Jobs-and-Rules)
 * [How to Add and Select AWS Authentication Mechanism](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism)
 * [Connecting to the Portal after the Installation](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation)
-* [Five Main Commands of Paladin](https://github.com/PaladinCloud/CE/wiki/Five-Main-Commands-of-Paladin)
+* [Five Main Commands of Paladin Cloud](https://github.com/PaladinCloud/CE/wiki/Five-Main-Commands-of-Paladin-Cloud)
