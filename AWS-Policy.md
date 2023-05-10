@@ -578,19 +578,21 @@ SSH (Secure Shell) port 22 should be restricted for inbound traffic from externa
 
 
 ## Deny Public Access to EC2 Instances on Port 8080
+
 **Risk:** Critical
 
 **Target:** EC2
+
 **Compliance:**
 
 **Description**<br/>
 Preventing public access to specific ports, including port 8080, can enhance security by decreasing the probability of cyber-attacks, guaranteeing compliance with regulations and standards, decreasing expenses associated with data transfer, and avoiding unintentional disclosure of confidential information. By regulating access to ports, you can decrease your EC2 instance's susceptibility to hacking and minimize the chances of unauthorized entry.
 
-
 **Resolution**<br/>
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 ## Deny Public Access to EC2 Instances on Port 138
+
 **Risk:** Critical
 
 **Target:** EC2
@@ -604,7 +606,8 @@ TCP port 139 and UDP ports 137 and 138 are used for NetBIOS name resolution (i.e
 [Update EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-security-groups.html)
 
 
-## Deny Public Access to EC2 Instances on Default SQL Browser Port 1434 
+## Deny Public Access to EC2 Instances on Default SQL Browser Port 1434
+ 
 **Risk:** Critical
 
 **Target:** EC2
