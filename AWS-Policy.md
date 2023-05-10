@@ -1307,16 +1307,17 @@ Enabling S3 bucket object-level logging for write events is important for securi
 
 ## Assign Standard Region to AWS Subnet
 
-**Risk: Low**
+**Risk:** Low
 
-**Target:** All Resources<br/>
+**Target:** Subnet
+
+**Compliance:**
 
 **Description**<br/>
-Restrict resource execution to default regions to avoid latency and cross-region execution
+Assigning a standard region to an AWS subnet is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, disaster recovery and availability, and network traffic optimization. By choosing a region closest to your users and replicating your subnet across multiple regions, you can reduce latency, ensure data compliance, and maintain subnet availability. Using a standard region can simplify management, optimize network traffic, and make maintaining and scaling your subnet easier over time.  If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**<br/>
-[Choose Default Region](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/select-region.html)
-Update identified resource region
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Clean Up Unused ELB
 
@@ -1624,8 +1625,19 @@ Assigning mandatory tags to ECS Task Definition can help with cost management, r
 **Resolution**
 [Tagging your Amazon ECS resources](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-using-tags.html)
 
-## Assign Standard Regions to Security Groups
+## Assign Standard Region to Security Groups
+
 **Risk:** Low
+
+**Target:** Security Groups
+
+**Compliance:**
+
+**Description**
+Assigning standard regions to security groups in AWS is a best practice that can provide several benefits, including improved security, compliance with regulations, simplified management, and disaster recovery and availability. Using a standard region, you can ensure that your security policies are consistently applied to your instances and comply with regional data processing requirements. Using a standard region can simplify management and make maintaining and scaling your security groups easier over time.  If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign User Permission Only through IAM Groups
 
@@ -2449,11 +2461,45 @@ Assigning a standard region to an RDS snapshot in AWS is a best practice that ca
 ## Assign Standard Region to Snapshot
 **Risk:** Low
 
+**Target:** Snapshot
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to a snapshot in AWS is a best practice that can provide several benefits, including disaster recovery and availability, improved performance, compliance with regulations, and simplified management. By replicating your snapshot across multiple regions, you can ensure its availability even during a regional outage. Choosing a region closest to your users can improve performance, and using a standard region can simplify management and ensure compliance with regulations. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
+
+
 ## Assign Standard Region to Stack
+
 **Risk:** Low
 
+**Target:** Stack
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to a stack in AWS CloudFormation is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your stack across multiple regions, you can reduce latency, ensure data compliance, and maintain stack availability. Using a standard region can simplify management and make maintaining and scaling your stack easier over time.  If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
+
+
 ## Assign Standard Region to SNS Topic
+
 **Risk:** Low
+
+**Target:** SNS Topic
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to an SNS topic in AWS is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your topic across multiple regions, you can reduce latency, ensure data compliance, and maintain topic availability. Using a standard region can simplify management and make maintaining and scaling your topics easier over time. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to EC2 Instance
 
@@ -2470,7 +2516,18 @@ Assigning a standard region to an EC2 instance in AWS is a best practice that ca
 [Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to S3 Buckets
+
 **Risk:** Low
+
+**Target:** S3
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to an S3 bucket in AWS is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, disaster recovery and availability, and potential cost savings. By choosing a region closest to your users and replicating your bucket across multiple regions, you can reduce latency, ensure data compliance, and maintain bucket availability. Using a standard region can also simplify management, lower costs, and make it easier to maintain and scale your buckets. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Deny Hosting Website or Redirecting Requests for S3 Bucket
 **Risk:** High
@@ -2902,8 +2959,6 @@ Sending all CloudWatch Events from all accounts to a dedicated ACCOUNTID default
 **Resolution**
 [Sending and Receiving Events Between AWS Accounts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/events/CloudWatchEvents-CrossAccountEventDelivery.html)
 
-## Assign Standard Region to Security Groups
-**Risk:** Low
 
 ## Assign Mandatory Tags to EC2 Instance
 
