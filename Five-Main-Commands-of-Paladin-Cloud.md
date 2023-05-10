@@ -1,15 +1,15 @@
-There are 5 main commands in Paladin:
+There are five main commands in Paladin Cloud:
  
 ## Install
 `Sudo python3 manager.py install`
 
-This command is used to Install Paladin.
+This command is used to Install Paladin Cloud.
 
 ## Redeploy
 
 `Sudo python3 manager.py redeploy`
 
-This command is used to upgrade the Paladin application to the latest version.
+This command is used to upgrade the Paladin Cloud application to the latest version.
 
 ## Upgrade
 
@@ -27,4 +27,4 @@ This command gives the list of resources deployed in AWS. It also gives DB detai
 
 `Sudo python3 manager.py destroy`
 
-This command is used to uninstall the Paladin application.
+This command is used to uninstall the Paladin Cloud application.
