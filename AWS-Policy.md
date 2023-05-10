@@ -1643,7 +1643,18 @@ Assigning user permissions through IAM groups simplifies management, promotes co
 
 
 ## Assign Standard Region to VPC Resource
+
 **Risk:** Low
+
+**Target:** VPC
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to VPC resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your VPC resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Deny Public Access to any Port
 
@@ -1886,7 +1897,18 @@ To reduce the cost of your monthly AWS bill, it's recommended to identify any Am
 [Delete an Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-delete.html)
 
 ## Assign Standard Region to KMS Resource
+
 **Risk:** Low
+
+**Target:** KMS
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to KMS resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your KMS resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Mandatory Tags to Classic ELB
 **Risk:** High
@@ -2207,7 +2229,7 @@ Restricting full IAM access to non-admin roles is vital for adhering to the prin
 Assigning a standard region to an API resource is a best practice that brings several benefits, such as improved performance, compliance with regulations, disaster recovery, availability, and simplified management. It also helps organizations avoid legal or regulatory issues and maintain customer trust by ensuring data is stored in compliance with regulations. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions, and if assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**
-[Choosing a Region](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/select-region.html)
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to App ELB Resource
 
@@ -2221,7 +2243,7 @@ Assigning a standard region to an API resource is a best practice that brings se
 Assigning a standard region to an App ELB (Elastic Load Balancer) resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region that is closest to your users and replicating your App ELB across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions, and if assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**
-[Configuring an Application Load Balancer](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environments-cfg-alb.html)
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to DynamoDB
 
@@ -2235,7 +2257,7 @@ Assigning a standard region to an App ELB (Elastic Load Balancer) resource is a 
 Assigning a standard region to DynamoDB resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your DynamoDB across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**
-[Multi-Region replication for DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GlobalTables.html)
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 
 ## Assign Standard Region to EFS Resource
@@ -2250,7 +2272,7 @@ Assigning a standard region to DynamoDB resource is a best practice that can pro
 Assigning a standard region to EFS resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your EFS resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**
-[Amazon EFS](https://docs.aws.amazon.com/efs/latest/ug/how-it-works.html)
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to Elasticache Resource
 
@@ -2278,7 +2300,7 @@ Assigning a standard region to Elasticache resource is a best practice that can 
 Assigning a standard region to ElasticIP resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your Elastic resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**
-[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to Elasticsearch Resource
 
@@ -2292,7 +2314,7 @@ Assigning a standard region to ElasticIP resource is a best practice that can pr
 Assigning a standard region to Elasticsearch resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. You can improve latency, ensure data compliance, and maintain application availability by choosing a region closest to your users and replicating your Elasticsearch resource across multiple regions. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**
-[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to EMR Resource
 
@@ -2306,7 +2328,7 @@ Assigning a standard region to Elasticsearch resource is a best practice that ca
 Assigning a standard region to EMR resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your EMR resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**
-[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 
 ## Assign Standard Region to Elastic Network Interfaces (ENI) Resource
@@ -2321,16 +2343,50 @@ Assigning a standard region to EMR resource is a best practice that can provide 
 Assigning a standard region to ENI resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your ENI resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
 
 **Resolution**
-[Choosing regions and availability zones](https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/RegionsAndAZs.html)
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to RDS DB Resource
+
 **Risk:** Low
+
+**Target:** RDS DB
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to RDS DB resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your RDS DB resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
+
 
 ## Assign Standard Region to Redshift Resource
+
 **Risk:** Low
 
+**Target:** Redshift
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to Redshift resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your Redshift resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
+
 ## Assign Standard Region to ASG Resource
+
 **Risk:** Low
+
+**Target:** ASG
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to ASG resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your ASG resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to Classic ELB Resource
 **Risk:** Low
