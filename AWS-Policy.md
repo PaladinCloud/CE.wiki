@@ -2389,16 +2389,62 @@ Assigning a standard region to ASG resource is a best practice that can provide 
 [Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to Classic ELB Resource
+
 **Risk:** Low
+
+**Target:** Classic ELB
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to Classic ELB resource is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, and disaster recovery and availability. By choosing a region closest to your users and replicating your Classic ELB resource across multiple regions, you can improve latency, ensure data compliance, and maintain application availability. Additionally, a policy can be configured to define the customer's intent to create their assets in specific regions. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to Lambda
+
 **Risk:** Low
+
+**Target:** Lambda
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to a Lambda function in AWS is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, disaster recovery and availability, and potential cost savings. By choosing a region closest to your users and replicating your Lambda function across multiple regions, you can reduce latency, ensure data compliance, and maintain application availability. Using a standard region can simplify management and lower costs, making it an important best practice for many organizations. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
+
 
 ## Assign Standard Region to Launchconfig
+
 **Risk:** Low
 
+**Target:** Launch Config
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to a Launch Configuration in AWS is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, disaster recovery and availability, and consistency. By choosing a region closest to your users and replicating your instances across multiple regions, you can reduce latency, ensure data compliance, and maintain instance availability. Using a standard region can simplify management, ensure consistency, and simplify troubleshooting and managing instances, making it an important best practice for many organizations. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
+
+
 ## Assign Standard Region to RDS Snapshot
+
 **Risk:** Low
+
+**Target:** RDS Snapshot
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to an RDS snapshot in AWS is a best practice that can provide several benefits, including disaster recovery and availability, improved performance, compliance with regulations, and simplified management. You can ensure database availability even during a regional outage by replicating your RDS snapshot across multiple regions. Choosing a region closest to your users can improve performance, and using a standard region can simplify management and ensure compliance with regulations. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy. If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to Snapshot
 **Risk:** Low
@@ -2410,7 +2456,18 @@ Assigning a standard region to ASG resource is a best practice that can provide 
 **Risk:** Low
 
 ## Assign Standard Region to EC2 Instance
+
 **Risk:** Low
+
+**Target:** EC2
+
+**Compliance:**
+
+**Description**
+Assigning a standard region to an EC2 instance in AWS is a best practice that can provide several benefits, including improved performance, compliance with regulations, simplified management, disaster recovery and availability, and potential cost savings. By choosing a region closest to your users and replicating your instances across multiple regions, you can reduce latency, ensure data compliance, and maintain instance availability. Using a standard region can simplify management, lower costs, and make maintaining and scaling your instances easier.  If assets are created in other regions, a notification or alert is generated for those assets to bring them into compliance with the policy.
+
+**Resolution**
+[Managing AWS Regions](https://docs.aws.amazon.com/general/latest/gr/rande-manage.html)
 
 ## Assign Standard Region to S3 Buckets
 **Risk:** Low
