@@ -282,7 +282,7 @@
 </details>
 
 ## Enable MFA for Root User
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** Account
 
@@ -296,7 +296,7 @@ It is strongly recommended to enable Multi-Factor Authentication (MFA) for the R
 
 
 ## Encrypt EBS Volume
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** Volume
 
@@ -309,7 +309,7 @@ To meet security and compliance standards, it is important to ensure that all yo
 [Enable EBS Encryption](https://docs.aws.amazon.com/cli/latest/reference/ec2/enable-ebs-encryption-by-default.html)
 
 ## Encrypt EFS
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** Elastic File System
 
@@ -398,7 +398,7 @@ Restricting internet access to the Security Group with SSH Port 22 enhances secu
 
 
 ## Deny Security Group Public Access to RDP Port 3389
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
 
@@ -602,7 +602,7 @@ TCP port 139 and UDP ports 137 and 138 are used for NetBIOS name resolution (i.e
 
 
 ## Deny Public Access to EC2 Instances on Default SQL Browser Port 1434 
-**Risk: Critical**
+**Risk:** Critical
 
 **Target:** EC2
 
