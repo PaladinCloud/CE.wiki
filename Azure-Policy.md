@@ -1086,7 +1086,20 @@ Enabling log alerts for account deletion of virtual machines (VMs) in Microsoft 
 
 
 ## Enable the HTTP/2 protocol Azure App Service Web Applications
-**Risk: Low**
+
+**Risk:** Low
+
+**Target:** Web App
+
+**Compliance:** CIS Microsoft Azure Foundations Benchmark v1.5.0
+
+**Description**
+Enabling the HTTP/2 protocol for Azure App Service web applications can improve performance by reducing page load times, improving security with mandatory SSL/TLS encryption, ensuring compatibility with modern web browsers, and providing SEO benefits by improving search engine rankings.
+
+**Resolution**
+[HTTP/2 support in Azure App Service](https://azure.microsoft.com/en-in/blog/announcing-http-2-support-in-azure-app-service/#:~:text=HTTP%2F2%20is%20disabled%20by,or%202.0%20by%20your%20needs.)
+
+HTTP/2 support in Azure App Service
 
 ## Configure 'Send Scan Report to' within Vulnerability Assessment under SQL Server
 
@@ -1518,10 +1531,36 @@ Enabling Trusted Microsoft Services to access your storage account provides seam
 
 
 ## Define Authorized IP Ranges for AKS API Server
-**Risk: Low**
+
+**Risk:** Low
+
+**Target:** Kubernetes
+
+**Compliance:**
+
+**Description**
+Defining authorized IP ranges for the AKS API server is a security best practice that limits access to authorized clients, helps comply with regulatory requirements, optimizes resource utilization, and reduces data transfer and network usage costs.
+
+**Resolution**
+[Secure access to the API server using authorized IP address ranges in Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/api-server-authorized-ip-ranges)
+
+
 
 ## Enable Add-on Policies for AKS
+
 **Risk:** Low
+
+**Target:** Kubernetes
+
+**Compliance:**
+
+**Description**
+Enabling add-on policies for AKS can enhance security by enforcing best practices, improving the management of resources and workloads, enabling better monitoring of cluster health and performance, and providing automation capabilities for tasks and processes within the cluster.
+
+**Resolution**
+[Understand Azure Policy for Kubernetes clusters](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-for-kubernetes)
+
+
 
 ## Enable Auto-Provisioning Policy for Defender Log Analytics Agent
 
@@ -1538,10 +1577,37 @@ Enabling 'Auto-Provisioning Policy for Defender Log Analytics Agent' streamlines
 [Deploy the Azure Monitor Agent to protect your servers with Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/auto-deploy-azure-monitoring-agent)
 
 ## Disable Kubernetes Dashboard
+
 **Risk:** Low
 
+**Target:** Kubernetes
+
+**Compliance:** 
+
+**Description**
+Disabling the Kubernetes Dashboard is a security best practice that helps control access, reduce the attack surface, and optimize resource utilization, and it is a recommended best practice by the Kubernetes community.
+
+**Resolution**
+[Access the Kubernetes Dashboard in Azure Stack Hub](https://learn.microsoft.com/en-us/azure-stack/user/azure-stack-solution-template-kubernetes-dashboard?view=azs-2206)
+
+
+
+
 ## Enable Private Cluster for AKS
-**Risk: Low**
+
+**Risk:** Low
+
+**Target:** Kubernetes
+
+**Compliance:** 
+
+**Description**
+Enabling private clusters for AKS can improve security by isolating the Kubernetes API server, reducing the attack surface by eliminating the need for public IPs and load balancers, helping with compliance, and providing better network performance for Kubernetes workloads.
+
+**Resolution**
+[Public and Private AKS Clusters Demystified](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/public-and-private-aks-clusters-demystified/ba-p/3716838)
+
+
 
 ## Remove Custom Owner Roles
 
