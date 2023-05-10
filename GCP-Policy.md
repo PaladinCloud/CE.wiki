@@ -1263,7 +1263,19 @@ Enabling integrity monitoring for Shielded Google Kubernetes Engine (GKE) nodes 
 [Monitoring integrity on Shielded VMs](https://cloud.google.com/compute/shielded-vm/docs/integrity-monitoring)
 
 ## Remove User Options Database Flag for Cloud SQL SERVER Instance
+
 **Risk:** Low
+
+**Target:** CloudSQL SQL Server
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
+
+**Description**
+Removing the user options database flag for Cloud SQL SERVER instance can improve security by preventing unauthorized changes, improve stability by avoiding changes that can cause issues, help with compliance by ensuring all options and settings are monitored by the database administrator, and promote standardization of the database environment.
+
+**Resolution**
+[Configure database flags](https://cloud.google.com/sql/docs/sqlserver/flags)
+
 
 ## Configure API Restriction for API Keys
 
