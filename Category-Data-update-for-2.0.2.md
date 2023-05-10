@@ -1,5 +1,5 @@
 We have updated the Policy Categories in version 2.0.0. 
-There is already trend data being collected for old categories in elastic search. To update the existing data, users need to run below queries to update the data pertaining to old categories.
+There is already trend data being collected for old categories in elastic search. To update the existing data, users need to run the below queries to update the data pertaining to old categories.
 
 Please follow the below steps to execute the queries:
 
@@ -71,5 +71,5 @@ POST aws,gcp,azure/_update_by_query
 }}
 ```
 
-Please update the above indices with the clouds you are monitoring. For e.g, remove and `azure` and `gcp` from the post request, if you are monitoring only AWS.
+Please update the above indices with the clouds you are monitoring. For e.g., remove `azure` and `gcp` from the post request if you are monitoring only AWS.
 
