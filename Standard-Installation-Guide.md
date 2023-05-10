@@ -1,6 +1,6 @@
-This document describes the detailed installation process of installing Paladin on AWS Cloud. If you are looking for a Quick Installation, click [here](https://github.com/PaladinCloud/CE/wiki/Quick-Installation-Guide#quick-installation-guide).
+This document describes the detailed installation process of installing Paladin Cloud on AWS Cloud. If you are looking for a Quick Installation, click [here](https://github.com/PaladinCloud/CE/wiki/Quick-Installation-Guide#quick-installation-guide).
 
-## Install and Deploy Paladin
+## Install and Deploy Paladin Cloud
 Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your region, copy the AMI from any other region (listed in the table below) before launching the machine. 
 
 ### Region-Specific AMI IDs
@@ -47,7 +47,7 @@ This opens the EC2 dashboard.
 7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
 8. You are now logged into your AWS Instance.
 
-## Install Paladin
+## Install Paladin Cloud
 1. Change the directory using the command CD to the **CE** directory.
 2. Navigate to Releases and copy the latest release(tag) number from here [page](https://github.com/PaladinCloud/CE/releases/latest).
 3. Fetch the tags
@@ -76,16 +76,16 @@ This opens the EC2 dashboard.
    - Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
 
 
-7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project) details in local.py to monitor them using Paladin. 
+7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project) details in local.py to monitor them using Paladin Cloud. 
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. 
 Amazon Cognito requires an SSL for the callback to function, so an SSL is required.
 Since Paladin Cloud installs in AWS, at a minimum, you will need to add the ```Account ID``` and ```Account Name``` for the AWS account Paladin Cloud is installed in.
 
-Paladin supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. You can select the suitable mode of deployment.
+Paladin Cloud supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. You can select the suitable mode of deployment.
 
-10. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin) to check and copy the configuration for the deployment mode you want to select.
+10. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud) to check and copy the configuration for the deployment mode you want to select.
 
 9. Add a Cognito Admin User Email ID and a unique domain name
 ```
