@@ -1,5 +1,5 @@
 ## AutoFix
-AutoFix remediates cloud resources violation detected by PaladinCloud. PaladinCloud provides an AutoFix feature that reduces the time to respond to/repair a policy violation. PaladinCloud provides auto-fixes to correct resource misconfiguration and the email notification on auto-fix done on cloud resources.
+AutoFix remediates cloud resources violation detected by Paladin Cloud. PaladinCloud provides an AutoFix feature that reduces the response time to/repair a policy violation. PaladinCloud provides auto-fixes to correct resource misconfiguration and the email notification on auto-fix done on cloud resources.
 By default AutoFix for a policy is disabled, [Use How to enable Autofix ](https://github.com/PaladinCloud/CE/wiki/Enable-Autofix)
 
 ## List of Policies provided with AutoFix 
@@ -27,11 +27,11 @@ By default AutoFix for a policy is disabled, [Use How to enable Autofix ](https:
 
      **IAM Role Changes**
 
-       The account where PaladinCloud is installed is called base account. The accounts that are monitored by PaladinCloud is called client account.
+       The account where PaladinCloud is installed is called the base account. The accounts that are monitored by PaladinCloud is called client account.
 
         Client Account Change:
-          Create an IAM role named paladincloud and attach an Inline policy to delete security group. Allow paladincloud from the base account to 
-           assume  this role. Sample Inline policy and trust configuration for paladincloud role is here
+          Create an IAM role named paladincloud and attach an Inline policy to delete the security group. Allow paladincloud from the base account to 
+           assume this role. Sample Inline policy and trust configuration for the Paladin Cloud role is here:
 
            Inline Policy: 
                    `{
@@ -59,7 +59,7 @@ By default AutoFix for a policy is disabled, [Use How to enable Autofix ](https:
                  }]
               }`
 
-        Base Account Change: Fetch client account paladincloud role arn and update / add paladincloud policy which is associated with paladincloud role in Base account. Sample paladincloud policy
+        Base Account Change: Fetch client account Paladin Cloud role arn and update/add Paladin Cloud policy associated with paladincloud role in Base account. Sample Paladin Cloud policy
           
          `{
            "Version":"2012-10-17",
