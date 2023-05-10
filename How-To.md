@@ -12,7 +12,7 @@
 
 
 [**Configure the UI**](https://github.com/PaladinCloud/CE/wiki/Configure-the-UI)<br/>
-[**Deploy Paladin**](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin)<br/>
+[**Deploy Paladin Cloud**](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin)<br/>
 [**Dev and Build UI**](https://github.com/PaladinCloud/CE/wiki/Dev-and-Build-the-UI)<br/>
 
 [**Scale Paladin Cloud Infrastructure**](https://github.com/PaladinCloud/CE/wiki/Scale-Paladin-Infrastructure)<br/>
@@ -21,7 +21,7 @@
 [**Select AWS Authentication Mechanism**](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism)
 
 
-[**Upgrade/Redeploy Paladin**](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin)
+[**Upgrade/Redeploy Paladin Cloud**](https://github.com/PaladinCloud/CE/wiki/Upgrade-or-Redeploy-Paladin)
 
 ## Community Support
 Don't see what you are looking for? Ask the [Paladin Cloud](http://paladincloudcommunity.slack.com/) community. 
