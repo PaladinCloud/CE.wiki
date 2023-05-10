@@ -1,8 +1,8 @@
 ### Adding GCP projects to Monitor
 
-* Paladin utilizes Service Principals to enable GCP data collection. A Service Principal must be provisioned in one project and needs to have read access to the services in the project(s) to be monitored.
+* Paladin Cloud utilizes Service Principals to enable GCP data collection. A Service Principal must be provisioned in one project and needs to have read access to the services in the project(s) to be monitored.
 
-    * To enable GCP Compliance in Paladin, configure the below parameters in local.py follows:
+    * To enable GCP Compliance in Paladin Cloud, configure the below parameters in local.py follows:
 
         - Step1: Set ENABLE_GCP = True
         - Step2: Add GCP projects as shown below:
