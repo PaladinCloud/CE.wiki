@@ -1,6 +1,6 @@
-This document describes the quick installation process of Paladin on AWS Cloud. If you need detailed instructions, use the [Standard Installation Guide](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#standard-installation-guide).
+This document describes the quick installation process of Paladin Cloud on AWS Cloud. If you need detailed instructions, use the [Standard Installation Guide](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide#standard-installation-guide).
 
-# Install and Deploy Paladin
+# Install and Deploy Paladin Cloud
 Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your region, copy the AMI from any other region (listed in the table below) before launching the machine. 
 
 ### Region-Specific AMI IDs
@@ -41,15 +41,15 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
 
    - Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly. 
 
-9. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Account) details in local.py to monitor them using Paladin. Since Paladin Cloud installs in AWS, at a minimum, you should add the ```Account ID``` and ```Account Name``` for the AWS account Paladin Cloud is installed in.
+9. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Account), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Account) details in local.py to monitor them using Paladin Cloud. Since Paladin Cloud installs in AWS, at a minimum, you should add the ```Account ID``` and ```Account Name``` for the AWS account Paladin Cloud is installed in.
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. 
 Amazon Cognito requires an SSL for the callback to function, so an SSL is required.
 
-Paladin supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. You can select the suitable mode of deployment.
+Paladin Cloud supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. You can select the suitable mode of deployment.
 
-10. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin) to check and copy the configuration for the deployment mode you want to select.
+10. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud) to check and copy the configuration for the deployment mode you want to select.
 11. Add a Cognito Admin User Email ID and a unique domain name
 ```
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
