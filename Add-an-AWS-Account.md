@@ -1,5 +1,5 @@
 ### Adding New AWS Accounts to Monitor
-1. **IAM Role Changes** - the account where Paladin is installed is called the **base account**. The accounts that are monitored by Paladin are called the **client account**.
+1. **IAM Role Changes** - the account where Paladin Cloud is installed is called the **base account**. The accounts monitored by Paladin Cloud are called the **client account**.
 
   * Client Account Change: Create an IAM role named **paladincloud_ro** and attach ReadOnlyAccess, AmazonGuardDutyReadOnlyAccess & AWSSupportAccess policies. Allow **paladincloud_ro** from the base account to assume this role. Sample trust configuration for **paladincloud_ro** role is here
     ```
@@ -38,7 +38,7 @@
 ```
 3. **Cloudwatch Rule Changes**
 
-  * If you don't want to redeploy, cloudwatch rules need to be modified with the AWS accountInfo. Update "**accountinfo**" value (in Constant (JSON text) of cloudwatch rule) with new client account info in cloudwatch rule named "**AWS-Data-Collector**". Account info should contain the account id and account name.
+  * If you don't want to redeploy, cloudwatch rules must be modified with the AWS accountInfo. Update "**accountinfo**" value (in Constant (JSON text) of cloudwatch rule) with new client account info in cloudwatch rule named "**AWS-Data-Collector**". Account info should contain the account id and account name.
 
     A sample configuration is:
 
