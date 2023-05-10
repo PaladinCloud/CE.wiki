@@ -327,9 +327,11 @@ Encrypting your EFS file systems is strongly advised to safeguard your data and 
 
 ## Enable CloudTrail for Multi-Region
 
-**Risk:** Medium,
+**Risk:** Medium
 
 **Target:** Account
+
+**Compliance:**
 
 **Description**<br/>
 AWS CloudTrail is an AWS service that helps you enable governance, compliance, and operational and risk auditing of your AWS account. Actions taken by a user, role, or an AWS service are recorded as events in CloudTrail. Events include actions taken in the AWS Management Console, AWS Command Line Interface, and AWS SDKs and APIs.
