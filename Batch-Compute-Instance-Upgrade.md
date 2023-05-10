@@ -1,18 +1,18 @@
 By default, Paladin Cloud uses the `m5.xlarge` instances to run the jobs using the AWS Batch service. Starting release 1.5.2, users can modify the batch compute instance type via the installer.
 
-Just so you know, AWS Batch won't allow modifying the resources once created. Users need to destroy the Batch services before upgrading the compute instance type. We have added missing tags to Batch resources in release 1.5.2. Because the Batch won't allow any modifications, users need to destroy the Batch resources. Please note that this erases the past history of runs. 
+AWS Batch won't allow modifying the resources once created. Users need to destroy the Batch services before upgrading the compute instance type. We have added missing tags to Batch resources in release 1.5.2. Because the Batch won't allow any modifications, users must destroy the Batch resources. Please note that this erases the past history of runs. 
 
 If there is a need to upgrade the instance type or you are upgrading to release 1.5.2, please follow the below steps: 
  
 * step1:- deletion job-queue
-   * aws batch update-job-queue --job-queue paladincloud-data --state DISABLED --region (region where Paladin installed)
+   * aws batch update-job-queue --job-queue paladincloud-data --state DISABLED --region (region where Paladin Cloud installed)
    * aws batch delete-job-queue --job-queue paladincloud-data --region <region>
-   * aws batch update-job-queue --job-queue paladincloud-rule-engine --state DISABLED --region (region where Paladin installed)
+   * aws batch update-job-queue --job-queue paladincloud-rule-engine --state DISABLED --region (region where Paladin Cloud installed)
    * aws batch delete-job-queue --job-queue paladincloud-rule-engine --region <region>
 
 * step2:- deletion compute-environment
-   * aws batch update-compute-environment --compute-environment paladincloud --state DISABLED --region (region where Paladin installed)
-   * aws batch delete-compute-environment --compute-environment paladincloud --region (region where Paladin installed)
+   * aws batch update-compute-environment --compute-environment paladincloud --state DISABLED --region (region where Paladin Cloud installed)
+   * aws batch delete-compute-environment --compute-environment paladincloud --region (region where Paladin Cloud installed)
 
 * step3:- 
   update the local.py file to use desired batch instance type
