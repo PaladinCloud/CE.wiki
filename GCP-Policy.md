@@ -472,65 +472,49 @@ Disabling the 3625 (trace flag) database flag for a Cloud SQL Server instance is
 
 
 ## Disable Local_infile DB Flag for Cloud SQL
-**Risk: Low**<br/>
 
-**Target:** [MySQL SERVER](https://cloud.google.com/sql/docs/mysql/features)<br/>
+**Risk:** Low
+
+**Target:** CloudSQL MySQL Server
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Ensure that the "local_infile" database flag is disabled for your Google Cloud MySQL database instances, in order to follow data security best practices
+Disabling the local_infile database flag for Cloud SQL is a security best practice that can help prevent SQL injection attacks, comply with regulatory requirements, mitigate the risk of data loss or modification, and is a recommended best practice by Google and the MySQL community.
 
 **Resolution:**<br/>
-1.Navigate cloud sql instances at https://console.cloud.google.com/sql/instances<br/>
-2.Click Filter tree box, select Type and MySQL<br/>
-3.Click the database you want to reconfigure<br/>
-4.In the navigation panel, select Overview<br/>
-5.Click on Edit button<br/>
-6.In the Configuration options, click on Flags<br/>
-7.Find the local_infile flag and turn it off by selecting off from the flag configuration dropdown list<br/>
-8.Click Save to apply the configuration changes.<br/>
+[Configure database flags](https://cloud.google.com/sql/docs/mysql/flags)
 
-**Reference:** https://cloud.google.com/sql/docs/mysql/flags
 
 ## Enable the log_hostname DB Flag for Postgres and Cloud SQL
-**Risk: Low**<br/>
 
-**Target:** [Postgres SERVER](https://cloud.google.com/sql/docs/postgres/features)<br/>
+**Risk:** Low<br/>
+
+**Target:** CloudSQL Postgres
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Ensure that the "log_hostname" database flag is disabled for your Google Cloud Postgres database instances, in order to follow data security best practices
+Enabling the log_hostname flag for Postgres and Cloud SQL can improve logging by providing additional context, enhance security by identifying unauthorized connections, aid in performance tuning, and provide additional benefits such as cost optimization in Cloud SQL by tracking which applications are accessing the database.
 
 **Resolution:**<br/>
-1.Navigate cloud sql instances at https://console.cloud.google.com/sql/instances<br/>
-2.Click Filter tree box, select Type and Postgres<br/>
-3.Click the database you want to reconfigure<br/>
-4.In the navigation panel, select Overview<br/>
-5.Click on Edit button<br/>
-6.In the Configuration options, click on Flags<br/>
-7.Find the log_hostname flag and turn it on by selecting on from the flag configuration dropdown list<br/>
-8.Click Save to apply the configuration changes.<br/>
-
-**Reference:** https://cloud.google.com/sql/docs/postgres/flags
+[Configure database flags](https://cloud.google.com/sql/docs/mysql/flags)
 
 
 ## Enable Log_connections DB Flag for PostgreSQL
-**Risk: Low**<br/>
 
-**Target:** [Postgres SERVER](https://cloud.google.com/sql/docs/postgres/features)<br/>
+**Risk:** Low<br/>
+
+**Target:** CloudSQL Postgres 
+
+**Compliance:** CIS Google Cloud Platform Foundation Benchmark v1.3.0
 
 **Description:**
-Ensure that "log_connections" database flag is enabled for your Google Cloud PostgreSQL database instances. The "log_connections" flag causes each attempted connection to the database instance to be logged, including successful client authentication request
+Enabling the log_connections flag in PostgreSQL can improve troubleshooting, security, performance tuning, and compliance by providing a record of connections made to the database, helping to identify issues related to the number of connections, and providing an audit trail for regulatory compliance.
 
 **Resolution:**<br/>
-1.Navigate cloud sql instances at https://console.cloud.google.com/sql/instancess<br/>
-2.Click Filter tree box, select Type and PostGres <br/>
-3.Click the database you want to reconfigure<br/>
-4.In the navigation panel, select Overview<br/>
-5.Click on Edit button<br/>
-6.In the Configuration options, click on Flags<br/>
-7.Find the Log_connections flag and turn it off by selecting off from the flag configuration dropdown list<br/>
-8.Click Save to apply the configuration changes.<br/>
+[Configure database flags](https://cloud.google.com/sql/docs/mysql/flags)
 
-**Reference:** https://cloud.google.com/sql/docs/postgres/flags
 
 ## Enforce Cloud SQL Incoming Connections To Use SSL
 **Risk: Medium**<br/>
@@ -1047,7 +1031,19 @@ Disabling client certificate authentication for GKE clusters is an important sec
 [Authenticating to the Kubernetes API server](https://cloud.google.com/kubernetes-engine/docs/how-to/api-server-authentication#:~:text=To%20stop%20using%20client%20certificate,legacy%20GKE%20client%20certificate%20issuance.)
 
 ## Disable Kubernetes Web UI
+
 **Risk:** Low
+
+**Target:** GKE Cluster
+
+**Compliance:** CIS Google Kubernetes Engine (GKE) Benchmark v1.3.0 DRAFT PDF
+
+**Description**
+Disabling the Kubernetes Web UI (Dashboard) is a security best practice that can help control access, reduce the attack surface, and optimize the resource utilization of a Kubernetes cluster. It is also a recommended best practice by the Kubernetes community.
+
+**Resolution**
+[Harden your cluster's security](https://cloud.google.com/kubernetes-engine/docs/how-to/hardening-your-cluster)
+
 
 ## Enable Cloud Logging and Monitoring for GKE Cluster
 
