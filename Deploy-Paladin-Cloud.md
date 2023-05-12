@@ -4,11 +4,11 @@ Paladin Cloud supports three modes of deployment: HTTP, HTTPS internal, and HTTP
 
 To deploy Paladin Cloud internally using HTTP, 
 
-1. Check out the chore/http_deployment_fix branch:
+1. Check out the chore/s3_fix_v2.0.2 branch:
 
     `git pull`
 
-    `git checkout chore/http_deployment_fix`
+    `git checkout chore/s3_fix_v2.0.2`
 
 2. Update the following variables in your local.py:
 
@@ -61,6 +61,7 @@ Follow these steps to generate a self-signed certificate:
 2. Generate a certificate using the private key. Fill in the required fields randomly, except for the Common Name, which should be either 
 
     `*.amazonaws.com or your valid domain name:`
+
     `$ openssl req -new -x509 -nodes -sha256 -days 365 -key my-   private-key.pem -outform PEM -out my-certificate.pem`
 
 3. Import the self-signed certificate to ACM:
