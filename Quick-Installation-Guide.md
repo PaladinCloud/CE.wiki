@@ -38,7 +38,6 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
     "SUBNETS": ["subnet-1", "subnet-2"]
    }
    AWS_REGION = "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY"
-
 ```
    - Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
 
