@@ -32,10 +32,13 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
 8. Update **settings/local.py** file with the following values:
 
 ```
-   VPC ID
-   VPC CIDR
-   SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
-   AWS_REGION="Region you are installing from"
+   VPC = {
+    "ID": "vpc-1",
+    "CIDR_BLOCKS": ["10.0.0.0/16"],
+    "SUBNETS": ["subnet-1", "subnet-2"]
+   }
+   AWS_REGION = "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY"
+
 ```
    - Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
 
