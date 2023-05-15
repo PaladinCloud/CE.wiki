@@ -62,11 +62,11 @@ Follow these steps to generate a self-signed certificate:
 
     `*.amazonaws.com or your valid domain name:`
 
-    `$ openssl req -new -x509 -nodes -sha256 -days 365 -key my-   private-key.pem -outform PEM -out my-certificate.pem`
+    `$ openssl req -new -x509 -nodes -sha256 -days 365 -key my-private-key.pem -outform PEM -out my-certificate.pem`
 
 3. Import the self-signed certificate to ACM:
 
-    `$ aws acm import-certificate --certificate file://my-/  certificate.pem --private-key file://my-private-key.pem --region 
+    `$ aws acm import-certificate --certificate file://my-certificate.pem --private-key file://my-private-key.pem 
     <AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY>`
 
 Once the certificate is imported to ACM, copy the ARN of the certificate.
