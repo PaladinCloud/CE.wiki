@@ -40,6 +40,7 @@ PaladinCloud-Installer with all the required prerequisites installed. Refer to t
 * AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account. This permission/role is used to [select the authentication type](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) within local.py before installation.
 * Make sure that the docker service is running during the installation time.
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB.
+* You need to have minimum two subnets
 
 **Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket [here](https://github.com/PaladinCloud/CE/issues/new/choose).
 
