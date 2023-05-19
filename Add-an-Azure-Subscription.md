@@ -1,6 +1,6 @@
 ## Adding Azure Subscriptions to Monitor
 
-Adding Azure subscriptions to your monitoring solution requires creating an App Registration and obtaining the client ID, tenant ID, and secret value for authentication and configuration in each tenant. Paladin Cloud utilizes Service Principals to enable Azure data collection. A Service Principal must be provisioned in each tenant to have read access to the services in subscriptions to be monitored. 
+Adding Azure subscriptions to your monitoring solution requires creating an App Registration and obtaining the client ID, tenant ID, and secret value for authentication and configuration in each tenant. Paladin Cloud utilizes Service Principals to enable Azure data collection. A **Service Principal** must be provisioned in each tenant to have **read access** to the services in subscriptions to be monitored. 
 
 ### Provide Read Access to the Service Principal
 
