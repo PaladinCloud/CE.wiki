@@ -32,8 +32,7 @@
 
 The downloaded file contains the GCP credential, which needs to be updated in local.py
 
-**Phase 2** 
-Enabling API's 
+**Phase 2 Enabling API's**
 
 1. Search for API and service 
 
