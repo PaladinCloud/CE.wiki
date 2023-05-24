@@ -4,6 +4,23 @@
 
 * Please follow the steps below to obtain credentials from the GCP project to be added to local.py
 
+**Phase 1**
+
+1. Log in to the GCP console 
+
+1. Navigate to IAM and ADMIN
+1. Select **Service Account** 
+1. Update the service account name and click **Done** 
+1. Under **Grant this service account access to project** choose **Owner**
+1. Click **Done**
+1. Click on the service account you have created, and under **Add Keys**, click **Create new key**
+1. Select **JSON**
+The downloaded file contains the GCP credential, which needs to be updated in local.py
+
+**Phase 2** 
+Enabling API's 
+1. Search for API and service 
+1. Enable the below-listed APIs 
 
 * To enable GCP Compliance in Paladin Cloud, configure the below parameters in local.py follows:
 
