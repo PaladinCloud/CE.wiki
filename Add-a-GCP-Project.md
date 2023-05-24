@@ -8,19 +8,44 @@
 
 1. Log in to the GCP console 
 
-1. Navigate to IAM and ADMIN
-1. Select **Service Account** 
-1. Update the service account name and click **Done** 
-1. Under **Grant this service account access to project** choose **Owner**
-1. Click **Done**
-1. Click on the service account you have created, and under **Add Keys**, click **Create new key**
-1. Select **JSON**
+2. Navigate to IAM & Admin
+
+3. Select **Service Account** 
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/GCP_ServiceAccount.png" width="800">
+
+4. Update the service account name and click **Done** 
+
+5. Under **Grant this service account access to the project** choose **Owner**
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/GCP_Project_Choose_Owner.png" width="800">
+
+6. Click **Done**
+
+7. Click the service account you have created, and under **Add Keys**, click **Create new key**
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/GCP_Create_New_Key.png" width="800"> 
+
+
+8. Select **JSON**
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/GCP_Select_JSON.png" width="800"> 
+
 The downloaded file contains the GCP credential, which needs to be updated in local.py
 
 **Phase 2** 
 Enabling API's 
+
 1. Search for API and service 
-1. Enable the below-listed APIs 
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/GCP_Search_API_Service.png" width="800"> 
+
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/GCP_Enable_APIs_Services.jpg" width="800">
+
+2. Enable the below-listed APIs 
+
+<img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/GCP_ListofAPIs.png" width="400">
+
 
 * To enable GCP Compliance in Paladin Cloud, configure the below parameters in local.py follows:
 
