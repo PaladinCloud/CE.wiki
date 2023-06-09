@@ -71,4 +71,4 @@ Follow these steps to generate a self-signed certificate:
 
 Once the certificate is imported to ACM, copy the ARN of the certificate.
 
-To obtain an SSL certificate from ACM for a custom domain, follow the instructions in the [AWS documentation(https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html)
+To obtain an SSL certificate from ACM for a custom domain, follow the instructions in the [AWS documentation(https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html)]
