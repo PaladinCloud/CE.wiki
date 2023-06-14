@@ -42,13 +42,13 @@ This opens the EC2 dashboard.
 3. Once the **Instance State** changes to **Running**, click **Connect**.
    This opens the Connect to Instance page.
 4. Click **SSH client** and copy the **.pem** command.
-5. Open your Terminal and change the directory with the command CD, where you downloaded your .pem file (generally, it is in the Downloads folder). 
+5. Open your Terminal and change the directory with the command cd, where you downloaded your .pem file (generally, it is in the Downloads folder). 
 6. Paste the copied command under downloads and change user from ````root``` to ```ec2-user``` then press **Enter**.
 7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
 8. You are now logged into your AWS Instance.
 
 ## Install Paladin Cloud
-1. Change the directory using the command CD to the **CE** directory.
+1. Change the directory using the command cd to the **CE** directory.
 2. Navigate to Releases and copy the latest release(tag) number from here [page](https://github.com/PaladinCloud/CE/releases/latest).
 3. Fetch the tags
 ```
@@ -62,7 +62,10 @@ This opens the EC2 dashboard.
    ```
    git checkout 1.2.0
    ```
-5. Change the directory using the command CD to the **installer** directory. Then create a **settings/local.py** file by copying from **settings/default.local.py** ```cp settings/default.local.py settings/local.py```
+5. Change the directory using the command cd to the **installer** directory. Then create a **settings/local.py** file by copying from **settings/default.local.py** 
+
+```cp settings/default.local.py settings/local.py```
+
 6. Update **settings/local.py** file with the following values:
 
 ```
