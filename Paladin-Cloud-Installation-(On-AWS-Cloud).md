@@ -57,7 +57,7 @@ Click [here](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide
 ## Status
 If you need to check the status after deployment, use the following command:
 
-`Sudo python3 manager.py status`
+`$ sudo python3 manager.py status`
 
 This command gives the list of resources deployed in AWS. It also gives DB details, user, password, and ALB URL.
 
@@ -67,7 +67,7 @@ Please use the redeploy option to make changes and rerun the Install. Click [her
 ## Uninstall
 If you need to remove Paladin Cloud, run the following command to uninstall Paladin Cloud.
 
-`Sudo python3 manager.py destroy`
+`$ sudo python3 manager.py destroy`
  
 **Note:** This command will terminate all the AWS resources created during installation.
 
