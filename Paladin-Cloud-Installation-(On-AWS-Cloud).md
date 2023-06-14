@@ -39,6 +39,14 @@ PaladinCloud-Installer with all the required prerequisites installed. Refer to t
 ```
 * AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account. This permission/role is used to [select the authentication type](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) within local.py before installation.
 * Make sure that the docker service is running during the installation time.
+To check if the docker service is running, go to the EC2 terminal and run the following command:
+
+`sudo systemctl docker status`
+
+If the docker is running, it will show 'active (running)' and if the docker is not running, please run the following command:
+
+`sudo systemctl start docker`
+
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB created by the installer.
 * You need to have a minimum of one VPC and two subnets
 * You also need an SSL certificate in ACM. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud#how-to-obtain-a-self-signed-certificate) for information on getting the SSL certificate.
