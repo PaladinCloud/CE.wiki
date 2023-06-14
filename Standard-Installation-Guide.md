@@ -1,4 +1,4 @@
-This document describes the detailed installation process of installing Paladin Cloud on AWS Cloud. If you are looking for a Quick Installation, click [here](https://github.com/PaladinCloud/CE/wiki/Quick-Installation-Guide#quick-installation-guide).
+This document describes the detailed installation process of Paladin Cloud on AWS Cloud. If you want a Quick Installation, click [here](https://github.com/PaladinCloud/CE/wiki/Quick-Installation-Guide#quick-installation-guide).
 
 ## Install and Deploy Paladin Cloud
 Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your region, copy the AMI from any other region (listed in the table below) before launching the machine. 
@@ -43,7 +43,7 @@ This opens the EC2 dashboard.
    This opens the Connect to Instance page.
 4. Click **SSH client** and copy the **.pem** command.
 5. Open your Terminal and change the directory with the command cd, where you downloaded your .pem file (generally, it is in the Downloads folder). 
-6. Paste the copied command under downloads and change user from ````root``` to ```ec2-user``` then press **Enter**.
+6. Paste the copied command under downloads, change the user from **root** to **ec2-user**, then press **Enter**.
 7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
 8. You are now logged into your AWS Instance.
 
@@ -60,11 +60,11 @@ This opens the EC2 dashboard.
    ```
    Example,
    ```
-   git checkout 1.2.0
+     git checkout 1.2.0
    ```
 5. Change the directory using the command cd to the **installer** directory. Then create a **settings/local.py** file by copying from **settings/default.local.py** 
 
-```cp settings/default.local.py settings/local.py```
+   ```cp settings/default.local.py settings/local.py```
 
 6. Update **settings/local.py** file with the following values:
 
