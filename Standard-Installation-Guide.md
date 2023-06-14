@@ -93,7 +93,7 @@ Since Paladin Cloud installs in AWS, at a minimum, you will need to add the ```A
 
 Paladin Cloud supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. You can select the suitable mode of deployment.
 
-10. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud) to check and copy the configuration for the deployment mode you want to select.
+8. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud) to check and copy the configuration for the deployment mode you want to select.
 
 9. Add a Cognito Admin User Email ID and a unique domain name
 ```
