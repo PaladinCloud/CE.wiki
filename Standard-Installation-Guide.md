@@ -68,17 +68,21 @@ This opens the EC2 dashboard.
 
 6. Update **settings/local.py** file with the following values:
 
-```
-   VPC = {
-    "ID": "vpc-1",
-    "CIDR_BLOCKS": ["10.0.0.0/16"],
-    "SUBNETS": ["subnet-1", "subnet-2"]
-   }
-   AWS_REGION = "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY"
-```
-   - Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
+  (i)Fill in the VPC information:
+
+`VPC = {`
+    `"ID": "vpc-1",`
+    `"CIDR_BLOCKS": ["10.0.0.0/16"],`
+    `"SUBNETS": ["subnet-1", "subnet-2"]`
+`}`
+
+  (ii)Fill in the AWS region:
+
+  `AWS_REGION = "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY"`
+
+  (iii) Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
    
-   - Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
+  (iv) Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
 
 
 7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project) details in local.py to monitor them using Paladin Cloud. 
