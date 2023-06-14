@@ -6,6 +6,7 @@ Authentication information is added in the **local.py** before installation. To 
 * Role Attached to EC2 (Using IAM role attached to the Instance)
 
 ## Using Access Key and Secret Key
+If you are following authentication mechanism 1 (Key Pair Authentication (Using access Key and secret key))
 1. Update the **settings/local.py** file with the following values:
 
 	`AWS_ACCESS_KEY = ""`
@@ -13,14 +14,14 @@ Authentication information is added in the **local.py** before installation. To 
 	`AWS_SECRET_KEY = ""`
 
 ## Assuming IAM Role
-
+If you are following authentication mechanism 2 ( Assume Role Authentication (Assuming IAM role))
 1. Update the **settings/local.py** file with the following values:
 
 	`AWS_ASSUME_ROLE_ARN = ""`
 
 ## Using IAM Role Attached to the Instance
 1. Log in to the AWS console where you have created the EC2 machine for Paladin Cloud installation.
-2. Select **EC2 instance** -> **Action **-> **Security **-> **Modify IAM Role**. 
+2. Select **EC2 instance** -> **Action**-> **Security**-> **Modify IAM Role**. 
 
 <img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/AWS_Authentication_ModifyIAMrole.png" Width="800">
 
