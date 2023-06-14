@@ -68,24 +68,23 @@ This opens the EC2 dashboard.
 
 6. Update **settings/local.py** file with the following values:
 
-  (i)Fill in the VPC information:
+   1. Fill in the VPC information:
 
-`VPC = {`
-    `"ID": "vpc-1",`
-    `"CIDR_BLOCKS": ["10.0.0.0/16"],`
-    `"SUBNETS": ["subnet-1", "subnet-2"]`
-`}`
+      ``VPC = {``
+         ``"ID": "vpc-1",``
+         ``"CIDR_BLOCKS": ["10.0.0.0/16"],``
+         ``"SUBNETS": ["subnet-1", "subnet-2"]``
+      ``}``
 
-  (ii)Fill in the AWS region:
+   2. Fill in the AWS region:
 
-  `AWS_REGION = "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY"`
+      `AWS_REGION = "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY"`
 
-  (iii) Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
-   
-  (iv) Specify the mandatory tags as per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
+   3. Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
+   4. Specify the mandatory tags per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
 
 
-7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project) details in local.py to monitor them using Paladin Cloud. 
+7. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project)) details in local.py to monitor them using Paladin Cloud. 
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. 
