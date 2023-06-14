@@ -16,7 +16,7 @@ Paladin Data Management              : AWS ElasticSearch, RDS, S3
 ```
 
 ## Prerequisites
-* The Paladin installer is developed using Python and Terraform. You need an EC2 instance to start the installation. We have a public AMI 
+* The Paladin Cloud installer is developed using Python and Terraform. You need an EC2 instance to start the installation. We have a public AMI 
 PaladinCloud-Installer with all the required prerequisites installed. Refer to the table below for region-specific AMI ids. Please use the same to launch the installer machine. 
 * If the AMI PaladinCloud-Installer is not available in your region, please copy the AMI from any of the regions (listed in the table below) before launching the machine. 
 
