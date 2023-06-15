@@ -60,8 +60,13 @@ This opens the EC2 dashboard.
    ```
    Example,
    ```
-     git checkout 1.2.0
+git checkout chore/s3_fix_v2.0.2
+
    ```
+
+**Note:** For the release 2.0.2, please checkout to **chore/s3_fix_v2.0.2** branch
+
+ 
 5. Change the directory using the command cd to the **installer** directory. Then create a **settings/local.py** file by copying from **settings/default.local.py** 
 
    ```cp settings/default.local.py settings/local.py```
