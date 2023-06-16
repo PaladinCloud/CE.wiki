@@ -9,9 +9,9 @@ Authentication information is added in the **local.py** before installation. To 
 If you are following authentication mechanism 1 (Key Pair Authentication (Using access Key and secret key))
 1. Update the **settings/local.py** file with the following values:
 
-	`AWS_ACCESS_KEY = ""`
+	`AWS_ACCESS_KEY = "Type_the_AWS_Access_Key_Here"`
 
-	`AWS_SECRET_KEY = ""`
+	`AWS_SECRET_KEY = "Type_the_AWS_Secret_Key_Here"`
 
 ## Assuming IAM Role
 If you are following authentication mechanism 2 ( Assume Role Authentication (Assuming IAM role))
