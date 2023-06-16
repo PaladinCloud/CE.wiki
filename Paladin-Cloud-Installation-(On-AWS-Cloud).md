@@ -49,7 +49,7 @@ If the docker is running, it will show 'active (running)' and if the docker is n
 
 * The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB created by the installer.
 * You need to have a minimum of one VPC and two subnets
-* You also need an SSL certificate in ACM. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud#how-to-obtain-a-self-signed-certificate) for information on getting the SSL certificate.
+* You also need an SSL certificate in ACM. Click [here](https://github.com/PaladinCloud/CE/wiki/How-to-Obtain-a-Self-Signed-Certificate) for information on getting the SSL certificate.
 
 
 **Note:** Our AMI is on AWS Linux, and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket [here](https://github.com/PaladinCloud/CE/issues/new/choose).
