@@ -48,9 +48,9 @@ This opens the EC2 dashboard.
 8. You are now logged into your AWS Instance.
 
 ## Install Paladin Cloud
-1. Change the directory using the command cd to the **CE** directory.
-2. Navigate to Releases and copy the latest release(tag) number from here [page](https://github.com/PaladinCloud/CE/releases/latest).
-3. Fetch the tags
+1. Navigate to Releases and copy the latest release(tag) number from here [page](https://github.com/PaladinCloud/CE/releases/latest).
+2. Change the directory using the command cd to the **CE** directory.
+3. Fetch the tags.
 ```
    git fetch --tags
    ```
