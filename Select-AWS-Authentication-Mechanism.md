@@ -6,7 +6,7 @@ Authentication information is added in the **local.py** before installation. To 
 * Role Attached to EC2 (Using IAM role attached to the Instance)
 
 ## Using Access Key and Secret Key
-If you are following authentication mechanism 1 (Key Pair Authentication (Using access Key and secret key))
+If you are following authentication mechanism 1 (Key Pair Authentication (Using access Key and secret key)) follow this step
 1. Update the **settings/local.py** file with the following values:
 
 	`AWS_ACCESS_KEY = "Type_the_AWS_Access_Key_Here"`
@@ -14,12 +14,13 @@ If you are following authentication mechanism 1 (Key Pair Authentication (Using 
 	`AWS_SECRET_KEY = "Type_the_AWS_Secret_Key_Here"`
 
 ## Assuming IAM Role
-If you are following authentication mechanism 2 ( Assume Role Authentication (Assuming IAM role))
+If you are following authentication mechanism 2 ( Assume Role Authentication (Assuming IAM role)) follow this step:
 1. Update the **settings/local.py** file with the following values:
 
-	`AWS_ASSUME_ROLE_ARN = ""`
+	`AWS_ASSUME_ROLE_ARN = "Type_the_AWS_Assume_Role_ARN_here"`
 
 ## Using IAM Role Attached to the Instance
+If you are following authentication mechanism 3 (Role Attached to EC2 (Using IAM role attached to the Instance)), follow these steps:
 1. Log in to the AWS console where you have created the EC2 machine for Paladin Cloud installation.
 2. Select **EC2 instance** -> **Action**-> **Security**-> **Modify IAM Role**. 
 
@@ -36,10 +37,10 @@ You can update **local.py** with the respective authentication type. It will als
 
 <img src="https://github.com/PaladinCloud/CE/blob/master/wiki/images/AWS_Authentication_PaladinInfraSetup.png" Width="600">
 
-2. Under **Select AWS Authentication Mechanism**, choose the authentication mechanism you want to use and type the corresponding number (1, 2, or 3) to continue to create services in AWS. 
+2. Under **Select AWS Authentication Mechanism**, choose the authentication mechanism you want to use and type the corresponding number (1, 2, or 3) to continue creating AWS services. 
 
 ### Using the Access Key and Secret Key
-If you have not updated the **local.py** with the values for the access key and secret key, you can do it on this screen too.
+If you have not updated the **local.py** with the access and secret keys values, you can do it on this screen too.
 For selecting Using the access key and secret key, 
 1. Type **1** and press **Enter**. 
 2. Enter the **region** and press **Enter**.
