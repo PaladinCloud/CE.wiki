@@ -76,9 +76,9 @@ This opens the EC2 dashboard.
    1. Fill in the VPC information:
 
       ``VPC = {``
-         ``"ID": "vpc-1",``
-         ``"CIDR_BLOCKS": ["10.0.0.0/16"],``
-         ``"SUBNETS": ["subnet-1", "subnet-2"]``
+         ``"ID": "Type_you_VPCID_Here",``
+         ``"CIDR_BLOCKS": ["Type_your_CIDR Blocks_Number_Here"],``
+         ``"SUBNETS": ["Type_The_Subnets_Here"]``
       ``}``
 
    2. Fill in the AWS region:
