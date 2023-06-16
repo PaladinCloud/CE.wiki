@@ -7,7 +7,7 @@ This document gives detailed steps to generate a self-signed certificate.
 `
 
 2. Generate a certificate using the private key. Fill in the required fields randomly, except for the Common Name, which should be either 
-**.amazonaws.com** or your valid domain name:
+**.amazonaws.com** or **your valid domain name:**
 
 `$ openssl req -new -x509 -nodes -sha256 -days 365 -key my-private-key.pem -outform PEM -out my-certificate.pem`
 
