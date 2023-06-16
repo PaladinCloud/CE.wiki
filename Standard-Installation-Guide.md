@@ -52,7 +52,7 @@ This opens the EC2 dashboard.
 2. Change the directory using the command cd to the **CE** directory.
 3. Fetch the tags.
 ```
-   git fetch --tags
+  git fetch --tags
    ```
 4. Checkout to the tag number copied from the Releases [page](https://github.com/PaladinCloud/CE/releases/latest).
  ```
@@ -60,7 +60,7 @@ This opens the EC2 dashboard.
    ```
    Example,
    ```
-git checkout chore/s3_fix_v2.0.2
+     git checkout chore/s3_fix_v2.0.2
 
    ```
 
