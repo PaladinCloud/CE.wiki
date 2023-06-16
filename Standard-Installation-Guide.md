@@ -105,6 +105,7 @@ Paladin Cloud supports three modes of deployment: HTTP, HTTPS internal, and HTTP
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
    COGNITO_DOMAIN = ""         #example xyzpaladincloud
 ```
+
 An email with an auto-generated password will be sent to the admin email id after the installation is completed. 
 
 10. Run the installer.
