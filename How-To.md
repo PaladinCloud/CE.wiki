@@ -18,6 +18,8 @@
 [**Scale Paladin Cloud Infrastructure**](https://github.com/PaladinCloud/CE/wiki/Scale-Paladin-Cloud-Infrastructure)<br/>
 [**Configure Mandatory Tags**](https://github.com/PaladinCloud/CE/wiki/Configure-Mandatory-Tags)
 
+[**Obtain a Self-Signed Certificate**](https://github.com/PaladinCloud/CE/wiki/How-to-Obtain-a-Self-Signed-Certificate)
+
 [**Select AWS Authentication Mechanism**](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism)
 
 
