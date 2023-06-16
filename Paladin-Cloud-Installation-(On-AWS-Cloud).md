@@ -52,7 +52,7 @@ If the docker is running, it will show 'active (running)' and if the docker is n
 * You also need an SSL certificate in ACM. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud#how-to-obtain-a-self-signed-certificate) for information on getting the SSL certificate.
 
 
-**Note:** Our AMI is in AWS Linux and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket [here](https://github.com/PaladinCloud/CE/issues/new/choose).
+**Note:** Our AMI is on AWS Linux, and we continuously test our application using Amazon AWS Linux-based installer boards. If you want any other OS flavor, please raise a ticket [here](https://github.com/PaladinCloud/CE/issues/new/choose).
 
 Our Installation Guide is available in two formats: Quick Installation and Standard Installation.
 
