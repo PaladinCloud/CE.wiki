@@ -26,10 +26,10 @@ PaladinCloud-Installer with all the required prerequisites installed. Refer to t
 
 |Region | AMI ID |
 |:----: | :---:  |
-| Us-east-1(N. Virginia) | ami-08fe6537d003e100d |
-| Us-east-2(Ohio) | ami-0c72761d90a289a72 |
-| Us-west-1(N. California) | ami-0a27b07625c74cf3c |
-| Us-west-2(Oregon) | ami-03e2babb4296bdd60 |
+| Us-east-1(N. Virginia) | ami-0c012ec2ed62b63ca |
+| Us-east-2(Ohio) | ami-0a9668500344e682e |
+| Us-west-1(N. California) | ami-08062fe975bd40fe0 |
+| Us-west-2(Oregon) | ami-01ae4263c8c5e4258 |
 
 * Use the following configuration:
 ```
