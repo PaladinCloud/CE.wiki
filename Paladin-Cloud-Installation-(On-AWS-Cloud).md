@@ -37,7 +37,8 @@ PaladinCloud-Installer with all the required prerequisites installed. Refer to t
     VPC: Same as where Paladin Cloud is desired to be installed. 
     **This is required for the installer script to connect to MySQL DB**
 ```
-* AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM account with full access to the AWS services (listed below) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM account. 
+* AWS IAM Permission Installer needs an IAM account to launch and configure the AWS resources. Create an IAM User, IAM Role, or Assume Role with full access to the AWS services [listed below](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#list-of-aws-services) or temporarily assign Power user/Administrator permission. After the installation, you may remove the IAM User, IAM Role, or Assume role (which you created). Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) to see the Authentication Mechanism options. 
+
 * Make sure that the docker service is running during the installation time.
 To check if the docker service is running, go to the EC2 terminal and run the following command:
 
