@@ -184,9 +184,9 @@
 1. [**Deny Networking Privileges to Non-allow Listed IAM Roles**](#Deny-Networking-Privileges-to-Non-allow-Listed-IAM-Roles)
 1. [**Deny Public Access to RDS Database Endpoints**](#Deny-Public-Access-to-RDS-Database-Endpoints)
 1. [**Enable Aqua ECR Vulnerability Scan**](#Scan-Amazon-ECR-Image-with-Aqua-Security)
-1. [**Aqua found High Vulnerabilities for AWS ECR**](#Aqua-found-High-Vulnerabilities-for-AWS-ECR)
-1. [**Aqua found Critical Vulnerabilities for AWS ECR**](#Aqua-found-Critical-Vulnerabilities-for-AWS-ECR)
-1. [**Aqua found Medium Vulnerabilities for AWS ECR**](#Aqua-found-Medium-Vulnerabilities-for-AWS-ECR)
+1. [**Aqua Found High ECR Vulnerabilities**](#Aqua-found-High-Vulnerabilities-for-AWS-ECR)
+1. [**Aqua Found Critical ECR Vulnerabilities**](#Aqua-found-Critical-Vulnerabilities-for-AWS-ECR)
+1. [**Aqua Found Medium ECR Vulnerabilities**](#Aqua-found-Medium-Vulnerabilities-for-AWS-ECR)
 
 </details>
 
@@ -3054,7 +3054,7 @@ Aqua Security's container security platform can scan images stored in a client's
 [Connecting an Amazon ECR registry](https://support.aquasec.com/support/solutions/articles/16000113789-connecting-an-amazon-ecr-registry)
 
 
-## Aqua found High Vulnerabilities for AWS ECR
+## Aqua Found High ECR Vulnerabilities
 
 **Risk:** High
 
@@ -3072,7 +3072,7 @@ Scanning and remediating high-vulnerability images in AWS can proactively identi
 [Aqua Vulnerability Database](https://avd.aquasec.com/nvd/2023)
 
 
-## Aqua found Critical Vulnerabilities for AWS ECR
+## Aqua Found Critical ECR Vulnerabilities
 
 **Risk:** Critical
 
@@ -3089,8 +3089,7 @@ Scanning and remediating critical-vulnerability images in AWS can proactively id
 [Aqua Vulnerability Database](https://avd.aquasec.com/nvd/2023)
 
 
-## Aqua found Medium Vulnerabilities for AWS ECR
-
+## Aqua Found Medium ECR Vulnerabilities
 **Risk:** Medium
 
 **Target:** ECR
