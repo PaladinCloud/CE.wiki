@@ -136,7 +136,7 @@
 1. [**Deny Public Access to EC2 Instances on SSH Port 22**](#Deny-Public-Access-to-EC2-Instances-on-SSH-Port-22)
 1. [**Deny Public Access to Ports on EC2 Instances**](#Deny-Public-Access-to-Ports-on-EC2-Instances)
 1. [**Deny Public Access to EBS Snapshots**](#Deny-Public-Access-to-EBS-Snapshots)
-1. [**Enable Qualys Scan for AWS EC2 Instances**](#Enable-Qualys-Scan-for-AWS-EC2-Instances)
+1. [**Enable Qualys EC2 Vulnerability Scan**](#Enable-Qualys-Scan-for-AWS-EC2-Instances)
 1. [**Restrict Internet Access to EC2 Instance with Remotely Exploitable Vulnerability (S5)**](#Restrict-Internet-Access-to-EC2-Instance-with-Remotely-Exploitable-Vulnerability-S5)
 1. [**Deny Public Access to EC2 Instances on Default SQL Browser Port 1434**](#Deny-Public-Access-to-EC2-Instances-on-Default-SQL-Browser-Port-1434)
 1. [**Deny Public Access to EC2 Instances on Default MySQL Port 3306**](#Deny-Public-Access-to-EC2-Instances-on-Default-MySQL-Port-3306)
@@ -1744,8 +1744,7 @@ To safeguard AWS resources against unauthorized access or misuse, denying Lambda
 
 **Resolution:** [Update AWS Lambda Function Permissions](https://docs.aws.amazon.com/lambda/latest/dg/access-control-resource-based.html)
 
-## Enable Qualys Scan for AWS EC2 Instances
-
+## Enable Qualys EC2 Vulnerability Scan
 **Risk:** High
 
 **Target:** EC2
