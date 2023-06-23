@@ -248,7 +248,7 @@ Allowing unrestricted access to TCP port 1433 can lead to malicious activities s
 **Compliance:**
 
 **Description**<br/>
-To implement the principle of least privilege and reduce the attack surface, ensure that your Google Cloud Virtual Private Cloud (VPC) firewall rules do not allow unrestricted access (i.e., 0.0.0.0/0) on TCP port 1434. If such rules are found, restrict them to only trusted IP addresses or IP ranges to ensure that only authorized traffic is allowed access.  
+Denying public access to SQL Server port 1434 in Azure is vital for security. It prevents unauthorized users from connecting to your SQL Server and reduces the risk of attacks. By restricting access, you safeguard sensitive data and comply with industry regulations. It aligns with network security best practices and helps create a more secure architecture. Additional measures like virtual network service endpoints, Azure Private Link, and firewall rules enhance security. Regular updates, strong authentication, and following security best practices are essential for overall protection. 
 
 **Resolution**<br/>
 [Restrict NSG **Source** Setting](https://docs.microsoft.com/en-us/azure/virtual-network/manage-network-security-group)
