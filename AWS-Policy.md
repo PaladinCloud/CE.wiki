@@ -145,9 +145,9 @@
 1. [**Deny Public Access to EC2 Instances on Port 8080**](#Deny-Public-Access-to-EC2-Instances-on-Port-8080)
 1. [**Deny Public Access to EC2 Instances on Default PostgreSQL Port 5432**](#Deny-Public-Access-to-EC2-Instances-on-Default-PostgreSQL-Port-5432)
 1. [**Deny Public Access to EC2 Instances on Port 3389**](#Deny-Public-Access-to-EC2-Instances-on-Port-3389)
-1. [**Qualys found S3 Vulnerabilities for AWS EC2 Instance**](#Qualys-found-S3-Vulnerabilities-for-AWS-EC2-Instance)
-1. [**Qualys found S4 Vulnerabilities for AWS EC2 Instance**](#Qualys-found-S4-Vulnerabilities-for-AWS-EC2-Instance)
-1. [**Qualys found S5 Vulnerabilities for AWS EC2 Instance**](#Qualys-found-S5-Vulnerabilities-for-AWS-EC2-Instance)
+1. [**Qualys Found S3 Vulnerabilities on EC2 Instance**](#Qualys-found-S3-Vulnerabilities-for-AWS-EC2-Instance)
+1. [**Qualys Found S4 Vulnerabilities on EC2 Instance**](#Qualys-found-S4-Vulnerabilities-for-AWS-EC2-Instance)
+1. [**Qualys Found S5 Vulnerabilities on EC2 Instance**](#Qualys-found-S5-Vulnerabilities-for-AWS-EC2-Instance)
 1. [**Disable All Inbound Traffic for EKS Cluster Other than TCP Port 443**](#Disable-All-Inbound-Traffic-for-EKS-Cluster-Other-than-TCP-Port-443)
 1. [**Restrict Internet Access to Elastic Search Endpoint**](#Restrict-Internet-Access-to-Elastic-Search-Endpoint)
 1. [**Restrict Internet Access to Application ELB**](#Restrict-Internet-Access-to-Application-ELB)
@@ -2164,8 +2164,7 @@ EC2 instances should not be left in a stopped state for more than 60 days becaus
 **Risk:** Medium
 
 
-## Qualys found S3 Vulnerabilities for AWS EC2 Instance
-
+## Qualys Found S3 Vulnerabilities on EC2 Instance
 **Risk:** Medium
 
 **Target:** EC2
@@ -2179,7 +2178,7 @@ S3 vulnerability could allow attackers to access the underlying operating system
 [Best practices for Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html)
 
 
-## Qualys found S4 Vulnerabilities for AWS EC2 Instance
+## Qualys Found S4 Vulnerabilities on EC2 Instance
 
 **Risk:** High
 
@@ -2193,7 +2192,7 @@ S4 vulnerability could allow attackers to access the underlying operating system
 **Resolution:**
 [Security in Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security.html)
 
-## Qualys found S5 Vulnerabilities for AWS EC2 Instance
+## Qualys Found  S5 Vulnerabilities on EC2 Instance
 
 **Risk:** Critical
 
