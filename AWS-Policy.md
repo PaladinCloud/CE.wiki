@@ -183,7 +183,7 @@
 1. [**Enable Envelope Encryption for EKS Kubernetes Secrets**](#Enable-Envelope-Encryption-for-EKS-Kubernetes-Secrets)
 1. [**Deny Networking Privileges to Non-allow Listed IAM Roles**](#Deny-Networking-Privileges-to-Non-allow-Listed-IAM-Roles)
 1. [**Deny Public Access to RDS Database Endpoints**](#Deny-Public-Access-to-RDS-Database-Endpoints)
-1. [**Scan Amazon ECR Image with Aqua Security**](#Scan-Amazon-ECR-Image-with-Aqua-Security)
+1. [**Enable Aqua ECR Vulnerability Scan**](#Scan-Amazon-ECR-Image-with-Aqua-Security)
 1. [**Aqua found High Vulnerabilities for AWS ECR**](#Aqua-found-High-Vulnerabilities-for-AWS-ECR)
 1. [**Aqua found Critical Vulnerabilities for AWS ECR**](#Aqua-found-Critical-Vulnerabilities-for-AWS-ECR)
 1. [**Aqua found Medium Vulnerabilities for AWS ECR**](#Aqua-found-Medium-Vulnerabilities-for-AWS-ECR)
@@ -3038,7 +3038,7 @@ To enhance the security of your RDS database instances in AWS, it is recommended
 
 
 
-## Scan Amazon ECR Image with Aqua Security
+## Enable Aqua ECR Vulnerability Scan
 
 **Risk:** High
 
