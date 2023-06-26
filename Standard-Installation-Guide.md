@@ -98,7 +98,7 @@ An email with an auto-generated password will be sent to the admin email id afte
 
 8. Run the installer.
 
-**Note:** This step may take approximately 15-20 minutes as the AWS resources need to be provisioned.
+**Note:** This step takes time as the AWS resources need to be provisioned.
  ```
      sudo python3 manager.py install
  ```
