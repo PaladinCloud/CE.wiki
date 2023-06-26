@@ -58,7 +58,7 @@ An email with an auto-generated password will be sent to the admin email id afte
  ```
 12. When prompted for Installation, choose one of the authentication mechanisms. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed steps on choosing an authentication type. 
 
-**Note:** This step may take approximately 15-20 minutes as the AWS resources need to be provisioned.
+**Note:** This step takes time as the AWS resources need to be provisioned.
 
 Once the installation process is finished, a window named "output" is displayed on the screen. This window contains vital information about the URL, hostname, and other essential credentials.
 
