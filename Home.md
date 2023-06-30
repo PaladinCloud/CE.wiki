@@ -38,7 +38,8 @@ Paladin Cloud constantly assesses and monitors your cloud security posture in ne
 * Front End - Angular
 * Backend End APIs, Jobs, Rules - Java
 * Installer - Python and Terraform
-* Deployment Stack
+
+# Deployment Stack
 * AWS ECS & ECR - For hosting UI and APIs
 * AWS Batch - For rules and resource collection jobs
 * AWS CloudWatch Rules - For rule trigger, scheduler
