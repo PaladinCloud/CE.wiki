@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 By default, Paladin Cloud uses the `m5.xlarge` instances to run the jobs using the AWS Batch service. Starting release 1.5.2, users can modify the batch compute instance type via the installer.
 
 **Note:** For users currently using a release before 1.5.2 and looking to upgrade to the latest release, it is essential to perform this specific update. To proceed with the upgrade, it is necessary to redeploy version 1.5.2 with the required change and then upgrade to the latest release. Please refer to the [deployment documentation](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud) for detailed instructions on the upgrade process.
