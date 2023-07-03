@@ -7,10 +7,10 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
 
 |Region | AMI ID |
 |:----: | :---:  |
-| Us-east-1(N. Virginia) | ami-0c012ec2ed62b63ca |
-| Us-east-2(Ohio) | ami-0a9668500344e682e |
-| Us-west-1(N. California) | ami-08062fe975bd40fe0 |
-| Us-west-2(Oregon) | ami-01ae4263c8c5e4258 |
+| Us-east-1(N. Virginia) | ami-08df36c73fe3accdd |
+| Us-east-2(Ohio) | ami-05f2b1603cd47216c |
+| Us-west-1(N. California) | ami-04f5c62859403bd70 |
+| Us-west-2(Oregon) | ami-0ec42780754662b56 |
 
 **Note:** Please review the release notes on the Release [page](https://github.com/PaladinCloud/CE/releases/latest) before starting the installation.
 
