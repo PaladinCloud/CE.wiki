@@ -25,6 +25,8 @@ If you do not have Access or Security keys, you can obtain them in the AWS Conso
 
 1. Select "Third Party Service" on the next screen as the access key type.
 
+1. Set a description tag.
+
 1. Click the **Create** button to generate the access and secret keys.
 
 The access and secret keys will be generated and displayed on the screen. These keys are visible only once, so make sure to download the provided .csv file or copy the keys to a secure location.
