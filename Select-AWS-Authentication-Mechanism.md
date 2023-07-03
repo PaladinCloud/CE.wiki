@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 This document describes the forms of the authentication mechanisms and the process of adding and selecting the chosen form of authentication mechanism.
 Authentication information is added in the **local.py** before installation. To provide an authentication method in the local.py, you may choose from the following three forms of AWS authentication mechanisms:
 
