@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 ### Adding GCP projects to Monitor
 
 * Paladin Cloud utilizes Service Accounts to enable GCP data collection. A Service Account must be provisioned in one project and needs to have **read access** to the services in the project(s) to be monitored.
