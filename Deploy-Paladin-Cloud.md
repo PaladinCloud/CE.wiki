@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 Paladin Cloud supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. This guide will walk you through the steps to deploy Paladin Cloud in each mode. **Note that, with the HTTP mode, you need a self-signed certificate for Cognito authentication**. The other two modes will work with a Trusted CA Signed SSL Certificate. Paladin Cloud uses Amazon Certificate Manager (ACM) for Trusted CA Signed SSL Certificates. Detail steps on adding SSL certification are given [here](https://github.com/PaladinCloud/CE/wiki/How-to-Obtain-a-Self-Signed-Certificate)
 
 ### Internal Deployment with HTTP and Self-Signed Certificate
