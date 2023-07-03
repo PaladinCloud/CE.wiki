@@ -20,30 +20,36 @@ Please note that if the AMI, **PaladinCloud-Installer**, is unavailable in your 
 3. In the navigation bar at the top of the screen, Search **EC2** in the search box and select **EC2** from the displayed results.
 This opens the EC2 dashboard.
 4. From the left pane, go to **Images -> AMIs**
-5. In the search bar on top, enter the AMI ID you selected from the region-specific AMI ID table.
-6. Select the **AMI ID** from the displayed results and click **Launch Instance from AMI**. 
+5. Select **Public Images** from the drop-down list before the search bar.
+6. In the search bar on top, enter the AMI ID you selected from the [region-specific AMI ID table](https://github.com/PaladinCloud/CE/wiki/Standard-Installation-Guide/_edit#region-specific-ami-ids).
+7. Select the **AMI ID** from the displayed results and click **Launch Instance from AMI**. 
 
    This opens the **Launch an Instance** page.
-7. Name the Instance under the **Name and Tag** text box.
-8. Scroll down to the **Application and OS Images (Amazon Machine Image)** section and select the AMI.
-9. Under **Instance Type**, select **t2.large** or any instance greater than **t2.large**.
-10. Scroll to **Key pair (Log in)** section and click **Create new key pair**.
-11. For name, enter a descriptive name for the key pair.
-12. For **Key pair type**, choose **RSA**.
-13. For **Private Key file format**, choose **.pem** 
-14. Click **Create key pair**.
-15. Ensure the configured storage is set to **25GB**.
-16. Click **Launch Instance**.
+8. Name the Instance under the **Name and Tag** text box.
+9. Scroll down to the **Application and OS Images (Amazon Machine Image)** section and select the AMI from under **AMI from Catalog**.
+10. Under **Instance Type**, select **t2.large** or any instance greater than **t2.large**.
+11. Scroll to **Key pair (Log in)** section and click **Create new key pair**.
+12. For name, enter a descriptive name for the key pair.
+13. For **Key pair type**, choose **RSA**.
+14. For **Private Key file format**, choose **.pem** 
+15. Click **Create key pair**.
+A .pem file is generated with the name you gave for the new Key pair. This is generally available under the **Downloads** folder in your system.
+16. Under the **Launch Instance Page,** scroll down to **Configure Storage** and ensure the configured storage is set to **25GB**.
+17. Click **Launch Instance** on the right.
+Once the Instance is launched successfully, you will get a confirmation message along with the Instance ID.'
 
 ### Connect to EC2 Instance
-1. Once the instance is launched successfully, click **View All Instances**.
+1. Once the instance is launched successfully, click the Instances tab on the left and click **Instances**.
    This opens the **Instances** page.
-2. Select the Instance from the displayed list of Instances.
-3. Once the **Instance State** changes to **Running**, click **Connect**.
+2. Select the Instance you created from the displayed list of Instances.
+You can see the progress of **Instance State** and **Status Check.**
+3. Once the **Instance State** changes to **Running**, and **Status Check** changes to **Passed**, click **Connect** on the top of the page.
    This opens the Connect to Instance page.
-4. Click **SSH client** and copy the **.pem** command.
+4. Click **SSH client** tab and copy the **.pem** command.
 5. Open your Terminal and change the directory with the command cd, where you downloaded your .pem file (generally, it is in the Downloads folder). 
 6. Paste the copied command under downloads, change the user from **root** to **ec2-user**, then press **Enter**.
+There are two options to change the user from root to ec2-user. One option is changing it in the terminal by copying the example from the SSH client tab, replacing **root** with **ec2-user**, and pasting the command.
+The second option is to go back to EC2 Instance connect on the AWS console, and under **user**, type **ec2-user** and click connect.**
 7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
 8. You are now logged into your AWS Instance.
 
