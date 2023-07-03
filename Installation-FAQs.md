@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 ### What should I do if the installation fails?
 
 Installation could fail due to various reasons. The log/error.log stores detailed messages in case of an error. You can check the log file and identify the issue.
