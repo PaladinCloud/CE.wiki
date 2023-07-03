@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 * _PacMan Issues:_ This configuration is required if you want your users to create Jira tickets for the issues reported by Paladin Cloud and send those issues to respective teams
 ```
     pacmanIssue: {
