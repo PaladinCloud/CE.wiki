@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 ## AWS Cognito
 
 Amazon Cognito simplifies integrating user sign-up and authentication into your web and mobile applications. In addition, it can authenticate users via an external identity provider. To enable user identity management, PaladinCloud has incorporated AWS Cognito for authentication purposes. Specifically, PaladinCloud has been integrated with Cognito, and its user identity is managed via the Cognito user pool. Any user who wishes to log in to PaladinCloud must first be registered in the Cognito user pool that has been configured for PaladinCloud.
