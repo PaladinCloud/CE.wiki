@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 If you are upgrading to 1.5.2, please drop the Batch resources using the [doc](https://github.com/PaladinCloud/CE/wiki/Batch-Compute-Instance-Upgrade) before starting the upgrade process.
 
 To upgrade to release 1.2.0 or later, click [here](https://github.com/PaladinCloud/CE/releases/latest). For versions lower than 1.2.0, follow the steps below:
