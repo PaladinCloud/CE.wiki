@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 Generating a self-signed certificate in an EC2 Instance is crucial for establishing secure communication channels. This guide provides detailed instructions to help you generate a self-signed certificate seamlessly. Follow the steps below to create a self-signed certificate:
 
 1. Generate a private key:
