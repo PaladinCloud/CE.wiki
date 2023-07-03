@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 ### Adding New AWS Accounts to Monitor
 1. **IAM Role Changes** - the account where Paladin Cloud is installed is called the **base account**. The accounts monitored by Paladin Cloud are called the **client account**.
 
