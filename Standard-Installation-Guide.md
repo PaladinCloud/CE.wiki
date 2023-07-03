@@ -48,42 +48,59 @@ You can see the progress of **Instance State** and **Status Check.**
 4. Click **SSH client** tab and copy the **.pem** command.
 5. Open your Terminal and change the directory with the command cd, where you downloaded your .pem file (generally, it is in the Downloads folder). 
 6. Paste the copied command under downloads, change the user from **root** to **ec2-user**, then press **Enter**.
+
 There are two options to change the user from root to ec2-user. One option is changing it in the terminal by copying the example from the SSH client tab, replacing **root** with **ec2-user**, and pasting the command.
+
 The second option is to go back to EC2 Instance connect on the AWS console, and under **user**, type **ec2-user** and click connect.**
+
 7. After pressing **Enter**, a question will prompt to add the host to your **known_hosts** file. Enter **Yes**.
-8. You are now logged into your AWS Instance.
+8. You are now logged into your AWS EC2 Instance.
 
 ## Install Paladin Cloud
 1. Navigate to Releases and copy the latest release(tag) number from here [page](https://github.com/PaladinCloud/CE/releases/latest).
 
-2. Clone the repository.
+2. Clone the repository in EC2.
 ```
   git clone --branch  chore/s3_fix_v2.0.2 https://github.com/PaladinCloud/CE.git
    ```
  
-3. Change the directory to the **installer** directory using the command **cd CE/installer**. Then create a **settings/local.py** file by copying from **settings/default.local.py** 
+3. Change the directory to the **installer** directory using the command **cd CE/installer**. 
+
+4. Create a **settings/local.py** file by copying from **settings/default.local.py** 
 
    ```cp settings/default.local.py settings/local.py```
 
-4. Update **settings/local.py** file with the following values:
+5. Update the **settings/local.py** file with the necessary values. Follow the steps below to copy the values:
 
-   1. Fill in the VPC information:
+     1. Obtain the required values from the AWS Console:
+         1. Go to the AWS Console.
+         1. Navigate to **EC2 -> Instances** and select the instance you created.
+         1. In the Instance Summary, click the VPC link.
+         1. From the list of VPCs, choose the desired VPC to display its details.
+         1. Go to the Resource Map tab and note the VPC ID and at least two subnets.
+         1. Switch to the CIDRs tab and copy the CIDR number.
+         1. Additionally, take note of the AWS region displayed at the top of the page.
 
-      ``VPC = {``
-         ``"ID": "Type_you_VPCID_Here",``
-         ``"CIDR_BLOCKS": ["Type_your_CIDR Blocks_Number_Here"],``
-         ``"SUBNETS": ["Type_The_Subnets_Here"]``
-      ``}``
+   2. Update the settings/local.py file with the obtained values:
+         1. Fill in the VPC information:
 
-   2. Fill in the AWS region:
+           ``VPC = {``
+              ``"ID": "Type_you_VPCID_Here",``
+              ``"CIDR_BLOCKS": ["Type_your_CIDR Blocks_Number_Here"],``
+              ``"SUBNETS": ["Type_The_Subnets_Here"]``
+           ``}``
 
-      `AWS_REGION = "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY"`
+        2. Fill in the AWS region:
+
+           `AWS_REGION = "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY"`
+
+**Note:** Make sure to replace the placeholders ("Type_your_VPCID_Here," "Type_your_CIDR_Blocks_Number_Here," "Type_The_Subnets_Here," and "AWS_REGION_WHERE_YOU_ARE_TRYING_TO_DEPLOY") with the actual values you obtained from the AWS Console.
 
    3. Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
    4. Specify the mandatory tags per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
 
 
-5. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project)) details in local.py to monitor them using Paladin Cloud. 
+6. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project)) details in local.py to monitor them using Paladin Cloud. 
 
 **Note:** By default, the Paladin Cloud application is not accessible from outside VPC. If you wish to
           make it publicly accessible (SECURITY RISK), please follow your organization&#39;s policy to expose a website to the Internet. 
@@ -92,9 +109,9 @@ Since Paladin Cloud installs in AWS, at a minimum, you will need to add the ```A
 
 Paladin Cloud supports three modes of deployment: HTTP, HTTPS internal, and HTTPS external. You can select the suitable mode of deployment.
 
-6. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud) to check and copy the configuration for the deployment mode you want to select.
+7. Click [here](https://github.com/PaladinCloud/CE/wiki/Deploy-Paladin-Cloud) to check and copy the configuration for the deployment mode you want to select.
 
-7. Add a Cognito Admin User Email ID and a unique domain name
+8. Add a Cognito Admin User Email ID and a unique domain name
 ```
    COGNITO_ADMIN_EMAIL_ID = "" #email_id of admin user 
    COGNITO_DOMAIN = ""         #example xyzpaladincloud
@@ -102,13 +119,13 @@ Paladin Cloud supports three modes of deployment: HTTP, HTTPS internal, and HTTP
 
 An email with an auto-generated password will be sent to the admin email id after the installation is completed. 
 
-8. Run the installer.
+9. Run the installer.
 
 **Note:** This step takes time as the AWS resources need to be provisioned.
  ```
      sudo python3 manager.py install
  ```
-9. Installation logs are available in the log directory.
+10. Installation logs are available in the log directory.
  ```
     tail -f log/debug.log -> To see the debug log
     tail -f log/error.log -> To see the error log
@@ -117,12 +134,12 @@ An email with an auto-generated password will be sent to the admin email id afte
  ```
 Once the installation process is finished, a window named "output" is displayed on the screen. This window contains vital information about the URL, hostname, and other essential credentials.
 
-10. Go to the URL mentioned in the window and click **Login**
+11. Go to the URL mentioned in the window and click **Login**
 
-11. Enter the admin email id and password you received on the admin email id and click **Sign In**.
+12. Enter the admin email id and password you received on the admin email id and click **Sign In**.
 
 You will be prompted to create a new password. Once you create the password, you can access the web application. 
 
 Click [here](https://github.com/PaladinCloud/CE/wiki/Connect-to-the-Portal-after-Installation) for the steps to connect to the portal. 
 
-12. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#troubleshooting).
+13. In case of any failures, please check the troubleshooting steps [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud)#troubleshooting).
