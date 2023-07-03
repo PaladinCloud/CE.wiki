@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 Tags **enable you to categorize your cloud resources differently, for example, by purpose, owner, or environment.** This is useful when you have many resources of the same type - you can quickly identify a specific resource based on your assigned tags.
 
 A tag is a label that you assign to a cloud resource. Each tag consists of a key and an optional value, both of which you define.
