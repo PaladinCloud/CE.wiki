@@ -13,6 +13,25 @@ If you are following authentication mechanism 1 (Key Pair Authentication (Using 
 
 	`AWS_SECRET_KEY = "Type_the_AWS_Secret_Key_Here"`
 
+If you do not have Access or Security keys, you can obtain them in the AWS Console. Follow the steps below to generate the access and Secret keys:
+
+1. Go to the AWS Console.
+
+1. Click the down arrow beside the user name in the top right corner.
+
+1. From the dropdown menu, select **Security Credentials.**
+
+1. In the **Access keys** section, click **Create access key.**
+
+1. Select "Third Party Service" on the next screen as the access key type.
+
+1. Click the **Create** button to generate the access and secret keys.
+
+The access and secret keys will be generated and displayed on the screen. These keys are visible only once, so make sure to download the provided .csv file or copy the keys to a secure location.
+
+**Note:** Keeping these access keys secure is crucial, as they provide access to your AWS resources and services. Treat them like passwords, and do not share them with unauthorized individuals.
+
+
 ## Assuming IAM Role
 If you are following authentication mechanism 2 ( Assume Role Authentication (Assuming IAM role)) follow this step:
 1. Update the **settings/local.py** file with the following values:
