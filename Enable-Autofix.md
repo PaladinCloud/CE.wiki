@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 ## To enable AutoFix
 Login to PaladinCloud UI with admin user credentials. Navigate to **Admin** >> **Rules**
 ![image](https://user-images.githubusercontent.com/104547029/188762522-bcfc2577-5964-47e0-b920-f7cfac1d26c9.png)
