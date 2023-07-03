@@ -99,6 +99,7 @@ The second option is to go back to EC2 Instance connect on the AWS console, and 
    3. Add the authentication mechanism you wish to choose in local.py. Click [here](https://github.com/PaladinCloud/CE/wiki/Select-AWS-Authentication-Mechanism) for detailed information on authentication steps.
    4. Specify the mandatory tags per your organization policy in the **local.py** to ensure that all the installation resources are tagged accordingly.
 
+**Note:** Mandatory tags are the resources you wish to monitor (for example, Application, Environment, Resource, etc.) available in local.py. Enforcing mandatory tags enables you to establish consistent resource management, cost control, compliance, and security practices. 
 
 6. Update the respective cloud account ([AWS](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account), [Azure](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription), and [GCP](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project)) details in local.py to monitor them using Paladin Cloud. 
 
