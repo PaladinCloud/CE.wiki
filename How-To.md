@@ -1,3 +1,8 @@
+![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
+----
+
+----
 [**Add an AWS Account**](https://github.com/PaladinCloud/CE/wiki/Add-an-AWS-Account)<br/>
 [**Add an Azure Subscription**](https://github.com/PaladinCloud/CE/wiki/Add-an-Azure-Subscription)<br/>
 [**Add a GCP Project**](https://github.com/PaladinCloud/CE/wiki/Add-a-GCP-Project)<br/>
