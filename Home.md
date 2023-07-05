@@ -51,7 +51,7 @@ Paladin Cloud constantly assesses and monitors your cloud security posture in ne
 * AWS RDS - For admin CRUD functionalities
 * AWS S3 - For storing inventory files and persistent storage of historical data
 * AWS Lambda - policy execution
-Paladin Cloud installer launches all the above services automatically and configures them. The installation takes about 20 minutes.
+Paladin Cloud installer launches all the above services automatically and configures them. 
 # Installation
 Detailed installation instructions are available [here](https://github.com/PaladinCloud/CE/wiki/Paladin-Cloud-Installation-(On-AWS-Cloud))
 # Usage
