@@ -1489,16 +1489,7 @@ Downsizing underutilized EC2 instances can result in cost savings, resource opti
 [Optimizing your cost with Rightsizing Recommendations] (https://docs.aws.amazon.com/cost-management/latest/userguide/ce-rightsizing.html)
 
 
-## Update Amazon EC2 Instances Generation
-**Risk:** High
 
-**Target:** Cost
-
-**Description**<br/>
-Latest generation has multiple advantages over previous generation such as better hardware, lower costs and better HVM.
-
-**Resolution:**
-Upgrade your previous generation Amazon EC2 instances to their latest generation
 
 ## Enable Envelope Encryption for EKS Kubernetes Secrets
 **Risk:** Critical
