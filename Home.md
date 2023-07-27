@@ -1,15 +1,20 @@
-![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)
+[![Paladin Cloud - We are improving documentation And moving them to a new location](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-03-at-2.39.24-PM.png)](https://paladincloud.io/docs/)
 View the new home for [Paladin Cloud Documentation](https://paladincloud.io/docs/)
-----
 
 ----
+
 [![Slack](https://img.shields.io/badge/chat-chat%20on%20Slack-9cf)](http://paladincloudcommunity.slack.com/)
 
 ![Paladin Cloud, Inc](https://github.com/PaladinCloud/Rev1/raw/master/wiki/images/banner_paladincloud.png)
 
 # Introduction
-Paladin Cloud is an extensible, Security-as-Code platform. It is designed to help developers and security teams reduce cloud security risks significantly. The platform functions as a policy management plane across multi-cloud and enterprise systems to protect your applications and data. 
-It contains best practices, and security policies, and monitors your cloud assets continuously. Security violations are prioritized based on severity levels, allowing you to focus on critical events. The platform’s resource discovery function creates an asset inventory, and security policies are evaluated against each asset. An effective visualization system helps developers see violations and fix them on a risk-adjusted basis.  The auto-fix framework automatically allows predefined actions to be taken in response to policy violations.  
+Paladin Cloud is a free open source cloud security platform focused on enabling you to find blindspots in your cloud security. It enables you to identify and visualize your cyber assets and security controls, while monitoring your multi and hybrid cloud environments for vulnerabilities, misconfigurations and security risks. 
+
+[![Try out Paladin Cloud nowin a live interactive environment](https://paladincloud.io/wp-content/uploads/2023/07/Screenshot-2023-07-26-at-6.17.55-PM.png)](https://signup.paladincloud.io)
+
+Our extensible, Security-as-Code (SaC) platform is designed to help developers and security teams reduce risks in their cloud environments. It functions as a policy management plane across multi-cloud and enterprise systems, protecting applications and data. The platform contains best practice security policies and performs continuous monitoring of cloud assets, prioritizing security violations based on severity levels to help you focus on the events that matter.
+
+The platform’s resource discovery function creates an asset inventory, and security policies are evaluated against each asset. An effective visualization system helps developers see violations and fix them on a risk-adjusted basis.  The auto-fix framework automatically allows predefined actions to be taken in response to policy violations.  
 
 # Extend your Coverage
 Paladin Cloud's plugin-based connector architecture makes it possible to import data from multiple sources. The plugins allow you to pull data from various cloud-based enterprise systems, such as Kubernetes management, API gateways, and threat intelligence systems to manage cloud security holistically. Examples include Qualys Vulnerability Assessment Platform, Bitbucket, TrendMicro Deep Security, Tripwire, Venafi Certificate Management, and Redhat. You can write rules based on data collected by these plugins to get a complete picture of your cloud security posture.
